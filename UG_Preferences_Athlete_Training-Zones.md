@@ -88,7 +88,7 @@ Input fields are:
 
 ## Pace Zones (from v3.2 on)
 
-* Pace Zones allow the definition of Zones for additional sports like Swim and Run in GoldenCheetah.
+* Pace Zones allow the definition of Zones for additional sports like Swim and Run in GoldenCheetah. Zones are calculated based on Critical Velocity in km/h and not Critical Velocity in min/mile or min/km.
 
 ![Athlete - Pace Zones - Overview](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_PaceZones_Overview.jpg)
 
