@@ -25,6 +25,17 @@ If the metric is not there you will need to configure GoldenCheetah to allow it 
 This is simple to do and described in 3.9 below. The 3.1 upgrade process should have added it
 to the Metric tab if it was not already there.
 
+### Speed / Pace are "incorrect" when using Garmin's Smart Recording
+
+Some headunits, notably Garmin, use a smart recording feature that does not record second by 
+second samples. Instead they record at a variable rate. This is not supported by GoldenCheetah and
+needs to be fixed on import. It tends to break most metrics, but notably average speed/pace etc 
+are the ones most commonly cited.
+
+To get the variable samples corrected to fixed samples on import then you should enable Garmin Smart 
+Recording in preferences/options. This will interpolate to a fixed sample rate.
+
+
 ### Google/Bing Maps Crash on Mac OSX?
 
 The most common cause for this is badly written plugins that are not compatible with QT. Of note are Facebook plugins for photo sharing, but there are others too. We would recommend you avoid installing browser plugins unless they are well written.
