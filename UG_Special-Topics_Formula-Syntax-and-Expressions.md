@@ -344,7 +344,7 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * __Max_Running_Cadence__ -	Maximum Running Cadence
 * __Max_SmO2__ -	Maximum Muscle Oxygen Saturation, the percentage of hemoglobin that is carrying oxygen.
 * __Max_Speed__ -	Maximum Speed
-* __Max_Temp__ -	Maximum Cadence
+* __Max_Temp__ -	Maximum Temperature
 * __Max_tHb__ -	Maximum total hemoglobin concentration. The total grams of hemoglobin per deciliter.
 * __Max_W'_Expended__ -	Maximum W' bal Expended expressed as percentage of W', W' bal tracks the level of W' according to CP model during intermitent exercise.
 * __Maximum_W'bal_Match__ -	Maximum W' bal Match, W' bal tracks the level of W' according to CP model during intermitent exercise.
