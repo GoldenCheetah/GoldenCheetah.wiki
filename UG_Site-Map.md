@@ -287,7 +287,9 @@
 
 ## Translation/Localization
 * [Translation/Localization](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_GeneralInformation)
-  * [German / Deutsch](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_German)  
+  * [German / Deutsch](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_German) 
+  * [Italian / Italiano](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_Italian) 
+ 
 
 ## FAQ  
 * [FAQ](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ)
