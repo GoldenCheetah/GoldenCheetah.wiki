@@ -28,3 +28,6 @@ questa traduzione.
 
 #### Glossario
 _Da completare._
+
+
+BACK: [Main Page](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide)
