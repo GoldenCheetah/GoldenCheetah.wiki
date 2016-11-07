@@ -26,7 +26,7 @@ Un ringraziamento particolare va a Fabio Vergnani per la sua revisione critica d
 questa traduzione.
     
 
-* #### Glossario
+* _GLOSSARIO_
 _Da completare._
 
 
