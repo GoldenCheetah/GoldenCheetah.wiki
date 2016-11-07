@@ -6,12 +6,11 @@
 #### Informazioni generali sulla traduzione italiana di GoldenCheetah versione 3.4:
 
 Molti dei termini tecnici utilizzati in questo software provengono dalla lingua inglese. 
-Nella traduzione, ho quindi mantenuto i termini inglesi quando questi sono entrati 
-nell’uso comune della terminologia tecnica italiana. Quali termini tradurre o lasciare 
-in inglese è stata una scelta personale che mira sopratutto ad evitare confusione e ad utilizzare una 
-terminologia il più possibile coerente e uniforme. 
+Nella traduzione ho quindi mantenuto i termini inglesi quando questi sono entrati 
+nell’uso comune della nostra terminologia tecnica. Le abbreviazioni rimangono in inglese.
 Per esempio, Critical Power è stato tradotto come Potenza Critica, ma _CP_ rimane il suo 
-acronimo di riferimento. 
+acronimo di riferimento.
+Quali termini tradurre o lasciare in inglese è stata una scelta personale che mira sopratutto ad evitare confusione e ad utilizzare una terminologia il più possibile coerente e uniforme.  
 Mi riprometto di aggiungere in calce un glossario dei termini che rimangono in inglese.
 
 La data rimane in questa versione nel formato anglosassone ma sarà presto cambiata per 
@@ -27,6 +26,9 @@ Un ringraziamento particolare va a Fabio Vergnani per la sua revisione critica d
 questa traduzione.
   
 
+  
+  
+  
 
 #### Glossario
 _Da completare._
