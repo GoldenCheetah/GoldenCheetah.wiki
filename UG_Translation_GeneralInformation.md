@@ -33,6 +33,7 @@ _Note: Please be aware that the development framework may create some unexpected
 ### Country specifics
 
 * [Deutsch / German](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_German)
+* [Italian / Italiano](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_Italian)
 * ...
 
 BACK: [Table on contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
