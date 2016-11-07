@@ -30,4 +30,4 @@ questa traduzione.
 _Da completare._
 
 
-BACK: [Main Page](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide)
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
