@@ -27,7 +27,8 @@ questa traduzione.
     
 
 * _GLOSSARIO_
-_Da completare._
+
+...
 
 
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
