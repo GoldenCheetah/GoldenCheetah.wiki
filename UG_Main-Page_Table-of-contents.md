@@ -73,6 +73,7 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 
 * [General Information](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_GeneralInformation)
 * [German / Deutsch](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_German)
+* [Italian / Italiano](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_Italian)
 * [xxx] ... open for additions for other translations ...
 
 ***
