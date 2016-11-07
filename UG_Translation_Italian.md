@@ -24,11 +24,7 @@ utilizzatori di GoldenCheetah o direttamente a me a questo indirizzo email: bore
 
 Un ringraziamento particolare va a Fabio Vergnani per la sua revisione critica di
 questa traduzione.
-  
-
-  
-  
-  
+    
 
 #### Glossario
 _Da completare._
