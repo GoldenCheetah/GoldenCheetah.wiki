@@ -78,16 +78,28 @@ back to the default value for the athlete.
 The weight from withings and weight from the activity can both be plotted separately in
 the LTM plots.
 
-### How do I fix tiny text on high-DPI Windows displays?
+### How do I fix tiny text on high-DPI displays?
 
-From v3.2 we publish binaries using QT5, from v3.3 we only publish binaries using QT5. You must use a QT5 based build on a high resolution display since it has builtin support for such devices. 
+From v3.2 we publish binaries using QT5, from v3.3 we only publish binaries using QT5. You must use a QT5 based build on a high resolution display since it has builtin support for such devices. General advice regarding this can be found here: (http://doc.qt.io/qt-5/highdpi.html).
 
+#### Windows
 When you start GoldenCheetah from the command line you need to pass a parameter to it to force text and graphics to be scaled to the higher resolution you have available. This means running:
 ```
 $ GoldenCheetah -platform windows:dpiawareness=0
 ```
 
-Text will now be scaled to match the resolution of the display. There are other settings that you can use that are documented here: (http://doc.qt.io/qt-5/highdpi.html).
+#### Linux
+
+Since Qt 5.6, Qt 5 applications can be instructed to honor screen DPI by setting the ```QT_AUTO_SCREEN_SCALE_FACTOR``` environment variable, for example by creating a file ```/etc/profile.d/qt-hidpi.sh```
+```
+export QT_AUTO_SCREEN_SCALE_FACTOR=1
+```
+And set the executable bit on it. If automatic detection of DPI does not produce the desired effect, scaling can be set manually per-screen (```QT_SCREEN_SCALE_FACTORS```) or globally (```QT_SCALE_FACTOR```). For more details see the Qt blog post.
+
+Note if you manually set the screen factor, it's important to set ```QT_AUTO_SCREEN_SCALE_FACTOR=0``` otherwise some applications which explicitly force high DPI enabling get scaled twice.
+```QT_SCALE_FACTOR``` will scale fonts ```QT_SCREEN_SCALE_FACTORS``` will *not* scale fonts
+
+If you also set the font DPI manually in xrdb to support other toolkits - ```QT_SCALE_FACTORS``` will give you a huge fonts. Text will now be scaled to match the resolution of the display. 
 
 ### How do I plot x sec power best?
 
