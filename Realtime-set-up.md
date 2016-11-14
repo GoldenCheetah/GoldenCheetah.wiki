@@ -89,6 +89,12 @@ To verify the idVendor and idProduct run
 
 `lsusb`
 
+N.B. Some ANT+ USB adapters (specifically the ANTUSB-m Stick) may have a product ID of 1009, so you will need to use 1009 instead of 1008 in the steps above. Fortunately, `lsusb` gives you this information:
+```shell
+lsusb | grep ANT
+Bus 001 Device 010: ID 0fcf:1009 Dynastream Innovations, Inc. ANTUSB-m Stick
+```
+
 **Older versions with Linux**
 
 For the Garmin USB1 stick you will generally need to have libusb installed. GoldenCheetah is known to work with libusb 0.1.12. Other versions may or may not work. Install the library and then restart your machine. Insert the USB stick. Take a look in /dev/ and it will normally be ttyUSBx where x is a number starting at 0. This is the device to put into your Device Port (eg. /dev/ttyUSB0)
