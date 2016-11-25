@@ -44,6 +44,7 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 **MEAN MAX and ZONE FUNCTIONS**
 * best(...)
 * tiz(...)
+* besttime(distance[km]) - result is seconds
 
 **PMC FUNCTIONS**
 * lts(p1)
