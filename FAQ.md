@@ -53,6 +53,7 @@
 * [How can I export to a specific file format?] (https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#How-can-I-export-to-a-specific-file-format)
 * [Can I use GC to convert data from one format to another on the command line?] (https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Can-I-use-GC-to-convert-data-from-one-format-to-another-on-the-command-line)
 * [Can I delete an athlete and all his/her data?] (https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Can-I-delete-an-athlete-and-all-hisher-data)
+* [How do I share data using Google Drive?) (https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#How-do-I-share-data-using-Google-Drive)
 
 ## UPLOADING AND DOWNLOADING
 
