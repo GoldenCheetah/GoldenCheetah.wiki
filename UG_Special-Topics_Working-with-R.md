@@ -80,7 +80,8 @@ __[Basics](#basics)__
 * GC.version() to get a version string
 * GC.build() to get a build number
 * GC.display() to create a new graphics device
-* GC.page(width=0, height=0) to set the page size
+* GC.size() to get the window size
+* GC.page(width=0, height=0) to set the chart's page size
 
 __[Athlete](#athlete)__
 * GC.athlete() to get the athlete details
