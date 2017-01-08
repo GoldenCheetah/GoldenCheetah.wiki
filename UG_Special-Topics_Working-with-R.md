@@ -80,7 +80,7 @@ __[Basics](#basics)__
 * GC.version() to get a version string
 * GC.build() to get a build number
 * GC.display() to create a new graphics device
-* GC.page(width=500, height=500) to set the page size
+* GC.page(width=0, height=0) to set the page size
 
 __[Athlete](#athlete)__
 * GC.athlete() to get the athlete details
@@ -122,7 +122,7 @@ e.g:
 > 
 ```
 
-###GC.display() and GC.page(width=500, height=500)
+###GC.display(), GC.size() and GC.page(width=500, height=500)
 
 If you are familiar with the R device model (dev.cur, dev.list, dev.set) and frequently switch between graphics devices then you can create a new GC graphics device (to plot within the chart) by using GC.display(). If you are not familiar with the R device model then you should probably avoid using this function.
 
@@ -130,7 +130,9 @@ If you want to change the page size used for plotting you can set it with GC.pag
 
 We typically use 500x500, 800x600 and 900x600 for scatter, histogram and time series plots. Be sure to set he page size before any plotting takes place. If you change page size mid-plot you will likely have issues. The command always returns 0.
 
-NOTE: the page size is reset to 500x500 before every script run, so be sure to set it specifically in each plot. 
+From v3.4.1 it is now possible to get the window dimensions (perhaps to decide how to layout the output), the function GC.size() will return a vector with 2 values for width then height.
+
+NOTE: the page size is reset to 500x500 on 3.4, but the window size in all later releases before every script run, so be sure to set it specifically in each plot. 
 
 e.g. to set page size to 800x600
 ```
