@@ -100,6 +100,7 @@ __[Trends](#trends)__
 * GC.season.meanmax(all=FALSE, filter="", compare=FALSE) to get best mean maximals for a season
 * GC.season.peaks(all=FALSE, filter="", compare=FALSE, series, duration) to get activity peaks for a given series and duration 
 * GC.season.pmc(all=FALSE, metric="TSS") to get PMC data for any given metric
+* GC.season.intervals(type="", compare=FALSE) to get metrics for all intervals
 
 R Script Examples
 * [Power Distribution Plot](#power-density-plot)
@@ -1379,3 +1380,18 @@ text(30,1.09, "Race", col="darkgray", cex=1)
 text(-30,1.09, "Overload", col="darkgray", cex=1)
 text(30,0.6, "Junk", col="darkgray", cex=1)
 ```
+
+### GC.season.intervals(type="", compare=FALSE)
+
+__Note: this call was introduced in v3.4.1 of GoldenCheetah__
+
+To fetch details of all intervals across all activities for a season. The response is pretty much the same as you would see for ```GC.season.metrics()``` with the exception that each row represents an interval and not an activity.
+
+In addition to the metrics each row also contains the interval type and the interval name. The interval type will be one of:
+* ALL - an interval that represents an entire activity
+* DEVICE - an interval specific to the device e.g. calibration points
+* USER - a user defined interval
+* PEAKPACE - a section of an activity that was peak pace for a specific duration
+* PEAKPOWER - a section of an activity that was peak power for a specific duration
+* ROUTE - a segment found that represents a specific route using GPS
+* CLIMB - an ascent that was automatically marked
