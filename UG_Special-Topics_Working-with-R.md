@@ -102,7 +102,7 @@ __[Trends](#trends)__
 * GC.season.pmc(all=FALSE, metric="TSS") to get PMC data for any given metric
 * GC.season.intervals(type="", compare=FALSE) to get metrics for all intervals
 
-R Script Examples
+**R Script Examples**
 * [Power Distribution Plot](#power-density-plot)
 * [Compare Mean Maximal Power](#compare-mean-maximal-power)
 * [PMC Scatter Plot](#pmc-and-metric-plotting-together)
