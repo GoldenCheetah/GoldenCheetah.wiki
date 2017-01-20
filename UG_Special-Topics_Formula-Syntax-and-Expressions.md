@@ -443,7 +443,7 @@ Operators are the glue to building meaningful expressions
 * matches contains startsWith endsWith string comparisons evaluate to true or false
 * x ? a : b evaluates to a if x is non-zero, otherwise b
 
-**VERSION 4 UPDATES**
+**VERSION 3.4 UPDATES**
 
 *User Metrics*
 
