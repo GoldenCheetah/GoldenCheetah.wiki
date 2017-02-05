@@ -28,7 +28,7 @@ List Athlete Rides with Metrics and Metadata
 * metrics=NP,IF,TSS,AveragePower
 * metadata=none or all or list (Sport,Workout Code)
 * intervals=true
-* Returns csv of activities incl. metrics and metadata
+* Returns csv of activities incl. [metrics and metadata](https://github.com/GoldenCheetah/GoldenCheetah/wiki/API-Athlete-Metrics-and-Metadata)
 
 ```
 /<athlete>/zones                    
