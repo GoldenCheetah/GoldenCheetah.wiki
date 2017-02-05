@@ -30,7 +30,7 @@ The following is a list of all the "per rider" metrics and metadata:
 * Elevation_Gain
 * Elevation_Loss
 * Work
-* Average_Speed
+* Average_Speed (km per hour)
 * Average_Power
 * Average_SmO2
 * Average_tHb
