@@ -17,7 +17,7 @@ The following is a list of all the "per rider" metrics and metadata:
 * Aerobic_Decoupling
 * Activities
 * To_Exhaustion
-* Duration
+* Duration (seconds)
 * Time_Moving
 * Time_Carrying_(Est)
 * Elevation_Gain_Carrying_(Est)
