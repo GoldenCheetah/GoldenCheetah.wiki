@@ -17,11 +17,11 @@ The following is a list of all the "per rider" metrics and metadata:
 * Aerobic_Decoupling
 * Activities
 * To_Exhaustion
-* Duration (seconds)
+* Duration (seconds) - may be dictated by the device sampling which is returned when the activity is queried
 * Time_Moving
 * Time_Carrying_(Est)
 * Elevation_Gain_Carrying_(Est)
-* Distance (in km)
+* Distance (in km) - note this is cumulative, not distance traveled during the interval
 * Climb_Rating
 * Athlete_Weight
 * Athlete_Bodyfat
