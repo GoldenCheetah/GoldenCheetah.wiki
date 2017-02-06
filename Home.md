@@ -1,12 +1,8 @@
-# ![Logo] (https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) Welcome to Golden Cheetah
+# ![Logo] (https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) Welcome to GoldenCheetah
 
 ## Search
 
-Since there is no built-in search on the Wiki pages only you need to take the way through site specific Google Search. Just add 
-
-`site: https://github.com/GoldenCheetah/GoldenCheetah/wiki` 
-
-to your search and Google will only search the Wiki. I assume other search engines have similar capabilities.
+To search the Wiki pages use the search bar at the top and navigate to "Wikis" in the left column.
  
 ## WIKI Documents
 
