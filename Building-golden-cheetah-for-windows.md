@@ -8,14 +8,14 @@ Those instructions are pretty old, and don't really work anymore...
 
 Here are some scrappy notes from getting a build together on Windows 10, with VS2015 already installed - cribbed from the appveyor configuration:
 
-(Joern)[https://github.com/Joern-R] has pulled together dependencies that make building on windows a lot easier...
+[Joern](https://github.com/Joern-R) has pulled together dependencies that make building on windows a lot easier...
 
 To build with Microsoft Visual Studio 2015 Community Edition, you need:
 
-  * (MS VS2016 Community Edition)[https://www.visualstudio.com/vs/community/] - make sure you install the *C++* components...
+  * [MS VS2016 Community Edition](https://www.visualstudio.com/vs/community/) - make sure you install the *C++* components...
 
-  * `QT 5.7.1 MSVC2015` - I installed the (64bit edition)[http://download.qt.io/archive/qt/5.7/5.7.1/qt-opensource-windows-x86-msvc2015_64-5.7.1.exe]
-  * (Joern's compiled dependency bundle)[https://github.com/Joern-R/gc-ci-libs/releases/download/0.0.2/gc-ci-libs.zip] - extract this to `C:\libs` (or edit the paths in `gcconfig64-Release.appveyor.pri` if you know what you're doing)
+  * `QT 5.7.1 MSVC2015` - I installed the [64bit edition](http://download.qt.io/archive/qt/5.7/5.7.1/qt-opensource-windows-x86-msvc2015_64-5.7.1.exe)
+  * [Joern's compiled dependency bundle](https://github.com/Joern-R/gc-ci-libs/releases/) - extract this to `C:\libs` (or edit the paths in `gcconfig64-Release.appveyor.pri` if you know what you're doing)
   * you probably want some kind of Git Client - Visual Studio can do; git comes in a Windows flavour; and there's plenty of GUIs for git too 
   * clone your fork into a path with no spaces (I used `C:\development\github\goldencheetah`)
 
