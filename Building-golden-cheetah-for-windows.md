@@ -40,3 +40,5 @@ Then you're ready to start the build...
 The build will take a *long* time (it took nearly an hour on my i7 with SSD), so grab a coffee, look at facebook, blah blah blah.
 
 I'm still trying to figure out where to find all the dependencies for the built file - but the `QT Visual Studio extension` (find in extension manage in VS) will convert the `build.pro` into a solution file, which is probably more suitable for development.
+
+At the time of writing [libvlc.dll and libvlccore.dll 2.2.1 can be downloaded from the vlc site](http://mirror.lchost.net/videolan/vlc/2.2.1/win64/vlc-2.2.1-win64.zip) as part of the vlc download
