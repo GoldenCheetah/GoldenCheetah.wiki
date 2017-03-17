@@ -23,3 +23,9 @@ ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1008", MODE="0666"
 # hLine USB2 ANT2
 ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1009", MODE="0666"
 ```
+
+__Train Mode FE-C speed and power spikes__
+
+When connecting your smart trainer to GC you should only connect the FE-C channel. No need to select Power and Speed as your trainer already sends this data on the FE-C channel for GoldenCheetah to read.
+
+
