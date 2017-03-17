@@ -84,4 +84,4 @@
 
 * [3.2 Folder Structure Upgrade reports Errors - what to do now?] (https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide)
 * [VLC Video Playback Doesn't Work] (https://github.com/GoldenCheetah/GoldenCheetah/wiki/VLC-Troubleshooting)
-* [ANT+/BTLE pairing not working] (https://github.com/GoldenCheetah/GoldenCheetah/wiki/BTLE-Troubleshooting)
+* [ANT+/BTLE pairing not working] (https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
