@@ -1,5 +1,5 @@
 ***
-####This section contains general information regarding the Italian translation of GoldenCheetah.
+#### This section contains general information regarding the Italian translation of GoldenCheetah.
 ***
   
   
