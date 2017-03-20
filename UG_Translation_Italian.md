@@ -25,6 +25,7 @@ utilizzatori di GoldenCheetah o direttamente a me a questo indirizzo email: bore
 Un ringraziamento particolare va a Fabio Vergnani per la sua revisione critica di
 questa traduzione.
     
+Per chi fosse interessato, trovo [questo](http://www.bikenow.it/wp-content/uploads/2016/03/Golden-Cheetah.pdf) tutorial di Marcello Marino un'ottima introduzione in italiano a GoldenCheetah.
 
 * _GLOSSARIO_
 
