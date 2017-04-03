@@ -136,8 +136,14 @@ As a result. the authentication page of the add account wizard looks like this:
  
 #### Folder selection and creation
 
-### Athlete selection
+#### Athlete selection
 
-### Combo box
+#### Combo box
 
-### Configuration injection, set and get
+#### Configuration injection, set and get
+
+## Cloud Service API - Endpoints
+
+## Cloud Service API - OAuthDialog
+
+## Cloud Service API - AddAccountWizard
