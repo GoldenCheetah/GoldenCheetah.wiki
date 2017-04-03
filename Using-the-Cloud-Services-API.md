@@ -64,6 +64,8 @@ We have a cloud service factory that you will need to register your service with
 const CloudServiceFactory &factory = CloudServiceFactory::instance();
 ```
 
+The constructor for a CloudService must accept a context pointer, which may be NULL. This provides information to the service about the athlete and other important objects the service will need to interact with.
+
 When you register with the factory you pass an object that has been created for a NULL context. This means the object you register cannot (and will not) ever be used to execute service operations. Typically the cloud service will be registered as follows:
 
 ```
