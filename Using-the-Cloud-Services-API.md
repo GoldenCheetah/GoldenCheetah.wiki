@@ -102,4 +102,17 @@ In short; your cloud service specifies the configuration it needs via ```QHash s
 
 #### Declaring configuration requirements
 
-There are ...
+When populating the ```settings``` you provide a setting type such as ```CloudService::Username``` and a global settings symbol such as ```GC_MYSERVICE_USERNAME```. The global settings symbol needs to be defined in [Settings.h](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Core/Settings.h) and follow the semantics there (see the comments in the file).
+
+The following types of configuration can be declared, with each having a slightly different prompt or validation required during account setup.
+
+* Username
+* Password
+* OAuthToken
+* Key
+* URL
+* DefaultURL
+* Folder
+* AthleteID
+* Localx
+* Combox
