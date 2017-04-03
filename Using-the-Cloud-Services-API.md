@@ -146,4 +146,4 @@ As a result. the authentication page of the add account wizard looks like this:
 
 ## Cloud Service API - OAuthDialog
 
-## Cloud Service API - AddAccountWizard
+## Cloud Service API - Dialogs: AddAccountWizard and CloudServiceDialog
