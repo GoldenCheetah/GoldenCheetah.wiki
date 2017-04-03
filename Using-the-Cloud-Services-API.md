@@ -140,7 +140,7 @@ As a result. the authentication page of the add account wizard looks like this:
 
 #### Combo box
 
-#### Configuration injection, set and get
+#### Configuration secrets, injection, set and get
 
 ## Cloud Service API - Endpoints
 
