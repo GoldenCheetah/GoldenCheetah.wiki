@@ -134,3 +134,10 @@ The service requires OAuth credentials (see OAuthDialog below) and the user can 
 As a result. the authentication page of the add account wizard looks like this:
 ![AddAccountWizard](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/addaccountwizard.png)
  
+#### Folder selection and creation
+
+### Athlete selection
+
+### Combo box
+
+### Configuration injection, set and get
