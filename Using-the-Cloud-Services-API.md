@@ -42,3 +42,17 @@ virtual int type() { return Activities | Measures; }
 
 ### Service Capabilities
 
+We will work with sites that offer lots of different services; some offer upload only, some will let you download, and some will let you query what's there as well as upload and download. When you implement you will need to define the capabilities of the service by re-implementing the capabilities method.
+
+```
+virtual int capabilities() const { return OAuth | Upload | Download | Query; }
+```
+
+The default implementation will define a typical service; it supports OAuth authentication, and provides Upload, Download and Query operations. If your service differs, you will need to reimplement. There are a few capabilities you can use:
+
+* OAuth - The service can authenticate using an OAuth token, which will need to be authorised via the [OAuth authentication process](https://oauth.net/2/). Note that you will need to update OauthDialog to support your process flow. This is documented below in the section OAuthDialog.
+* UserPass - The service authenticates using a simple user and password scheme.
+* Upload - The service allows users to upload activities or measures.
+* Download - The service allows users to download activities or measures.
+* Query - The service allows users to query what activities or measures are available and stored on the site.
+
