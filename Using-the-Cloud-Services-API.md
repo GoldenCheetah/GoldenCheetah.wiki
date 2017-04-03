@@ -106,14 +106,31 @@ When populating the ```settings``` you provide a setting type such as ```CloudSe
 
 The following types of configuration can be declared, with each having a slightly different prompt or validation required during account setup.
 
-* CloudService::Username - a username to be used when connecting to the service
-* CloudService::Password - a password (not clear text) to provide when connecting to the service
-* CloudService::OAuthToken - an Oauth token (clear text) provided via the OAuth protocol
-* CloudService::Key - A service specific key that will be used during authentication
-* CloudService::URL - The service URL to use for this account
-* CloudService::DefaultURL - The default value to use for a URL (not used to prompt user)
-* CloudService::Folder - A folder to use on your service (requires readdir/createfolder semantics)
-* CloudService::AthleteID - The athlete identifer (requires listAthlete/selectAthlete semantics)
-* CloudService::Localx - A setting maintained by your service but no user prompt required
-* CloudService::Combox - A combo box selection that has predefined values the user selects from
+* _CloudService::Username_ - a username to be used when connecting to the service
+* _CloudService::Password_ - a password (not clear text) to provide when connecting to the service
+* _CloudService::OAuthToken_ - an Oauth token (clear text) provided via the OAuth protocol
+* _CloudService::Key_ - A service specific key that will be used during authentication
+* _CloudService::URL_ - The service URL to use for this account
+* _CloudService::DefaultURL_ - The default value to use for a URL (not used to prompt user)
+* _CloudService::Folder_ - A folder to use on your service (requires readdir/createfolder semantics)
+* _CloudService::AthleteID_ - The athlete identifer (requires listAthlete/selectAthlete semantics)
+* _CloudService::Localx_ - A setting maintained by your service but no user prompt required
+* _CloudService::Combox_ - A combo box selection that has predefined values the user selects from
 
+By way of an example, here is the code to setup the configuration for the Today's Plan cloud service (taken from the constructor):
+
+```
+// config
+settings.insert(OAuthToken, GC_TODAYSPLAN_TOKEN);
+settings.insert(URL, GC_TODAYSPLAN_URL);
+settings.insert(DefaultURL, "https://whats.todaysplan.com.au");
+settings.insert(Key, GC_TODAYSPLAN_USERKEY);
+settings.insert(AthleteID, GC_TODAYSPLAN_ATHLETE_ID);
+settings.insert(Local1, GC_TODAYSPLAN_ATHLETE_NAME);
+```
+
+The service requires OAuth credentials (see OAuthDialog below) and the user can override the url to connect to, but by default would use "https://whats.todaysplan.com.au". For some users who have private tenants they offer additional security whereby special key is required to connect (which can be expired on a per user basis). And additionally, you can select the athlete you want to sync with (coaches on Today's Plan can see data for the riders they coach) and during the athlete selection process the Today's Plan implementation also stores the athlete name.
+
+As a result. the authentication page of the add account wizard looks like this:
+
+ 
