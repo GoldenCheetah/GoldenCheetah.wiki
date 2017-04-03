@@ -24,7 +24,7 @@ The description should be a short snappy tag-line, since it is used when listing
 
 The image returned should be as hi-resolution as possible. Remember GC runs on platforms with 4k and 5k screens so the images should be large enough to render well on such hi-dpi screens. GC manages scaling down to smaller screens so you just need to provide the image. Please make sure the alpha (transparency) channel is set so the image can be rendered with a transparent background.
 
-You will need to add the image to the ```src/Resources/images/services``` folder as a ```PNG``` file. It will also need to be added to the ``src/Resources/application.qrc``` file to ensure it is embedded within the binary when GC is built.
+You will need to add the image to the ```src/Resources/images/services``` folder as a ```PNG``` file. It will also need to be added to the ```src/Resources/application.qrc``` file to ensure it is embedded within the binary when GC is built.
 
 ### Service Type
 
