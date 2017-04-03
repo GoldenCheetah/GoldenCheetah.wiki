@@ -106,13 +106,14 @@ When populating the ```settings``` you provide a setting type such as ```CloudSe
 
 The following types of configuration can be declared, with each having a slightly different prompt or validation required during account setup.
 
-* Username
-* Password
-* OAuthToken
-* Key
-* URL
-* DefaultURL
-* Folder
-* AthleteID
-* Localx
-* Combox
+* CloudService::Username - a username to be used when connecting to the service
+* CloudService::Password - a password (not clear text) to provide when connecting to the service
+* CloudService::OAuthToken - an Oauth token (clear text) provided via the OAuth protocol
+* CloudService::Key - A service specific key that will be used during authentication
+* CloudService::URL - The service URL to use for this account
+* CloudService::DefaultURL - The default value to use for a URL (not used to prompt user)
+* CloudService::Folder - A folder to use on your service (requires readdir/createfolder semantics)
+* CloudService::AthleteID - The athlete identifer (requires listAthlete/selectAthlete semantics)
+* CloudService::Localx - A setting maintained by your service but no user prompt required
+* CloudService::Combox - A combo box selection that has predefined values the user selects from
+
