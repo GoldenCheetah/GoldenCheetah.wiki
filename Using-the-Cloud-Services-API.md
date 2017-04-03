@@ -96,9 +96,9 @@ Additionally, the ```newService``` factory method will interrogate the configura
 
 All cloud services need configuration settings, things like user names, passwords, athlete id, folder and so on. So to support this, the CloudService API uses a declarative model. Each CloudService is expected to populate a ```QHash``` called ```settings``` with a list of all the settings it needs.
 
-These ```settings``` are then used by the add cloud wizard to control what the user is prompted for. You do not need to create any configuration gui -- rather you describe the settings you need. At runtime, the CloudServiceFactory will inject the user suppled configuration into another ```QHash``` called ```configuration```.
+These ```settings``` are then used by the add cloud wizard to control what the user is prompted for when setting up an account. At runtime, the CloudServiceFactory will inject the user suppled configuration into another ```QHash``` called ```configuration``` when the object is instantiated via ```newService()``` as detailed above.
 
-So your cloud service specifies the configuration it needs via ```QHash settings``` and receives the configuration as supplied by the user via another ```QHash configuration```.
+In short; your cloud service specifies the configuration it needs via ```QHash settings``` and receives the configuration as supplied by the user via another ```QHash configuration```. These settings can be set and queried using a ```getSetting``` and ```setSettting``` method.
 
 #### Declaring configuration requirements
 
