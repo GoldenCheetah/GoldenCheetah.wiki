@@ -93,3 +93,13 @@ CloudService *newone = CloudServiceFactory::instance().newService("Today's Plan"
 Additionally, the ```newService``` factory method will interrogate the configuration requirements of the cloud service and inject any available configuration.
 
 ### Cloud Service Configuration
+
+All cloud services need configuration settings, things like user names, passwords, athlete id, folder and so on. So to support this, the CloudService API uses a declarative model. Each CloudService is expected to populate a ```QHash``` called ```settings``` with a list of all the settings it needs.
+
+These ```settings``` are then used by the add cloud wizard to control what the user is prompted for. You do not need to create any configuration gui -- rather you describe the settings you need. At runtime, the CloudServiceFactory will inject the user suppled configuration into another ```QHash``` called ```configuration```.
+
+So your cloud service specifies the configuration it needs via ```QHash settings``` and receives the configuration as supplied by the user via another ```QHash configuration```.
+
+#### Declaring configuration requirements
+
+There are ...
