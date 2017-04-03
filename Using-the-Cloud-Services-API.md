@@ -2,7 +2,7 @@
 
 When implementing an integration you will need to implement the CloudService class, re-implementing a number of core methods. In this wiki we are going to walk through the main methods and concepts you will need to re-implement. For an example of a real service, you should examine the Today's Plan implementation in [TodaysPlan.h](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Cloud/TodaysPlan.h) and [TodaysPlan.cpp](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Cloud/TodaysPlan.cpp).
 
-## CloudService API
+## CloudService API - Service Definition and Instantiation
 
 Before we start, lets just introduce the CloudService class. The header [CloudService.h](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Cloud/CloudService.h) defines the base class you will need to re-implement.
 
