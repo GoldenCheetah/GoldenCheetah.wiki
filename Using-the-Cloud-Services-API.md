@@ -56,3 +56,31 @@ The default implementation will define a typical service; it supports OAuth auth
 * Download - The service allows users to download activities or measures.
 * Query - The service allows users to query what activities or measures are available and stored on the site.
 
+### Service Registration and Instantiation
+
+We have a cloud service factory that you will need to register your service with. A reference to the cloud service factory can be attained with:
+
+```
+const CloudServiceFactory &factory = CloudServiceFactory::instance();
+```
+
+When you register with the factory you pass an object that has been created for a NULL context. This means the object you register cannot (and will not) ever be used to execute service operations. Typically the cloud service will be registered as follows:
+
+```
+static bool addTodaysPlan() {
+    CloudServiceFactory::instance().addService(new TodaysPlan(NULL));
+    return true;
+}
+
+static bool add = addTodaysPlan();
+```
+
+This will take place before any application code has been executed, and means the service will not have any context. In GC parlance, the [context provides](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Core/Context.h) information about the current athlete and other information. It is expected that a service will map data from a GC athlete to an athlete in your service as a 1:1 relationship.
+
+This means that before any operations can be performed the service will need to be cloned with a context provided and configuration injected. This process is performed by the cloud factory, but you will need to offer a ```clone``` method it can call for this purpose. Here is an example:
+
+```
+CloudService *clone(Context *context) { return new TodaysPlan(context); }
+```
+
+NOTE the clone returns a ```CloudService*``` not a ```TodaysPlan*```.
