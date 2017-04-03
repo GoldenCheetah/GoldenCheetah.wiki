@@ -132,5 +132,5 @@ settings.insert(Local1, GC_TODAYSPLAN_ATHLETE_NAME);
 The service requires OAuth credentials (see OAuthDialog below) and the user can override the url to connect to, but by default would use "https://whats.todaysplan.com.au". For some users who have private tenants they offer additional security whereby special key is required to connect (which can be expired on a per user basis). And additionally, you can select the athlete you want to sync with (coaches on Today's Plan can see data for the riders they coach) and during the athlete selection process the Today's Plan implementation also stores the athlete name.
 
 As a result. the authentication page of the add account wizard looks like this:
-
+![AddAccountWizard](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/addaccountwizard.png)
  
