@@ -84,5 +84,12 @@ This means that before any operations can be performed the service will need to 
 ```
 CloudService *clone(Context *context) { return new TodaysPlan(context); }
 ```
+Across the rest of the GC codebase, whenever a service object is required it will be requested from the CloudServiceFactory. The request passes the service name required, and the context it is to be created for:
 
-NOTE the clone returns a ```CloudService*``` not a ```TodaysPlan*```.
+```
+CloudService *newone = CloudServiceFactory::instance().newService("Today's Plan", context);
+```
+
+Additionally, the ```newService``` factory method will interrogate the configuration requirements of the cloud service and inject any available configuration.
+
+### Cloud Service Configuration
