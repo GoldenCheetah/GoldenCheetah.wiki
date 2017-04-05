@@ -56,6 +56,29 @@ The default implementation will define a typical service; it supports OAuth auth
 * Download - The service allows users to download activities or measures.
 * Query - The service allows users to query what activities or measures are available and stored on the site.
 
+### File Formats and Compression
+
+The base class CloudService contains code to convert activity files between formats and to compress and uncompress data. So when implementing a CloudService you do not have to handle such processing. Insted you can specific the file formats and compression you need to use with your service.
+
+To specify compression, you shoud set ```uploadCompression``` and ```downloadCompression``` to one of:
+* none - no compression should be applied 
+* gzip - GNU zip compression should be applied
+* zip - Standard zip compression
+
+For file formats we already support any kind of file format in the download, but your cloud service may only be able to support a certain type, you can specify the type by setting ```filetype``` to one of:
+* JSON - GoldenCheetah json format [the default, if not specified]
+* TCX - Garmin Training Centre XML format
+* FIT - Garmin / Dynastream Binary file format
+* PWX - TrainingPeaks XML format
+
+_NOTE: FIT files do not support textual content, so any notes or metadata maintained in GC or the cloud service will be lost if this file format is used to transferring activity files_
+
+Here is the constructor from the TodaysPlan code, defining the file formats and compression to be used, note that the default format of JSON is used, since  it is not specified:
+```
+uploadCompression = gzip; // gzip
+downloadCompression = none;
+```
+
 ### Service Registration and Instantiation
 
 We have a cloud service factory that you will need to register your service with. A reference to the cloud service factory can be attained with:
@@ -210,30 +233,6 @@ Get:
 ```
 getSetting(GC_TODAYSPLAN_ATHLETE_NAME, "").toString();
 ```
-
-### File Formats and Compression
-
-The base class CloudService contains code to convert activity files between formats and to compress and uncompress data. So when implementing a CloudService you do not have to handle such processing. Insted you can specific the file formats and compression you need to use with your service.
-
-To specify compression, you shoud set ```uploadCompression``` and ```downloadCompression``` to one of:
-* none - no compression should be applied 
-* gzip - GNU zip compression should be applied
-* zip - Standard zip compression
-
-For file formats we already support any kind of file format in the download, but your cloud service may only be able to support a certain type, you can specify the type by setting ```filetype``` to one of:
-* JSON - GoldenCheetah json format [the default, if not specified]
-* TCX - Garmin Training Centre XML format
-* FIT - Garmin / Dynastream Binary file format
-* PWX - TrainingPeaks XML format
-
-_NOTE: FIT files do not support textual content, so any notes or metadata maintained in GC or the cloud service will be lost if this file format is used to transferring activity files_
-
-Here is the constructor from the TodaysPlan code, defining the file formats and compression to be used, note that the default format of JSON is used, since  it is not specified:
-```
-uploadCompression = gzip; // gzip
-downloadCompression = none;
-```
-
 ## Cloud Service API - Endpoints
 
 ### open() and close()
