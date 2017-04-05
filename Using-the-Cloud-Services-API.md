@@ -253,4 +253,10 @@ getSetting(GC_TODAYSPLAN_ATHLETE_NAME, "").toString();
 
 ### selectAthlete()
 
+## Cloud Service API - Data Structures
+
+### CloudServiceEntry
+
+### CloudServiceAthlete
+
 ## Cloud Service API - OAuthDialog
