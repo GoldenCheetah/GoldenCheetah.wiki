@@ -215,7 +215,7 @@ getSetting(GC_TODAYSPLAN_ATHLETE_NAME, "").toString();
 
 The base class CloudService contains code to convert activity files between formats and to compress and uncompress data. So when implementing a CloudService you do not have to handle such processing. Insted you can specific the file formats and compression you need to use with your service.
 
-To specify compression, you shoud set ```uploadCompression``` and ```downloadCompression`` to one of:
+To specify compression, you shoud set ```uploadCompression``` and ```downloadCompression``` to one of:
 * none - no compression should be applied 
 * gzip - GNU zip compression should be applied
 * zip - Standard zip compression
