@@ -164,6 +164,31 @@ To unpick the specifier, it is provided as 4 or more strings separated by ``::``
 
 #### Configuration secrets, injection, set and get
 
+Most cloud services require two tokens to authenticate the application; a ```client key``` which is supplied by the service provider to the application and is a public (not secret) key, and a second ```consumer key``` which is supplied by the service provider and is private and must be kept secret.
+
+Public keys can be defined in the source code, typically you will see them defined in settings.h, but they could equally be defined in your own source files. The name of the private key _must_ be declared in [Secrets.h](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Core/Secrets.h). But the actual value is never posted in source files. Instead, the private keys are maintained by the build team who add the setting to the private build settings file ```gcconfig.pri```.
+
+As an example, the Strava, consumer key is declared in ```Secrets.h```:
+```
+#ifndef GC_STRAVA_CLIENT_SECRET
+#define GC_STRAVA_CLIENT_SECRET "__GC_STRAVA_CLIENT_SECRET__"
+#endif
+```
+
+The value is then declared in ```gcconfig.pri``` (note the escaping used):
+```
+DEFINES += GC_STRAVA_CLIENT_SECRET=\\\"378b13........\\\"
+```
+
+And in the Strava specific section of ```OAuthDialog.cpp``` (See OAuthDialog below) it is accessed:
+```
+#ifdef GC_STRAVA_CLIENT_SECRET
+    params.addQueryItem("client_secret", GC_STRAVA_CLIENT_SECRET);
+#endif
+```
+
+This approach means that client secrets are never posted to public repositories (GoldenCheetah code on GitHub for instance), but the keys will need to be shared  and maintained with the GC build team.
+
 ## Cloud Service API - Endpoints
 
 ## Cloud Service API - OAuthDialog
