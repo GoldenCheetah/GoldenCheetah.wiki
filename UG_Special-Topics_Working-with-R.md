@@ -1,4 +1,4 @@
-#Using the R Chart
+# Using the R Chart
 
 ![R chart screenshot](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/RChart.png)
 
@@ -107,11 +107,11 @@ __[Trends](#trends)__
 * [Compare Mean Maximal Power](#compare-mean-maximal-power)
 * [PMC Scatter Plot](#pmc-and-metric-plotting-together)
 
-##Basics
+## Basics
 
 All methods to access and work with GC objects and data within an R chart are prefixed with "GC." this is to ensure there is no namespace clash with other packages you may have installed. There are a number of methods available as listed below.
 
-###GC.build() and GC.version()
+### GC.build() and GC.version()
 
 GC.build will return the build number which increments with each release (including pre-release development builds), you can use this if you need to make a script dependant on the build. Additionally, GC.version will return a string describing the release,which could be put in files or on screen etc.
 
@@ -124,7 +124,7 @@ e.g:
 > 
 ```
 
-###GC.display(), GC.size() and GC.page(width=500, height=500)
+### GC.display(), GC.size() and GC.page(width=500, height=500)
 
 If you are familiar with the R device model (dev.cur, dev.list, dev.set) and frequently switch between graphics devices then you can create a new GC graphics device (to plot within the chart) by using GC.display(). If you are not familiar with the R device model then you should probably avoid using this function.
 
@@ -143,9 +143,9 @@ integer(0)
 >
 ```
 
-##Athlete
+## Athlete
 
-###GC.athlete()
+### GC.athlete()
 
 GC.athlete() will return a list of athlete details including name, home directory, gender, height, weight and date of birth.
 
@@ -173,7 +173,7 @@ $gender
 > 
 ```
 
-###GC.athlete.zones(date=0, sport="")
+### GC.athlete.zones(date=0, sport="")
 
 Will return a dataframe of the zone configuration by sport in chronological order. The pace, heartrate and power settings are folded together by sport.
 
@@ -226,11 +226,11 @@ And here we get the CP value for the currently selected activity, along the way 
 > 
 ```
 
-##Activity
+## Activity
 
 In the activity view you will work primarily with activities. The functions listed below return data related to the currently selected activity or are directly related to that context.
 
-###GC.activities(filter="")
+### GC.activities(filter="")
 
 Will return a vector of POSIXct datetimes representing the start time for each activity. As the API matures it is expected that you will be able to reference a specific athletes activity via its start time.
 
@@ -252,7 +252,7 @@ e.g.
 > 
 ```
 
-###GC.activity(activity=0, compare=FALSE, split=0, join="repeat")
+### GC.activity(activity=0, compare=FALSE, split=0, join="repeat")
 
 By default (compare=FALSE) it will return a data.frame representing the data for the currently selected ride. The column names have been selected to remain compatible with the trackeR package from UCL for analysing GPS based sports data.
 
@@ -736,7 +736,7 @@ Dotted pair list of 13
  - attr(*, "row.names")= chr [1:13] "1" "2" "3" "4" ...
 > 
 ```
-####Power Density Plot
+#### Power Density Plot
 Here is a script that plots density distributions for power and is compatible with compare mode:
 ```
 ## R script will run on selection.
@@ -793,7 +793,7 @@ for (compare in d) {
 ```
 **As you may have guessed the script in an R chart will be re-run when an activity is selected or compare pane changes (you add or deselect an activity etc).**
 
-###GC.activity.metrics(compare=FALSE)
+### GC.activity.metrics(compare=FALSE)
 
 Will retrieve a data.frame of the metric and metadata fields for the current activity. This also includes the ride color according to the current config. If compare is true it will return a list.
 
@@ -906,7 +906,7 @@ e.g. metrics for the current activity:
   [list output truncated]
 > 
 ```
-###GC.activity.wbal(compare=FALSE)
+### GC.activity.wbal(compare=FALSE)
 
 Because the W'bal data series is always calculated in 1 second intervals it is not returned with the activity data data.frame -- it would cause problems when data is recorded in 0.5 seconds from a track PM or 1.26s by an old Powertap.
 
@@ -934,7 +934,7 @@ Dotted pair list of 2
 > 
 ```
 
-###GC.activity.meanmax(compare=FALSE)
+### GC.activity.meanmax(compare=FALSE)
 
 Mean maximal data is returned in a data.frame, with a column for each data series that has mean max data computed. This is a subset of all the data that can be made available (the cache size is expensive and we don't want to cache data that is never or very, very rarely used).
 
@@ -958,7 +958,7 @@ e.g. Mean-max for an activity:
 > 
 ```
 
-##Trends
+## Trends
 
 When plotting in the trends view you are looking at data across a date range or season (as selected in the sidebar). These functions return data in that context.
 
@@ -1023,7 +1023,7 @@ e.g. mean maximal for current season:
 > 
 ```
 
-####Compare Mean Maximal Power
+#### Compare Mean Maximal Power
 e.g. plotting comparisons of mean maximal power
 ```
 ## plot meanmax
