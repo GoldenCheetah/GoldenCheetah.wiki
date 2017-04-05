@@ -136,9 +136,31 @@ As a result. the authentication page of the add account wizard looks like this:
  
 #### Folder selection and creation
 
+Storage based services like Google Drive and Dropbox require a folder to be selected to read and write activity files to. So to support this you can declare a ```CloudService::Folder``` setting. This is selected using a ``CloudServiceFileDialog``` which is a classic file dialog. In order for it to work your cloud service will need to offer endpoints for ``readdir`` (see Endpoints below) and also ```createFolder()``` since the dialog uses these endpoints to browse the storage and create a new folder.
+
 #### Athlete selection
 
+Training based sites like Today's Plan and Sixcycle require an athlete to be selected to sync with. When the athlete is self-coached they will typically select from a list of one athlete, which is themself. For coaches, they will typically authenticate as themselves but then select from a list of athletes they have a coaching relationship with.
+
+The athlete selection is performed within the wizard and will offer a list of athletes  from a call to the endpoint ```listAthletes``` and when an athlete is selected call the ```selectAthlete``` endpoint to notify the service, during the configuration process, that an athlete has been selected. At this point the service can collect its own internal settings or perform other setup. See ```listAthletes``` in the endpoints section.
+
 #### Combo box
+
+Some services will have configuration options that are highly specific to the service, to this end a combo box can be described and used to provide selections to the user. One example of this is the Google Drive storage service. The user is expected to select the scope of access being authorised, they can select from one of three options: ```drive```, ```drive.file``` and ```drive.folder```. To do this the following is added to the settings:
+
+```
+// config
+settings.insert(Combo1, QString("%1::Scope::drive::drive.appdata::drive.file").arg(GC_GOOGLE_DRIVE_AUTH_SCOPE));
+```  
+
+Presently the ```Combo1``` is shown on the authentication screen, in later releases we may add ```Combo2```, ```Combo3``` and so on to other screens (if they are needed).
+
+To unpick the specifier, it is provided as 4 or more strings separated by ``::``. Each of the parameters are used to control the behaviour of a combo box:
+
+* 1 - setting name (typically defined in Settings.h)
+* 2 - parameter name (a user friendly name for the parameter that is used to label the combo box)
+* 3 - default value (the value it will have on first selection)
+* 4-n - other values the user can select from.
 
 #### Configuration secrets, injection, set and get
 
