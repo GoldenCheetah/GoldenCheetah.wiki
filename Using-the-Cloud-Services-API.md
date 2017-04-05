@@ -255,5 +255,3 @@ downloadCompression = none;
 ### selectAthlete()
 
 ## Cloud Service API - OAuthDialog
-
-## Cloud Service Dialogs - AddAccountWizard and CloudServiceDialog
