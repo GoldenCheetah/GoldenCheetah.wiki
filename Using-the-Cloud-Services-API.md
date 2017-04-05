@@ -136,7 +136,7 @@ As a result. the authentication page of the add account wizard looks like this:
  
 #### Folder selection and creation
 
-Storage based services like Google Drive and Dropbox require a folder to be selected to read and write activity files to. So to support this you can declare a ```CloudService::Folder``` setting. This is selected using a ``CloudServiceFileDialog``` which is a classic file dialog. In order for it to work your cloud service will need to offer endpoints for ``readdir`` (see Endpoints below) and also ```createFolder()``` since the dialog uses these endpoints to browse the storage and create a new folder.
+Storage based services like Google Drive and Dropbox require a folder to be selected to read and write activity files to. So to support this you can declare a ```CloudService::Folder``` setting. This is selected using a ```CloudServiceFileDialog``` which is a classic file dialog. In order for it to work your cloud service will need to offer endpoints for ``readdir`` (see Endpoints below) and also ```createFolder()``` since the dialog uses these endpoints to browse the storage and create a new folder.
 
 #### Athlete selection
 
