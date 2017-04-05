@@ -162,7 +162,7 @@ To unpick the specifier, it is provided as 4 or more strings separated by ``::``
 * 3 - default value (the value it will have on first selection)
 * 4-n - other values the user can select from.
 
-#### Configuration secrets, injection, set and get
+#### Configuration secrets
 
 Most cloud services require two tokens to authenticate the application; a ```client key``` which is supplied by the service provider to the application and is a public (not secret) key, and a second ```consumer key``` which is supplied by the service provider and is private and must be kept secret.
 
@@ -188,6 +188,28 @@ And in the Strava specific section of ```OAuthDialog.cpp``` (See OAuthDialog bel
 ```
 
 This approach means that client secrets are never posted to public repositories (GoldenCheetah code on GitHub for instance), but the keys will need to be shared  and maintained with the GC build team.
+
+### Configuration Injection, getSetting and setSetting
+
+As noted above the ```CloudServiceFactory``` will inject previously configured settings for the service into the QHash ```configuration``` when the service is instantiated via ```CloudServiceFactory::newService()```. The configuration that is injected is only the configuration that was requestsed in ```settings``` and as supplied by the user when setting up a cloud account in ```AddDeviceWizard```.
+
+The key here is that the ```AddDeviceWizard``` will store user supplied config in the ```settings``` QHash as the wizard is processed and will write to global settings at the end if the user doesn't cancel the process. 
+
+If you need to add your own settings during this process then you should also update the ```settings``` QHash and declare them in advance as local settings. Every local setting must use a separate key, at present there are 6 local keys supported (CloudService::Local1 thru CloudService::Local6), more can be added later if needed.
+
+To set and get values in the ```settings``` QHash you should use ```getSetting``` and ```setSetting```, both of which take two parameters; the setting name such as GC_TODAYSPLAN_ATHLETE_NAME, and a value e.g. "Mark Liversedge", in getSetting the second parameter is a default value to return if it is not present, whilst in setSetting it is the value to set.
+
+Note: the values are stored as QVariants (since we might store text, numbers, bools) this is example code from the ``` TodaysPlan.cpp``` that is setting and getting the local setting GC_TODAYSPLAN_ATHLETE_NAME:
+
+Set:
+```
+setSetting(GC_TODAYSPLAN_ATHLETE_NAME, athlete.name);
+```
+
+Get:
+```
+getSetting(GC_TODAYSPLAN_ATHLETE_NAME, "").toString();
+```
 
 ## Cloud Service API - Endpoints
 
