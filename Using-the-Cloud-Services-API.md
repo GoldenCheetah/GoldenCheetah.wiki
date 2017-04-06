@@ -235,7 +235,13 @@ getSetting(GC_TODAYSPLAN_ATHLETE_NAME, "").toString();
 ```
 ## Cloud Service API - Endpoints
 
-### open() and close()
+### open(QStringList &errors) and close()
+
+Since most services require a connection to be established and things like session tokens and authentication to be performed before any operations can be performed we always call ```bool open(QStringList &errors)``` to establish such a connection.
+
+If it returns ```false``` this indicates the open failed, and the ```QStringList &errors``` parameter will be updated with texts that can be displayed to the user to indicate why. A return of ```true``` indicates a successful open operation.
+
+One all operations are completed the ```close()``` endpoint is called to clean-up any resources and close the connection. It is assumed this will always be successful.
 
 ### readFile()
 
