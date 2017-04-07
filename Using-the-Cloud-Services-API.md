@@ -251,7 +251,8 @@ The ```data``` pointer is used to store the received data, whilst the ```remoten
 
 If the request cannot be successfully initiated then the implementation should return ```false``` otherwise ```true``` indicates the request is being processed.
 
-_Asynchronous response_
+#### Asynchronous response
+
 The call to ```readFile``` is asynchronous, it is expected that one the data has been read by your service you will call ```notifyReadComplete(QByteArray *data, QString name, QString message)``` with the data to inform the caller that the data has been received.
 
 ### writeFile()
