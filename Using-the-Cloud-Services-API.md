@@ -245,7 +245,14 @@ If it returns ```false``` this indicates the open failed, and the ```QStringList
 
 One all operations are completed the ```close()``` endpoint is called to clean-up any resources and close the connection. It is assumed this will always be successful.
 
-### readFile()
+### bool readFile(QByteArray *data, QString remotename, QString remoteid) 
+
+The ```data``` pointer is used to store the received data, whilst the ```remotename``` and ```remoteid``` are as received from a prior ```readdir()``` call (see below).
+
+If the request cannot be successfully initiated then the implementation should return ```false``` otherwise ```true``` indicates the request is being processed.
+
+_Asynchronous response_
+The call to ```readFile``` is asynchronous, it is expected that one the data has been read by your service you will call ```notifyReadComplete(QByteArray *data, QString name, QString message)``` with the data to inform the caller that the data has been received.
 
 ### writeFile()
 
