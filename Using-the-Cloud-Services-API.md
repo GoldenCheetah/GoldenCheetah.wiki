@@ -266,7 +266,7 @@ In future we may initiate multiple concurrent calls to read files in parallel (t
 When initiating the ```QNetworkRequest``` the ```QNetworkReply``` can be placed into a ```QMap``` within implementation. In this way, every response can be mapped back. Here is a snippet of code to explain:
 
 Initiating a request:
-```
+```C++
 // put the file
 QNetworkReply *reply = nam->get(request);
 
@@ -276,13 +276,13 @@ buffers.insert(reply,data);
 ```
 
 Mapping the responses to the original request:
-```
+```C++
 QNetworkReply *reply = static_cast<QNetworkReply*>(QObject::sender());
 buffers.value(reply)->append(reply->readAll());
 ```
 
 Returning once read is complete:
-```
+```C++
 QNetworkReply *reply = static_cast<QNetworkReply*>(QObject::sender());
 notifyReadComplete(buffers.value(reply), replyName(reply), tr("Completed."));
 ```
