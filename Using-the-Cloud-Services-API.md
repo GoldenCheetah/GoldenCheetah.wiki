@@ -214,15 +214,17 @@ To unpick the specifier, it is provided as 4 or more strings separated by ``::``
 
 ### Configuration Injection, getSetting and setSetting
 
-As noted above the ```CloudServiceFactory``` will inject previously configured settings for the service into the QHash ```configuration``` when the service is instantiated via ```CloudServiceFactory::newService()```. The configuration that is injected is only the configuration that was requestsed in ```settings``` and as supplied by the user when setting up a cloud account in ```AddDeviceWizard```.
+As noted above the ```CloudServiceFactory``` will inject previously configured settings for the service into the QHash ```configuration``` when the service is instantiated via ```CloudServiceFactory::newService()```. The configuration that is injected is only the configuration that was requested in ```settings``` and as supplied by the user when setting up a cloud account in ```AddDeviceWizard```.
 
-The key here is that the ```AddDeviceWizard``` will store user supplied config in the ```settings``` QHash as the wizard is processed and will write to global settings at the end if the user doesn't cancel the process. 
+The key here is that the ```AddDeviceWizard``` will store user supplied configuration stored in the ```configuration``` QHash. At the end of the wizard it will lookup ```settings``` that have been stored in the ```configuration``` QHash and write them to global settings using the ```appsettings``` methods.
 
-If you need to add your own settings during this process then you should also update the ```settings``` QHash and declare them in advance as local settings. Every local setting must use a separate key, at present there are 6 local keys supported (CloudService::Local1 thru CloudService::Local6), more can be added later if needed.
+If you need to add your own settings during this process (that do not involve user interaction) then you should also update the ```settings``` QHash and declare them in advance as local settings. Every local setting must use a separate key, at present there are 6 local keys supported (CloudService::Local1 thru CloudService::Local6), more can be added later if needed.
 
 To set and get values in the ```settings``` QHash you should use ```getSetting``` and ```setSetting```, both of which take two parameters; the setting name such as GC_TODAYSPLAN_ATHLETE_NAME, and a value e.g. "Mark Liversedge", in getSetting the second parameter is a default value to return if it is not present, whilst in setSetting it is the value to set.
 
-Note: the values are stored as QVariants (since we might store text, numbers, bools) this is example code from the ``` TodaysPlan.cpp``` that is setting and getting the local setting GC_TODAYSPLAN_ATHLETE_NAME:
+**You should never read or write ```appsettings``` directly, instead you must use ```setSetting``` and ```getSetting```. This is because we may change the storage mechanism in the future -- and this is likely to happen if we ever support setting up more than one account per athlete for a single service.** 
+
+The values are stored as QVariants (since we might store text, numbers, bools) this is example code from the ``` TodaysPlan.cpp``` that is setting and getting the local setting GC_TODAYSPLAN_ATHLETE_NAME:
 
 Set:
 ```C++
