@@ -13,9 +13,9 @@ It has a number of methods you will need to implement that describe your web-ser
 We need to describe the service by giving it a name, description and logo.
 
 ```C++
-virtual QString name() const
-virtual QString description() const { return ""; }
-virtual QImage logo() const = 0;
+virtual QString name() const;
+virtual QString description() const;
+virtual QImage logo() const;
 ```
 
 When re-implementing the name should be short and not require translation. Typically it will be the main part of the website URL, examples like "Strava", "Today's Plan", "Polar Flow". Avoid long names as this is used to uniquely identify the service.
