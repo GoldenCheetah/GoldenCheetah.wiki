@@ -12,7 +12,7 @@ It has a number of methods you will need to implement that describe your web-ser
 
 We need to describe the service by giving it a name, description and logo.
 
-```
+```C++
 virtual QString name() const
 virtual QString description() const { return ""; }
 virtual QImage logo() const = 0;
@@ -30,13 +30,13 @@ You will need to add the image to the ```src/Resources/images/services``` folder
 
 We currently support syncing with services that provide Activity data and Measures data. Activities are workout recordings that contain sample-by-sample data, whilst Measures are things like weight, body-fat, HRV. Activity based sites will be integrated with the syncing processes at startup, import or manually by users. Measures sites will need to update code separately (see Measures code updates below).
 
-```
+```C++
 virtual int type() { return Activities; }
 ```
 
 The default implementation will set the type to ```CloudService::Activities```, so you don't need to implement in this case. If your service provides Measures you will. It is possible to support both, in this case you would reimplement, with:
 
-```
+```C++
 virtual int type() { return Activities | Measures; }
 ```
 
@@ -44,7 +44,7 @@ virtual int type() { return Activities | Measures; }
 
 We will work with sites that offer lots of different services; some offer upload only, some will let you download, and some will let you query what's there as well as upload and download. When you implement you will need to define the capabilities of the service by re-implementing the capabilities method.
 
-```
+```C++
 virtual int capabilities() const { return OAuth | Upload | Download | Query; }
 ```
 
@@ -74,7 +74,7 @@ For file formats we already support any kind of file format in the download, but
 _NOTE: FIT files do not support textual content, so any notes or metadata maintained in GC or the cloud service will be lost if this file format is used to transferring activity files_
 
 Here is the constructor from the TodaysPlan code, defining the file formats and compression to be used, note that the default format of JSON is used, since  it is not specified:
-```
+```C++
 uploadCompression = gzip; // gzip
 downloadCompression = none;
 ```
@@ -86,7 +86,7 @@ Most cloud services require two tokens to authenticate the application; a ```cli
 Public keys can be defined in the source code, typically you will see them defined in settings.h, but they could equally be defined in your own source files. The name of the private key _must_ be declared in [Secrets.h](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Core/Secrets.h). But the actual value is never posted in source files. Instead, the private keys are maintained by the build team who add the setting to the private build settings file ```gcconfig.pri```.
 
 As an example, the Strava, consumer key is declared in ```Secrets.h```:
-```
+```C++
 #ifndef GC_STRAVA_CLIENT_SECRET
 #define GC_STRAVA_CLIENT_SECRET "__GC_STRAVA_CLIENT_SECRET__"
 #endif
@@ -98,7 +98,7 @@ DEFINES += GC_STRAVA_CLIENT_SECRET=\\\"378b13........\\\"
 ```
 
 And in the Strava specific section of ```OAuthDialog.cpp``` (See OAuthDialog below) it is accessed:
-```
+```C++
 #ifdef GC_STRAVA_CLIENT_SECRET
     params.addQueryItem("client_secret", GC_STRAVA_CLIENT_SECRET);
 #endif
@@ -110,7 +110,7 @@ This approach means that client secrets are never posted to public repositories 
 
 We have a cloud service factory that you will need to register your service with. A reference to the cloud service factory can be attained with:
 
-```
+```C++
 const CloudServiceFactory &factory = CloudServiceFactory::instance();
 ```
 
@@ -118,7 +118,7 @@ The constructor for a CloudService must accept a context pointer, which may be N
 
 When you register with the factory you pass an object that has been created for a NULL context. This means the object you register cannot (and will not) ever be used to execute service operations. Typically the cloud service will be registered as follows:
 
-```
+```C++
 static bool addTodaysPlan() {
     CloudServiceFactory::instance().addService(new TodaysPlan(NULL));
     return true;
@@ -131,12 +131,12 @@ This will take place before any application code has been executed, and means th
 
 This means that before any operations can be performed the service will need to be cloned with a context provided and configuration injected. This process is performed by the cloud factory, but you will need to offer a ```clone``` method it can call for this purpose. Here is an example:
 
-```
+```C++
 CloudService *clone(Context *context) { return new TodaysPlan(context); }
 ```
 Across the rest of the GC codebase, whenever a service object is required it will be requested from the CloudServiceFactory. The request passes the service name required, and the context it is to be created for:
 
-```
+```C++
 CloudService *newone = CloudServiceFactory::instance().newService("Today's Plan", context);
 ```
 
@@ -169,7 +169,7 @@ The following types of configuration can be declared, with each having a slightl
 
 By way of an example, here is the code to setup the configuration for the Today's Plan cloud service (taken from the constructor):
 
-```
+```C++
 // config
 settings.insert(OAuthToken, GC_TODAYSPLAN_TOKEN);
 settings.insert(URL, GC_TODAYSPLAN_URL);
@@ -198,7 +198,7 @@ The athlete selection is performed within the wizard and will offer a list of at
 
 Some services will have configuration options that are highly specific to the service, to this end a combo box can be described and used to provide selections to the user. One example of this is the Google Drive storage service. The user is expected to select the scope of access being authorised, they can select from one of three options: ```drive```, ```drive.file``` and ```drive.folder```. To do this the following is added to the settings:
 
-```
+```C++
 // config
 settings.insert(Combo1, QString("%1::Scope::drive::drive.appdata::drive.file").arg(GC_GOOGLE_DRIVE_AUTH_SCOPE));
 ```  
@@ -225,12 +225,12 @@ To set and get values in the ```settings``` QHash you should use ```getSetting``
 Note: the values are stored as QVariants (since we might store text, numbers, bools) this is example code from the ``` TodaysPlan.cpp``` that is setting and getting the local setting GC_TODAYSPLAN_ATHLETE_NAME:
 
 Set:
-```
+```C++
 setSetting(GC_TODAYSPLAN_ATHLETE_NAME, athlete.name);
 ```
 
 Get:
-```
+```C++
 getSetting(GC_TODAYSPLAN_ATHLETE_NAME, "").toString();
 ```
 ## Cloud Service API - Endpoints
