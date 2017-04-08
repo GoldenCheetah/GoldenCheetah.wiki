@@ -259,6 +259,36 @@ If the request cannot be successfully initiated then the implementation should r
 
 The call to ```readFile``` is asynchronous, it is expected that one the data has been read by your service you will call ```notifyReadComplete(QByteArray *data, QString name, QString message)``` with the data to inform the caller that the data has been received.
 
+#### Threaded requests
+
+In future we may initiate multiple concurrent calls to read files in parallel (this is not the case at present). In this instance the implementation will need to map network calls to the response data in order to collect the right response data to the correct request. This is already handled natively by the CloudService base implementation.
+
+When initiating the ```QNetworkRequest``` the ```QNetworkReply``` can be placed into a ```QMap``` within implementation. In this way, every response can be mapped back. Here is a snippet of code to explain:
+
+Initiating a request:
+```
+// put the file
+QNetworkReply *reply = nam->get(request);
+
+// remember
+mapReply(reply,remotename);
+buffers.insert(reply,data);
+```
+
+Mapping the responses to the original request:
+```
+QNetworkReply *reply = static_cast<QNetworkReply*>(QObject::sender());
+buffers.value(reply)->append(reply->readAll());
+```
+
+Returning once read is complete:
+```
+QNetworkReply *reply = static_cast<QNetworkReply*>(QObject::sender());
+notifyReadComplete(buffers.value(reply), replyName(reply), tr("Completed."));
+```
+
+For more detail on this approach please review the implementation of ```readFile```, ```readyRead``` and ```readFileComplete``` in the ```TodaysPlan.cpp``` example.
+
 ### writeFile()
 
 ### upload()
