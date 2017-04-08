@@ -249,6 +249,10 @@ One all operations are completed the ```close()``` endpoint is called to clean-u
 
 The ```data``` pointer is used to store the received data, whilst the ```remotename``` and ```remoteid``` are as received from a prior ```readdir()``` call (see below).
 
+Since there is no file type it is expected that the ```remotename``` extension is known to GoldenCheetah. It is essential that this is the case. So if the download file type isn't known (eg. the Strava streams API provides data in a special JSON format) then you will need to convert to a known file type in ```readFile``` and report that in the filename extension when returning the file list in ```readdir()``` (e.g. ```remotename``` might be _aaa901722.json_ or _aaa901722.fit_ to signal the file type you will respond with.
+
+In addition, if the data is provided as compressed data then this can be signalled by setting ```downloadCompression``` as described above. In this instance, the ```remotename``` is parsed to identify the file type by removing the ```.zip``` or ```.gz``` from the filename. So compressed FIT files would have an extension ```.fit.gz``` or ```.fit.zip``` depending upon the compression type used.
+
 If the request cannot be successfully initiated then the implementation should return ```false``` otherwise ```true``` indicates the request is being processed.
 
 #### Asynchronous response
