@@ -6,7 +6,7 @@ Stable release builds for download are available on the GoldenCheetah website, a
 
 Once you have installed the software on you PC, you can run it, it doesn't need any specific configuration before you start.
 
-NEXT STEP: [Setting up the first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Your-first athlete) 
+NEXT STEP: [Setting up the first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Your-first-athlete) 
 
 ***
 There are development builds available on the GoldenCheetah development build website, at [https://github.com/GoldenCheetah/GoldenCheetah/releases](https://github.com/GoldenCheetah/GoldenCheetah/releases) 
