@@ -4,7 +4,7 @@ When you run GoldenCheetah for the very first time, you need to create you first
 
 ![Choose an athlete](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/FirstSteps_YourFirstAthlete_ChooseAnAthlete.JPG)
 
-At a later stage (when having multiple athletes created) see [Special Topics: Handling multiple athletes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Handling multiple athletes) 
+At a later stage (when having multiple athletes created) see [Special Topics: Handling multiple athletes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Handling-multiple-athletes) 
 you can select one of existing ones. But here you have to select `New...` which opens another dialog box to create a new athlete and set some basic data.
 
 ![New athlete dialog](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/FirstSteps_YourFirstAthlete_NewAthlete.JPG)
@@ -22,7 +22,7 @@ Once you're happy with the athlete settings click `Save`. You will then be able 
 
 This page is shown because there is no data associated with this athlete. We need to go ahead and download some data from your bike computer or import some data from disk or USB.
 
-NEXT STEP: [Get you first activity(s) downloaded from device or imported from files](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Download or import) 
+NEXT STEP: [Get you first activity(s) downloaded from device or imported from files](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import) 
 
 
 
