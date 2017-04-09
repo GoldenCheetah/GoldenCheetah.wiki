@@ -1,7 +1,7 @@
 ![Logo](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) Site Map (Version 3.2)
 ***
 
-[First steps for the new user] (UG_Site-Map#first-steps-for-the-new-user)   
+[First steps for the new user](UG_Site-Map#first-steps-for-the-new-user)   
 [General Layout Structure and Terminology](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map#general-layout-structure-and-terminology)  
 [Chart types and details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map#chart-types-and-details)  
 [Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map#preferences)  
@@ -32,7 +32,7 @@
         * [`Download from device...`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import)
         * [`Import from file...`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file)
         * `Manual activity entry...`
-        * [`Share Online...`] (UG_Special%20Topics_Upload_Download%20to_from%20external%20web-sites) 
+        * [`Share Online...`](UG_Special%20Topics_Upload_Download%20to_from%20external%20web-sites) 
         * `Export...`
         * `Batch export...`
         * `Export Metrics as CSV...`
