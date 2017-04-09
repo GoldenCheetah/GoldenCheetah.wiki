@@ -20,7 +20,7 @@
     * [Download or import activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import) 
       * Downloading a activity from device  
       * Importing from a file  
-    * [Check and configure your athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Setting-the-athlete-library) 
+    * [Check and configure your athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library) 
     * [Define language and other general settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General) 
     * [*** Defining your training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)  
 
