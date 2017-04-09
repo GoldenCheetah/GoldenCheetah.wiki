@@ -74,7 +74,7 @@
         * Reset Layout  
         * Tabbed not Tiled  
       * ["Help"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Help)
-    * [Tool Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool Bar_Functions)
+    * [Tool Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool-Bar_Functions)
       * [Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
     * [Scope Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ScopeBar_Views)
       * Trends
@@ -91,7 +91,7 @@
       * Train
 
 ## Chart types and details
-  * [Charts Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts Bar_General handling)
+  * [Charts Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling)
     * [Add Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
       * [Chart Types for Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends)
         * [Metric Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#metric-trends)
@@ -139,21 +139,21 @@
     * Reset Layout
     * Change Chart Order  
 
-  * [Side Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_General handling)
-    * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_Trends view)
+  * [Side Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_General-handling)
+    * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_Trends-view)
       * [Date Ranges](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#date-ranges)
       * [Events](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#events)
       * [Filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#filters)
       * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
       * [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#summary)
-    * [Side Bar: Diary View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_Diary view)
+    * [Side Bar: Diary View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary view)
       * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view#calendar)
       * [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view#summary)
-    * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_Activities view)
+    * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities view)
       * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#calendar)
         * Colours
       * [Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#activities)
-        * [Main functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side%20Bar_Activities%20view#activities---main-functions)
+        * [Main functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#activities---main-functions)
           * Delete Activity 
           * Split Activity 
           * Upload Activity to Calendar
@@ -162,12 +162,12 @@
           * Group By 
           * Expand All
           * Collapse All  - this function hides all activities for the different groups and you will only see the group headers
-        * [Column Header](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side%20Bar_Activities%20view#activities---column-header)
+        * [Column Header](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#activities---column-header)
           * Remove Column
           * Show in groups
           * Column Chooser  
       * [Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#intervals)
-        * [Find Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side%20Bar_Activities%20view#intervals---find-intervals)
+        * [Find Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#intervals---find-intervals)
         * Sort Intervals  
         * Zoom to interval
         * Edit Interval 
