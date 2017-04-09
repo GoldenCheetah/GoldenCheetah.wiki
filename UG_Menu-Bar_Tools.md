@@ -12,8 +12,7 @@ The tools menu contains functions which either manipulate activities or relate t
 
 ***
 
-* `Get Withings Data...` - downloads all measure from your Withings weight scale. You need to configure your user id and public key in the [Preferences: Passwords]
-(https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites) section for this to work.
+* `Get Withings Data...` - downloads all measure from your Withings weight scale. You need to configure your user id and public key in the [Preferences: Passwords](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites) section for this to work.
 
 ***
 * `Create a new workout...` - opens a workout wizard to create a new "Train" view workout. 

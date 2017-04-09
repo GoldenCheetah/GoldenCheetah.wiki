@@ -13,14 +13,14 @@ The 'Menu Bar' contains all the menu options for GoldenCheetah. The screenshot s
 
 _Note:_ The 'Menu Bar' layout and content is the same for all views and not configurable.
 
-More information on the 'Menu Bar' and the different menu functions is provided here: [Menu Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Functions)
+More information on the 'Menu Bar' and the different menu functions is provided here: [Menu Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
 
 ### Tool Bar 
 The 'Tool Bar' contains buttons to get quick access to functions that also available within the menu bar. We place them in the 'Tool Bar' because they are used very commonly, and it is handy to be able to get at them quickly and easily.
 
 _Note: The 'Tool Bar' layout and content is the same for all views and not configurable._
 
-More information on the 'Tool Bar' and the available functions is provided here: [Tool Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool Bar_Functions)
+More information on the 'Tool Bar' and the available functions is provided here: [Tool Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool-Bar_Functions)
 
 ### Scope Bar
 The 'Scope Bar' is used to select the GoldenCheetah view. Each view offers different functionality as their names suggest. 
@@ -37,14 +37,14 @@ The 'Charts Bar' shows the different charts for the view active in 'Scope Bar'. 
 
 _Note: The 'Charts Bar' differs for each view of the 'Scope Bar' and is configurable. With the installation GoldenCheetah provides a standard configuration for the 'Chart Bar' for all views._
 
-If you want to add, delete 'Charts' or reset the 'Charts Bar' to the GoldenCheetah defaults, you find the details here: [Chart Bar: General handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts Bar_General handling)
+If you want to add, delete 'Charts' or reset the 'Charts Bar' to the GoldenCheetah defaults, you find the details here: [Chart Bar: General handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling)
 
 ### Side Bar 
 The 'Side Bar' contains selections and lists that are most appropriate for what a user is currently doing. 
 
 _Note:_ The 'Side Bar' changes as different views are selected in the 'Scope Bar'. 
 
-More information on the 'Side Bar' in general and the variants per view is provided here: [Side Bar: General handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_General handling)
+More information on the 'Side Bar' in general and the variants per view is provided here: [Side Bar: General handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
 
 ### Compare Pane
 

@@ -5,7 +5,7 @@ Menu Bar: Activity (Version 3.3)
 
 All functions related to sharing of activities with cloud services, ...:
 
-* `Share Online...` - Opens a dialog box where you can select with which Websites you want to share your activity data, how to name it and which data series are to be shared. For further details, please check [Special Topics: Upload_Download to_from external web-sites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Upload_Download to_from external web-sites)
+* `Share Online...` - Opens a dialog box where you can select with which Websites you want to share your activity data, how to name it and which data series are to be shared. For further details, please check [Special Topics: Upload_Download to_from external web-sites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites)
 * `Tweet Activity` - Open a dialog box to select the data to be tweeted
 
 ***

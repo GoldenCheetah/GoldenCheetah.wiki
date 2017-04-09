@@ -23,4 +23,4 @@ _Note: You can either use the drop-down list to set a date, or you can click on 
 
 The splash screen will now disapper and reveal the main GoldenCheetah 'Activities' view and you can now start analysing and tracking your performance.
 
-BACK: [First Steps: What you need to do](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_What you need to do)
+BACK: [First Steps: What you need to do](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_What-you-need-to-do)

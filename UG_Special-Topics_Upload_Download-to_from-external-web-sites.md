@@ -5,8 +5,6 @@ Special Topics: Upload/Download to/from external web sites (Version 3.2)
 
 Most of the execution (Upload or Download) functions are self-explanatory. Here only the menu path is provided. More info is only given for 'special cases' which need extra explanations.
 
-* Trainingpeaks - `Activity -> Upload to Trainingpeaks`, `Activity -> Synchronise Trainingpeaks`
-
 * Twitter - `Activity -> Tweet Activity`
 
 * Strava, Cycling Analytics, RideWithGPS, Selfloops, Trainingstagebuch, Velo Hero - `Activity -> Share Online...`
