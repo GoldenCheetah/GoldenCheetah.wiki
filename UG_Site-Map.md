@@ -66,14 +66,14 @@
         * [Fix HR Spikes...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#tool-fix-hr-spikes)
          * [Set SmO2/tHb from Speed and Cadence](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-set-smo2thb-from-speed-and-cadence)
         * [Fix Power Spikes...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#tool-fix-power-spikes)
-      * ["View"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_View)
+      * ["View"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View)
         * Toggle Full Screen  
         * Show: 'Side Bar' / 'Compare Pane' / 'Tool Bar' / 'Athlete Tabs'
         * Scope: Trends / Diary / Activities / Train
         * [Add Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
         * Reset Layout  
         * Tabbed not Tiled  
-      * ["Help"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Help)
+      * ["Help"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Help)
     * [Tool Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool Bar_Functions)
       * [Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
     * [Scope Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ScopeBar_Views)
