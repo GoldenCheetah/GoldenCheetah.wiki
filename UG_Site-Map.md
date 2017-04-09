@@ -15,20 +15,20 @@
 ## First steps for the new user 
   * [First steps: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_What-you-need-to-do)  
     * [Download GoldenCheetah and install it on your PC](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Prerequisites)
-    * [Set up the first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Your_first_athlete) 
+    * [Set up the first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Your-first-athlete) 
       * [Athlete data fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
-    * [Download or import activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Download or import) 
+    * [Download or import activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Download-or-import) 
       * Downloading a activity from device  
       * Importing from a file  
-    * [Check and configure your athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Setting the athlete library) 
+    * [Check and configure your athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Setting-the-athlete-library) 
     * [Define language and other general settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General) 
     * [*** Defining your training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)  
 
 ## General Layout Structure and Terminology 
-  * [UI: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI Layout and terminology)  
-    * [Menu Bar Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Functions)
-      * ["Athlete"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Athlete)
-      * ["Activity"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Activity)
+  * [UI: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)  
+    * [Menu Bar Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
+      * ["Athlete"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Athlete)
+      * ["Activity"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Activity)
         * [`Download from device...`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import)
         * [`Import from file...`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file)
         * `Manual activity entry...`
