@@ -11,8 +11,8 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 
 * [What you need to do](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_What-you-need-to-do)
 * [Prerequisites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Prerequisites)
-* [Your first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Your first athlete) 
-* [Download or import](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download or import) 
+* [Your first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Your-first-athlete) 
+* [Download or import](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import) 
 
 
 ## UI Layout and functions
@@ -28,11 +28,11 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
   * [Menu Bar - Help](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Help)
 * [Tool Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool-Bar_Functions)
 * [Scope Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ScopeBar_Views)
-* [Charts Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General handling)
-* [Side Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General handling)
-  * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends view)
-  * [Side Bar: Diary View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary view)
-  * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities view)
+* [Charts Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling)
+* [Side Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
+  * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view)
+  * [Side Bar: Diary View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view)
+  * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view)
 * [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)
 
 ## Chart types and details
@@ -66,8 +66,8 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 * [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 * [Working with R](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R)
 * [REST API documentation](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_REST-API-documentation)
-* [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Other information)
-* [Train Mode Controller Keys](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Train Mode Controller Keys)
+* [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Other-information)
+* [Train Mode Controller Keys](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Train-Mode-Controller-Keys)
 
 ## Translation/Localization
 
