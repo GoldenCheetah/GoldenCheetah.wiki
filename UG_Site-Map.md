@@ -139,8 +139,8 @@
     * Reset Layout
     * Change Chart Order  
 
-  * [Side Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_General-handling)
-    * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_Trends-view)
+  * [Side Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
+    * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view)
       * [Date Ranges](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#date-ranges)
       * [Events](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#events)
       * [Filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#filters)
@@ -149,7 +149,7 @@
     * [Side Bar: Diary View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary view)
       * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view#calendar)
       * [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view#summary)
-    * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities view)
+    * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view)
       * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#calendar)
         * Colours
       * [Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#activities)
@@ -173,7 +173,7 @@
         * Edit Interval 
         * Delete Interval  
 
-  * [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare Pane_General)  
+  * [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)  
     * Selection of data for comparison
     * ON/OFF, sorting and Clear
     * Columns in the compare pane  
@@ -199,7 +199,7 @@
       * [Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General)
       * [Activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_FAQ-METRICS#how-do-i-add-a-metric-to-the-details-screen-so-i-can-overactivity-it-)
       * Withings
-  * [Athlete: Training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training Zones)
+  * [Athlete: Training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
     * Critical Power 
       * From Date  
       * W'
@@ -235,7 +235,7 @@
   * Theme  
   * Colors  
 
-* [Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data Fields)
+* [Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields)
   * [Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields)
     * Screen Tab  
     * Field 
@@ -273,17 +273,17 @@
       * Can I export metrics or access the metric database GC uses?
 
 
-* [Train Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Train Devices)
+* [Train Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Train-Devices)
 
 ## Special Topics
 
-* [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Overview)
-* [Athlete Library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Setting the athlete library)
+* [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
+* [Athlete Library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting the athlete library)
 * [Upload/Download from/to external web-sites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites)
 * [Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
 * [Activity processing - Fix/Correct/Adjust](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing)
 * [Weight Setting Options](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings)
-* [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Other information)
+* [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Other information)
 
 ## Translation/Localization
 * [Translation/Localization](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_GeneralInformation)
