@@ -15,7 +15,7 @@
 ## First steps for the new user 
   * [First steps: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_What-you-need-to-do)  
     * [Download GoldenCheetah and install it on your PC](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Prerequisites)
-    * [Set up the first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Your-first-athlete) 
+    * [Set up the first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Your-first-athlete) 
       * [Athlete data fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
     * [Download or import activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Download-or-import) 
       * Downloading a activity from device  
