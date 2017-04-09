@@ -10,15 +10,15 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 ## First Steps
 
 * [What you need to do](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_What-you-need-to-do)
-* [Prerequisites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Prerequisites)
-* [Your first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Your first athlete) 
-* [Download or import](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First Steps_Download or import) 
+* [Prerequisites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Prerequisites)
+* [Your first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Your first athlete) 
+* [Download or import](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download or import) 
 
 
 ## UI Layout and functions
 
-* [UI Layout and terminology](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI Layout and terminology)
-* [Menu Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Functions)
+* [UI Layout and terminology](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
+* [Menu Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
   * [Menu Bar - Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Athlete)
   * [Menu Bar - Activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Activity)
   * [Menu Bar - Share](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Share)
