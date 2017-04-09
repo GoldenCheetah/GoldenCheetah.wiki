@@ -283,7 +283,7 @@
 * [Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
 * [Activity processing - Fix/Correct/Adjust](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing)
 * [Weight Setting Options](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings)
-* [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Other information)
+* [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Other-information)
 
 ## Translation/Localization
 * [Translation/Localization](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_GeneralInformation)
@@ -310,7 +310,7 @@
   * [Data](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#data)
   * [Uploading & Downloading](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#uploading-and-downloading)
   * [Seasons & Events](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#seasons-and-events)
-  * [Charts]  (https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#charts)
+  * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#charts)
   * [Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.11_Troubleshooting_Guide)  
 
 ***  
