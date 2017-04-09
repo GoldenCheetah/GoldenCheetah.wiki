@@ -42,7 +42,7 @@
         * `Delete activity...`
         * `Split activity...`
         * `Combine activities...`
-      * ["Tools"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Tools)
+      * ["Tools"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Tools)
         * `Options...` 
         * `CP and W' Estimator...` 
         * `Air Density (Rho) Estimator..`
@@ -55,7 +55,7 @@
         * `Upload Activity to Calendar` 
         * `Refresh Calendar` 
         * `Find intervals...` 
-      * ["Edit"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Edit)
+      * ["Edit"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Edit)
         * [Add Torque Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#tool-add-torque)
         * [Adjust Torque Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#tool-adjust-torque)
         * [Adjust Power Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#tool-adjust-power)
