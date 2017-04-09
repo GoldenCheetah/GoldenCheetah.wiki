@@ -19,21 +19,21 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 
 * [UI Layout and terminology](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
 * [Menu Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
-  * [Menu Bar - Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Athlete)
-  * [Menu Bar - Activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Activity)
+  * [Menu Bar - Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Athlete)
+  * [Menu Bar - Activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Activity)
   * [Menu Bar - Share](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Share)
-  * [Menu Bar - Tools](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Tools)
-  * [Menu Bar - Edit](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu%20Bar_Edit)
-  * [Menu Bar - View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_View)
-  * [Menu Bar - Help](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu Bar_Help)
-* [Tool Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool Bar_Functions)
+  * [Menu Bar - Tools](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Tools)
+  * [Menu Bar - Edit](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Edit)
+  * [Menu Bar - View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View)
+  * [Menu Bar - Help](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Help)
+* [Tool Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool-Bar_Functions)
 * [Scope Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ScopeBar_Views)
-* [Charts Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts Bar_General handling)
-* [Side Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_General handling)
-  * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_Trends view)
-  * [Side Bar: Diary View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_Diary view)
-  * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side Bar_Activities view)
-* [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare Pane_General)
+* [Charts Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General handling)
+* [Side Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General handling)
+  * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends view)
+  * [Side Bar: Diary View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary view)
+  * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities view)
+* [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)
 
 ## Chart types and details
 
@@ -48,17 +48,17 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 * [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
 * [General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General)
 * [Athlete: About/Measures/Auto Import](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
-  * [Athlete: Training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training Zones)
+  * [Athlete: Training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 * [Passwords](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Passwords)
 * [Appearance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Appearance)
-* [Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data Fields)
+* [Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields)
 * [Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Metrics)
-* [Train Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Train Devices)
+* [Train Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Train-Devices)
 
 ## Special Topics
 
-* [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Overview)
-* [Athlete Library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Setting the athlete library)
+* [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
+* [Athlete Library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library)
 * [Upload/Download from/to external web-sites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites)
 * [Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
 * [Activity processing - Fix/Correct/Adjust](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing)
@@ -66,8 +66,8 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 * [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 * [Working with R](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R)
 * [REST API documentation](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_REST-API-documentation)
-* [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Other information)
-* [Train Mode Controller Keys](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special Topics_Train Mode Controller Keys)
+* [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Other information)
+* [Train Mode Controller Keys](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Train Mode Controller Keys)
 
 ## Translation/Localization
 
