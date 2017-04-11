@@ -261,6 +261,12 @@ If the request cannot be successfully initiated then the implementation should r
 
 The call to ```readFile``` is asynchronous, it is expected that one the data has been read by your service you will call ```notifyReadComplete(QByteArray *data, QString name, QString message)``` with the data to inform the caller that the data has been received.
 
+#### Converting and renaming the response
+
+In some cloud services (notably Todays Plan) the downloaded data may be converted from the source format to another. In the case of Todays Plan downloaded files are updated to add 'RPE' metadata, and so the source file (perhaps a .FIT) is processed and tags added but returned as JSON. In this case the type conversion needs to be passed back to the caller.
+
+To notify the caller you can change the ```name``` passed via ```notifyReadComplete```. In the example above the name might change from _abc1234.fit_ to _abc1234.json_.
+
 #### Threaded requests
 
 In future we may initiate multiple concurrent calls to read files in parallel (this is not the case at present). In this instance the implementation will need to map network calls to the response data in order to collect the right response data to the correct request. This is already handled natively by the CloudService base implementation.
