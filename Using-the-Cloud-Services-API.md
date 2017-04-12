@@ -212,7 +212,7 @@ To unpick the specifier, it is provided as 4 or more strings separated by ``::``
 * 3 - default value (the value it will have on first selection)
 * 4-n - other values the user can select from.
 
-### Configuration Injection, getSetting and setSetting
+### Configuration Injection, saveSettings, getSetting and setSetting
 
 As noted above the ```CloudServiceFactory``` will inject previously configured settings for the service into the QHash ```configuration``` when the service is instantiated via ```CloudServiceFactory::newService()```. The configuration that is injected is only the configuration that was requested in ```settings``` and as supplied by the user when setting up a cloud account in ```AddDeviceWizard```.
 
@@ -235,6 +235,14 @@ Get:
 ```C++
 getSetting(GC_TODAYSPLAN_ATHLETE_NAME, "").toString();
 ```
+
+Save:
+```
+CloudServiceFactory::instance().saveSettings(this, context);
+```
+
+With some services you will need to refresh tokens or save state along the way (after initial setup with the add cloud wizard). In this case you should update the local settings with ```setSetting``` and ask the ```CloudServiceFactory``` to save these permanently using the call above. For an example, see the ```open``` method of the SportTracks.mobi cloud service. It refreshes the access token on open and saves the retreived values using this approach.
+
 ## Cloud Service API - Endpoints
 
 ### bool open(QStringList &errors)
