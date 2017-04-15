@@ -179,7 +179,7 @@ Will return a dataframe of the zone configuration by sport in chronological orde
 
 You can specify a date you want to get configuration for, or limit to zone config for a specific sport.
 
-Gettting all zone config e.g.
+Getting all zone config e.g.
 ```
 > GC.athlete.zones()
          date sport  cp wprime pmax ftp lthr rhr hrmax cv
@@ -224,6 +224,31 @@ And here we get the CP value for the currently selected activity, along the way 
 > cp
 [1] 225
 > 
+```
+
+__Note: introduced for sport "bike" and "run" in v3.5 of GoldenCheetah__
+
+GC.athlete.zones(date=date, sport="bike")$**zoneslow**
+
+GC.athlete.zones(date=date, sport="bike")$**zonescolor**
+
+These two properties return lists; zoneslow contains the lower ends of the powerzones and zonescolor the appropriate color hex value.
+They can be used to draw charts like this, which shows power in zones over time:
+```
+activity <- GC.activity()
+metrics <- GC.metrics()
+date <- metrics$date
+
+zone <- GC.athlete.zones(date=date, sport="bike")
+lows <- zone$zoneslow
+colors <- zone$zonescolor
+
+p <- activity$power
+p2 <- p[seq(1, length(p), 4)]
+breaks <- c(unlist(lows), Inf)
+cols <- c(unlist(colors))[findInterval(p2, vec=breaks)]
+
+barplot(p2, space=0, border=NA, col=cols)
 ```
 
 ## Activity
