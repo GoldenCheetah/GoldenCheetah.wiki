@@ -41,4 +41,6 @@ The build will take a *long* time (it took nearly an hour on my i7 with SSD), so
 
 Most of the required DLLs are in the dependency file (search is your friend), but, at the time of writing libvlc.dll 2.2.1 and libvlccore.dll 2.2.1 need to be downloaded from the vlc site as part of the [vlc 2.2.1 binary download](http://mirror.lchost.net/videolan/vlc/2.2.1/win64/vlc-2.2.1-win64.zip)
 
+Qt comes with a tool for Windows which can do the dll search&copy work (http://doc.qt.io/qt-5/windows-deployment.html). 
+
 For a development (and maybe debugging?) [QTCreator seems to work best](https://groups.google.com/forum/#!topic/golden-cheetah-developers/m97IfBQR-8o) (it's part of the QT download), and the JOM tool makes compilation a lot quicker too.
