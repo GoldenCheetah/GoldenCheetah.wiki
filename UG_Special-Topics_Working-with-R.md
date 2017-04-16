@@ -267,7 +267,7 @@ barplot($$p2,
 )
 title(main="Power in zones", ylab = "Watts", xlab = "Time")
 ```
-![Power in zones](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/power_in_zones.png)
+![Power in zones](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/RChart_PowerInZones.png)
 
 
 ## Activity
