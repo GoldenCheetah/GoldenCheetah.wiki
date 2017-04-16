@@ -235,21 +235,40 @@ GC.athlete.zones(date=date, sport="bike")$**zonescolor**
 These two properties return lists; zoneslow contains the lower ends of the powerzones and zonescolor the appropriate color hex value.
 They can be used to draw charts like this, which shows power in zones over time:
 ```
-activity <- GC.activity()
-metrics <- GC.metrics()
-date <- metrics$date
+$$activity <- GC.activity()
+$$metrics <- GC.metrics()
+$$date <- $$metrics$date
 
-zone <- GC.athlete.zones(date=date, sport="bike")
-lows <- zone$zoneslow
-colors <- zone$zonescolor
+$$zone <- GC.athlete.zones(date=$$date, sport="bike")
+$$lows <- $$zone$zoneslow
+$$colors <- $$zone$zonescolor
 
-p <- activity$power
-p2 <- p[seq(1, length(p), 4)]
-breaks <- c(unlist(lows), Inf)
-cols <- c(unlist(colors))[findInterval(p2, vec=breaks)]
+$$duration <- tail($$activity$seconds, n=1)
+$$p <- $$activity$power
 
-barplot(p2, space=0, border=NA, col=cols)
+$$n = 10
+$$group <- split($$p, ceiling(seq_along($$p)/$$n))
+$$p2 <- sapply($$group, mean)
+
+$$time <- $$activity$seconds[seq(1, length($$activity$seconds), $$n)]
+$$breaks <- c(unlist($$lows), Inf)
+$$cols <- c(unlist($$colors))[findInterval($$p2, vec=$$breaks)]
+
+$$displaytime <- function(timevalue) {
+	$$totalMinutes <- timevalue %/% 60
+	$$totalSeconds <- sprintf("%02d", timevalue %% 60)
+ 	paste($$totalMinutes, $$totalSeconds, sep=":")
+}
+
+barplot($$p2, 
+	names.arg=lapply($$time, $$displaytime),
+	space=0, border=NA,
+	col=$$cols
+)
+title(main="Power in zones", ylab = "Watts", xlab = "Time")
 ```
+![Power in zones](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/power_in_zones.png)
+
 
 ## Activity
 
