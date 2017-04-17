@@ -275,6 +275,12 @@ In some cloud services (notably Todays Plan) the downloaded data may be converte
 
 To notify the caller you can change the ```name``` passed via ```notifyReadComplete```. In the example above the name might change from _abc1234.fit_ to _abc1234.json_.
 
+#### Compressed content
+
+The response is uncompressed by the caller if needed ```using CloudService::uncompressRide()```. Where the file is assumed to be compressed if you set ```compressDownload``` as described above. However, is is possible to also indicate compressed content by appending ```.zip``` or ```.gz``` to the filename returned.
+
+The ```uncompressRide``` method will handle this using the right compression routines and ride file reader. As an example, the data returned by the Sixcycle API may have ```.gz``` as a filename suffix, but the file type is prefixed to the filename in the URL it uses: ```https://s3.amazonaws.com/sixcycle/rawFiles/tcx_ba4319c2-a6dd-4503-9a50-0cb1f0f832ab.gz```. To ensure this is processed correctly, all the ```Sixcycle::readFile``` method needs to do is rename the file taking the suffix and prefix to create a filename with a new suffix of ```.tcx.gz```.
+
 #### Threaded requests
 
 In future we may initiate multiple concurrent calls to read files in parallel (this is not the case at present). In this instance the implementation will need to map network calls to the response data in order to collect the right response data to the correct request. This is already handled natively by the CloudService base implementation.
