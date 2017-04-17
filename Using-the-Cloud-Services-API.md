@@ -277,7 +277,7 @@ To notify the caller you can change the ```name``` passed via ```notifyReadCompl
 
 #### Compressed content
 
-The response is uncompressed by the caller if needed ```using CloudService::uncompressRide()```. Where the file is assumed to be compressed if you set ```compressDownload``` as described above. However, is is possible to also indicate compressed content by appending ```.zip``` or ```.gz``` to the filename returned.
+The response is uncompressed by the caller if needed using ```CloudService::uncompressRide()```. Where the file is assumed to be compressed if you set ```compressDownload``` as described above. However, is is possible to also indicate compressed content by appending ```.zip``` or ```.gz``` to the filename returned.
 
 The ```uncompressRide``` method will handle this using the right compression routines and ride file reader. As an example, the data returned by the Sixcycle API may have ```.gz``` as a filename suffix, but the file type is prefixed to the filename in the URL it uses: ```https://s3.amazonaws.com/sixcycle/rawFiles/tcx_ba4319c2-a6dd-4503-9a50-0cb1f0f832ab.gz```. To ensure this is processed correctly, all the ```Sixcycle::readFile``` method needs to do is rename the file taking the suffix and prefix to create a filename with a new suffix of ```.tcx.gz```.
 
