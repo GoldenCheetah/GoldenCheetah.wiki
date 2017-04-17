@@ -311,13 +311,21 @@ notifyReadComplete(buffers.value(reply), replyName(reply), tr("Completed."));
 
 For more detail on this approach please review the implementation of ```readFile```, ```readyRead``` and ```readFileComplete``` in the ```TodaysPlan.cpp``` example.
 
-### writeFile()
+### bool writeFile(QByteArray &data, QString remotename, RideFile *ride)
 
-### upload()
+The ```data``` passed has been converted and compressed using the ```fileType``` and ```uploadCompression``` settings you should setup in the constructor. The ```remotename``` is constructed from the local file name, but with the correct extensions applied to indicate the content being passed.
 
-### readdir()
+The call is expected to be asynchronous, although at present this is not multi-threaded, files are uploaded one at a time to avoid race conditions or capacity issues at the remote server. This may change in the future, so should be coded for (see multi-threading in ```readFile``` above). If the call fails it should return ```false``` to indicate this.
 
-### root() and home()
+Once the file has been written, the ```writeComplete(QString name, QString message)``` signal should be emitted. This notifies the caller that the file has been uploaded. There is a utility function ```notifyWriteComplete(QString name,QString message)``` to emit this. The first parameter ```name``` should be the original ```remotename``` passed in the call, whilst the message should indicate success. The readers will look for ```"Completed."``` to indicate success, whilst any other response indicates an error (this is also a translated text, so should be returned as ```tr("Completed."```.
+
+### bool upload(QWidget *parent, CloudService *store, RideItem *item)
+
+We do not expect this function to be re-implemented for a cloud service. It provides the GUI and caller semantics for the ```writeFile``` API that can be called by the GUI. If you need to add your own GUI elements around the upload function (perhaps to prepate data / confirm with the user etc), then you may reimplement this function.
+
+To date, we have not needed to reimplement this for a specific service, and may choose to enhance it in future releases (to add data that may be missing but required, such as RPE, date/time etc). The base implementation calls the ```CloudServiceUploadDialog``` to do the main processing.
+
+### readdir(), root() and home()
 
 ### createFolder()
 
