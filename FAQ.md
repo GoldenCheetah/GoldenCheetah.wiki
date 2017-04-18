@@ -85,3 +85,4 @@
 * [3.2 Folder Structure Upgrade reports Errors - what to do now?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide)
 * [VLC Video Playback Doesn't Work](https://github.com/GoldenCheetah/GoldenCheetah/wiki/VLC-Troubleshooting)
 * [ANT+/BTLE pairing not working](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
+* [Dialog buttons don't react on KDE, due to automatic shortcut injection. Here is a workaround.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Working-around-KDE-shortcut-injection)
