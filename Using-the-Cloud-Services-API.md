@@ -166,6 +166,8 @@ The following types of configuration can be declared, with each having a slightl
 * _CloudService::AthleteID_ - The athlete identifer (requires listAthlete/selectAthlete semantics)
 * _CloudService::Localx_ - A setting maintained by your service but no user prompt required
 * _CloudService::Combox_ - A combo box selection that has predefined values the user selects from
+* _CloudService::Metadatax_ - A combo box selection of metadata field names
+
 
 By way of an example, here is the code to setup the configuration for the Today's Plan cloud service (taken from the constructor):
 
@@ -205,12 +207,25 @@ settings.insert(Combo1, QString("%1::Scope::drive::drive.appdata::drive.file").a
 
 Presently the ```Combo1``` is shown on the authentication screen, in later releases we may add ```Combo2```, ```Combo3``` and so on to other screens (if they are needed).
 
-To unpick the specifier, it is provided as 4 or more strings separated by ``::``. Each of the parameters are used to control the behaviour of a combo box:
+To unpick the specifier, it is provided as 4 or more strings separated by ```::```. Each of the parameters are used to control the behaviour of a combo box:
 
 * 1 - setting name (typically defined in Settings.h)
 * 2 - parameter name (a user friendly name for the parameter that is used to label the combo box)
 * 3 - default value (the value it will have on first selection)
 * 4-n - other values the user can select from.
+
+#### Metadata field
+
+You may want to post values using metadata fields. For example the Strava cloud service lets the user select a metadata field to use when populating the activity name on upload. The metada field setting is configured similarly to the combo box above, except there are only two parameters, separated by ```::```.
+
+The first parameter is the setting name (typically defined in Settings.h), whilst the second parameter is the label to use when prompting the users.
+
+As an example, here is the setup code for the Strava cloud service:
+
+```
+// config
+settings.insert(Metadata1, QString("%1::Activity Name").arg(GC_STRAVA_ACTIVITY_NAME));
+```
 
 ### Configuration Injection, saveSettings, getSetting and setSetting
 
