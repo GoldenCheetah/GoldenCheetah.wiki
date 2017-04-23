@@ -260,6 +260,18 @@ With some services you will need to refresh tokens or save state along the way (
 
 ## Cloud Service API - Endpoints
 
+Service endpoint implementations are optional depending upon the capabilities you declared and the configuration options you require. No implementations are absolutely required, since the base implementation can always be used. But the table below indicates the dependencies between capabilities and settings and methods are shown in the table below.
+
+|open close|readdir|readFile|writeFile|listAthletes selectAthlete|createFolder home root|
+Capability|||||||
+Upload|X|||X|||
+Download|X|X|X||||
+Query|X|X|||||
+Config|||||||
+OAuthToken|X||||||
+Folder|X|X||||X|
+AthleteID|X||||X||
+
 ### bool open(QStringList &errors)
 
 Since most services require a connection to be established and things like session tokens and authentication to be performed before any operations can be performed we always call ```bool open(QStringList &errors)``` to establish such a connection.
