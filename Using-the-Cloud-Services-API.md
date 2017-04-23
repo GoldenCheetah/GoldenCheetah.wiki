@@ -363,9 +363,13 @@ These two methods return a CloudServiceEntry for traversing a store. ```root()``
 
 Again, if you are implementing a file store you will need to reimplement this method for creating a remote folder. The ```pathname``` is a fully qualified path from the value provided by ```root```. It is only called during configuration at present (by CloudServiceDialog). It should return ```false``` if the folder cannot be created, otherwise ```true``` to indicate success. There is no way to indicate why the create folder operation failed at this point.
 
-### listAthletes()
+### QList<CloudServiceAthlete> listAthletes()
 
-### selectAthlete()
+For services where the athlete needs to be selected the ```listAthletes``` method is called to get a list of the athletes available to select. This is then offered to the user when configuring the service. If an athlete is selected then your service will be notified by a call to ```selectAthlete``` (see below).
+
+### bool selectAthlete(CloudServiceAthlete athlete)
+
+If you need to perform any further configuration setup when an athlete is selected during the service configuration you can perform it when this method is called. It is passed one of the ```CloudServiceAthlete``` objects returned by ```listAthletes```. The method should return ```true``` to indicate the athlete was selected successfully, otherwise ```false```. 
 
 ## Cloud Service API - Data Structures
 
