@@ -260,7 +260,7 @@ With some services you will need to refresh tokens or save state along the way (
 
 ## Cloud Service API - Endpoints
 
-Service endpoint implementations are optional depending upon the capabilities you declared and the configuration options you require. No implementations are absolutely required, since the base implementation can always be used. But the table below indicates the dependencies between capabilities and settings and methods are shown in the table below.
+Service endpoint implementations are optional depending upon the capabilities you declared and the configuration options you require. No implementations are absolutely required, since the base implementation can always be used. But the table below indicates the implicit dependencies between capabilities, settings and CloudService methods.
 
 | Dependency | open close | readdir | readFile | writeFile | listAthletes selectAthlete | createFolder home root |
 | :---  |  :---:  |  :---:  |  :---:  |  :---:  |  :---:  |  :---:  |
