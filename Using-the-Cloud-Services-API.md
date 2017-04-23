@@ -340,7 +340,7 @@ We do not expect this function to be re-implemented for a cloud service. It prov
 
 To date, we have not needed to reimplement this for a specific service, and may choose to enhance it in future releases (to add data that may be missing but required, such as RPE, date/time etc). The base implementation calls the ```CloudServiceUploadDialog``` to do the main processing.
 
-### virtual QList<CloudServiceEntry*> readdir(QString path, QStringList &errors, QDateTime &from, DateTime&to)
+### virtual QList<CloudServiceEntry*> readdir(QString path, QStringList &errors, QDateTime &from, QDateTime&to)
 
 The ```readdir``` method is used to query the cloud service for activities and should return a list of ```CloudServiceEntry``` objects that have been allocated via the support method ```CloudServiceEntry *newCloudServiceEntry()```.
 
@@ -355,11 +355,13 @@ The utility dialog ```CloudServiceFileDialog``` allows the user to browse the cl
 See below, the dialog browsing a Dropbox folder structure:
 ![CloudServiceDialog screenshot](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/cloudservicedialog.png)
 
-### virtual CloudServiceEntry *root() and virtual CloudServiceEntry *home()
+### CloudServiceEntry *root() and QString *home()
 
-The ```readdir()``
+These two methods return a CloudServiceEntry for traversing a store. ```root()``` should point to the base of the store, whilst ```home()``` should point to the pathname for files that will be stored for this athlete. Since these values are passed to ```readdir()``` or ```CloudServiceDialog``` you do not need to implement them unless you are implementing a filestore service. The default implementations will return NULL and "/" respectively.
 
-### createFolder()
+### createFolder(QString pathname)
+
+Again, if you are implementing a file store you will need to reimplement this method for creating a remote folder. The ```pathname``` is a fully qualified path from the value provided by ```root```. It is only called during configuration at present (by CloudServiceDialog).
 
 ### listAthletes()
 
