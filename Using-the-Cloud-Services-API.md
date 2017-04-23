@@ -340,7 +340,21 @@ We do not expect this function to be re-implemented for a cloud service. It prov
 
 To date, we have not needed to reimplement this for a specific service, and may choose to enhance it in future releases (to add data that may be missing but required, such as RPE, date/time etc). The base implementation calls the ```CloudServiceUploadDialog``` to do the main processing.
 
-### readdir(), root() and home()
+### virtual QList<CloudServiceEntry*> readdir(QString path, QStringList &errors, QDateTime &from=QDateTime(), DateTime&to=QDateTime())
+
+The ```readdir``` method is used to query the cloud service for activities and should return a list of ```CloudServiceEntry``` objects that have been allocated via the support method ```CloudServiceEntry *newCloudServiceEntry()```.
+
+Each entry in the list represents an activity that is stored at the location specified in ```path```. For cloud services that don't have a storage model that includes paths then this can be ignored in your implementation. For services that do use a folder structure (e.g. Dropbox) this is used to traverse.
+
+In the event that there are errors whilst querying the service you can return errors in the ```errors``` reference to a ```QStringList```.
+
+It is expected that the query will be limited to those activites between and including the date ```to``` and ```from```. If the date range is not (or cannot) be honored the calling methods in the main dialogs will also check for the correct range (but this cannot always be guaranteed in the future).
+
+The utility dialog ```CloudServiceFileDialog``` allows the user to browse the cloud service structure when selecting a folder in configuration. It makes repeated calls to ```readdir``` for this purpose. The dates ```to``` and ```from``` are always invalid (created via ```QDateTime()```).
+
+### virtual CloudServiceEntry *root() and virtual CloudServiceEntry *home()
+
+The ```readdir()``
 
 ### createFolder()
 
