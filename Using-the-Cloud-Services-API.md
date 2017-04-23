@@ -359,9 +359,9 @@ See below, the dialog browsing a Dropbox folder structure:
 
 These two methods return a CloudServiceEntry for traversing a store. ```root()``` should point to the base of the store, whilst ```home()``` should point to the pathname for files that will be stored for this athlete. Since these values are passed to ```readdir()``` or ```CloudServiceDialog``` you do not need to implement them unless you are implementing a filestore service. The default implementations will return NULL and "/" respectively.
 
-### createFolder(QString pathname)
+### bool createFolder(QString pathname)
 
-Again, if you are implementing a file store you will need to reimplement this method for creating a remote folder. The ```pathname``` is a fully qualified path from the value provided by ```root```. It is only called during configuration at present (by CloudServiceDialog).
+Again, if you are implementing a file store you will need to reimplement this method for creating a remote folder. The ```pathname``` is a fully qualified path from the value provided by ```root```. It is only called during configuration at present (by CloudServiceDialog). It should return ```false``` if the folder cannot be created, otherwise ```true``` to indicate success. There is no way to indicate why the create folder operation failed at this point.
 
 ### listAthletes()
 
