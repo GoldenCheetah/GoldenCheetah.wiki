@@ -264,11 +264,11 @@ Service endpoint implementations are optional depending upon the capabilities yo
 
 | Dependency | open close | readdir | readFile | writeFile | listAthletes selectAthlete | createFolder home root |
 |---|---|---|---|---|---|---|
-| Capability | | | | | | |
-| Upload | X|||X|||
-| Download | X|X|X||||
-| Query | X|X|||||
-| Config | | | | | | |
+| **Capability** | | | | | | |
+| Upload | X | | | X | | |
+| Download | X | X | X | | | |
+| Query | X | X | | | | |
+| **Config** | | | | | | |
 | OAuthToken | X | | | | | |
 | Folder | X | X | | | | X |
 | AthleteID | X | | | | X | |
