@@ -262,16 +262,16 @@ With some services you will need to refresh tokens or save state along the way (
 
 Service endpoint implementations are optional depending upon the capabilities you declared and the configuration options you require. No implementations are absolutely required, since the base implementation can always be used. But the table below indicates the implicit dependencies between capabilities, settings and CloudService methods.
 
-| Dependency | open close | readdir | readFile | writeFile | listAthletes selectAthlete | createFolder home root |
-| :---  |  :---:  |  :---:  |  :---:  |  :---:  |  :---:  |  :---:  |
-| **Capability** | | | | | | |
-| Upload | X | | | X | | |
-| Download | X | X | X | | | |
-| Query | X | X | | | | |
-| **Config** | | | | | | |
-| OAuthToken | X | | | | | |
-| Folder | X | X | | | | X |
-| AthleteID | X | | | | X | |
+| Dependency | open close | readdir | readFile | writeFile | listAthletes selectAthlete | createFolder home root | OAuthDialog |
+| :---  |  :---:  |  :---:  |  :---:  |  :---:  |  :---:  |  :---:  | :--: |
+| **Capability** | | | | | | | |
+| Upload | X | | | X | | | |
+| Download | X | X | X | | | | |
+| Query | X | X | | | | | |
+| **Config** | | | | | | | |
+| OAuthToken | X | | | | | | M |
+| Folder | X | X | | | | X | |
+| AthleteID | X | | | | X | | |
 
 ### bool open(QStringList &errors)
 
