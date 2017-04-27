@@ -33,8 +33,9 @@ needs to be fixed on import. It tends to break most metrics, but notably average
 are the ones most commonly cited.
 
 To get the variable samples corrected to fixed samples on import then you should enable Garmin Smart 
-Recording in preferences/options. This will interpolate to a fixed sample rate.
+Recording in Preferences/Options. This will interpolate to a fixed sample rate.
 
+If, after enabling Garmin Smart Recording and importing the file(s) again, the time-based data series derived by Golden Cheetah (time moving, average speed, time in zone, etc) are still off, it will be necessary to *increase* the Smart Recording Threshold, from the default value, which is 25 seconds.
 
 ### Google/Bing Maps Crash on Mac OSX?
 
