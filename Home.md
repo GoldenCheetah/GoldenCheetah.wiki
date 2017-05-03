@@ -22,7 +22,7 @@ To search the Wiki pages use the search bar at the top and navigate to "Wikis" i
 ### [Frequently Asked Questions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ)
 ### [User's Guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/User%27s-Guide) User Guide, How-to and Help Pages
 ### [[Developers Guide]] How-to and Help Pages
-
+### [[Privacy Policy]] GoldenCheetah project privacy policy
 ## Website documents
 * [Main Website](http://www.goldencheetah.org/)
 * [Developer's Guide](http://www.goldencheetah.org/developers-guide.html)
