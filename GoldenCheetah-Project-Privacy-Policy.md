@@ -1,0 +1,41 @@
+# GoldenCheetah Project Privacy Policy 
+
+## GoldenCheetah Systems
+
+The GoldenCheetah project encompasses the QT based desktop application ```GoldenCheetah Desktop Application``` the Google App Engine hosted ```GoldenCheetah CloudDB``` and the Github hosted ```GoldenCheetah Source Code Repository``` and ```GoldenCheetah Website```.
+
+## Removing PII and Copyright infringing material from any GoldenCheetah System
+
+All parties may request the removal of material stored in these systems if it contains Personally Identifiable Information or violates their copyrights. Requests should be raised via the Github issues system and will be removed within 30 days of the issue being raised. The requestor must provide sufficient evidence to support the PII or copyright claim for the material to be removed.
+
+## Data Collected or Processed
+
+### Source Code, Test data, Documentation and Translations
+
+All artefacts stored within the ```GoldenCheetah Source Code Repository``` are made available under the GNU Public License 3.0. Any user contributed content (Source Code, Example Files, Documentation, Translations) is expressly made public upon inclusion within the repository.
+
+Artefacts will only be added to the GoldenCheetah Source Code Repository with the permission of the contributor. Content will be removed if it is found to violate copyright of a 3rd party. The original contributor may request removal of content at any point. It will be removed within 30 days of the request being received as a github issue.
+
+Submitted patches are implicitly transferring ownership and copyright to the GoldenCheetah project.
+
+### User Contributed Charts and Metrics
+
+All chart artefacts stored within the ```GoldenCheetah ChartDB``` are made available under the GNU Public License 3.0. Any user contributed content is expressly made public upon inclusion in the CloudDB.
+
+Submission of content for the ```CloudDB``` via the relevant options within the ```GoldenCheetah Desktop Application``` implicitly transfers ownership and copyright to the GoldenCheetah project. Content will be removed if it is found to violate copyright of a 3rd party.
+
+### IP Addresses
+
+At runtime the ```GoldenCheetah Desktop Application``` registers with the ```GoldenCheetah CloudDB``` to check for new versions of the ```GoldenCheetah Desktop Application```. 
+
+On first invocation of the ```GoldenCheetah Desktop Application``` the user will be prompted to provide permission to us to store the IP address for each request made by the user. If the user agrees we will store a count of the calls made by the ```GoldenCheetah Desktop Application``` by IP address.
+
+This telemetry is used to quantify the active user community and user locations across the world. This data will be published in aggregate form, with no reference to physical IP addresses periodically.
+
+### Upload and Download of Activity and Measurement Data
+
+At no point does any activity or measurement data get stored on our systems. All activity data is managed locally on the users local PC device or any remote service they explicity grant access to.
+
+The share and sync tools within the ```GoldenCheetah Desktop Application``` enable the user to upload and download their data to 3rd party applications and must be configured and authorised by the user explicitly.
+
+No activity or measurement data is every transferred to systems owned or managed by the GoldenCheetah Project.
