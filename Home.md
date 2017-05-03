@@ -16,9 +16,9 @@ To search the Wiki pages use the search bar at the top and navigate to "Wikis" i
   * [Special Topics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#special-topics)
   * [Translation/Localization](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#translationlocalization)
 
-### [Glossary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Glossary) Abbreviations and Terms used
+### [Glossary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Glossary) 
 ### [Frequently Asked Questions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ)
-### [[Developers Guide]] How-to and Help Pages
+### [[Developers Guide]]
 ### [[GoldenCheetah Project Privacy Policy]]
 
 ## GoldenCheetah Website
