@@ -14,15 +14,13 @@ All parties may request the removal of material stored in these systems if it co
 
 All artefacts stored within the ```GoldenCheetah Source Code Repository``` are made available under the GNU Public License 3.0. Any user contributed content (Source Code, Example Files, Documentation, Translations) is expressly made public upon inclusion within the repository.
 
-Artefacts will only be added to the GoldenCheetah Source Code Repository with the permission of the contributor. Content will be removed if it is found to violate copyright of a 3rd party. The original contributor may request removal of content at any point. It will be removed within 30 days of the request being received as a github issue.
-
-Submitted patches are implicitly transferring ownership and copyright to the GoldenCheetah project.
+Artefacts will only be added to the GoldenCheetah Source Code Repository with the permission of the contributor. Submitted patches are implicitly transferring ownership and copyright to the GoldenCheetah project.
 
 ### User Contributed Charts and Metrics
 
 All chart artefacts stored within the ```GoldenCheetah ChartDB``` are made available under the GNU Public License 3.0. Any user contributed content is expressly made public upon inclusion in the CloudDB.
 
-Submission of content for the ```CloudDB``` via the relevant options within the ```GoldenCheetah Desktop Application``` implicitly transfers ownership and copyright to the GoldenCheetah project. Content will be removed if it is found to violate copyright of a 3rd party.
+Submission of content for the ```CloudDB``` via the relevant options within the ```GoldenCheetah Desktop Application``` implicitly transfers ownership and copyright to the GoldenCheetah project. Content will be removed by our administrators if it is found to violate copyright of a 3rd party.
 
 ### IP Addresses
 
