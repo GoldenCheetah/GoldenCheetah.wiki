@@ -14,7 +14,7 @@ All parties may request the removal of material stored in these systems if it co
 
 All artefacts stored within the ```GoldenCheetah Source Code Repository``` are made available under the GNU Public License 3.0. Any user contributed content (Source Code, Example Files, Documentation, Translations) is expressly made public upon inclusion within the repository.
 
-Artefacts will only be added to the GoldenCheetah Source Code Repository with the permission of the contributor. Submitted patches are implicitly transferring ownership and copyright to the GoldenCheetah project.
+Artefacts will only be added to the GoldenCheetah Source Code Repository with the permission of the contributor. Submitted patches will be licensed under the GNU Public License 3.0. The contributor will retain copyright for their submissions.
 
 ### User Contributed Charts and Metrics
 
