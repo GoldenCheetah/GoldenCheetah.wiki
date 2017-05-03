@@ -21,7 +21,7 @@ To search the Wiki pages use the search bar at the top and navigate to "Wikis" i
 ### [[Developers Guide]] How-to and Help Pages
 ### [[GoldenCheetah Project Privacy Policy]]
 
-## www.goldencheetah.org
+## GoldenCheetah Website
 * [Main Website](http://www.goldencheetah.org/)
 * [Developer's Guide](http://www.goldencheetah.org/developers-guide.html)
 * [User's Guide](http://www.goldencheetah.org/users-guide.html)
