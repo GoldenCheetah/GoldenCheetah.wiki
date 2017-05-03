@@ -1,1 +1,1 @@
-3rd May 2017, Version 1.0. 
+(c) GoldenCheetah Project
