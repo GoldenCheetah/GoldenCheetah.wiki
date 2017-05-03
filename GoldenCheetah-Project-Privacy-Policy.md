@@ -36,4 +36,6 @@ At no point does any activity or measurement data get stored on our systems. All
 
 The share and sync tools within the ```GoldenCheetah Desktop Application``` enable the user to upload and download their data to 3rd party applications and must be configured and authorised by the user explicitly.
 
+Some services require oauth tokens and/or usernames and passwords to be used to access their service. This data is maintained locally and and is only sent to services (to authenticate) as explicitly authorised by the user.
+
 No activity or measurement data is ever transferred to systems owned or managed by the GoldenCheetah Project.
