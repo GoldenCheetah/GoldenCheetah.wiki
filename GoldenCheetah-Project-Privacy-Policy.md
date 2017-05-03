@@ -6,7 +6,7 @@ The GoldenCheetah project encompasses the QT based desktop application ```Golden
 
 ## Removing PII and Copyright infringing material from any GoldenCheetah System
 
-All parties may request the removal of material stored in these systems if it contains Personally Identifiable Information or violates their copyrights. Requests should be raised via the Github issues system and will be removed within 30 days of the issue being raised. The requestor must provide sufficient evidence to support the PII or copyright claim for the material to be removed.
+All parties may request the removal of material stored in these systems if it contains Personally Identifiable Information or violates their copyrights, this includes IP telemetry collected in the past. Requests should be raised via the Github issues system and will be removed within 30 days of the issue being raised. The requestor must provide sufficient evidence to support the PII or copyright claim for the material to be removed.
 
 ## Data Collected or Processed
 
