@@ -4,9 +4,7 @@
 
 To search the Wiki pages use the search bar at the top and navigate to "Wikis" in the left column.
  
-## WIKI Documents
-
-### [User's Guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide) based on version 3.2 (partly upgrade to 3.3)
+## [User's Guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide) based on version 3.2 (partly upgrade to 3.3)
   
   * [Site Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map)
   * [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents) 
@@ -20,11 +18,10 @@ To search the Wiki pages use the search bar at the top and navigate to "Wikis" i
 
 ### [Glossary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Glossary) Abbreviations and Terms used
 ### [Frequently Asked Questions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ)
-### [User's Guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/User%27s-Guide) User Guide, How-to and Help Pages
 ### [[Developers Guide]] How-to and Help Pages
 ### [[GoldenCheetah Project Privacy Policy]]
 
-## Website documents
+## www.goldencheetah.org
 * [Main Website](http://www.goldencheetah.org/)
 * [Developer's Guide](http://www.goldencheetah.org/developers-guide.html)
 * [User's Guide](http://www.goldencheetah.org/users-guide.html)
