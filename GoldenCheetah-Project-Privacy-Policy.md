@@ -24,13 +24,13 @@ All chart artefacts stored within the ```GoldenCheetah ChartDB``` are made avail
 
 Submission of content for the ```CloudDB``` via the relevant options within the ```GoldenCheetah Desktop Application``` will publish the chart under the GNU Public License 3.0, the contributor will retain copyright. Content will be removed by our administrators if it is found to violate copyright of a 3rd party.
 
-### IP Addresses
+### IP Address and Operating System
 
 At runtime the ```GoldenCheetah Desktop Application``` registers with the ```GoldenCheetah CloudDB``` to check for new versions of the ```GoldenCheetah Desktop Application```. 
 
-On first invocation of the ```GoldenCheetah Desktop Application``` the user will be prompted to provide permission to us to store the IP address for each request made by the user. If the user agrees we will store a count of the calls made by the ```GoldenCheetah Desktop Application``` by IP address.
+On first invocation of the ```GoldenCheetah Desktop Application``` the user will be prompted to provide permission to us to store the Operating System type (Windows, Linux, MacOS) and IP address for each request made by the user. If the user agrees we will store a count of the calls made by the ```GoldenCheetah Desktop Application``` by IP address and OS for each install.
 
-This telemetry is used to quantify the active user community and user locations across the world. This data will be published in aggregate form, with no reference to physical IP addresses periodically.
+This telemetry is used to quantify the active user community, by operating system and location around the world. This data will be published in aggregate form, with no reference to physical IP addresses periodically.
 
 ### Upload and Download of Activity and Measurement Data
 
