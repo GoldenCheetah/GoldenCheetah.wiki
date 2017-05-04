@@ -46,13 +46,13 @@ No activity or measurement data is ever transferred to systems owned or managed 
 
 ### We will never sell data
 
-None of the IP address and Operating System data held within the ```GoldenCheetah CloudDB``` will ever be sold or passed on to any 3rd party. The data we collect will be used solely for the purposes of producing aggregate data to publish publically.
+None of the usage data (City and Operating System) held within the ```GoldenCheetah CloudDB``` will ever be sold or passed on to any 3rd party. The data we collect will be used solely for the purposes of producing aggregate data to publish publically.
 
 We are committed to ethical computing and are a not-for-profit project.
 
 ### We will always be transparent with aggregate information
 
-All IP address and Operating System aggregate information will be made public, to enable our users to view the same information and gain any insight that may provide. This is to ensure total transparency about why we collect information and what it looks like.
+All City and Operating System aggregate information will be made public, to enable our users to view the same information and gain any insight that may provide. This is to ensure total transparency about why we collect information and what it looks like.
 
 ### We will delete data when its no longer needed
 
