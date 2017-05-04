@@ -44,7 +44,7 @@ No activity or measurement data is ever transferred to systems owned or managed 
 
 ## Data Sharing Commitment
 
-### We will not sell data
+### We will never sell data
 
 None of the IP address and Operating System data held within the ```GoldenCheetah CloudDB``` will ever be sold or passed on to any 3rd party. The data we collect will be used solely for the purposes of producing aggregate data to publish publically.
 
@@ -52,8 +52,8 @@ We are committed to ethical computing and are a not-for-profit project.
 
 ### We will always be transparent with aggregate information
 
-All IP and Operating System aggregate information will be made public, to enable our users to view the same information and gain any insight that may provide. This is to ensure total transparency about why we collect information and what it looks like.
+All IP address and Operating System aggregate information will be made public, to enable our users to view the same information and gain any insight that may provide. This is to ensure total transparency about why we collect information and what it looks like.
 
 ### We will delete data when its no longer needed
 
-IP and Operating Systen data will not be retained for any longer than 12 months. We will purge all data from the ```GoldenCheetah CloudDB``` that is over a year old. We may choose to reduce this time period in the future if there is no need to retain the data once it has been aggregated.
+IP address and Operating System data will not be retained for any longer than 12 months. We will purge all data from the ```GoldenCheetah CloudDB``` that is over a year old. We may choose to reduce this time period in the future if there is no need to retain the data once it has been aggregated.
