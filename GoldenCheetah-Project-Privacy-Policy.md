@@ -54,6 +54,6 @@ We are committed to ethical computing and are a not-for-profit project.
 
 All aggregate information will be made public, to enable our users to view the same information and gain any insight that may provide. This is to ensure total transparency about why we collect information and what it looks like.
 
-### Data retention
+### We will delete data when its no longer needed
 
 IP and O/S data will not be retained for any longer than 12 months. We will purge all data from the ```GoldenCheetah CloudDB``` that is over a year old. We may choose to reduce this time period in the future if there is no need to retain the data once it has been aggregated.
