@@ -56,4 +56,4 @@ All IP address and Operating System aggregate information will be made public, t
 
 ### We will delete data when its no longer needed
 
-IP address and Operating System data will not be retained for any longer than 12 months. We will purge all data from the ```GoldenCheetah CloudDB``` that is over a year old. We may choose to reduce this time period in the future if there is no need to retain the data once it has been aggregated.
+IP address and Operating System data will not be retained for any longer than 12 months. We will purge all such data from the ```GoldenCheetah CloudDB``` that is over a year old. We may choose to reduce this time period in the future if there is no need to retain the data once it has been aggregated.
