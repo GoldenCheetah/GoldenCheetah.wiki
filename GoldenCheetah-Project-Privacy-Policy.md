@@ -57,3 +57,11 @@ All IP address and Operating System aggregate information will be made public, t
 ### We will delete data when its no longer needed
 
 IP address and Operating System data will not be retained for any longer than 12 months. We will purge all such data from the ```GoldenCheetah CloudDB``` that is over a year old. We may choose to reduce this time period in the future if there is no need to retain the data once it has been aggregated.
+
+## Platform Privacy Policies
+
+As outlined in the systems section above, you will see that we use platforms from ```Google``` and ```Github``` to store data. They have their own Privacy Policies and Terms of Service. We have no control over these policies, but can remove any data you are unhappy with on request (see removing PII data at the top).
+
+### [Google Cloud Platform Terms of Service](https://cloud.google.com/terms/)
+
+### [Github Privacy Statement](https://help.github.com/articles/github-privacy-statement/)
