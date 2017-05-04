@@ -20,9 +20,9 @@ Artefacts will only be added to the GoldenCheetah Source Code Repository with th
 
 ### User Contributed Charts and Metrics
 
-All chart artefacts stored within the ```GoldenCheetah ChartDB``` are made available under the GNU Public License 3.0. Any user contributed content is expressly made public upon inclusion in the CloudDB.
+All chart artefacts stored within the ```GoldenCheetah ChartDB```. Any user contributed content is expressly made public upon inclusion in the CloudDB.
 
-Submission of content for the ```CloudDB``` via the relevant options within the ```GoldenCheetah Desktop Application``` will publish the chart under the GNU Public License 3.0, the contributor will retain copyright. Content will be removed by our administrators if it is found to violate copyright of a 3rd party.
+Submission of content for the ```CloudDB``` via the relevant options within the ```GoldenCheetah Desktop Application``` will publish the chart under the Creative Commons 4.0 license, the contributor will retain copyright. Content will be removed by our administrators if it is found to violate copyright of a 3rd party.
 
 ### Active installs by City and Operating System
 
