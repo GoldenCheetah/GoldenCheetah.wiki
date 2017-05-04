@@ -6,7 +6,7 @@ The GoldenCheetah project encompasses the QT based desktop application ```Golden
 
 ## Removing PII and Copyright infringing material from any GoldenCheetah System
 
-All parties may request the removal of material stored in these systems if it contains Personally Identifiable Information or violates their copyrights, this includes IP telemetry collected in the past. 
+All parties may request the removal of material stored in these systems if it contains Personally Identifiable Information or violates their copyrights, this includes telemetry data collected in the past. 
 
 Requests should be raised via the Github issues system and will be removed within 30 days of the issue being raised. The requestor must provide sufficient evidence to support the PII or copyright claim for the material to be removed.
 
@@ -24,13 +24,13 @@ All chart artefacts stored within the ```GoldenCheetah ChartDB``` are made avail
 
 Submission of content for the ```CloudDB``` via the relevant options within the ```GoldenCheetah Desktop Application``` will publish the chart under the GNU Public License 3.0, the contributor will retain copyright. Content will be removed by our administrators if it is found to violate copyright of a 3rd party.
 
-### IP Address and Operating System
+### Active installs by City and Operating System
 
 At runtime the ```GoldenCheetah Desktop Application``` registers with the ```GoldenCheetah CloudDB``` to check for new versions of the ```GoldenCheetah Desktop Application```. 
 
-On first invocation of the ```GoldenCheetah Desktop Application``` the user will be prompted to provide permission to us to store the Operating System type (Windows, Linux, MacOS) and IP address for each request made by the user. If the user agrees we will store a count of the calls made by the ```GoldenCheetah Desktop Application``` by IP address and OS for each install.
+On first invocation of the ```GoldenCheetah Desktop Application``` the user will be prompted to provide permission to us to store the Operating System type (Windows, Linux, MacOS) and use your IP address to lookup the geo-location of each request made by the user. If the user agrees we will record a count of the calls made by the ```GoldenCheetah Desktop Application``` by City and OS for each install. We do not store IP addresses.
 
-This telemetry is used to quantify the active user community, by operating system and location around the world. This data will be published in aggregate form, with no reference to physical IP addresses periodically.
+This telemetry is used to quantify the active user community, by operating system and location around the world. This data will be published in aggregate form, by region and operating system.
 
 ### Upload and Download of Activity and Measurement Data
 
@@ -56,7 +56,7 @@ All IP address and Operating System aggregate information will be made public, t
 
 ### We will delete data when its no longer needed
 
-IP address and Operating System data will not be retained for any longer than 12 months. We will purge all such data from the ```GoldenCheetah CloudDB``` that is over a year old. We may choose to reduce this time period in the future if there is no need to retain the data once it has been aggregated.
+City and Operating System line item data will not be retained for any longer than 12 months. We will purge all such data from the ```GoldenCheetah CloudDB``` that is over a year old. We may choose to reduce this time period in the future if there is no need to retain the data once it has been aggregated. Aggregated data, counts of usage by city and operating system will be retained indefinitely,
 
 ## Platform Privacy Policies
 
