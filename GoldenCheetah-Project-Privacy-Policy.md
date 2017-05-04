@@ -34,10 +34,26 @@ This telemetry is used to quantify the active user community, by operating syste
 
 ### Upload and Download of Activity and Measurement Data
 
-At no point does any activity or measurement data get stored on our systems. All activity data is managed locally on the users local PC device or any remote service they explicity grant access to.
+At no point does any activity or measurement data get stored on our systems. All activity and measurement data is managed locally on the users local PC device or any remote service they explicity grant access to.
 
 The share and sync tools within the ```GoldenCheetah Desktop Application``` enable the user to upload and download their data to 3rd party applications and must be configured and authorised by the user explicitly.
 
 Some services require oauth tokens and/or usernames and passwords to be used to access their service. This data is stored locally on the user's PC device and is only sent to services (to authenticate) as explicitly authorised by the user.
 
 No activity or measurement data is ever transferred to systems owned or managed by the GoldenCheetah Project.
+
+## Data Sharing Commitment
+
+### We will not sell data
+
+None of the data held within the ```GoldenCheetah CloudDB``` will ever be sold or passed on to any 3rd party. The data we collect will be used solely for the purposes of producing aggregate data to publish publically.
+
+We are committed to ethical computing and are a not-for-profit project.
+
+### We will always be transparent with aggregate information
+
+All aggregate information will be made public, to enable our users to view the same information and gain any insight that may provide. This is to ensure total transparency about why we collect information and what it looks like.
+
+### Data retention
+
+IP and O/S data will not be retained for any longer than 12 months. We will purge all data from the ```GoldenCheetah CloudDB``` that is over a year old. We may choose to reduce this time period in the future if there is no need to retain the data once it has been aggregated.
