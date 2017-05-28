@@ -60,6 +60,10 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * unset(symbol, filter) - clear 'symbol' for activities that match 'filter'
 * isset(symbol) - if 'symbol' is set to nonzero or non-blank returns true
 
+**DATA PROCESSOR FUNCTIONS**
+* autoprocess(filter) - run filters configured as automatic/import on activities selected by the filter parameter.
+* postprocess(processor, filter) - run the specified filter on activities selected by the filter parameter.
+
 **CONFIGURED PARAMETERS**
 * config(cranklength)
 * config(cp)
