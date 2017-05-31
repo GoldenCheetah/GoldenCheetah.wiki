@@ -62,7 +62,7 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 
 **DATA PROCESSOR FUNCTIONS**
 * autoprocess(filter) - run filters configured as automatic/import on activities selected by the filter parameter.
-* postprocess(processor, filter) - run the specified filter on activities selected by the filter parameter.
+* postprocess(processor, filter) - run the specified processor on activities selected by the filter parameter,  the processor parameter is the data processor name in English as an string constant.
 
 **CONFIGURED PARAMETERS**
 * config(cranklength)
