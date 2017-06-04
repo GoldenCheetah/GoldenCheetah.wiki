@@ -2,7 +2,7 @@ GoldenCheetah started as a cycling centered application but, in recent versions,
 
 ### How are runs and swims identified?
 
-By default activities are considered rides, the value of the Sport metadata tag set to "Run", "Swim" or the translated equivalents is used to identify runs and swims, also the presence of running specific data s.t. Run Cadence, Vertical Oscillation or Ground Contact Time can be used for this purpose.
+By default activities are considered rides, the value of the Sport metadata tag set to "Run", "Swim" or the translated equivalents is used to identify runs and swims and it is set automatically on import, but it can be changed in the Activities > Details tab. Also the presence of running specific data s.t. Run Cadence, Vertical Oscillation or Ground Contact Time can be used for this purpose.
 
 ### How to add manual runs and swims with time and distance data?
 
@@ -23,6 +23,8 @@ Yes, you can import Running Power from a device generating any of the supported 
 All the tools available for cycling power are also available for running power with two exceptions: there is no automatic model estimation for running power and the builtin TSS metric is not available for runs.
 
 ### How to deal with multisport activities?
+
+Once imported you need to split multisport activities for analysis, for that purpose you can create intervals for each component and then use the Activity > Split Activity tool selecting the corresponding intervals so new activities are created for each component. The Sport tag will need to be manually set for each activity and, in some cases, the Running Cadence needs to be cut and pasted to Cadence in the editor when converting from Running to Cycling.
 
 ### How to setup Pace, HR and Power zones?
 
