@@ -37,10 +37,16 @@ Pace units for Running and Swimming can be defined independently of the metric/i
 
 ### How to override CV for specific activities?
 
-### How can I see pace in Activity chart?
+The CV setting can be overridden in the same way as the CP setting, for example if you have a swimming session using a wetsuit you can raise your CV value to account for the speed increase in that session. CV values are in km/h.
 
-### How can I see pace in CV chart?
+### How can I see pace in Activity charts?
+
+Hovering the cursor over the speed curve you can see the instantaneous pace in your preferred units.
+
+### How can I see pace and distance in CV charts?
+
+Hovering the cursor over the curves you can see the pace and distance in your preferred units.
 
 ### Why are CV/D'/etc. N/A in CV chart model?
 
-
+The most common cause is you don't have activities longer enough for the search intervals configured for the selected model, check search intervals in the chart options model tab and adjust according to your data or select a model which can work for shorter durations.
