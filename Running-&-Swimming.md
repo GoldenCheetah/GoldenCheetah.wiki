@@ -7,3 +7,12 @@ How to add manual runs and swims?
 How to import runs and swims?
 
 How to fix runs and swims?
+
+Is there support for Running Power?
+
+How to deal with multisport activities?
+
+How to setup Pace, HR and Power zones?
+
+How to override CV for specific activities?
+
