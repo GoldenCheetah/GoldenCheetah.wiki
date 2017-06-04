@@ -14,5 +14,14 @@ How to deal with multisport activities?
 
 How to setup Pace, HR and Power zones?
 
+How can I choose pace units for running and swimming?
+
 How to override CV for specific activities?
+
+How can I see pace in Activity chart?
+
+How can I see pace in CV chart?
+
+Why are CV/D'/etc. N/A in CV chart model?
+
 
