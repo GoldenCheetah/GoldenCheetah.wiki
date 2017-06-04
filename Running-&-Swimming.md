@@ -26,7 +26,10 @@ All the tools available for cycling power are also available for running power w
 
 Once imported you need to split multisport activities for analysis, for that purpose you can create intervals for each component and then use the Activity > Split Activity tool selecting the corresponding intervals so new activities are created for each component. The Sport tag will need to be manually set for each activity and, in some cases, the Running Cadence needs to be cut and pasted to Cadence in the editor when converting from Running to Cycling.
 
-### How to setup Pace, HR and Power zones?
+### Why the TriScore value is zero or so high?
+
+The TriScore metric is computed base on sport as BikeScore for Cycling, GOVSS for Running and SwimScore for swimming, it depends on CP/CV so you need to have Power/Pace zones defined for the date for the activity: the From data for some of your zones should be anterior to the date of the activity: zero values when there is Power/Speed data are usually due to the lack of Power/Pace zones defined for the data of the activity.  
+TriScore also depends on the Power/Speed data channel: too high values are normally caused for spikes on Power/Speed data, see above how to fix this.
 
 ### How can I choose pace units for running and swimming?
 
