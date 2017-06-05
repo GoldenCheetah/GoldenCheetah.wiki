@@ -80,6 +80,10 @@
 * [I zoomed in but can't zoom out?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#I-zoomed-in-but-cant-zoom-out)
 * [GoldenCheetah is saying there is no data for a chart, but I'm sure there is?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#GoldenCheetah-is-saying-there-is-no-data-for-a-chart-but-Im-sure-there-is)
 
+## RUNNING & SWIMMING
+
+* [How are runs and swims identified?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-are-runs-and-swims-identified)
+
 ## Troubleshooting
 
 * [3.2 Folder Structure Upgrade reports Errors - what to do now?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide)
