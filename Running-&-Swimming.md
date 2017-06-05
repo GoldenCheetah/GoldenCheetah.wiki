@@ -50,3 +50,8 @@ Hovering the cursor over the curves you can see the pace and distance in your pr
 ### Why are CV/D'/etc. N/A in CV chart model?
 
 The most common cause is you don't have activities longer enough for the search intervals configured for the selected model, check search intervals in the chart options model tab and adjust according to your data or select a model which can work for shorter durations.
+
+### How can I set CV for running and swimming?
+
+For running you can use your recent track or road race results from 1500 to half-marathon as input for Tools > VDOT and TPace Calculator to compute TPace as an estimate for CV, alternatively you can do shorter (s.t. 1500) and longer (s.t. 3000-5000) time trials and use them as inputs for Tools > CP and W' Estimator to obtain CV and D' estimates, the average pace for a longer time trial (not a race) around ~30' it's another possibility.  
+For swimming Tools > CP and W' Estimator can be used with shorter (s.t. 200m) and longer (s.t. 400m) tests or the average pace for a longer time trial of around 30' (known as T30) which can be standarized to 1500m, 2000m or 3000m according to the level of the swimmer.
