@@ -83,6 +83,18 @@
 ## RUNNING & SWIMMING
 
 * [How are runs and swims identified?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-are-runs-and-swims-identified)
+* [How to add manual runs and swims with time and distance data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-add-manual-runs-and-swims-with-time-and-distance-data)
+* [How to import runs and swims for best results?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-import-runs-and-swims-for-best-results)
+* [How to fix runs and swims?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-fix-runs-and-swims)
+* [Is there support for Running Power?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#is-there-support-for-running-power)
+* [How to deal with multisport activities?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-deal-with-multisport-activities)
+* [Why the TriScore value is zero or so high?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#why-the-triscore-value-is-zero-or-so-high)
+* [How can I choose pace units for running and swimming?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-can-i-choose-pace-units-for-running-and-swimming)
+* [How to override CV for specific activities?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-override-cv-for-specific-activities)
+* [How can I see pace in Activity charts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-can-i-see-pace-in-activity-charts)
+* [How can I see pace and distance in CV charts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-can-i-see-pace-and-distance-in-cv-charts)
+* [Why are CV/D'/etc. N/A in CV chart model?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#why-are-cvdetc-na-in-cv-chart-model)
+* [How can I set CV for running and swimming?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-can-i-set-cv-for-running-and-swimming)
 
 ## Troubleshooting
 
