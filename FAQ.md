@@ -85,7 +85,7 @@
 * [How are runs and swims identified?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-are-runs-and-swims-identified)
 * [How to add manual runs and swims with time and distance data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-add-manual-runs-and-swims-with-time-and-distance-data)
 * [How to import runs and swims for best results?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-import-runs-and-swims-for-best-results)
-* [What are the field on SWIM tab at the Editor and how can be used?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#what-are-the-field-on-swim-tab-at-the-editor-and-how-can-be-used)
+* [What the fields on SWIM tab at the Editor mean and how can they be used?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#what-are-the-field-on-swim-tab-at-the-editor-and-how-can-be-used)
 * [How to fix runs and swims?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-fix-runs-and-swims)
 * [Is there support for Running Power?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#is-there-support-for-running-power)
 * [How to deal with multisport activities?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-deal-with-multisport-activities)
