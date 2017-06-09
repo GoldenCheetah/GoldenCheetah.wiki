@@ -4,7 +4,7 @@ GoldenCheetah started as a cycling centered application but, in recent versions,
 
 ### How are runs and swims identified?
 
-By default activities are considered rides, the value of the Sport metadata tag set to "Run", "Swim" or the translated equivalents is used to identify runs and swims and it is set automatically on import, but it can be changed in the Activities > Details tab. Also the presence of running specific data s.t. Run Cadence, Vertical Oscillation or Ground Contact Time can be used for this purpose.
+By default activities are considered rides, the value of the Sport metadata tag set to "Run", "Swim" or the translated equivalents is used to identify runs and swims and it is set automatically on import, but it can be changed in the Activities > Details tab. The presence of running specific data s.t. Run Cadence, Vertical Oscillation or Ground Contact Time also is used to identify an activity as a run.
 
 ### How to add manual runs and swims with time and distance data?
 
