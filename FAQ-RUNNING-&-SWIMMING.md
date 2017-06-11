@@ -31,7 +31,7 @@ All the tools available for cycling power are also available for running power w
 
 ### How to deal with multisport activities?
 
-Once imported you need to split multisport activities for analysis, for that purpose you can create intervals for each component and then use the Activity > Split Activity tool selecting the corresponding intervals so new activities are created for each component. The Sport tag will need to be manually set for each activity and, in some cases, the Running Cadence needs to be cut and pasted to Cadence in the editor when converting from Running to Cycling for the activity to be recognized as a ride and all non-relevant columns should be eliminated using remove column at the Editor.
+Once imported you need to split multisport activities for analysis, for that purpose you can create intervals for each component and then use the Activity > Split Activity tool selecting the corresponding intervals so new activities are created for each component. The Sport tag will need to be manually set for each activity and, in some cases, the Running Cadence needs to be cut and pasted to Cadence in the editor when converting from Running to Cycling for the activity to be recognized as a ride, non-relevant columns for each activity can be eliminated using remove column at the Editor.
 
 ### Why the TriScore value is zero or so high?
 
