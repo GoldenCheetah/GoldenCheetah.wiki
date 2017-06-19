@@ -44,7 +44,7 @@ Pace units for Running and Swimming can be defined independently of the metric/i
 
 ### How to override CV for specific activities?
 
-The CV setting can be overridden in the same way as the CP setting, for example if you have a swimming session using a wetsuit you can raise your CV value to account for the speed increase in that session. CV values are in km/h.
+The CV setting can be overridden in the same way as the CP setting, for example if you have a swimming session using a wetsuit you can raise your CV value to account for the speed increase in that session. CV values are in km/h. Defaults can be used to automate the override process.
 
 ### How can I see pace in Activity charts?
 
