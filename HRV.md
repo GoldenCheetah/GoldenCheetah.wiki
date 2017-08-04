@@ -24,7 +24,7 @@ The expected file format is documented [here](https://github.com/GoldenCheetah/G
 
 ## Importing and Processing R-R data in GoldenCheetah
 
-R-R data can be imported from Garmin, Suunto and Polar devices in their native formats (FIT for Garmin, SML for Suunto and HRM/PDD for Polar) as standard activity files as explained in [Import Activity Files](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file). The information can be viewed in the Editor:
+R-R data files can be imported from Garmin, Suunto and Polar devices in their native formats (FIT for Garmin, SML for Suunto and HRM for Polar) as standard activity files as explained in [Import Activity Files](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file). The information can be viewed in the Editor:
 
 ![](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/wiki/HRV_xData.png)
 
