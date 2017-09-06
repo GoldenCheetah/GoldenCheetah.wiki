@@ -24,13 +24,33 @@ The expected file format is documented [here](https://github.com/GoldenCheetah/G
 
 ## Importing and Processing R-R data in GoldenCheetah
 
-R-R data files can be imported from Garmin, Suunto and Polar devices in their native formats (FIT for Garmin, SML for Suunto and HRM for Polar) as standard activity files as explained in [Import Activity Files](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file). The information can be viewed in the Editor:
+R-R data files can be imported from Garmin, Suunto and Polar devices in their native formats (FIT for Garmin, SML for Suunto and HRM for Polar) as standard activity files as explained in [Import Activity Files](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file).
+
+txt files are also supported, the input text file can include RR interval values in one or two column format. That is, the RR interval values can be given as:  
+Type 1  
+`0.759`  
+`0.690`  
+`0.702`  
+`0.712`  
+`0.773`  
+Type 2  
+`0.759 0.759`  
+`1.449 0.690`  
+`2.151 0.702`  
+`2.863 0.712`  
+`3.636 0.773`  
+So in the second type of input, the first column includes the time indexes of R wave detections (zero
+time for the first detection) and second column the RR interval values. The RR interval values above are
+given in seconds, but millisecond values can also be given.
+
+The information can be viewed in the Editor:
 
 ![](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/wiki/HRV_xData.png)
 
-and accessed using the formula XDATA("HRM", "R-R", sparse|repeat|interpolate|resample) in User Data series for the Activity chart and/or in User Metrics.
+and selecting the R-R Rate curve on the Activity chart.
+The data can also be accessed using the formula XDATA("HRM", "R-R", sparse|repeat|interpolate|resample) in User Data series for the Activity chart and/or in User Metrics.
 
-Additionally Standard HRV metrics based on R-R data s.t. rMSSD, Fraction of normal RR intervals, Average of all NN intervals, Standard deviation of NN and pNN5 to pNN50 are available as built in metrics.
+Additionally Standard HRV metrics based on R-R data s.t. rMSSD, Fraction of normal RR intervals, Average of all NN intervals, Standard deviation of NN and pNN5 to pNN50 are available as built in metrics. Spectral analysis metrics s.t. LF and HR are not implemented yet.
 
 ## Filtering R-R data and generating HRV measures at rest
 
