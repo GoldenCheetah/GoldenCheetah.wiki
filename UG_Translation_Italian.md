@@ -3,7 +3,7 @@
 ***
   
   
-#### Informazioni generali sulla traduzione italiana di GoldenCheetah versione 3.4:
+#### Informazioni generali sulla traduzione italiana di GoldenCheetah versioni 3.4 e 3.5:
 
 Molti dei termini tecnici utilizzati in questo software provengono dalla lingua inglese. 
 Nella traduzione ho quindi mantenuto i termini in inglese quando questi sono entrati 
