@@ -6,15 +6,11 @@
 #### Informazioni generali sulla traduzione italiana di GoldenCheetah versione 3.4:
 
 Molti dei termini tecnici utilizzati in questo software provengono dalla lingua inglese. 
-Nella traduzione ho quindi mantenuto i termini inglesi quando questi sono entrati 
+Nella traduzione ho quindi mantenuto i termini in inglese quando questi sono entrati 
 nell’uso comune della nostra terminologia tecnica. Le abbreviazioni rimangono in inglese.
 Per esempio, Critical Power è stato tradotto come Potenza Critica, ma _CP_ rimane il suo 
 acronimo di riferimento.
-Quali termini tradurre o lasciare in inglese è stata una scelta personale che mira sopratutto ad evitare confusione e ad utilizzare una terminologia il più possibile coerente e uniforme.  
-Mi riprometto di aggiungere in calce un glossario dei termini che rimangono in inglese.
-
-La data rimane in questa versione nel formato anglosassone ma sarà presto cambiata per 
-seguire la convenzione in uso in Italia.  
+Quali termini tradurre o lasciare in inglese è stata una scelta personale che mira sopratutto ad evitare confusione e ad utilizzare una terminologia il più possibile coerente ed uniforme.   
 
 Dal momento che voi utenti di GoldenCheetah siete atleti e/o allenatori esperti, va a 
 voi la richiesta di indicare gli errori di questa traduzione. Solo così questa potrà 
@@ -28,10 +24,6 @@ questa traduzione.
 Per chi fosse interessato, trovo [questo](http://www.bikenow.it/wp-content/uploads/2016/03/Golden-Cheetah.pdf) tutorial di Marcello Marino un'ottima introduzione in italiano a GoldenCheetah.
 
 
-
-
-
-* _GLOSSARIO_
 
 ...
 
