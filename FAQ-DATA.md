@@ -8,6 +8,30 @@ On Apple OS X the data is stored in Library/GoldenCheetah/name in your home dire
 
 To assist the about dialog lists the folder where ride data is stored.
 
+### How do I restore an athlete's backed up ride data?
+
+The folder/directory where the auto backed up files are found is in "Auto Backup Folder" which is in Menu "Tools -> Options... -> Athlete -> Backup". An example file is GC_3933_John_Smith_2017_09_12_15_57_07.zip, a compressed `.zip` file. To restore you'll unzip/extract this file into an athlete's directory, see [Where is ride data stored](#where-is-ride-data-stored).
+
+1) Locate or create the AthletesDirectory, if it already exists you may want to delete the current files. In linux you could do the following in a default configuration:
+```
+$ mkdir -p ~/.goldencheetah/John_Smith
+```
+2) Get the `.zip` file such as, `GC_3933_John_Smith_2017_09_12_15_57_07.zip`, from the original computer to the new computer via email, dropbox, usbdrive, etc. and save it in a directory such as `~/Downloads`
+
+3) unzip/extract it into the directory previously created. On Linux you'll need to change the permissions so the files are accessible using chmod:
+```
+$ cd ~/.goldencheetah/John_Smith
+$ unzip ~/Downloads/GC_3933_John_Smith_2017_09_12_15_57_07.zip
+$ sudo chmod -R 0755 .
+```
+4) Now start GoldenCheetah.
+```
+$ GoldenCheetah
+```
+5)  Select the "new" athlete just added if it's not the current athlete in Menu "Athlete -> Open Window -> John_Smith".
+
+6) Navigate to menu "Tools -> Options... -> Athlete -> Backup" and change "Auto Backup Folder" to an appropriate value either by typing in the text entry box or using the "Browse" button on the right.
+
 ### How do I split, merge or join files?
 
 You can split a file by time using the activity->split ride menu item (or toolbar button).
