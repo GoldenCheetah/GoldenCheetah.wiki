@@ -21,7 +21,7 @@ There are several builtin metrics and more charts available for download from th
 
 ### How to fix runs and swims?
 
-For runs and open water swims you can use the Editor you check for anomalies, if there are gaps in recording they can be fixed using the Edit > Fix Gaps in Recording tool with a stop parameter longer than the longest gap which is not an intentional pause. If the speed data channel is missing or bogus you can regenerate it from time and distance using the Edit > Fix Speed from Distance tool. If the altitude data channel is missing or bogus you can regenerate it using the Edit > Fix Elevation errors tool.  
+For runs and open water swims you can use the Editor you check for anomalies, if there are gaps in recording they can be fixed using the Edit > Fix Gaps in Recording tool with a stop parameter longer than the longest gap which is not an intentional pause (for OWS a large number s.t. 90 mey be necessary). If the speed data channel is missing or bogus you can regenerate it from time and distance using the Edit > Fix Speed from Distance tool. If the altitude data channel is missing or bogus you can regenerate it using the Edit > Fix Elevation errors tool.  
 For lap swimming files the Editor SWIM tab allows to review and correct your length by length data, once you finish this task you can regenerate the second by second speed, distance and cadence data using the Edit > Fix Lap Swim from Length Data tool, which also allows to change the Pool length if necessary. Pool Length is stored as a Metadata Tag.
 
 ### Is there support for Running Power?
