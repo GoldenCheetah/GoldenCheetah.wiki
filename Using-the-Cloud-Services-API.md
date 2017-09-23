@@ -162,6 +162,7 @@ The following types of configuration can be declared, with each having a slightl
 * _CloudService::Key_ - A service specific key that will be used during authentication
 * _CloudService::URL_ - The service URL to use for this account
 * _CloudService::DefaultURL_ - The default value to use for a URL (not used to prompt user)
+* _CloudService::Consent_ - A message to ask the user to consent to terms of service
 * _CloudService::Folder_ - A folder to use on your service (requires readdir/createfolder semantics)
 * _CloudService::AthleteID_ - The athlete identifer (requires listAthlete/selectAthlete semantics)
 * _CloudService::Localx_ - A setting maintained by your service but no user prompt required
