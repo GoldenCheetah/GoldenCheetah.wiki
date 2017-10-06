@@ -10,7 +10,7 @@ The HRV tab under Athlete on Preferences/Options allows to view and maintain HRV
 
 ![](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/wiki/HRV_Measures.png)
 
-*Warning:* Metrics Trends charts currently show metrics for activities so when there is no activity for the period (day/month/year depending on the grouping selected) no metric will be shown, this is a known limitation we expect to lift in the near future.
+**Warning:** Metrics Trends charts currently show metrics for activities so when there is no activity for the period (day/month/year depending on the grouping selected) no metric will be shown, this is a known limitation we expect to lift in the near future.
 
 These HRV measures at rest are also available for display on Summary:
 
