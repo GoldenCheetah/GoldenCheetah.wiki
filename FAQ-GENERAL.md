@@ -55,7 +55,7 @@ make future posts without moderation.
 
 We use Github issues to record bugs and feature requests. You will need to create an
 account on github and then post a new request or bug at
-<http://www.github.com/GoldenCheetah/GoldenCheetah/issues>
+<http://www.github.com/GoldenCheetah/GoldenCheetah/issues>, please see the [contributing guidelines](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/CONTRIBUTING.md).
 
 
 
