@@ -40,7 +40,7 @@ The GoldenCheetah source code is hosted on github and can be cloned using the fo
 
 ### I am a triathlete. Is GoldenCheetah appropriate for me?
 
-While the majority of features in GoldenCheetah are cycling-related, since v3.2, the application has support for tracking running and swimming performance: Pace Zones, aerobic decoupling, GOVSS, SwimScore, xPace, etc. See the [FAQ on Running & Swimming](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#running--swimming)
+While the majority of features in GoldenCheetah are cycling-related, since v3.2, the application has support for tracking running and swimming performance: Pace Zones, aerobic decoupling, GOVSS, SwimScore, xPace, etc. See the [FAQ on Running & Swimming](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING)
 
 ### Is there a mailing list?
 
