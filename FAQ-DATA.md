@@ -8,6 +8,12 @@ On Apple OS X the data is stored in Library/GoldenCheetah/name in your home dire
 
 To assist the about dialog lists the folder where ride data is stored.
 
+### Where are settings located?
+
+As of v3.3 most of the Settings are not stored system specific any more, but in .INI files in the Athlete Root (for general Settings) and Athlete /config (for Athlete specific settings)
+
+Only OS/System specific settings - like Fonts, Colors, Window Position, Import Paths are still stored on each PC separately - but they are not stored in PLIST (OSX) or Registry (Windows) any more, but also in an .INI file which is located like described here (http://doc.qt.io/qt-5.9/qsettings.html#platform-specific-notes) see section "if the file format is IniFormat, the following files are used on Unix, OS X, and iOS:..."
+
 ### How do I restore an athlete's backed up ride data?
 
 The folder/directory where the auto backed up files are found is in "Auto Backup Folder" which is in Menu "Tools -> Options... -> Athlete -> Backup". An example file is GC_3933_John_Smith_2017_09_12_15_57_07.zip, a compressed `.zip` file. To restore you'll unzip/extract this file into an athlete's directory, see [Where is ride data stored](#where-is-ride-data-stored).
