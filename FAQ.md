@@ -44,6 +44,7 @@
 ## DATA
 
 * [Where is ride data stored?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Where-is-ride-data-stored)
+* [Where are settings located?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#where-are-settings-located)
 * [How do I restore an athlete's backed up ride data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-do-i-restore-an-athletes-backed-up-ride-data)
 * [How do I split, merge or join files?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#How-do-I-split-merge-or-join-files)
 * [How can I find 'spikes' or specific values in activity data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#How-can-I-find-spikes-or-specific-values-in-activity-data)
