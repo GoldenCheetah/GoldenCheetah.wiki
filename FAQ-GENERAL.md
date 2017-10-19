@@ -66,7 +66,7 @@ importance is the timely reporting of bugs and help in testing fixes. We also de
 need volunteers to translate into non-English languages and help with writing documentation
 including the maintenance of this FAQ.
 
-If you want to help, see the [contributing guidelines](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/CONTRIBUTING.md).
+If you want to help, please see the [contributing guidelines](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/CONTRIBUTING.md).
 
 
 
