@@ -25,7 +25,7 @@ most of the functions of note are also available in GoldenCheetah.
 ### Where can I download the installer for GoldenCheetah ?
 
 Stable releases are available from <http://www.goldencheetah.org> whilst the latest and greatest
-code build is available from <http://goldencheetah.stand2surf.net>. Development builds are for the
+code build is available from <https://github.com/GoldenCheetah/GoldenCheetah/releases>. Development builds are for the
 brave, since they may contain bugs. In reality the development builds are a changing feast
 and often contain latest fixes too.
 
@@ -66,7 +66,7 @@ importance is the timely reporting of bugs and help in testing fixes. We also de
 need volunteers to translate into non-English languages and help with writing documentation
 including the maintenance of this FAQ.
 
-If you want to help, post a note on the golden-cheetah-users mailing list.
+If you want to help, see the [contributing guidelines](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/CONTRIBUTING.md).
 
 
 
