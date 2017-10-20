@@ -68,4 +68,4 @@ two values you need to enter into the options dialog.
 
 You will now be able to retrieve withings data via the tools menu.
 
-**Note**: The new Withings API is integrated in the last v3.5 development builds (see https://github.com/GoldenCheetah/GoldenCheetah/releases), you can authorize using Share > Add Cloud Account > Measures > Withings and download using Share > Get Body Measures.
+**NOTE**: The new Withings API is integrated in the last v3.5 development builds (see https://github.com/GoldenCheetah/GoldenCheetah/releases), you can authorize using Share > Add Cloud Account > Measures > Withings and download using Share > Get Body Measures.
