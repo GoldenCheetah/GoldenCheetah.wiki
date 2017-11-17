@@ -64,8 +64,7 @@
 * [Why does download from TrainingPeaks say I need a premium account?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#Why-does-download-from-TrainingPeaks-say-I-need-a-premium-account)
 * [What settings do I need to get GoldenCheetah to upload to my Google Calendar?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#What-settings-do-I-need-to-get-GoldenCheetah-to-upload-to-my-Google-Calendar)
 * [When setting up my Withings wifi scales where do I get the userid and key ?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#When-setting-up-my-Withings-wifi-scales-where-do-I-get-the-userid-and-key-)
-* [Why can I no longer download directly from an SRM PC V?]
-(https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#Why-can-I-no-longer-download-directly-from-an-SRM-PC-V-)
+* [Why can I no longer download directly from an SRM PC V?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#Why-can-I-no-longer-download-directly-from-an-SRM-PC-V-)
 
 ## SEASONS AND EVENTS
 
