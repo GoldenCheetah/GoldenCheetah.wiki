@@ -71,3 +71,5 @@ You will now be able to retrieve withings data via the tools menu.
 **NOTE**: The new Withings API is integrated in the last v3.5 development builds (see https://github.com/GoldenCheetah/GoldenCheetah/releases), you can authorize using Share > Add Cloud Account > Measures > Withings and download using Share > Get Body Measures.
 
 ### Why can I no longer download directly from an SRM PC V?
+
+We no longer support downloading from older SRM devices on Windows. This is due to technical reasons related to DLL support for the chip used in older SRM devices. We recommend that you use the SRM software to download from older SRM devices and import the resulting file into GoldenCheetah. 
