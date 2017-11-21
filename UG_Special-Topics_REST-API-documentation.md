@@ -59,3 +59,16 @@ Fetch Mean Max Bests for a Date Range
 * before=yyyy/mm/dd
 * series=xxx where xxx is one of watts,hr,cad,speed,nm,vam.xPower,NP
 * Returns an aggregate of the best mean maximal values over the date range
+
+```
+/<athlete>/measures
+```
+List supported measures groups (Body and Hrv for v3.5) 
+
+```
+/<athlete>/measures/<group>
+```
+Fetch Measures from <group> for a Date Range
+* since=yyyy/mm/dd
+* before=yyyy/mm/dd
+* Returns an aggregate of the measure group fields for each day in the date range.
