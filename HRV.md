@@ -10,7 +10,7 @@ The HRV tab under Athlete on Preferences/Options allows to view and maintain HRV
 
 ![](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/wiki/HRV_Measures.png)
 
-Metrics Trends charts show metrics and formulas for activities so when there is no activity for the period (day/month/year depending on the grouping selected) no metric will be shown, if you want to chart measures for each day/week/month/year independent of activities there is a new Measures option in v3.5.
+Metrics Trends charts show metrics and formulas for activities so when there is no activity for the period (day/month/year depending on the grouping selected) no metric will be shown, if you want to chart measures for each day/week/month/year independent of activities there is a new Measures option in Curve Settings for v3.5.
 
 These HRV measures at rest are also available for display on Summary:
 
