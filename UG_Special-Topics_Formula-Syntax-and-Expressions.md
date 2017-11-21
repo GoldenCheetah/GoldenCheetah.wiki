@@ -78,6 +78,9 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * config(rhr)
 * config(units)
 
+**DAILY MEASURES ACCESS**
+* measure(date, "group", "field") - group can be Body or Hrv in v3.5 and field depends on group, for example WeightKg for Body and RMSSD for Hrv, all valid combinations are offered by the auto-completer.
+
 **HIGH PRECISION CONSTANTS**
 * const(e)
 * const(pi)
