@@ -101,6 +101,7 @@ __[Trends](#trends)__
 * GC.season.peaks(all=FALSE, filter="", compare=FALSE, series, duration) to get activity peaks for a given series and duration 
 * GC.season.pmc(all=FALSE, metric="TSS") to get PMC data for any given metric
 * GC.season.intervals(type="", compare=FALSE) to get metrics for all intervals
+* GC.season.measures(all=FALSE, group="Body") to get Daily measures (Body and Hrv available for v3.5)
 
 **R Script Examples**
 * [Power Distribution Plot](#power-density-plot)
