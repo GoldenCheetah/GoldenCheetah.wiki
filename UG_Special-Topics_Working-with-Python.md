@@ -171,14 +171,14 @@ Will retrieve an array of the metric and metadata fields for the current activit
 
 TODO EXAMPLE
 
-### GC.activity.wbal(compare=FALSE)
+### GC.activityWbal(compare=FALSE)
 
 Because the W'bal data series is always calculated in 1 second intervals it is not returned with the activity data -- it would cause problems when data is recorded in 0.5 seconds from a track PM or 1.26s by an old Powertap.
 
 Instead, we return it a simple array of values, and when using compare mode is in a list in the same way as the other activity data.
 
 
-### GC.activity.meanmax(compare=FALSE)
+### GC.activityMeanmax(compare=FALSE)
 
 Mean maximal data is returned in a dict, with an array for each data series that has mean max data computed. This is a subset of all the data that can be made available (the cache size is expensive and we don't want to cache data that is never or very, very rarely used).
 
