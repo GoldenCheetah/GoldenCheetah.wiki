@@ -1,3 +1,241 @@
 # Working with Python
 
 ![python chart screenshot]( https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/plotlypythongc.PNG )
+
+# Using the Python Chart
+
+The Python chart is introduced with v3.5 of GoldenCheetah. The chart can be added to the activity view and the trend view. We build binaries using Python v3.x and are only compatible with this release tree, we do not support embedded use of Python 2.7.
+
+## Recommended Modules and use of pip
+
+We recommend using `pip' to install and manage python modules and expect the pip module to have been installed. We highly recommend installing this following modules since they are assumed to be available when developing charts:
+
+Data processing
+* numpy
+* pandas
+* scipy
+
+Visualisation
+* plotly
+
+This 10 minute tutorial video introduces the R chart and setup and shows it in use.
+
+### TODO TUTORIAL
+
+In trend view the chart is refreshed when a date range or season is selected, or if the compare pane is updated. Whilst in the activity view the chart is refreshed when an activity is selected or, again, if the compare pane for intervals is updated.
+
+When the chart is refreshed the user supplied Python script is executed, and it should collect data and prepare a plot. 
+
+Since there is no standard graphics system used in python we have chosen to provide a web browser as the output pane for the python chart. So the python script should generate some form of html output that can be loaded by the browser. There are a number of python modules for plotting and visualisation via a browser, we have chosen to standardise on plotly, but there are a good number of alternatives to consider such as bokeh, pygal and ggplot.
+
+A simple example to plot a cadence and power scatter plot:
+
+```
+import pip
+import numpy as np
+import plotly
+from plotly.graph_objs import Scatter, Layout
+
+## Retrieve power and cadence
+xx = np.asarray(GC.series(10))
+yy = np.asarray(GC.series(1))
+
+## Prepare Plot
+f =plotly.offline.plot({
+    "data": [Scatter(x=xx, y=yy, mode = 'markers')],
+    "layout": Layout(title="Power / Cadence")
+}, auto_open = False)
+
+## Load Plot
+GC.webpage(f)
+```
+This basically calls a GC function to fetch the data for the current ride and then puts the data into numpy arrays so that plotly can prepare a plot, before rendering it on the chart webpage.
+
+
+**Local Data, $$ and avoiding data refresh**
+
+All data objects are shared across charts. If you create a vector 'x' in one chart it will be available in all the others. Usually, this is not a problem since you fetch the data manipulate it and plot it. But in some cases, where perhaps you prepare data from across the ride data you may want to avoid refreshing it to save time. 
+
+If you prefix variable names with $$ then they will get a prefix added to them internally that makes them local to the chart. e.g. $$d internally becomes 'gc0d' on the first chart, 'gc1d' on the second and so on.
+
+We recommend you always prefix variables with $$ to ensure there is not conflict across charts.
+
+
+**Compare Mode**
+
+Where applicable the data access routines will offer a 'compare' parameter to access data; if FALSE it just returns the currently selected ride, if TRUE it will return a list. If compare mode is not active then the list will contain only one set of data for the currently selected ride. If compare is active it returns a list of all things being compared. See GC.activity(compare=TRUE) below for an example.
+
+**Search/Filtering**
+
+If a search or data filter is active then this will be applied to the results returned by the API methods described below. Even when all=TRUE is set to override season date ranges the filter will be applied. Ultimately, if the user doesn't want a filter to be applied they should clear it. We work this way to ensure consistency across all charts.
+
+
+**Stopping long running scripts**
+
+Hitting the ```ESC``` key will terminate any long running scripts. This can be useful when processing large volumes of data or an errant script runs into an infinite loop. In general, we would recommend letting long running processes complete, but ```ESC``` will terminate them safely.
+
+## Contents
+
+Below you will find details of each of the GC functions available to use within the R chart.
+
+__[Basics](#basics)__
+* GC.version() to get a version string
+* GC.build() to get a build number
+* GC.webpage(filename) to set the webpage
+
+__[Athlete](#athlete)__
+* GC.athlete() to get the athlete details
+* GC.athleteZones(date=0, sport="") to get zone config
+
+__[Activity](#activity)__
+* GC.activities(filter="") to get a list of activities (as dates)
+* GC.activity(activity=0,compare=FALSE,split=0,join="repeat") to get the activity data
+* GC.activityMetrics(compare=FALSE) to get the activity metrics and metadata
+* GC.activityWbal(compare=FALSE) to get wbal series data
+* GC.activityMeanmax(compare=FALSE) to get mean maximals for all activity data
+
+__[Trends](#trends)__
+* GC.season(all=FALSE, compare=FALSE) to get season details
+* GC.seasonMetrics(all=FALSE, filter="", compare=FALSE) to get season metrics
+* GC.seasonMeanmax(all=FALSE, filter="", compare=FALSE) to get best mean maximals for a season
+* GC.seasonPeaks(all=FALSE, filter="", compare=FALSE, series, duration) to get activity peaks for a given series and duration 
+* GC.seasonPmc(all=FALSE, metric="TSS") to get PMC data for any given metric
+* GC.seasonIntervals(type="", compare=FALSE) to get metrics for all intervals
+* GC.seasonMeasures(all=FALSE, group="Body") to get Daily measures (Body and Hrv available for v3.5)
+
+## Basics
+
+All methods to access and work with GC objects and data within a Python chart are prefixed with "GC." this is to ensure there is no namespace clash with other packages you may have installed. There are a number of methods available as listed below.
+
+### GC.build() and GC.version()
+
+GC.build will return the build number which increments with each release (including pre-release development builds), you can use this if you need to make a script dependant on the build. Additionally, GC.version will return a string describing the release,which could be put in files or on screen etc.
+
+### GC.webpage(filename)
+
+The web browser loads and displays the file filename, it is recommended that this is an html file to ensure cross-platform compatibility but that is not mandated. 
+
+## Athlete
+
+### GC.athlete()
+
+TODO
+
+GC.athlete() will return a list of athlete details including name, home directory, gender, height, weight and date of birth.
+
+
+### GC.athlete.zones(date=0, sport="")
+
+TODO
+
+Will return a dict of the zone configuration by sport in chronological order. The pace, heartrate and power settings are folded together by sport.
+
+You can specify a date you want to get configuration for, or limit to zone config for a specific sport.
+
+## Activity
+
+In the activity view you will work primarily with activities. The functions listed below return data related to the currently selected activity or are directly related to that context.
+
+### GC.activities(filter="")
+
+Will return an array of dates representing the start time for each activity. As the API matures it is expected that you will be able to reference a specific athletes activity via its start time.
+
+The filter parameter will be applied as a datafilter to limit the results, enabling you to select specific types of rides. You can pass multiple filters as a string vector.
+
+### GC.activity(activity=0, compare=FALSE, split=0, join="repeat")
+
+By default (compare=FALSE) it will return a data.frame representing the data for the currently selected ride. The column names have been selected to remain compatible with the trackeR package from UCL for analysing GPS based sports data.
+
+TODO EXAMPLE
+
+Depending upon the data you have available in the activity you may see more columns, for example pedal based power meters and muscle oxygen devices will return additional data.
+
+ 
+**GC.activity(compare=TRUE)**
+
+If you pass the parameter compare=TRUE then the format returned is a list rather than a dict. The list contains an entry for each ride being compared, or just the currently selected ride if compare is not active.
+
+Each entry in the list contains two elements; 'color' a string you can use in 'col="xxx"' assignments, and 'activity' the data.frame in the same format as above.
+
+In this way, if you want to remain compatible with compare mode when charting you should always use 'compare=TRUE' and loop through the results to plot, taking care to overplot using 'lines', 'points' or 'curve'.
+
+You can specify the activity (or activities) you want to fetch by using the parameter ```activity```. It should be set to a POSIXct datetime, or a vector. Remember that GC.activities() will return a vector of POSIXct representing each activity.
+
+The example below retrieves raw sample data, in a dataframe for 13 rides where the 'Test' metadata flag is non-zero, e.g:
+
+TODO EXAMPLE
+
+### GC.activityMetrics(compare=FALSE)
+
+Will retrieve an array of the metric and metadata fields for the current activity. This also includes the ride color according to the current config. If compare is true it will return a list.
+
+TODO EXAMPLE
+
+### GC.activity.wbal(compare=FALSE)
+
+Because the W'bal data series is always calculated in 1 second intervals it is not returned with the activity data -- it would cause problems when data is recorded in 0.5 seconds from a track PM or 1.26s by an old Powertap.
+
+Instead, we return it a simple array of values, and when using compare mode is in a list in the same way as the other activity data.
+
+
+### GC.activity.meanmax(compare=FALSE)
+
+Mean maximal data is returned in a dict, with an array for each data series that has mean max data computed. This is a subset of all the data that can be made available (the cache size is expensive and we don't want to cache data that is never or very, very rarely used).
+
+## Trends
+
+When plotting in the trends view you are looking at data across a date range or season (as selected in the sidebar). These functions return data in that context.
+
+### GC.season(all=FALSE, compare=FALSE)
+
+Will return a dict of seasons, by default it contains one item for the currently selected season but if all is TRUE it will return all seasons configured, and if compare is TRUE will return all seasons being compared. If compare is TRUE and compare is not active it will return the currently selected season.
+
+NOTE: season colors are always set to gray unless in compare mode, in which case they are the compare mode
+color, to enable use in a plot legend using legend(legend=season$name, fill=season$color ...).
+
+### GC.seasonMeanmax(all=FALSE, filter="", compare=FALSE)
+
+As for activity above this will return a dict of mean maximals for data series. If you use all and compare together you will get mean maximals for all activities in a list.
+
+As for GC.activities() you can pass a datafilter to get results for activities that pass a specific rule e.g. 'Data contains "P"' to get results only for rides with power.
+
+TODO EXAMPLE
+
+### GC.seasonMetrics(all=FALSE, filter="", compare=FALSE)
+
+Will fetch the metrics for rides in the currently selected date range, or all dates if all=TRUE. As you would expect the compare parameter will return a list.
+
+As for GC.season.metrics() you can pass a datafilter to get results for activities that pass a specific rule e.g. 'Data contains "P"' to get results only for rides with power.
+
+Of note here are the metadata fields are also returned in the dict, a date field as well as a datetime field and the ride color as applied using the GC coloring rules. Color is a text string in "#rrggbb" format.
+
+It is common to use the color column to control coloring on the plots.
+
+### GC.seasonPeaks(all=FALSE, filter="", compare=FALSE, series, duration)
+
+To get the peaks for all activities in a season, the series should be a name for which mean maximal data is available ("power", "heart.rate", "speed" et al) and the duration should be the duration is seconds.
+
+It will return a dict with arrays for each series+duration combination as well as a datetime array for the datetime the peak was recorded. Bear in mind there will be one peak for every activity, rather than per day.
+
+As for GC.seasonMetrics() you can pass a datafilter to get results for activities that pass a specific rule e.g. 'Data contains "P"' to get results only for rides with power.
+
+As with most of the methods compare=TRUE will return a list for each date range being compared or the current date range if compare is not active.
+
+TODO EXAMPLE
+
+
+### GC.seasonPmc(all=FALSE, metric="TSS")
+
+To fetch PMC metrics for the currently selected date range, or all dates if all=TRUE, this method returns a data.frame containing columns for all the PMC metrics series and additionally a date column.
+
+You can specify a metric to use (TSS is used by default).
+
+TODO EXAMPLE
+
+### GC.season.measures(all=FALSE, group="Body")
+
+To fetch daily measures for the currently selected date range, or all dates if all=TRUE, this method returns a dict containing arrays for all the measures group fields and additionally the dates.
+
+You can specify the measure group to fetch, for v3.5 "Body" and "Hrv" are available.
+
+TODO EXAMPLE
