@@ -20,7 +20,7 @@ Visualisation
 
 This 10 minute tutorial video introduces the R chart and setup and shows it in use.
 
-### TODO TUTORIAL
+TODO TUTORIAL
 
 In trend view the chart is refreshed when a date range or season is selected, or if the compare pane is updated. Whilst in the activity view the chart is refreshed when an activity is selected or, again, if the compare pane for intervals is updated.
 
