@@ -82,7 +82,7 @@ Hitting the ```ESC``` key will terminate any long running scripts. This can be u
 
 **Keywords to avoid**
 
-There are no limitations on the python modules or language features that you can use. But you should avoid using commands that require an interactive shell (since there isn't one), so ```help```, ```copyright`` etc will hang the interpreter and GoldenCheetah. You should avoid using ```quit()``` (or equivalents) since they will terminate GoldenCheetah immediately and may lead to data loss.
+There are no limitations on the python modules or language features that you can use. But you should avoid using commands that require an interactive shell (since there isn't one), so ```help```, ```copyright``` etc will hang the interpreter and GoldenCheetah. You should avoid using ```quit()``` (or equivalents) since they will terminate GoldenCheetah immediately and may lead to data loss.
  
 ## Contents
 
