@@ -26,7 +26,11 @@ In trend view the chart is refreshed when a date range or season is selected, or
 
 When the chart is refreshed the user supplied Python script is executed, and it should collect data and prepare a plot. 
 
-Since there is no standard graphics system used in python we have chosen to provide a web browser as the output pane for the python chart. So the python script should generate some form of html output that can be loaded by the browser. There are a number of python modules for plotting and visualisation via a browser, we have chosen to standardise on plotly, but there are a good number of alternatives to consider such as bokeh, pygal and ggplot.
+Since there is no standard graphics system used in python we have chosen to provide a web browser as the output pane for the python chart. So the python script should generate some form of html output that can be loaded by the browser. There are a number of python modules for plotting and visualisation via a browser, we have chosen to standardise on plotly.
+
+Plotly is a very popular charting library that is built using d3.js and stack.gl. The web library plotly.js is a high-level, declarative charting library. plotly.js ships with 20 chart types, including 3D charts, statistical graphs, and SVG maps all of which can be rendered in the python chart's webview.
+
+There are a good number of alternatives to plotly you might consider using such as bokeh, pygal and ggplot. We recommend using plotly wherever possible to avoid additional dependencies if you choose to share your chart with other users via the cloudDB.
 
 A simple example to plot a cadence and power scatter plot:
 
