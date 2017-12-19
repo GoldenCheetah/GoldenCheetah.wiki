@@ -160,7 +160,7 @@ Here we get a list of activities where the ride intensity was impossible:
 >>> bust=GC.activities(filter="IF>1.0")
 >>> print(bust)
 [datetime.datetime(2007, 4, 13, 0, 0), datetime.datetime(2007, 4, 13, 11, 0), datetime.datetime(2008, 11, 22, 10, 21, 20), datetime.datetime(2008, 12, 1, 13, 5, 19), datetime.datetime(2008, 12, 3, 11, 31, 32), datetime.datetime(2008, 12, 19, 13, 6, 38), datetime.datetime(2008, 12, 21, 14, 49, 35), datetime.datetime(2009, 3, 9, 12, 35, 23), datetime.datetime(2009, 4, 20, 11, 33, 16), datetime.datetime(2009, 4, 22, 18, 6, 9), datetime.datetime(2009, 5, 13, 19, 18, 39), datetime.datetime(2009, 5, 27, 18, 6, 19), datetime.datetime(2010, 8, 7, 12, 34, 20), datetime.datetime(2010, 8, 21, 9, 34, 3), datetime.datetime(2010, 8, 23, 10, 47, 53), datetime.datetime(2010, 8, 25, 11, 12, 35), datetime.datetime(2010, 8, 27, 16, 41, 41), datetime.datetime(2010, 8, 30, 11, 52, 53), datetime.datetime(2010, 10, 13, 18, 40, 31), datetime.datetime(2010, 10, 20, 17, 55, 43), datetime.datetime(2012, 8, 1, 14, 57, 40), datetime.datetime(2012, 9, 15, 11, 54, 40), datetime.datetime(2014, 10, 31, 10, 15, 3), datetime.datetime(2014, 11, 21, 17, 19, 42), datetime.datetime(2014, 12, 31, 16, 55, 18), datetime.datetime(2017, 10, 26, 11, 47, 42)]
->>> ```
+```
 
 ### GC.activity(activity=0, compare=FALSE, split=0, join="repeat")
 
