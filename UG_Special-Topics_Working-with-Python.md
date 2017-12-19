@@ -287,6 +287,33 @@ Of note here are the metadata fields are also returned in the dict, a date field
 
 It is common to use the color column to control coloring on the plots.
 
+```
+>>> metrics=GC.seasonMetrics()
+>>> print(metrics.keys())
+dict_keys(['date', 'time', 'color', 'axPower', 'aPower_Relative_Intensity', 
+'aBikeScore', 'Skiba_aVI', 'aPower_Response_Index', 'aNP', 'aIF', 'aTSS', 
+...
+'HRV_Recovery_Points', 'My_Average_Power', 'Corrected_TSS', 'Swim_Stroke_Rate', 
+'Interval_Start_Time', 'Start_Date', 'Start_Time', 'Workout_Code', 'Sport', 
+'Interesting', 'RPE', 'Weight', 'Route', 'Test', 'Objective', 'Notes', 
+'Device', 'Recording_Interval', 'Device_Info', "W'", 'Tau', 'Pmax', 'CP'])
+>>> print(len(metrics["TSS"]))
+245
+>>> print(metrics["TSS"])
+[75.21674, 254.26863, 134.64092, 139.27675, 0.0, 94.02194, 105.203, 
+158.11475, 0.0, 140.19737, 30.65103, 245.93096, 139.08726, 260.82739, 
+101.42868, 101.73081, 220.99914, 125.84831, 111.79441, 95.43517, 
+78.12738, 107.35468, 170.90533, 87.42952, 55.27651, 71.00733, 151.6827, 
+132.65537, 66.42788, 60.38812, 147.6106, 140.40869, 128.13481, 219.02178, 
+...
+144.37638, 67.57861, 305.73197, 111.46286, 143.57266, 164.15173, 129.5378, 
+108.03523, 125.38076, 165.35482, 59.27895, 62.30294, 459.14827, 98.74112, 
+98.66374, 106.68816, 129.87613, 158.80093, 58.05712, 77.20183, 50.31805, 
+90.43846, 75.07171, 104.40067, 107.22985, 55.29352, 16.37401, 48.98044, 
+115.24527]
+>>> 
+```
+
 ### GC.seasonPeaks(all=FALSE, filter="", compare=FALSE, series, duration)
 
 To get the peaks for all activities in a season, the series should be a name for which mean maximal data is available ("power", "heart.rate", "speed" et al) and the duration should be the duration is seconds.
