@@ -162,7 +162,22 @@ By default (compare=FALSE) it will return a data.frame representing the data for
 ```
 >>> ride = GC.activity()
 >>> print(ride)
-{'seconds': <goldencheetah.PythonDataSeries object at 0x7f8c59176a68>, 'cadence': <goldencheetah.PythonDataSeries object at 0x7f8c591769d8>, 'cadenced': <goldencheetah.PythonDataSeries object at 0x7f8c59176948>, 'heart.rate': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9438>, 'heart.rated': <goldencheetah.PythonDataSeries object at 0x7f8c58aa93a8>, 'distance': <goldencheetah.PythonDataSeries object at 0x7f8c58aa94c8>, 'speed': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9558>, 'acceleration': <goldencheetah.PythonDataSeries object at 0x7f8c58aa95e8>, 'power': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9678>, 'powerd': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9708>, 'altitude': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9798>, 'longitude': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9828>, 'latitude': <goldencheetah.PythonDataSeries object at 0x7f8c58aa98b8>, 'slope': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9948>, 'apower': <goldencheetah.PythonDataSeries object at 0x7f8c58aa99d8>, 'gearratio': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9a68>}
+{'seconds': <goldencheetah.PythonDataSeries object at 0x7f8c59176a68>, 
+'cadence': <goldencheetah.PythonDataSeries object at 0x7f8c591769d8>, 
+'cadenced': <goldencheetah.PythonDataSeries object at 0x7f8c59176948>, 
+'heart.rate': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9438>, 
+'heart.rated': <goldencheetah.PythonDataSeries object at 0x7f8c58aa93a8>, 
+'distance': <goldencheetah.PythonDataSeries object at 0x7f8c58aa94c8>, 
+'speed': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9558>, 
+'acceleration': <goldencheetah.PythonDataSeries object at 0x7f8c58aa95e8>, 
+'power': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9678>, 
+'powerd': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9708>, 
+'altitude': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9798>, 
+'longitude': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9828>, 
+'latitude': <goldencheetah.PythonDataSeries object at 0x7f8c58aa98b8>, 
+'slope': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9948>, 
+'apower': <goldencheetah.PythonDataSeries object at 0x7f8c58aa99d8>, 
+'gearratio': <goldencheetah.PythonDataSeries object at 0x7f8c58aa9a68>}
 >>> print(len(ride["seconds"]))
 6645
 ```
