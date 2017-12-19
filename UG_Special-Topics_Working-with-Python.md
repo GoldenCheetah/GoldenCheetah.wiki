@@ -84,7 +84,7 @@ Hitting the ```ESC``` key will terminate any long running scripts. This can be u
 
 There are no limitations on the python modules or language features that you can use. But you should avoid using commands that require an interactive shell (since there isn't one), so ```help```, ```copyright``` etc will hang the interpreter and GoldenCheetah. You should avoid using ```quit()``` (or equivalents) since they will terminate GoldenCheetah immediately and may lead to data loss.
  
-## Contents
+# Contents
 
 Below you will find details of each of the GC functions available to use within the Python chart.
 
@@ -113,7 +113,7 @@ __[Trends](#trends)__
 * GC.seasonIntervals(type="", compare=FALSE) to get metrics for all intervals
 * GC.seasonMeasures(all=FALSE, group="Body") to get Daily measures (Body and Hrv available for v3.5)
 
-## Basics
+# Basics
 
 All methods to access and work with GC objects and data within a Python chart are prefixed with "GC." this is to ensure there is no namespace clash with other packages you may have installed. There are a number of methods available as listed below.
 
@@ -125,7 +125,7 @@ GC.build will return the build number which increments with each release (includ
 
 The web browser loads and displays the file filename, it is recommended that this is an html file to ensure cross-platform compatibility but that is not mandated. 
 
-## Athlete
+# Athlete
 
 ### GC.athlete()
 
@@ -142,7 +142,7 @@ Will return a dict of the zone configuration by sport in chronological order. Th
 
 You can specify a date you want to get configuration for, or limit to zone config for a specific sport.
 
-## Activity
+# Activity
 
 In the activity view you will work primarily with activities. The functions listed below return data related to the currently selected activity or are directly related to that context.
 
@@ -192,7 +192,7 @@ Instead, we return it a simple array of values, and when using compare mode is i
 
 Mean maximal data is returned in a dict, with an array for each data series that has mean max data computed. This is a subset of all the data that can be made available (the cache size is expensive and we don't want to cache data that is never or very, very rarely used).
 
-## Trends
+# Trends
 
 When plotting in the trends view you are looking at data across a date range or season (as selected in the sidebar). These functions return data in that context.
 
