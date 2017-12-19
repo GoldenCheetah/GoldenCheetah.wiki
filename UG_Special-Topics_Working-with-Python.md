@@ -13,7 +13,10 @@ We recommend using `pip' to install and manage python modules and expect the pip
 Data processing
 * numpy
 * pandas
+
+Data analysis and modelling
 * scipy
+* lmfit
 
 Visualisation
 * plotly
