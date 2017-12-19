@@ -18,7 +18,7 @@ Data processing
 Visualisation
 * plotly
 
-This 10 minute tutorial video introduces the R chart and setup and shows it in use.
+This 10 minute tutorial video introduces the Python chart and setup and shows it in use.
 
 TODO TUTORIAL
 
@@ -82,7 +82,7 @@ Hitting the ```ESC``` key will terminate any long running scripts. This can be u
 
 ## Contents
 
-Below you will find details of each of the GC functions available to use within the R chart.
+Below you will find details of each of the GC functions available to use within the Python chart.
 
 __[Basics](#basics)__
 * GC.version() to get a version string
