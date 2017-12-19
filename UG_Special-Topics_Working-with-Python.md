@@ -213,7 +213,7 @@ The example below retrieves raw sample data, in a dataframe for 13 rides where t
 
 TODO EXAMPLE
 
-### GC.series(series)
+**GC.series(series)**
 
 If you only want to retrieve a specific data series from the activity. You will need to specify the series you want to retrieve, which can be one of:
 * SERIES_SECS SERIES_CAD SERIES_CADD SERIES_HR SERIES_HRD SERIES_KM
