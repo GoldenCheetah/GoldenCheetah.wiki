@@ -218,7 +218,34 @@ TODO EXAMPLE
 
 Will retrieve an array of the metric and metadata fields for the current activity. This also includes the ride color according to the current config. If compare is true it will return a list.
 
-TODO EXAMPLE
+```
+>>> metrics=GC.activityMetrics()
+>>> print(metrics)
+{'date': datetime.date(2017, 7, 10), 
+'time': datetime.time(14, 21, 49), 
+'axPower': 139.45054, 
+'aPower_Relative_Intensity': 0.69725, 
+'aBikeScore': 34.0583, 
+'Skiba_aVI': 1.24354, 
+'aPower_Response_Index': inf, 
+'aNP': 151.13802, 
+'aIF': 0.75569, 
+'aTSS': 39.29262, 
+'aVI': 1.34776, 
+'aPower_Efficiency_Factor': inf, 
+...
+ 'Device': 'SRM PC8', 
+'Recording_Interval': '', 
+'Device_Info': '', 
+"W'": '0', 
+'Tau': '0', 
+'Pmax': '0', 
+'CP': '0', 
+'color': '#7f7f7f'}
+>>> print(metrics["TSS"])
+38.84683
+>>> 
+```
 
 ### GC.activityWbal(compare=FALSE)
 
