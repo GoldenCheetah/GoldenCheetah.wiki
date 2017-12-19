@@ -45,8 +45,8 @@ import plotly
 from plotly.graph_objs import Scatter, Layout
 
 ## Retrieve power and cadence
-xx = np.asarray(GC.series(10))
-yy = np.asarray(GC.series(1))
+xx = np.asarray(GC.series(GC.SERIES_WATTS))
+yy = np.asarray(GC.series(GC.SERIES_CAD))
 
 ## Prepare Plot
 f =plotly.offline.plot({
