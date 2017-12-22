@@ -19,6 +19,7 @@ Data analysis and modelling
 * lmfit
 
 Visualisation
+* colour
 * plotly
 
 This 10 minute tutorial video introduces the Python chart and setup and shows it in use.
