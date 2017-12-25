@@ -14,8 +14,10 @@ Data processing
 * numpy
 * pandas
 
-Data analysis and modelling
+Data analysis, modelling and learning
 * scipy
+* scikit-learn
+* tensorflow
 * lmfit
 
 Visualisation
