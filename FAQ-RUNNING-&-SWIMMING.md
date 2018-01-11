@@ -48,7 +48,7 @@ The CV setting can be overridden in the same way as the CP setting, for example 
 
 ### How can I see pace in Activity charts?
 
-Hovering the cursor over the speed curve you can see the instantaneous pace in your preferred units.
+Hovering the cursor over the speed curve you can see the instantaneous pace in your preferred units. Alternatively it is possible to add a Pace curve as User Data using a formula s.t. 60/SPEED to see min/km but the formatting will be decimal.
 
 ### How can I see pace and distance in CV charts?
 
