@@ -40,7 +40,9 @@ TriScore also depends on the Power/Speed data channel: too high values are norma
 
 ### How can I choose pace units for running and swimming?
 
-Pace units for Running and Swimming can be defined independently of the metric/imperial setting, there is a checkbox in the corresponding Pace Zones tab to choose from min/km or min/mile for running and min/100m or min/100yd for swimming. Beware these settings are global to all your athletes: when you change them for one of your athletes they change for all of them. Metrics Trends and R charts use the general metric/imperial setting.
+Pace units for Running and Swimming can be defined independently of the metric/imperial setting, there is a checkbox in the corresponding Pace Zones tab to choose from min/km or min/mile for running and min/100m or min/100yd for swimming. Beware these settings are global to all your athletes: when you change them for one of your athletes they change for all of them.
+
+Currently Metrics Trends, R and Python charts use the general metric/imperial setting instead of sport specific pace units settings.
 
 ### How to override CV for specific activities?
 
