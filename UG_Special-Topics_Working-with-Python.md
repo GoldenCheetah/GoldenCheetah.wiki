@@ -134,10 +134,13 @@ The web browser loads and displays the file filename, it is recommended that thi
 
 ### GC.athlete()
 
-TODO
+GC.athlete() will return a dict of athlete details including name, home directory, gender, height, weight and date of birth.
 
-GC.athlete() will return a list of athlete details including name, home directory, gender, height, weight and date of birth.
+e.g.
 
+```
+{'height': 1.709, 'weight': 67.0, 'gender': 'male', 'dob': datetime.date(1962, 11, 11), 'name': 'Ale', 'home': '/home/ale/.goldencheetah/Ale'}
+```
 
 ### GC.athlete.zones(date=0, sport="")
 
