@@ -47,6 +47,7 @@ The functions can be declared within the program block, and are all optional. Be
 There are a few things to note from the example code:
 * ```relevant``` is declared to halt computation if power is not present in the activity
 * ```init``` initialises two variables to zero, these are updated in the ```sample``` function
+* ```sample``` references the ```POWER``` and ```RECINTSECS``` data sample values, not using other metrics.
 * ```value``` uses the aggregated values to compute the final value of the metric
 * ```count``` is set, this is because the metric is an average and a count is needed when aggregating average based metrics.
 
