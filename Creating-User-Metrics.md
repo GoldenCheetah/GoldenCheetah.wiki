@@ -67,3 +67,14 @@ Example for a power based metric for rides only:
 Note that the function does not have a return statement. The last statement in a block of code ```{ ... }``` is used as the result of a code block. In the above example, the Data field is a string that contains a character for every data series present in the workout, if it doesn't contain the letter "P" then power is not present.
 
 ## init function
+
+The ```init``` function can set initial values and do housekeeping. Strictly speaking initialising variables to zero is not neccessary, since the very first time they are referenced they will be created and set to zero. But it is good practice, especially if you are using ``R`` or ```python``` scripts to do the calculation.
+
+## sample function
+
+The sample function is called on every data sample in the workout (or that is in the interval, since metrics are calculated for entire workouts and intervals).
+
+It can reference the sample values directly, these are always expressed in upper case to distinguish them from metrics and metadata. The list of sample values are shown below:
+```
+```
+
