@@ -12,6 +12,57 @@ When metrics are recomputed all the builtin metrics are computed first, this is 
 
 For performance reasons we cannot guarantee the order in which user metrics are computed, so it is not possible to re-use them in computations.
 
-## How User metrics are calculated
+## The User metric program
 
-A metric has a number of functions, which are optional, that are called when the user metric is being computed.
+A metric has a number of functions, which are optional, that are called when the user metric is being computed. The main code in GC will call the following functions, all of which apart from ```value``` are optional.
+
+* ```relevant``` return non-zero if this metric is relevant for the activity
+* ```init``` initialise any variables that will be used during the calculation
+* ```sample``` called for every data sample in the workout or interval
+* ```before``` called for every data sample before the start of an interval
+* ```after``` called for every data sample after the end of an interval
+* ```value``` called to get the final value computed for the interval
+* ```count``` called to get the `size` of the interval
+
+The functions can be declared within the program block, and are all optional. Below is an example to compute average power:
+```
+{
+    # only calculate for rides containing power
+    relevant { Data contains "P"; }
+
+    # initialise aggregating variables
+    init { joules <- 0; seconds <- 0; }
+
+    # joules = power x time, for each sample
+    sample { 
+        joules <- joules + (POWER * RECINTSECS);
+        seconds <- seconds + RECINTSECS;
+    }
+
+    # calculate metric value at end
+    value { joules / seconds; }
+    count { seconds; }
+}
+```
+There are a few things to note from the example code:
+* ```relevant``` is declared to halt computation if power is not present in the activity
+* ```init``` initialises two variables to zero, these are updated in the ```sample``` function
+* ```value``` uses the aggregated values to compute the final value of the metric
+* ```count``` is set, this is because the metric is an average and a count is needed when aggregating average based metrics.
+
+## relevant function
+
+The ```relevant``` function is used to tell GC if the metric is even relevant for the activity. For example a power based metric will not be relevant if there is no power recorded. A running metric won't be relevant for a swim workout. 
+
+If the ```relevant``` function returns zero then no other computation takes place and the metric is set to zero. This has the additional benefit of speeding up computation so it is highly recommended that you use this function where your metric may not be needed.
+
+Example for a power based metric for rides only:
+```
+{
+   relevant { Data contains "P" && isRide; }
+}
+```
+
+Note that the function does not have a return statement. The last statement in a block of code ```{ ... }``` is used as the result of a code block. In the above example, the Data field is a string that contains a character for every data series present in the workout, if it doesn't contain the letter "P" then power is not present.
+
+## init function
