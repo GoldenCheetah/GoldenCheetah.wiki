@@ -12,7 +12,7 @@ When metrics are recomputed all the builtin metrics are computed first, this is 
 
 For performance reasons we cannot guarantee the order in which user metrics are computed, so it is not possible to re-use them in computations.
 
-## The User metric program
+# The User metric program
 
 A metric has a number of functions, which are optional, that are called when the user metric is being computed. The main code in GC will call the following functions, all of which apart from ```value``` are optional.
 
@@ -85,5 +85,21 @@ It can reference the sample values directly, these are always expressed in upper
 * SECS SLOPE SMO2 SPEED SPEEDD TEMPERATURE THB TORQUE TORQUED
 
 Note that the ```sample``` function will only iterate over the main data, if you want to use ```XDATA``` in the computation then you should fetch and work with that separately.
+
+## before, after function
+
+When computing a metric for an entire workout these functions are not called. But when computing for an interval they are called for the samples before or after the interval in question. This means you can build user metrics that quantify state at the start of an interval (e.g. cummulative stress or work before an intervals starts) or the post interval performance (e.g. average power).
+
+## value function
+
+The ```value`` function is called right after the samples have been iterated but just before calling ```count```. It is expected that this function will compute the final value. This is the value that is stored and displayed to the user. 
+
+When working with existing metrics this might be the only function you implement.
+
+## count function
+
+The ```count``` function is only required if you set the metric type to ```Average``` since the total count needs to be taken into account when aggregating metrics together. For example, a ride of 1hr with an average power of 300w when aggregated with another of 2hrs with an average power of 200w would not be 250w (300+200 / 2), instead it would be (300+200)/3. So we need to provide value for ```count``` to ensure the aggregation is correct.
+
+# Scripting with Python and R
 
 
