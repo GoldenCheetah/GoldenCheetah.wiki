@@ -12,6 +12,10 @@ When metrics are recomputed all the builtin metrics are computed first, this is 
 
 For performance reasons we cannot guarantee the order in which user metrics are computed, so it is not possible to re-use them in computations.
 
+# User metric settings
+
+![Metric config dialog](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/5ac6813846206e2b7d796f042ef59d3d913c4224/doc/wiki/metricbox.png)
+
 # The User metric program
 
 A metric has a number of functions, which are optional, that are called when the user metric is being computed. The main code in GC will call the following functions, all of which apart from ```value``` are optional.
