@@ -68,13 +68,22 @@ Note that the function does not have a return statement. The last statement in a
 
 ## init function
 
-The ```init``` function can set initial values and do housekeeping. Strictly speaking initialising variables to zero is not neccessary, since the very first time they are referenced they will be created and set to zero. But it is good practice, especially if you are using ``R`` or ```python``` scripts to do the calculation.
+The ```init``` function can set initial values and do housekeeping. Strictly speaking initialising variables to zero is not neccessary, since the very first time they are referenced they will be created and set to zero. 
+
+It is good practice, especially if you are using ``R`` or ```python``` scripts to initialise variables before you start, or if you are going to reference and use ```XDATA``` values stored in the activity.
 
 ## sample function
 
-The sample function is called on every data sample in the workout (or that is in the interval, since metrics are calculated for entire workouts and intervals).
+The ```sample``` function is called on every data sample in the workout (or that is in the interval, since metrics are calculated for entire workouts and intervals).
 
 It can reference the sample values directly, these are always expressed in upper case to distinguish them from metrics and metadata. The list of sample values are shown below:
-```
-```
+
+* ALTITUDE BALANCE CADENCE CADENCED DISTANCE HEADWIND HEARTRATE HEARTRATED
+* LAT LEFTEFFECTIVENESS LEFTPCO LEFTPPB LEFTPPE LEFTPPPB LEFTPPPE LEFTSMOOTHNESS
+* LON NP POWER POWERD RIGHTEFFECTIVENESS RIGHTPCO RIGHTPPB RIGHTPPE
+* RIGHTPPPB RIGHTPPPE RIGHTSMOOTHNESS RUNCADENCE RUNCONTACT RUNVERT
+* SECS SLOPE SMO2 SPEED SPEEDD TEMPERATURE THB TORQUE TORQUED
+
+Note that the ```sample``` function will only iterate over the main data, if you want to use ```XDATA``` in the computation then you should fetch and work with that separately.
+
 
