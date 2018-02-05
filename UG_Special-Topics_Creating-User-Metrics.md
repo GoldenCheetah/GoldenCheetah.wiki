@@ -16,6 +16,19 @@ For performance reasons we cannot guarantee the order in which user metrics are 
 
 ![Metric config dialog](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/5ac6813846206e2b7d796f042ef59d3d913c4224/doc/wiki/metricbox.png)
 
+When creating a new metric there are a few settings that need to be selected:
+* ```symbol``` A basic name that should uniquely identify your metric
+* ```name``` The metric name that will be shown to users and used in formulas
+* ```type``` This defines what the metric represents, it is used to decide how the metric should be aggregated. Total fields are aggregated by adding them together, Peak fields are aggregated by selecting the highest and Averages are aggregated by taking into account total duration (see ```count``` function below)
+* ```description``` Is used to describe the metric to users, typically as a tooltip
+* ```time``` Indicates that the value represents a duration in seconds that should be displayed to the user in a time format e.g. 01:22:00.
+* ```aggregate zero``` If zero is a meaningful value then this tells the aggregator to incorporate zero values, this only affects Average type metrics.
+* ```metric units``` The name for metric units.
+* ```imperial units``` The name for metric units.
+* ```conversion factor``` Used to convert calculated values (which must always be metric) to imperial.
+* ```conversion sum``` User to convert calculated values (which must always be metric) to imperial.
+* ```program``` The code used to calculate the metric 
+
 # The User metric program
 
 A metric has a number of functions, which are optional, that are called when the user metric is being computed. The main code in GC will call the following functions, all of which apart from ```value``` are optional.
