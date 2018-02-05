@@ -128,13 +128,16 @@ A couple of things to note:
 
 The script itself will need to call ```GC.result(x)``` to return the value computed. At present only numeric values are supported.
 
-Here is a simple example in Python to demonstrate:
+Here is a simple example for Average Power in Python to demonstrate:
 ```
 {
    value {
 
 %%python
-GC.result(10)
+# calculate average power
+import numpy as np
+data = np.asarray(GC.series(GC.SERIES_WATTS))
+GC.result(data.mean())
 %% ;
 
    }
