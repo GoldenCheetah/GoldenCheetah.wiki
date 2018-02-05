@@ -112,6 +112,7 @@ When computing a metric for an entire workout these functions are not called. Bu
 The ```value`` function is called right after the samples have been iterated but just before calling ```count```. It is expected that this function will compute the final value. This is the value that is stored and displayed to the user. 
 
 When working with existing metrics this might be the only function you implement.
+It must always return the value in metric units, if imperial units are needed these will be calculated using the metric settings ```conversion factor``` and ```conversion sum```.
 
 ## count function
 
