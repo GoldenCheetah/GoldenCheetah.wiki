@@ -143,6 +143,8 @@ GC.result(data.mean())
    }
 }
 ```
-Note the script is formatted with no white space and the expression is terminated with a ```;```.
+Note 
+* the script is formatted with no white space and the expression is terminated with a ```;```
+* Although the example only has one embedded python script you can embed multiple scripts if needed.
 
 
