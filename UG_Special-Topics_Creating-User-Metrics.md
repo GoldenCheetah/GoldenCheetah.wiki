@@ -120,4 +120,26 @@ The ```count``` function is only required if you set the metric type to ```Avera
 
 # Scripting with Python and R
 
+From version 3.5 onwards it is possible to embed code using R or Python to calculate a metric. This is done by inserting code between ```%%python``` and ```%%``` or ```%%R``` and ```%%```.
+
+A couple of things to note:
+* the code is passed to the interpreter unchanged, so for Python scripts you should take care with indentation since the python interpreter is sensitive to this.
+* the code block is evaluated as an expression, so can be included into one.
+
+The script itself will need to call ```GC.result(x)``` to return the value computed. At present only numeric values are supported.
+
+Here is a simple example in Python to demonstrate:
+```
+{
+   value {
+
+%%python
+GC.result(10)
+%% ;
+
+   }
+}
+```
+Note the script is formatted with no white space and the expression is terminated with a ```;```.
+
 
