@@ -14,6 +14,8 @@ For performance reasons we cannot guarantee the order in which user metrics are 
 
 # User metric settings
 
+Metrics can be created and maintained in GoldenCheetah > Preferences on a Mac, and Tools > Options on all other platforms. Under the Metrics pane you will see Custom Metrics. 
+ 
 ![Metric config dialog](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/5ac6813846206e2b7d796f042ef59d3d913c4224/doc/wiki/metricbox.png)
 
 When creating a new metric there are a few settings that need to be selected:
@@ -101,7 +103,7 @@ It can reference the sample values directly, these are always expressed in upper
 * RIGHTPPPB RIGHTPPPE RIGHTSMOOTHNESS RUNCADENCE RUNCONTACT RUNVERT
 * SECS SLOPE SMO2 SPEED SPEEDD TEMPERATURE THB TORQUE TORQUED
 
-Note that the ```sample``` function will only iterate over the main data, if you want to use ```XDATA``` in the computation then you should fetch and work with that separately.
+Note that the ```sample``` function will only iterate over the main data, if you want to use ```XDATA``` in the computation then you should fetch and work with that separately using the DataFilter expression ``` xdata("WEATHER","HUMIDITY", repeat|sparse|interpolate|resample)```.
 
 ## before, after function
 
