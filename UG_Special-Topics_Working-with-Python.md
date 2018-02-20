@@ -77,11 +77,11 @@ We recommend you always prefix variables with $$ to ensure there is not conflict
 
 **Compare Mode**
 
-Where applicable the data access routines will offer a 'compare' parameter to access data; if False it just returns the currently selected ride, if TRUE it will return a list. If compare mode is not active then the list will contain only one set of data for the currently selected ride. If compare is active it returns a list of all things being compared. See GC.activity(compare=TRUE) below for an example.
+Where applicable the data access routines will offer a 'compare' parameter to access data; if False it just returns the currently selected ride, if True it will return a list. If compare mode is not active then the list will contain only one set of data for the currently selected ride. If compare is active it returns a list of all things being compared. See GC.activity(compare=True) below for an example.
 
 **Search/Filtering**
 
-If a search or data filter is active then this will be applied to the results returned by the API methods described below. Even when all=TRUE is set to override season date ranges the filter will be applied. Ultimately, if the user doesn't want a filter to be applied they should clear it. We work this way to ensure consistency across all charts.
+If a search or data filter is active then this will be applied to the results returned by the API methods described below. Even when all=True is set to override season date ranges the filter will be applied. Ultimately, if the user doesn't want a filter to be applied they should clear it. We work this way to ensure consistency across all charts.
 
 
 **Stopping long running scripts**
@@ -413,13 +413,13 @@ By default (compare=False) it will return a data.frame representing the data for
 Depending upon the data you have available in the activity you may see more columns, for example pedal based power meters and muscle oxygen devices will return additional data.
 
  
-**GC.activity(compare=TRUE)**
+**GC.activity(compare=True)**
 
-If you pass the parameter compare=TRUE then the format returned is a list rather than a dict. The list contains an entry for each ride being compared, or just the currently selected ride if compare is not active.
+If you pass the parameter compare=True then the format returned is a list rather than a dict. The list contains an entry for each ride being compared, or just the currently selected ride if compare is not active.
 
 Each entry in the list contains two elements; 'color' a string you can use in 'col="xxx"' assignments, and 'activity' the data.frame in the same format as above.
 
-In this way, if you want to remain compatible with compare mode when charting you should always use 'compare=TRUE' and loop through the results to plot, taking care to overplot using 'lines', 'points' or 'curve'.
+In this way, if you want to remain compatible with compare mode when charting you should always use 'compare=True' and loop through the results to plot, taking care to overplot using 'lines', 'points' or 'curve'.
 
 You can specify the activity (or activities) you want to fetch by using the parameter ```activity```. It should be set to a POSIXct datetime, or a vector. Remember that GC.activities() will return a vector of POSIXct representing each activity.
 
@@ -461,7 +461,7 @@ power
 
 ### GC.activityMetrics(compare=False)
 
-Will retrieve an array of the metric and metadata fields for the current activity. This also includes the ride color according to the current config. If compare is true it will return a list.
+Will retrieve an array of the metric and metadata fields for the current activity. This also includes the ride color according to the current config. If compare is True it will return a list.
 
 ```
 >>> metrics=GC.activityMetrics()
@@ -509,7 +509,7 @@ When plotting in the trends view you are looking at data across a date range or 
 
 ### GC.season(all=False, compare=False)
 
-Will return a dict of seasons, by default it contains one item for the currently selected season but if all is TRUE it will return all seasons configured, and if compare is TRUE will return all seasons being compared. If compare is TRUE and compare is not active it will return the currently selected season.
+Will return a dict of seasons, by default it contains one item for the currently selected season but if all is True it will return all seasons configured, and if compare is True will return all seasons being compared. If compare is True and compare is not active it will return the currently selected season.
 
 NOTE: season colors are always set to gray unless in compare mode, in which case they are the compare mode
 color, to enable use in a plot legend using legend(legend=season$name, fill=season$color ...).
@@ -524,7 +524,7 @@ TODO EXAMPLE
 
 ### GC.seasonMetrics(all=False, filter="", compare=False)
 
-Will fetch the metrics for rides in the currently selected date range, or all dates if all=TRUE. As you would expect the compare parameter will return a list.
+Will fetch the metrics for rides in the currently selected date range, or all dates if all=True. As you would expect the compare parameter will return a list.
 
 As for GC.season.metrics() you can pass a datafilter to get results for activities that pass a specific rule e.g. 'Data contains "P"' to get results only for rides with power.
 
@@ -567,14 +567,14 @@ It will return a dict with arrays for each series+duration combination as well a
 
 As for GC.seasonMetrics() you can pass a datafilter to get results for activities that pass a specific rule e.g. 'Data contains "P"' to get results only for rides with power.
 
-As with most of the methods compare=TRUE will return a list for each date range being compared or the current date range if compare is not active.
+As with most of the methods compare=True will return a list for each date range being compared or the current date range if compare is not active.
 
 TODO EXAMPLE
 
 
 ### GC.seasonPmc(all=False, metric="TSS")
 
-To fetch PMC metrics for the currently selected date range, or all dates if all=TRUE, this method returns a data.frame containing columns for all the PMC metrics series and additionally a date column.
+To fetch PMC metrics for the currently selected date range, or all dates if all=True, this method returns a data.frame containing columns for all the PMC metrics series and additionally a date column.
 
 You can specify a metric to use (TSS is used by default).
 
@@ -582,7 +582,7 @@ TODO EXAMPLE
 
 ### GC.season.measures(all=False, group="Body")
 
-To fetch daily measures for the currently selected date range, or all dates if all=TRUE, this method returns a dict containing arrays for all the measures group fields and additionally the dates.
+To fetch daily measures for the currently selected date range, or all dates if all=True, this method returns a dict containing arrays for all the measures group fields and additionally the dates.
 
 You can specify the measure group to fetch, for v3.5 "Body" and "Hrv" are available.
 
