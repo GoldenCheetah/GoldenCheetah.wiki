@@ -77,7 +77,7 @@ We recommend you always prefix variables with $$ to ensure there is not conflict
 
 **Compare Mode**
 
-Where applicable the data access routines will offer a 'compare' parameter to access data; if FALSE it just returns the currently selected ride, if TRUE it will return a list. If compare mode is not active then the list will contain only one set of data for the currently selected ride. If compare is active it returns a list of all things being compared. See GC.activity(compare=TRUE) below for an example.
+Where applicable the data access routines will offer a 'compare' parameter to access data; if False it just returns the currently selected ride, if TRUE it will return a list. If compare mode is not active then the list will contain only one set of data for the currently selected ride. If compare is active it returns a list of all things being compared. See GC.activity(compare=TRUE) below for an example.
 
 **Search/Filtering**
 
@@ -107,19 +107,19 @@ __[Athlete](#athlete)__
 
 __[Activity](#activity)__
 * GC.activities(filter="") to get a list of activities (as dates)
-* GC.activity(activity=0,compare=FALSE,split=0,join="repeat") to get the activity data
-* GC.activityMetrics(compare=FALSE) to get the activity metrics and metadata
-* GC.activityWbal(compare=FALSE) to get wbal series data
-* GC.activityMeanmax(compare=FALSE) to get mean maximals for all activity data
+* GC.activity(activity=0,compare=False,split=0,join="repeat") to get the activity data
+* GC.activityMetrics(compare=False) to get the activity metrics and metadata
+* GC.activityWbal(compare=False) to get wbal series data
+* GC.activityMeanmax(compare=False) to get mean maximals for all activity data
 
 __[Trends](#trends)__
-* GC.season(all=FALSE, compare=FALSE) to get season details
-* GC.seasonMetrics(all=FALSE, filter="", compare=FALSE) to get season metrics
-* GC.seasonMeanmax(all=FALSE, filter="", compare=FALSE) to get best mean maximals for a season
-* GC.seasonPeaks(all=FALSE, filter="", compare=FALSE, series, duration) to get activity peaks for a given series and duration 
-* GC.seasonPmc(all=FALSE, metric="TSS") to get PMC data for any given metric
-* GC.seasonIntervals(type="", compare=FALSE) to get metrics for all intervals
-* GC.seasonMeasures(all=FALSE, group="Body") to get Daily measures (Body and Hrv available for v3.5)
+* GC.season(all=False, compare=False) to get season details
+* GC.seasonMetrics(all=False, filter="", compare=False) to get season metrics
+* GC.seasonMeanmax(all=False, filter="", compare=False) to get best mean maximals for a season
+* GC.seasonPeaks(all=False, filter="", compare=False, series, duration) to get activity peaks for a given series and duration 
+* GC.seasonPmc(all=False, metric="TSS") to get PMC data for any given metric
+* GC.seasonIntervals(type="", compare=False) to get metrics for all intervals
+* GC.seasonMeasures(all=False, group="Body") to get Daily measures (Body and Hrv available for v3.5)
 
 # Basics
 
@@ -383,9 +383,9 @@ datetime.datetime(2009, 3, 9, 12, 35, 23),
 datetime.datetime(2009, 4, 20, 11, 33, 16)]
 ```
 
-### GC.activity(activity=0, compare=FALSE, split=0, join="repeat")
+### GC.activity(activity=0, compare=False, split=0, join="repeat")
 
-By default (compare=FALSE) it will return a data.frame representing the data for the currently selected ride. The column names have been selected to remain compatible with the trackeR package from UCL for analysing GPS based sports data.
+By default (compare=False) it will return a data.frame representing the data for the currently selected ride. The column names have been selected to remain compatible with the trackeR package from UCL for analysing GPS based sports data.
 
 ```
 >>> ride = GC.activity()
@@ -459,7 +459,7 @@ power
 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
 ```
 
-### GC.activityMetrics(compare=FALSE)
+### GC.activityMetrics(compare=False)
 
 Will retrieve an array of the metric and metadata fields for the current activity. This also includes the ride color according to the current config. If compare is true it will return a list.
 
@@ -492,14 +492,14 @@ Will retrieve an array of the metric and metadata fields for the current activit
 >>> 
 ```
 
-### GC.activityWbal(compare=FALSE)
+### GC.activityWbal(compare=False)
 
 Because the W'bal data series is always calculated in 1 second intervals it is not returned with the activity data -- it would cause problems when data is recorded in 0.5 seconds from a track PM or 1.26s by an old Powertap.
 
 Instead, we return it a simple array of values, and when using compare mode is in a list in the same way as the other activity data.
 
 
-### GC.activityMeanmax(compare=FALSE)
+### GC.activityMeanmax(compare=False)
 
 Mean maximal data is returned in a dict, with an array for each data series that has mean max data computed. This is a subset of all the data that can be made available (the cache size is expensive and we don't want to cache data that is never or very, very rarely used).
 
@@ -507,14 +507,14 @@ Mean maximal data is returned in a dict, with an array for each data series that
 
 When plotting in the trends view you are looking at data across a date range or season (as selected in the sidebar). These functions return data in that context.
 
-### GC.season(all=FALSE, compare=FALSE)
+### GC.season(all=False, compare=False)
 
 Will return a dict of seasons, by default it contains one item for the currently selected season but if all is TRUE it will return all seasons configured, and if compare is TRUE will return all seasons being compared. If compare is TRUE and compare is not active it will return the currently selected season.
 
 NOTE: season colors are always set to gray unless in compare mode, in which case they are the compare mode
 color, to enable use in a plot legend using legend(legend=season$name, fill=season$color ...).
 
-### GC.seasonMeanmax(all=FALSE, filter="", compare=FALSE)
+### GC.seasonMeanmax(all=False, filter="", compare=False)
 
 As for activity above this will return a dict of mean maximals for data series. If you use all and compare together you will get mean maximals for all activities in a list.
 
@@ -522,7 +522,7 @@ As for GC.activities() you can pass a datafilter to get results for activities t
 
 TODO EXAMPLE
 
-### GC.seasonMetrics(all=FALSE, filter="", compare=FALSE)
+### GC.seasonMetrics(all=False, filter="", compare=False)
 
 Will fetch the metrics for rides in the currently selected date range, or all dates if all=TRUE. As you would expect the compare parameter will return a list.
 
@@ -559,7 +559,7 @@ dict_keys(['date', 'time', 'color', 'axPower', 'aPower_Relative_Intensity',
 >>> 
 ```
 
-### GC.seasonPeaks(all=FALSE, filter="", compare=FALSE, series, duration)
+### GC.seasonPeaks(all=False, filter="", compare=False, series, duration)
 
 To get the peaks for all activities in a season, the series should be a name for which mean maximal data is available ("power", "heart.rate", "speed" et al) and the duration should be the duration is seconds.
 
@@ -572,7 +572,7 @@ As with most of the methods compare=TRUE will return a list for each date range 
 TODO EXAMPLE
 
 
-### GC.seasonPmc(all=FALSE, metric="TSS")
+### GC.seasonPmc(all=False, metric="TSS")
 
 To fetch PMC metrics for the currently selected date range, or all dates if all=TRUE, this method returns a data.frame containing columns for all the PMC metrics series and additionally a date column.
 
@@ -580,7 +580,7 @@ You can specify a metric to use (TSS is used by default).
 
 TODO EXAMPLE
 
-### GC.season.measures(all=FALSE, group="Body")
+### GC.season.measures(all=False, group="Body")
 
 To fetch daily measures for the currently selected date range, or all dates if all=TRUE, this method returns a dict containing arrays for all the measures group fields and additionally the dates.
 
