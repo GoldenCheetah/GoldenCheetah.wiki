@@ -142,16 +142,22 @@ GC.athlete() will return a dict of athlete details including name, home director
 e.g.
 
 ```
+>>> print(GC.athlete())
 {'height': 1.709, 'weight': 67.0, 'gender': 'male', 'dob': datetime.date(1962, 11, 11), 'name': 'Ale', 'home': '/home/ale/.goldencheetah/Ale'}
 ```
 
-### GC.athlete.zones(date=0, sport="")
-
-TODO
+### GC.athleteZones(date=0, sport="")
 
 Will return a dict of the zone configuration by sport in chronological order. The pace, heartrate and power settings are folded together by sport.
 
 You can specify a date you want to get configuration for, or limit to zone config for a specific sport.
+
+e.g.
+```
+>>> print(GC.athleteZones().keys())
+dict_keys(['pmax', 'cp', 'date', 'ftp', 'zonescolor', 'zoneslow', 'cv', 'hrmax', 'rhr', 'sport', 'wprime', 'lthr'])
+```
+where zonescolor and zoneslow are lists with an element for each Zone.
 
 # Activity
 
