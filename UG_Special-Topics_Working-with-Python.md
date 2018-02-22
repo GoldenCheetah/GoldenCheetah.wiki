@@ -520,7 +520,26 @@ As for activity above this will return a dict of mean maximals for data series. 
 
 As for GC.activities() you can pass a datafilter to get results for activities that pass a specific rule e.g. 'Data contains "P"' to get results only for rides with power.
 
-TODO EXAMPLE
+For example to plot an all-time power-duration curve of bike activities:
+
+```
+import plotly
+from plotly.graph_objs import Scatter, Layout
+
+## Fetch meanmax power for all Bike activities
+yy = GC.seasonMeanmax(all=True, filter='Sport="Bike"')["power"]
+## Duration in minutes
+xx = [s/60 for s in range(1, len(yy)+1)]
+
+## Prepare Plot
+f = plotly.offline.plot({
+    "data": [Scatter(x=xx, y=yy, mode = 'markers')],
+    "layout": Layout(title="Power / Duration")
+}, auto_open=False, filename="/tmp/plotly-tmp.html")
+
+## Load Plot
+GC.webpage(f)
+```
 
 ### GC.seasonMetrics(all=False, filter="", compare=False)
 
