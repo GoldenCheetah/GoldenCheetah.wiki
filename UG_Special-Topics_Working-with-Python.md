@@ -671,8 +671,6 @@ print(pd.DataFrame(pmc))
 [84 rows x 6 columns]
 ```
 
-TODO EXAMPLE
-
 ### GC.seasonMeasures(all=False, group="Body")
 
 To fetch daily measures for the currently selected date range, or all dates if all=True, this method returns a dict containing arrays for all the measures group fields and additionally the dates.
