@@ -685,6 +685,8 @@ Example:
 hrv = seasonMeasures(group="Hrv")
 print(hrv.keys())
 dict_keys(['SDNN', 'HF', 'RMSSD', 'AVNN', 'RecoveryPoints', 'date', 'LF', 'PNN50', 'HR'])
+import pandas as pd
+print(pd.DataFrame(hrv))
        AVNN      HF     HR      LF  PNN50  RMSSD  RecoveryPoints    SDNN  \
 0   1342.07  0.0207  44.42  0.0461  16.28  36.44            7.46   64.19   
 1   1417.23  0.0223  42.66  0.0493  22.50  56.24            8.09   61.91   
