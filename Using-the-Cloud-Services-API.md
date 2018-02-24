@@ -1,5 +1,9 @@
 # Cloud Services Overview
 
+The Cloud Services API has been developed to allow providers of web based solution (e.g. Today's Plan, Xert) to enable upload, download and sync with GoldenCheetah. We have developed a standard approach for this, driven mostly by the desire to re-use common code when developing integration with lots of cloud services in version 3.5. The mechanism we developed means you don't have to worry about developing lots of code to support Oauth and zipfiles and async read and write. Instead, you develop using a framework. 
+
+This page describes how you do that.
+
 When implementing an integration you will need to implement the CloudService class, re-implementing a number of core methods. In this wiki we are going to walk through the main methods and concepts you will need to re-implement. For an example of a real service, you should examine the Today's Plan implementation in [TodaysPlan.h](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Cloud/TodaysPlan.h) and [TodaysPlan.cpp](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Cloud/TodaysPlan.cpp).
 
 ## CloudService API - Service Definition and Configuration
