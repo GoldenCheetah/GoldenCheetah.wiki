@@ -9,18 +9,13 @@ To fix it add the user to the dialout group on the command line. This is done wi
 
 ### Why does upload to TrainingPeaks keep failing?
 
-The Sport field in TrainingPeaks must have very specific values, although this is not
-documented in the XML Schema. We recommend using a sport of "Bike" if you plan on
-uploading rides to training peaks.
+TrainingPeaks closed their API and have no plans to re-open to 3rd party applications.
+You can export history (via the Settings option in TrainingPeaks) as a zip file and import that directly into GoldenCheetah.
 
 
+### How to download from Garmin Connect?
 
-### Why does download from TrainingPeaks say I need a premium account?
-
-Training Peaks only allow paid up members to get access to their data. If you are
-using a free service they do not let you retrieve your data.
-
-
+We recommend linking Garmin Connect with Strava and downloading from Strava using the cloud sync features in version 3.5.
 
 ### What settings do I need to get GoldenCheetah to upload to my Google Calendar?
 
