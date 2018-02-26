@@ -107,9 +107,11 @@ __[Athlete](#athlete)__
 
 __[Activity](#activity)__
 * GC.activities(filter="") to get a list of activities (as dates)
-* GC.activity(activity=0,compare=False,split=0,join="repeat") to get the activity data
+* GC.activity(activity=None) to get the activity data
+* GC.series(type, activity=None) to get an individual series data
+* GC.activityWbal(activity=None) to get wbal series data
+* GC.activityXdata(name, series, join="repeat", activity=None) to get activity xdata series
 * GC.activityMetrics(compare=False) to get the activity metrics and metadata
-* GC.activityWbal(compare=False) to get wbal series data
 * GC.activityMeanmax(compare=False) to get mean maximals for all activity data
 
 __[Trends](#trends)__
@@ -383,9 +385,9 @@ datetime.datetime(2009, 3, 9, 12, 35, 23),
 datetime.datetime(2009, 4, 20, 11, 33, 16)]
 ```
 
-### GC.activity(activity=0, compare=False, split=0, join="repeat")
+### GC.activity(activity=None)
 
-By default (compare=False) it will return a data.frame representing the data for the currently selected ride. The column names have been selected to remain compatible with the trackeR package from UCL for analysing GPS based sports data.
+By default (activity=None) it will return a data.frame representing the data for the currently selected ride. The column names have been selected to remain compatible with the trackeR package from UCL for analysing GPS based sports data.
 
 ```
 >>> ride = GC.activity()
@@ -412,22 +414,7 @@ By default (compare=False) it will return a data.frame representing the data for
 
 Depending upon the data you have available in the activity you may see more columns, for example pedal based power meters and muscle oxygen devices will return additional data.
 
- 
-**GC.activity(compare=True)**
-
-If you pass the parameter compare=True then the format returned is a list rather than a dict. The list contains an entry for each ride being compared, or just the currently selected ride if compare is not active.
-
-Each entry in the list contains two elements; 'color' a string you can use in 'col="xxx"' assignments, and 'activity' the data.frame in the same format as above.
-
-In this way, if you want to remain compatible with compare mode when charting you should always use 'compare=True' and loop through the results to plot, taking care to overplot using 'lines', 'points' or 'curve'.
-
-You can specify the activity (or activities) you want to fetch by using the parameter ```activity```. It should be set to a POSIXct datetime, or a vector. Remember that GC.activities() will return a vector of POSIXct representing each activity.
-
-The example below retrieves raw sample data, in a dataframe for 13 rides where the 'Test' metadata flag is non-zero, e.g:
-
-TODO EXAMPLE
-
-**GC.series(series)**
+**GC.series(series, activity=None)**
 
 If you only want to retrieve a specific data series from the activity. You will need to specify the series you want to retrieve, which can be one of:
 * SERIES_SECS SERIES_CAD SERIES_CADD SERIES_HR SERIES_HRD SERIES_KM
@@ -458,6 +445,17 @@ power
 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 
 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
 ```
+
+### GC.activityWbal(activity=None)
+
+Because the W'bal data series is always calculated in 1 second intervals it is not returned with the activity data -- it would cause problems when data is recorded in 0.5 seconds from a track PM or 1.26s by an old Powertap.
+
+Instead, we return it a simple array of values, and when using compare mode is in a list in the same way as the other activity data.
+
+### GC.activityXdata(name, series, join="repeat", activity=None)
+
+This allows to retrieve xdata series specified by its group and series name on the same time base as the standard series, the join parameter specifies how the xdata series is interpolated, allowed values are "repeat" (missing values are copied from the previous one), "sparse" (missing values are filled with zeroes) and "interpolate" (missing values are interpolated from adjacent ones).
+
 
 ### GC.activityMetrics(compare=False)
 
@@ -491,13 +489,6 @@ Will retrieve an array of the metric and metadata fields for the current activit
 38.84683
 >>> 
 ```
-
-### GC.activityWbal(compare=False)
-
-Because the W'bal data series is always calculated in 1 second intervals it is not returned with the activity data -- it would cause problems when data is recorded in 0.5 seconds from a track PM or 1.26s by an old Powertap.
-
-Instead, we return it a simple array of values, and when using compare mode is in a list in the same way as the other activity data.
-
 
 ### GC.activityMeanmax(compare=False)
 
