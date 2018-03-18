@@ -2,7 +2,7 @@
 
 ## GoldenCheetah Systems
 
-The GoldenCheetah project encompasses the QT based desktop application ```GoldenCheetah Desktop Application``` the Google App Engine hosted ```GoldenCheetah CloudDB``` and the Github hosted ```GoldenCheetah Source Code Repository``` and ```GoldenCheetah Website```.
+The GoldenCheetah project encompasses the QT based desktop application ```GoldenCheetah Desktop Application``` the Google App Engine hosted ```GoldenCheetah CloudDB``` and the Github hosted ```GoldenCheetah Source Code Repository``` and ```GoldenCheetah Website```. From 2018 a new sub-project ```OpenData``` was also established to publish user shared aggregate activity data.
 
 ## Removing PII and Copyright infringing material from any GoldenCheetah System
 
@@ -31,6 +31,16 @@ At runtime the ```GoldenCheetah Desktop Application``` registers with the ```Gol
 On first invocation of the ```GoldenCheetah Desktop Application``` the user will be prompted to provide permission to us to store the Operating System type (Windows, Linux, MacOS) and use your IP address to lookup the geo-location of each request made by the user. If the user agrees we will record a count of the calls made by the ```GoldenCheetah Desktop Application``` by City and OS for each install. We do not store IP addresses.
 
 This telemetry is used to quantify the active user community, by operating system and location around the world. This data will be published in aggregate form, by region and operating system.
+
+### OpenData End-user aggregate activity data
+
+From 2018 GoldenCheetah users are asked for permission to share aggregate activity data. This data is published in whole and exactly as shared by the users to the github ```OpenData``` sub-project of the overall GoldenCheetah project.
+
+The data is ```anonymised``` such that no personally identifiable information is ever shared. The only user specific information shared are: ```year of birth```, ```gender``` and a ```UUID```. The ```UUID``` is known only by the user (it can be seen in the about box).
+
+If at any point you wish to have your data removed from the OpenData repositories you can request it along with a screenshot of your UUID in the about box (to prove it is you).
+
+The data that is collected is summary level metrics for every workout (e.g. average power, BikeScore) and aggregated distributions and mean maximal aggregates of power, speed, hr and cadence data.
 
 ### Upload and Download of Activity and Measurement Data
 
