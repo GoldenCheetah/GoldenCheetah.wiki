@@ -44,13 +44,13 @@ The data that is collected is summary level metrics for every workout (e.g. aver
 
 ### Upload and Download of Activity and Measurement Data
 
-At no point does any activity or measurement data get stored on our systems. All activity and measurement data is managed locally on the users local PC device or any remote service they explicity grant access to.
+Aside from data shared explicitly with the ```OpenData``` sub-project, at no point does any activity or measurement data get stored on our systems. All activity and measurement data is managed locally on the users local PC device or any remote service they explicity grant access to.
 
 The share and sync tools within the ```GoldenCheetah Desktop Application``` enable the user to upload and download their data to 3rd party applications and must be configured and authorised by the user explicitly.
 
 Some services require oauth tokens and/or usernames and passwords to be used to access their service. This data is stored locally on the user's PC device and is only sent to services (to authenticate) as explicitly authorised by the user.
 
-No activity or measurement data is ever transferred to systems owned or managed by the GoldenCheetah Project.
+With the exception of the ```OpenData``` sub-project, no activity or measurement data is ever transferred to systems owned or managed by the GoldenCheetah Project.
 
 ## Data Sharing Commitment
 
