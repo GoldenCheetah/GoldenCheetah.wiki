@@ -32,7 +32,7 @@ On first invocation of the ```GoldenCheetah Desktop Application``` the user will
 
 This telemetry is used to quantify the active user community, by operating system and location around the world. This data will be published in aggregate form, by region and operating system.
 
-### OpenData End-user aggregate activity data
+### OpenData End-user activity data
 
 From 2018 GoldenCheetah users are asked for permission to share aggregate activity data. If the user grants us permission this data is published in whole and exactly as shared by the users to the github ```OpenData``` sub-project of the overall GoldenCheetah project, with updates published every 3 months or so.
 
@@ -40,7 +40,7 @@ The data is ```anonymised``` such that no personally identifiable information is
 
 If at any point you wish to have your data removed from the OpenData repositories you can request it along with a screenshot of your UUID in the about box (to prove it is you).
 
-The data that is collected is summary level metrics for every workout (e.g. average power, BikeScore) and aggregated distributions and mean maximal aggregates of power, speed, hr and cadence data.
+The data that is collected is a CSV file for every activity along with summary level metrics for every workout (e.g. average power, BikeScore) and aggregated distributions and mean maximal aggregates of power, speed, hr and cadence data.
 
 ### Upload and Download of Activity and Measurement Data
 
