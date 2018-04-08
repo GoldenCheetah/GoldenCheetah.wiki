@@ -120,9 +120,9 @@ It must always return the value in metric units, if imperial units are needed th
 
 The ```count``` function is only required if you set the metric type to ```Average``` since the total count needs to be taken into account when aggregating metrics together. For example, a ride of 1hr with an average power of 300w when aggregated with another of 2hrs with an average power of 200w would not be 250w (300+200 / 2), instead it would be (300+200)/3. So we need to provide value for ```count``` to ensure the aggregation is correct.
 
-# Scripting with Python and R
+# Scripting with Python
 
-From version 3.5 onwards it is possible to embed code using R or Python to calculate a metric. This is done by inserting code between ```%%python``` and ```%%``` or ```%%R``` and ```%%```.
+From version 3.5 onwards it is possible to embed code using Python to calculate a metric. This is done by inserting code between ```%%python``` and ```%%``` .
 
 A couple of things to note:
 * the code is passed to the interpreter unchanged, so for Python scripts you should take care with indentation since the python interpreter is sensitive to this.
@@ -148,5 +148,3 @@ GC.result(data.mean())
 Note 
 * the script is formatted with no white space and the expression is terminated with a ```;```
 * Although the example only has one embedded python script you can embed multiple scripts if needed.
-
-
