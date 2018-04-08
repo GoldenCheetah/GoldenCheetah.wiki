@@ -493,7 +493,7 @@ This is NOT a regular expression, it is the same format of pattern used to match
 
 **VERSION 3.5 UPDATES**
 
-# Scripting with Python
+*Scripting with Python*
 
 From version 3.5 onwards it is possible to embed code using Python. This is done by inserting code between ```%%python``` and ```%%``` .
 
