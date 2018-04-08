@@ -491,3 +491,24 @@ This is NOT a regular expression, it is the same format of pattern used to match
 * name { ... } a named expression that can be called e.g. fn { p <- 1; } called as fn()
 * bestime(x) returns the fastest time (seconds) to cover distance x (km)
 
+**VERSION 3.5 UPDATES**
+
+# Scripting with Python
+
+From version 3.5 onwards it is possible to embed code using Python. This is done by inserting code between ```%%python``` and ```%%``` .
+
+A couple of things to note:
+* the code is passed to the interpreter unchanged, so for Python scripts you should take care with indentation since the python interpreter is sensitive to this.
+* the code block is evaluated as an expression, so can be included into one.
+
+The script itself will need to call ```GC.result(x)``` to return the value computed. At present only numeric values are supported.
+
+Here is a simple example for Average Power in Python to demonstrate:
+```
+%%python
+# calculate average power
+import numpy as np
+data = np.asarray(GC.series(GC.SERIES_WATTS))
+GC.result(data.mean())
+%%
+```
