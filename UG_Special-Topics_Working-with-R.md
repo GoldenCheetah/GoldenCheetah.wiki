@@ -133,7 +133,7 @@ If you want to change the page size used for plotting you can set it with GC.pag
 
 We typically use 500x500, 800x600 and 900x600 for scatter, histogram and time series plots. Be sure to set he page size before any plotting takes place. If you change page size mid-plot you will likely have issues. The command always returns 0.
 
-From v3.4.1 it is now possible to get the window dimensions (perhaps to decide how to layout the output), the function GC.size() will return a vector with 2 values for width then height.
+From v3.5 it is now possible to get the window dimensions (perhaps to decide how to layout the output), the function GC.size() will return a vector with 2 values for width then height.
 
 NOTE: the page size is reset to 500x500 on 3.4, but the window size in all later releases before every script run, so be sure to set it specifically in each plot. 
 
@@ -1428,7 +1428,7 @@ text(30,0.6, "Junk", col="darkgray", cex=1)
 
 ### GC.season.intervals(type="", compare=FALSE)
 
-__Note: this call was introduced in v3.4.1 of GoldenCheetah__
+__Note: this call was introduced in v3.5 of GoldenCheetah__
 
 To fetch details of all intervals across all activities for a season. The response is pretty much the same as you would see for ```GC.season.metrics()``` with the exception that each row represents an interval and not an activity.
 
