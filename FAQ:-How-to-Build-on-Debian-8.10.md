@@ -1,0 +1,1 @@
+Please, anybody write small FAQ for Debian 8.10/AMD64
