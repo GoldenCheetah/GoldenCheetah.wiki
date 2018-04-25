@@ -34,11 +34,11 @@ This telemetry is used to quantify the active user community, by operating syste
 
 ### OpenData End-user activity data
 
-From 2018 GoldenCheetah users are asked for permission to share aggregate activity data. If the user grants us permission this data is published in whole and exactly as shared by the users to the github ```OpenData``` sub-project of the overall GoldenCheetah project, with updates published every 3 months or so.
+From 2018 GoldenCheetah users are asked for permission to share aggregate activity data. If the user grants us permission this data is published in whole and exactly as shared by the users to an [Open Science Framework OpenData Project](https://osf.io/6hfpz/), free for everyone to download.
 
 The data is ```anonymised``` such that no personally identifiable information is ever shared. The only user specific information shared are: ```year of birth```, ```gender``` and a ```UUID```. The ```UUID``` is known only by the user (it can be seen in the about box).
 
-If at any point you wish to have your data removed from the OpenData repositories you can request it along with a screenshot of your UUID in the about box (to prove it is you).
+If at any point you wish to have your data removed from the OpenData repositories you can request it along with a screenshot of your UUID in the about box (to prove it is you). Do this by raising a Github issue, [right here](https://github.com/GoldenCheetah/GoldenCheetah/issues).
 
 The data that is collected is a CSV file for every activity along with summary level metrics for every workout (e.g. average power, BikeScore) and aggregated distributions and mean maximal aggregates of power, speed, hr and cadence data.
 
