@@ -91,6 +91,10 @@ Hitting the ```ESC``` key will terminate any long running scripts. This can be u
 **Keywords to avoid**
 
 There are no limitations on the python modules or language features that you can use. But you should avoid using commands that require an interactive shell (since there isn't one), so ```help```, ```copyright``` etc will hang the interpreter and GoldenCheetah. You should avoid using ```quit()``` (or equivalents) since they will terminate GoldenCheetah immediately and may lead to data loss.
+
+**IPython and Jupyter**
+
+In the current release we do not support use of the ```IPython``` package. Importing ```IPython``` and running ```embed()``` in a Python chart console (or script) will hang ```GoldenCheetah```. We will be supporting ```Jupyter Notebooks``` in releases after version 3.5 of ```GoldenCheetah``` and are looking at this actively.
  
 # Contents
 
