@@ -117,6 +117,7 @@ __[Activity](#activity)__
 * GC.activityXdata(name, series, join="repeat", activity=None) to get activity xdata series
 * GC.activityMetrics(compare=False) to get the activity metrics and metadata
 * GC.activityMeanmax(compare=False) to get mean maximals for all activity data
+* GC.activityIntervals(type="", activity=None) to get information about activity intervals
 
 __[Trends](#trends)__
 * GC.season(all=False, compare=False) to get season details
@@ -497,6 +498,63 @@ Will retrieve an array of the metric and metadata fields for the current activit
 ### GC.activityMeanmax(compare=False)
 
 Mean maximal data is returned in a dict, with an array for each data series that has mean max data computed. This is a subset of all the data that can be made available (the cache size is expensive and we don't want to cache data that is never or very, very rarely used).
+
+### GC.activityIntervals(type="", activity=None)
+
+Will return a dict for intervals of requested type (all if "") in the indicated activity (currently selected if None) with the following keys:
+
+```
+>>> print(GC.activityIntervals().keys())
+dict_keys(['start', 'stop', 'name', 'type', 'color', 'selected',
+'axPower', 'aPower_Relative_Intensity', 'aBikeScore', 'Skiba_aVI',
+'aPower_Response_Index', 'aIsoPower', 'aIF', 'aBikeStress', 'aVI',
+...
+'TSS', 'SPL', 'Time_in_Sweet_Spot_Zone'])
+```
+
+The values are arrays with an entry for each interval, for example:
+
+```
+>>> print(GC.activityIntervals()["names"])
+['Entire Activity', "Alpe d'Huez", 'Galibier', 'Telegraph', 'Glandon', 'L3 85% EFFORT of 33:49  (215 watts)', 'L4 92% EFFORT of 30:19  (232 watts)', 'L4 85% EFFORT of 25:50  (217 watts)', 'L6 MATCH 01:07 (294w 3 kJ)', 'L6 MATCH 36 (356w 4 kJ)']
+
+>>> print(GC.activityIntervals()["type"])
+['ALL', 'USER', 'USER', 'USER', 'USER', 'EFFORTS', 'EFFORTS', 'EFFORTS', 'EFFORTS', 'EFFORTS']
+
+>>> print(GC.activityIntervals()["Duration"])
+[40169.0, 8535.0, 7967.0, 4769.0, 6632.0, 2030.0, 1820.0, 1551.0, 67.0, 36.0]
+```
+
+The "selected" array indicates which intervals are selected on the side bar, start/stop are the seconds from the start of the activity delimiting the interval which can be used to access sample data corresponding to the intervals.
+
+For example the following script will plot power vs cadence -similar to the initial example- but only for the samples corresponding to the selected intervals:
+
+```
+import numpy as np
+import plotly
+from plotly.graph_objs import Scatter, Layout
+
+laps = GC.activityIntervals()
+
+secs = np.asarray(GC.series(GC.SERIES_SECS))
+watts = np.asarray(GC.series(GC.SERIES_WATTS))
+cad = np.asarray(GC.series(GC.SERIES_CAD))
+
+# cond is a boolean array to mark samples in selected intervals
+cond = (secs < 0)
+for i in range(len(laps["selected"])):
+    if laps["selected"][i]:
+       cond |= (secs >= laps["start"][i]) & (secs < laps["stop"][i])
+
+## Prepare Plot
+f =plotly.offline.plot({
+    "data": [Scatter(x=watts[cond], y=cad[cond], mode = 'markers')],
+    "layout": Layout(title="Power / Cadence for Selected Intervals")
+}, auto_open = False)
+
+## Load Plot
+GC.webpage(f)
+```
 
 # Trends
 
