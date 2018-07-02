@@ -114,7 +114,9 @@ __[Activity](#activity)__
 * GC.activity(activity=None) to get the activity data
 * GC.series(type, activity=None) to get an individual series data
 * GC.activityWbal(activity=None) to get wbal series data
-* GC.activityXdata(name, series, join="repeat", activity=None) to get activity xdata series
+* GC.xdataNames(name="", activity=None) to get activity xdata series names
+* GC.xdataSeries(name, series, activity=None) to get activity xdata series in its own sampling interval
+* GC.xdata(name, series, join="repeat", activity=None) to get interpolated activity xdata series
 * GC.activityMetrics(compare=False) to get the activity metrics and metadata
 * GC.activityMeanmax(compare=False) to get mean maximals for all activity data
 * GC.activityIntervals(type="", activity=None) to get information about activity intervals
@@ -457,10 +459,30 @@ Because the W'bal data series is always calculated in 1 second intervals it is n
 
 Instead, we return it a simple array of values, and when using compare mode is in a list in the same way as the other activity data.
 
-### GC.activityXdata(name, series, join="repeat", activity=None)
+### GC.xdataNames(name="", activity=None)
 
-This allows to retrieve xdata series specified by its group and series name on the same time base as the standard series, the join parameter specifies how the xdata series is interpolated, allowed values are "repeat" (missing values are copied from the previous one), "sparse" (missing values are filled with zeroes) and "interpolate" (missing values are interpolated from adjacent ones).
+This allows to retrieve xdata series group names when name="" or the individual series when name identifies an xseries group, for example:
 
+```
+>>> print(GC.xdataNames())
+['HRV']
+
+>>> print(GC.xdataNames('HRV'))
+['R-R', 'R-R flag']
+```
+
+### GC.xdataSeries(name, series, activity=None)
+
+This allows to retrieve xdata series specified by its group and series name on its own sampling interval, for example to retrieve R-R intervals from HRV data:
+
+```
+>>> print(list(GC.xdataNames('HRV', 'R-R')))
+[0.406, 0.405, 0.407, ... , 0.436]
+```
+
+### GC.xdata(name, series, join="repeat", activity=None)
+
+This allows to retrieve xdata series specified by its group and series name on the same time base as the standard series, the join parameter specifies how the xdata series is interpolated, allowed values are "repeat" (missing values are copied from the previous one), "sparse" (missing values are filled with zeroes) and "interpolate" (missing values are interpolated from adjacent ones). For example to obtain the stroke type in second-by-second time base we can use GC.xdata('SWIM', 'TYPE')
 
 ### GC.activityMetrics(compare=False)
 
