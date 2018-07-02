@@ -482,7 +482,11 @@ This allows to retrieve xdata series specified by its group and series name on i
 
 ### GC.xdata(name, series, join="repeat", activity=None)
 
-This allows to retrieve xdata series specified by its group and series name on the same time base as the standard series, the join parameter specifies how the xdata series is interpolated, allowed values are "repeat" (missing values are copied from the previous one), "sparse" (missing values are filled with zeroes) and "interpolate" (missing values are interpolated from adjacent ones). For example to obtain the stroke type in second-by-second time base we can use GC.xdata('SWIM', 'TYPE')
+This allows to retrieve xdata series specified by its group and series name on the same time base as the standard series, the join parameter specifies how the xdata series is interpolated, allowed values are "repeat" (missing values are copied from the previous one), "sparse" (missing values are filled with zeroes) and "interpolate" (missing values are interpolated from adjacent ones). For example to obtain the stroke type in second-by-second time base we can use:
+
+```
+GC.xdata('SWIM', 'TYPE')))
+```
 
 ### GC.activityMetrics(compare=False)
 
