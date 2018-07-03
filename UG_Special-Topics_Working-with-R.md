@@ -993,7 +993,7 @@ Examples:
 > GC.activity.xdata()
 [1] "HRV"
 
-> str(GC.activity.xdata("HRV")
+> str(GC.activity.xdata("HRV"))
 'data.frame': 80988 obs. of 4 variables:
 $ time        :POSIXct, format: "2016-02-06 12:04:41" "2016-02-06 12:04:41" ...
 $ distance    : num 0 0 0 0 0 0 0 0 0 0 0 0 0 ...
