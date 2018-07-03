@@ -987,6 +987,19 @@ To access the raw XData data series in its own sampling interval, which may diff
 
 When name="" we return a list of the XData series names present on the corresponding activity and, when name specify an XData group we return a data.frame with one column for each series plus additional columns for time and distance, and when using compare mode is in a list in the same way as the other activity data.
 
+Examples:
+
+```
+> GC.activity.xdata()
+[1] "HRV"
+
+> str(GC.activity.xdata("HRV")
+'data.frame': 80988 obs. of 4 variables:
+$ time        :POSIXct, format: "2016-02-06 12:04:41" "2016-02-06 12:04:41" ...
+$ distance    : num 0 0 0 0 0 0 0 0 0 0 0 0 0 ...
+$ HRV_R-R     : num 0.413 0.567 0.563 0.561 0.561 ...
+$ HRV_R-R_flag: num -1 -1 -1 -1 -1 -1 -1 -1 ...
+```
 
 ### GC.activity.meanmax(compare=FALSE)
 
