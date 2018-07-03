@@ -92,6 +92,7 @@ __[Activity](#activity)__
 * GC.activity(activity=0,compare=FALSE,split=0,join="repeat") to get the activity data
 * GC.activity.metrics(compare=FALSE) to get the activity metrics and metadata
 * GC.activity.wbal(compare=FALSE) to get wbal series data
+* GC.activity.xdata(name="", compare=FALSE) to get xdata series using its own sampling
 * GC.activity.meanmax(compare=FALSE) to get mean maximals for all activity data
 * GC.activity.intervals(type="", activity=0) to get information for the activity intervals
 
@@ -979,6 +980,13 @@ Dotted pair list of 2
   ..$ color   : chr "#00ffff"
 > 
 ```
+
+### GC.activity.xdata(name="", compare=FALSE)
+
+To access the raw XData data series in its own sampling interval, which may differ from other data, without interpolation.
+
+When name="" we return a list of the XData series names present on the corresponding activity and, when name specify an XData group we return a data.frame with one column for each series plus additional columns for time and distance, and when using compare mode is in a list in the same way as the other activity data.
+
 
 ### GC.activity.meanmax(compare=FALSE)
 
