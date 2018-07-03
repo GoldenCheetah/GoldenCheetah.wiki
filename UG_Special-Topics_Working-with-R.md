@@ -93,6 +93,7 @@ __[Activity](#activity)__
 * GC.activity.metrics(compare=FALSE) to get the activity metrics and metadata
 * GC.activity.wbal(compare=FALSE) to get wbal series data
 * GC.activity.meanmax(compare=FALSE) to get mean maximals for all activity data
+* GC.activity.intervals(type="", activity=0) to get information for the activity intervals
 
 __[Trends](#trends)__
 * GC.season(all=FALSE, compare=FALSE) to get season details
@@ -1001,6 +1002,28 @@ e.g. Mean-max for an activity:
  $ apower : num  559 531 519 506 ...
  $ xpower : num  340 339 338 338 ...
 > 
+```
+
+### GC.activity.intervals(type="", activity=0)
+
+Information for the intervals of the requested type (all by default) in activity (current by default) is returned as a data.frame with columns for name, type, start/stop in seconds, color, selected and all the interval metrics.
+
+The following example uses this information to plot power/cadence in the current activity, but only for the samples corresponding to the intervals selected in the side bar:
+
+```
+laps <- GC.activity.intervals()
+act <- GC.activity()
+
+# cond is a boolean vector to mark samples in selected intervals
+cond <- (act$seconds<0)
+for(i in 1:dim(laps)[1]) {
+    if (laps$selected[i]) {
+        cond <- cond | ((act$seconds>=laps$start[i]) & (act$seconds<laps$stop[i]))
+    }
+}
+
+plot(act$power[cond], act$cadence[cond])
+title(main="Power/Cadence for Selected Intervals", ylab = "RPM", xlab = "Watts")
 ```
 
 ## Trends
