@@ -473,7 +473,7 @@ This allows to retrieve xdata series group names when name="" or the individual 
 
 ### GC.xdataSeries(name, series, activity=None)
 
-This allows to retrieve xdata series specified by its group and series name on its own sampling interval, for example to retrieve R-R intervals from HRV data:
+This allows to retrieve xdata series specified by its group and series name on its own sampling interval, "secs" and "km" are used to retrieve the time and distance base, for example to retrieve R-R intervals from HRV data:
 
 ```
 >>> print(list(GC.xdataNames('HRV', 'R-R')))
