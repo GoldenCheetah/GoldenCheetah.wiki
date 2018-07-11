@@ -31,7 +31,7 @@ Most of the configuration is self-explanatory (like defining User/Password). The
 
 * Twitter
 
-* [Strava](https://github.com/GoldenCheetah/GoldenCheetah/wiki/strava.md)
+* [Strava](wiki/strava.md)
 
 * Cycling Analytics
 
