@@ -31,7 +31,7 @@ Most of the configuration is self-explanatory (like defining User/Password). The
 
 * Twitter
 
-* [Strava](wiki/strava.md)
+* [Strava](strava.md)
 
 * Cycling Analytics
 
