@@ -128,8 +128,7 @@ No. It is something we may add in v3.2
 
 ### Can I delete an athlete and all his/her data?
 
-No. It must be done manually by removing the athlete directory via the operating
-system. Please ensure you do this when GoldenCheetah is not running.
+Yes. From the choose cyclist dialog at startup you can delete an athlete and all their data. Beware, this cannot be undone.
 
 
 
