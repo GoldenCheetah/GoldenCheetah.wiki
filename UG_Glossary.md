@@ -9,7 +9,7 @@
 
 `Tau` : your rate of replenishing your W' stores.
 
-`Endurance index` : the ratio of W' to CP.
+`Endurance index` : the ratio of W' to CP, it was introduced as Endurance Parameter Ratio in Fukuba Y., Whipp B.J. (1996) The “Endurance Parameter Ratio” of the Power-Duration Curve and Race Variation Strategy for Distance Running.
 
 `P-max` : maximal power over one full rotation of the cranks.
 
