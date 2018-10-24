@@ -202,8 +202,9 @@ A summary chart is chart with fixed structure, which displays a summary about th
 * Contents Section are:
   * Totals, Average, Maximums, Metrics, Model information - the 'Metrics' shown are configurable through 'Preferences' -> 'Metrics' -> 'Summary'
   * Athlete Best - the fields shown are configurable through 'Preferences' 
-  * Power Zones - the power zones as configured in 'Preferences', considering the 'Date Range' settings (as far as they fit to the date ranges in your power zone settings)
-  * Heart Rate Zones - the heart rate zones as configured in 'Preferences', considering the 'Date Range' settings (as far as they fit to the date ranges in your power zone settings)
+  * Power Zones - the power zones as configured in 'Preferences', considering the 'Date Range' settings (as far as they fit to the date ranges in your power zone settings) for Cycling or Running, displayed only when all the involved activities are Rides or Runs, use a sport filter if you have mixed activities.
+  * Heart Rate Zones - the heart rate zones as configured in 'Preferences', considering the 'Date Range' settings (as far as they fit to the date ranges in your heart rate zone settings) for Cycling or Running, displayed only when all the involved activities are Rides or Runs, use a sport filter if you have mixed activities.
+  * Pace Zones - the pace rate zones as configured in 'Preferences', considering the 'Date Range' settings (as far as they fit to the date ranges in your pace zone settings) for Running or Swimming, displayed only when all the involved activities are Runs or Swims, use a sport filter if you have mixed activities.
   * "##" Activities - activity list - the fields shown are configurable through 'Preferences' -> 'Metrics' -> 'Summary'
 
 * Configuration of 'Summary' chart itself offers:
