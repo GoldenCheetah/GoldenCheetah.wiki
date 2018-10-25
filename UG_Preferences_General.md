@@ -13,7 +13,7 @@ _Note: GoldenCheetah is translated into multiple languages, which you find on th
 
 * `Unit` - this is the Unit of Measurement (Metric or Imperial), which is used across GoldenCheetah (for all Athletes) in metrics calculation and display
 
-* `Use Garmin Smart Recording / Smart Recording Threshold (sec)` - Garmin devices have a feature called 'Smart Recording', where data points are not stored per second, but in variable intervals. In order to read such files and understand how to handle the gaps, GoldenCheetah can fill such gaps (by interpolating the missing data points). To enable this you need to activate 'Use Garmin Smart Recording' and defined the threshold (in seconds) upto which GoldenCheetah shall consider a data gap to be a smart recording gap - which then is filled. If 'Use Garmin Smart Recording' is off - gaps are left intact.
+* `Use Garmin Smart Recording / Smart Recording Threshold (sec)` - Garmin devices have a feature called 'Smart Recording', where data points are not stored per second, but in variable intervals. In order to read such files and understand how to handle the gaps, GoldenCheetah can fill such gaps (by interpolating the missing data points). To enable this you need to activate 'Use Garmin Smart Recording' and to define the threshold (in seconds) upto which GoldenCheetah shall consider a data gap to be a smart recording gap - which then is filled. If 'Use Garmin Smart Recording' is off - gaps are left intact.
 
 _Note: A recommendation is NOT too use any of such smart-recording features. Constant recording is the best way to obtain proper analysis results - not only on GoldenCheetah, but also in other analysis tools_
 
