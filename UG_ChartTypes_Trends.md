@@ -168,7 +168,7 @@ You can show the theoretical CP curve, based on one of GoldenCheetah's models, b
 
 This chart type allows to show the distribution of either 'Activity Data Samples' or 'Activity Metric' in different dimensions. 
 
-![Distribution - Activity Data](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Distribution - Activity Data Samples.jpg)
+![Distribution - Activity Data](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Distribution%20-%20Activity%20Data%20Samples.jpg)
 
 When choosing 'Activity Data Samples' the selected data series applies to the X-Axis, where the time is shown on the Y-Axis:
 
@@ -191,7 +191,7 @@ _Note: 'Bin width', 'Shade Zones' and 'Show in Zones' are also available in the 
 
 ***
 
-![Distribution - Activity Metrics](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Distribution - Activity Metrics.jpg)
+![Distribution - Activity Metrics](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Distribution%20-%20Activity%20Metrics.jpg)
 
 When choosing 'Activity Metrics' you can select both X-Axis and Y-Axis metrics from the provided lists. Besides the metrics the only other parameter is the `Color` for drawing and the `Bin width` (like before).
 
