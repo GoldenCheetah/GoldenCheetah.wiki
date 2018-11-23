@@ -1,4 +1,4 @@
-**MATHS FUNCTIONS**
+## MATHS FUNCTIONS
 
 Each of the maths functions returns a high precision value (double), where acos, atan et al return the arc cosine, tan etc and the acosh, atanh return the arc cosine of the hypoteneuse etc.
 
@@ -26,7 +26,7 @@ The exp() functions returns e raised to the power of p1. Lastly, isinf returns t
 * isinf(p1)
 * isnan(p1)
 
-**LIST / VECTOR REDUCE FUNCTIONS**
+## LIST / VECTOR REDUCE FUNCTIONS
 
 Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) would return 6. You can also supply a vector or list of vectors to reduce them.
 
@@ -37,16 +37,16 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * count(...) - return a count of values supplied
 * which(cond, ...) - filter the values returning a vector containing values that meet the condition cond. The condition references 'x' to evaluate for each supplied value e.g. which(x>0, 1,2,-1) would return a vector containing the values 1 and 2, but not -1 since it is not greater than zero.
 
-**MODEL FUNCTIONS**
+## MODEL FUNCTIONS
 * estimate(model, (cp|ftp|w'|pmax|x))
 * vdottime(VDOT, distance)
 
-**MEAN MAX and ZONE FUNCTIONS**
+## MEAN MAX and ZONE FUNCTIONS
 * best(...)
 * tiz(...)
 * besttime(distance[km]) - result is seconds
 
-**PMC FUNCTIONS**
+## PMC FUNCTIONS
 * lts(p1)
 * sts(p1)
 * sb(p1)
@@ -55,16 +55,16 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * tsb
 * atl
 
-**SET/UNSET FUNCTIONS**
+## SET/UNSET FUNCTIONS
 * set(symbol, value, filter) - set 'symbol' to 'value' for activities that match 'filter', e.g. set(Sport, "Bike", "Data contains 'P'")
 * unset(symbol, filter) - clear 'symbol' for activities that match 'filter'
 * isset(symbol) - if 'symbol' is set to nonzero or non-blank returns true
 
-**DATA PROCESSOR FUNCTIONS**
+## DATA PROCESSOR FUNCTIONS
 * autoprocess(filter) - run filters configured as automatic/import on activities selected by the filter parameter.
 * postprocess(processor, filter) - run the specified processor on activities selected by the filter parameter,  the processor parameter is the data processor name in English as an string constant.
 
-**CONFIGURED PARAMETERS**
+## CONFIGURED PARAMETERS
 * config(cranklength)
 * config(cp)
 * config(w)
@@ -78,22 +78,22 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * config(rhr)
 * config(units)
 
-**DAILY MEASURES ACCESS**
+## DAILY MEASURES ACCESS
 * measure(date, "group", "field") - group can be Body or Hrv in v3.5 and field depends on group, for example WeightKg for Body and RMSSD for Hrv, all valid combinations are offered by the auto-completer.
 
-**PERFORMANCE TESTS**
+## PERFORMANCE TESTS
 * tests() - returns the number of intervals in the activity that are marked as performance tests.
 
-**HIGH PRECISION CONSTANTS**
+## HIGH PRECISION CONSTANTS
 * const(e)
 * const(pi)
 
-**DATE RANGE SELECTION**
+## DATE RANGE SELECTION
 
 * daterange(start)
 * daterange(stop)
 
-**RIDE SAMPLE DATA**
+## RIDE SAMPLE DATA
 
 * SECS
 * CADENCE
@@ -135,7 +135,7 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * LEFTPPPE
 * RIGHTPPPE
 
-**BUILT-IN METRICS**
+## BUILT-IN METRICS
 
 * __1_min_Peak_Pace__ -	1 min Peak Pace
 * __1_min_Peak_Pace_Swim__ -	1 min Peak Pace Swim
@@ -444,7 +444,7 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * __xPower__ -	xPower is an estimate of the power that you could have maintained for the same physiological 'cost' if your power output had been perfectly constant, similar to NP.
 * __xPower_Swim__ -	Swimming power normalized for variations in speed as defined by Dr. Skiba in the SwimScore algorithm
 
-**OPERATORS**
+## OPERATORS
 
 Operators are the glue to building meaningful expressions
 * + - / * ^ arithmetic operators evaluate to a numeric value
@@ -453,9 +453,9 @@ Operators are the glue to building meaningful expressions
 * matches contains startsWith endsWith string comparisons evaluate to true or false
 * x ? a : b evaluates to a if x is non-zero, otherwise b
 
-**VERSION 3.4 UPDATES**
+## VERSION 3.4 UPDATES
 
-*User Metrics*
+### User Metrics
 
 We have introduced the ability to define your own metrics, by writing code to perform calculations against a workout. The user defines some named expressions (user functions) that are called on certain conditions:
 
@@ -471,7 +471,7 @@ In 3.4.1 we also added the following user metric functions, useful when working 
 
 All the named functions are optional, but if no value { } function is defined the metric will always be zero.
 
-*New language syntax*
+### New language syntax to access extra and developer series
 
 * XDATA("name","series", sparse|repeat|interpolate|resample) - gets access to any xdata series.
 * XDATA(..) will return true/false when filtering rides to indicate if the xdata is present in the activity.
@@ -494,9 +494,9 @@ This is NOT a regular expression, it is the same format of pattern used to match
 * name { ... } a named expression that can be called e.g. fn { p <- 1; } called as fn()
 * bestime(x) returns the fastest time (seconds) to cover distance x (km)
 
-**VERSION 3.5 UPDATES**
+## VERSION 3.5 UPDATES
 
-*Scripting with Python*
+### Scripting with Python
 
 From version 3.5 onwards it is possible to embed code using Python. This is done by inserting code between ```%%python``` and ```%%``` .
 
