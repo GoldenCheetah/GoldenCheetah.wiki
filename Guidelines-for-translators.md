@@ -46,7 +46,16 @@ At startup GoldenCheetah uses the configured language (Tools->Options->Language 
 
 ## How to contribute your translation?
 
-Once your work is complete and tested you can contribute the .ts file to be incorporated to the source distribution and in the next builds, only that file is needed and you can open a [new issue on github](https://github.com/GoldenCheetah/GoldenCheetah/issues/new) to attach the compressed (zip) file or, preferentially but not required, you can use git to generate a github pull request.
+Once your work is complete and tested you can contribute the .ts file to be incorporated to the source distribution and in the next builds, only that file is needed and you can open a [new issue on github](https://github.com/GoldenCheetah/GoldenCheetah/issues/new) to attach the compressed (zip) file or, 
+
+## How update the translation files to consider new texts?
+
+When new texts are included or modified in the source code existing translation files can be updated to include them preserving existing translations:
+```
+cd src
+lupdate src.pro
+```
+If some texts cannot be translated even after updating translation files report the issue for developers to fix it.
 
 ## How to add a new language?
 
