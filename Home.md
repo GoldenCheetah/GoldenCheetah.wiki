@@ -23,6 +23,5 @@ To search the Wiki pages use the search bar at the top and navigate to "Wikis" i
 
 ## GoldenCheetah Website
 * [Main Website](http://www.goldencheetah.org/)
-* [Developer's Guide](http://www.goldencheetah.org/developers-guide.html)
-* [User's Guide](http://www.goldencheetah.org/users-guide.html)
-* [Download Versions](http://www.goldencheetah.org/download.html)
+* [Tutorials](http://www.goldencheetah.org/#section-tutorials)
+* [Download Versions](http://www.goldencheetah.org/#section-download)
