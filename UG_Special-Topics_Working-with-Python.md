@@ -11,7 +11,7 @@ The Python chart is introduced with v3.5 of GoldenCheetah. The chart can be adde
 We recommend using `pip' to install and manage python modules and expect the pip module to have been installed. We highly recommend installing this following modules since they are assumed to be available when developing charts:
 
 Integration
-* sip
+* sip (required to access the GoldenCheetah API described below)
 
 Data processing
 * numpy
