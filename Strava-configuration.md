@@ -1,4 +1,7 @@
 ## Strava Configuration
+
+**Note: the following instructions are intended to help when building from source, not to access Strava from official builds.**
+
 ### Add golden cheetah app to Strava API
 Go to [https://www.strava.com/settings/api](https://www.strava.com/settings/api)
 
