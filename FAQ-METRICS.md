@@ -136,3 +136,13 @@ metrics can be defined too (based upon all ride data).
 
 Yes. From v3.3 we have an API to access almost all data within GC, see the special
 topic on the Restful API. (https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_REST-API-documentation)
+
+### Why TSS, IF and NP are not available anymore?
+
+Training Peaks have asked that their trademarks are removed, so starting with v3.5 the 3 metrics in question were renamed:
+
+* TSS -> BikeStress (its only relevant to Bike rides, not all training)
+* IF -> BikeIntensity (its only relevant to Bike rides)
+* NP -> IsoPower (its relevant to all power)
+
+For backward compatibility the original names still work for existing charts but for new ones it is recommended to use the new names or to switch to Skiba's BikeScore, RelativeIntensity and xPower which are similar by design.
