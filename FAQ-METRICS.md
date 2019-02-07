@@ -145,4 +145,4 @@ Training Peaks have asked that their trademarks are removed, so starting with v3
 * IF -> BikeIntensity (its only relevant to Bike rides)
 * NP -> IsoPower (its relevant to all power)
 
-For backward compatibility the original names still work for existing charts but for new ones it is recommended to use the new names or to switch to Skiba's BikeScore, RelativeIntensity and xPower which are similar by design.
+For backward compatibility the original names still work for existing charts but, for new ones, it is recommended to use the new names or to switch to Skiba's BikeScore, RelativeIntensity and xPower which are similar by design.
