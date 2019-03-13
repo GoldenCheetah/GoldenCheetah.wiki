@@ -2,3 +2,8 @@ If you are using Ubuntu or a similar Linux distribution and video playback doesn
 ```
 $ sudo /usr/lib/vlc/vlc-cache-gen -f /usr/lib/vlc/plugins/
 ```
+
+For v3.5 Linux AppImage builds you need to install vlc 2.2.8 and set the VLC_PLUGIN_PATH environment variable accordingly, s.t.:
+```
+export VLC_PLUGIN_PATH=/usr/lib/x86_64-linux-gnu/vlc/plugins/
+```
