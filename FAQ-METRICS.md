@@ -9,7 +9,7 @@ the ride and therefore the training stress of the ride.
 
 In practice, NP and xPower are largely the same, whilst Daniels EqP place much higher
 emphasise on upper intensity work. For more info on xPower see Dr Skiba's paper on BikeScore
-<http://www.physfarm.com/bikescore.pdf>
+<http://perfprostudio.com/webhelp/studio/scr/BikeScore.htm>
 
 
 
