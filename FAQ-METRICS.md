@@ -146,3 +146,7 @@ Training Peaks have asked that their trademarks are removed, so starting with v3
 * NP -> IsoPower (its relevant to all power)
 
 For backward compatibility the original names still work for existing charts but, for new ones, it is recommended to use the new names or to switch to Skiba's BikeScore, RelativeIntensity and xPower which are similar by design.
+
+### Why my Stress metrics (TSS/TriScore/TRIMPS/etc.) are zero?
+
+Stress metrics typically depend on some measure of intensity (Power, Pace, HR, etc.) and some intensity reference (CP, CV, LTHR, etc.), they can be zero due to the lack of the data required (this can be verified at the Editor tab) or due to the lack of reference settings for the date of the activity (See https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
