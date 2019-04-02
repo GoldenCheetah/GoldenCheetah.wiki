@@ -41,6 +41,7 @@
 * [Can you calculate gradient, virtual power or other derived series from the ride data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#Can-you-calculate-gradient-virtual-power-or-other-derived-series-from-the-ride-data)
 * [Can I export metrics or access the metric database GC uses?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#Can-I-export-metrics-or-access-the-metric-database-GC-uses)
 * [Why TSS, IF and NP are not available anymore?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-tss-if-and-np-are-not-available-anymore)
+* [Why my Stress metrics (TSS/TriScore/TRIMPS/etc.) are zero?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-my-stress-metrics-tsstriscoretrimpsetc-are-zero)
 
 
 ## DATA
