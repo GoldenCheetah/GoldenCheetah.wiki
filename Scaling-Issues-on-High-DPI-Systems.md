@@ -1,0 +1,3 @@
+GoldenCheetah v3.5 has font scaling on Preferencs > Appearance, but on Windows 10 some issues remain on Summary chart and  the mini-calendar in Activities view, to solve them, from the context menu on the GoldenCheetah shortcut, select properties and change high DPI settings to Override high DPI scalling / Scaling perfomed by System as shown below:
+
+![](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/wiki/WindowsHighGDPISettings.png)
