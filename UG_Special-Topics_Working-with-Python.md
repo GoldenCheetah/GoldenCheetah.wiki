@@ -4,9 +4,18 @@
 
 # Using the Python Chart
 
-The Python chart is introduced with v3.5 of GoldenCheetah. The chart can be added to the activity view and the trend view. We build binaries using Python v3.x and are only compatible with this release tree, we do not support embedded use of Python 2.7.
-Currently major and minor Python version (s.t. 3.6) must match the one reported in Help > About > Versions.
+Python chart is introduced with v3.5 of GoldenCheetah and it can be used in activity view and trend view.
+
+We build binaries using Python v3.x and they are only compatible with this release, we do not support embedded use of Python 2.7. Currently major and minor Python version (s.t. 3.6) must match the one reported in Help > About > Versions.
+
 If Python is not installed in (OS dependent) standard locations or present in PATH, the location needs to be configured in Preferences before to enable Python integration.
+
+The path you need to configure Python in GoldenCheetah can be obtained running the Python interpreter and executing the following commands:
+```
+import sys
+sys.exec_prefix
+```
+After you configure Python in GoldenCheetah, restart GoldenCheetah and check Python is recognized in Help > About > Versions.
 
 ## Recommended Modules and use of pip
 
