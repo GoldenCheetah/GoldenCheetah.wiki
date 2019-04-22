@@ -724,16 +724,18 @@ print(pd.DataFrame(power3hr))
 34 2017-12-03 07:51:41        138.638855
 ```
 
-### GC.seasonPmc(all=False, metric="TSS")
+### GC.seasonPmc(all=False, metric="BikeStress")
 
 To fetch PMC metrics for the currently selected date range, or all dates if all=True, this method returns a data.frame containing columns for all the PMC metrics series and additionally a date column.
 
-You can specify a metric to use (TSS is used by default).
+R and Python PMC functions build on from 0 for the selected date range (or all dates when all=True), which is different from what the Metrics Trends chart does.
+
+You can specify a metric to use (BikeStress is used by default).
 
 Example:
 
 ```
-pmc = seasonPmc(metric="TriScore")
+pmc = GC.seasonPmc(metric="TriScore")
 print(pmc.keys())
 dict_keys(['rr', 'lts', 'date', 'sb', 'stress', 'sts'])
 import pandas as pd
