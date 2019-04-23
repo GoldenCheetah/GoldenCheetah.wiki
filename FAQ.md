@@ -59,6 +59,7 @@
 * [Can I use GC to convert data from one format to another on the command line?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Can-I-use-GC-to-convert-data-from-one-format-to-another-on-the-command-line)
 * [Can I delete an athlete and all his/her data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Can-I-delete-an-athlete-and-all-hisher-data)
 * [How do I share data using Google Drive?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#How-do-I-share-data-using-Google-Drive)
+* [Why some data series are missing when I synchronize from Strava?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#why-some-data-series-are-missing-when-i-synchronize-from-strava)
 
 ## UPLOADING AND DOWNLOADING
 
