@@ -155,4 +155,4 @@ The athlete can now control exactly what data the coach has access to and revoke
 
 ### Why some data series are missing when I synchronize from Strava?
 
-The Strava Synchronization feature introduced in GoldenCheetah v3.5 uses [Strava API](https://developers.strava.com/docs/reference/#api-models-StreamSet) to download activities, the data streams available currently are limited and they don't include L/R Balance, Running Power, etc.
+The Strava Synchronization feature introduced in GoldenCheetah v3.5 uses [Strava API](https://developers.strava.com/docs/reference/#api-models-StreamSet) to download activities, the data streams available currently are limited and they don't include L/R Power, Running Power, Swimming Lengths, etc.
