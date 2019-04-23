@@ -152,3 +152,7 @@ __Coach Side__
 * Synchronize the data via the GoldenCheetah share menu item for Google Drive
 
 The athlete can now control exactly what data the coach has access to and revoke the access at any point by simply removing access to one or more email address on his end in Google Drive. The athlete can also share the data with more coaches/friends should he want to.
+
+### Why some data series are missing when I synchronize from Strava?
+
+The Strava Synchronization feature introduced in GoldenCheetah v3.5 uses [Strava API](https://developers.strava.com/docs/reference/#api-models-StreamSet) to download activities, the data streams available currently are limited and they don't include L/R Balance, Running Power, etc.
