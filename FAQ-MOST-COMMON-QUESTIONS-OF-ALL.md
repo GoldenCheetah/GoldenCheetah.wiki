@@ -89,6 +89,11 @@ When you start GoldenCheetah from the command line you need to pass a parameter 
 $ GoldenCheetah -platform windows:dpiawareness=0
 ```
 
+GoldenCheetah v3.5 has font scaling on Preferencs > Appearance, but on Windows 10 some issues remain on Summary chart and  the mini-calendar in Activities view, to solve them, from the context menu on the GoldenCheetah shortcut, select properties and change high DPI settings to Override high DPI scalling / Scaling perfomed by System as shown below:
+
+![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/7e788aa50cef23b5fe16940e19bf3f2515cc4783/doc/wiki/WindowsHighDPISettings.png)
+
+
 #### Linux
 
 Since Qt 5.6, Qt 5 applications can be instructed to honor screen DPI by setting the ```QT_AUTO_SCREEN_SCALE_FACTOR``` environment variable, for example by creating a file ```/etc/profile.d/qt-hidpi.sh```
