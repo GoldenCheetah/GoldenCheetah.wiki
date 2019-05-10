@@ -107,7 +107,7 @@
 ## Troubleshooting
 
 * [Network connectivity issues on Windows 10 for eg. Strava, Todays Plan](Windows-10-Connectivity-Issues)
-* [Disable R or Python](Disable-R-Or-Python)
+* [Possible Startup crashes due to incompatible versions of R or Python](Disable-R-Or-Python)
 * [3.2 Folder Structure Upgrade reports Errors - what to do now?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide)
 * [VLC Video Playback Doesn't Work](https://github.com/GoldenCheetah/GoldenCheetah/wiki/VLC-Troubleshooting)
 * [ANT+/BTLE pairing not working](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
