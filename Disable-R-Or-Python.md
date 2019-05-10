@@ -4,7 +4,7 @@ This is often due to running a version of GoldenCheetah which is not compatible 
 
 At startup, pass the following on the command line (or in the shortcut parameters on Windows).
 
-* ```--no--R``` to disable embedded R
+* ```--no-R``` to disable embedded R
 * ```--no-python``` to disable embedded Python
 
 In addition, once you are up and running you can disable these permanently in preferences.
