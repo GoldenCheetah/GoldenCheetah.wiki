@@ -9,3 +9,9 @@ Create a file "_/etc/udev/rules/powertap.rules_" containing the following line:
 `SYSFS{idVendor}=="0403", SYSFS{idProduct}=="6001", MODE="666", GROUP="plugdev"`
 
 (Many thanks to Gary Smith for providing this information.)
+
+If you have a Joule GPS/GPS+ device add the following line:
+
+`SYSFS{idVendor}=="0403", SYSFS{idProduct}=="6015", MODE="666", GROUP="plugdev"`
+
+(Thanks to Wink Saville for this information)
