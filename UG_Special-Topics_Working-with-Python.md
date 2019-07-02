@@ -597,7 +597,7 @@ GC.webpage(f)
 To showcase the possibility with python charts and the use of [plotly](https://plot.ly/python/).
 This chart shows the average power of every USER interval, the color of the bar represents the color of the power zone. Furthermore a percentage of your CP at the time of the activity, distance and duration is annotated 
 ```
-# This chart plots for every USER interval the average power the athlete has produces
+# This chart plots for every USER interval the average power the athlete has produced
 import bisect
 import plotly
 import plotly.graph_objs as go
