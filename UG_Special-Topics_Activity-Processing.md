@@ -79,6 +79,12 @@ It takes a single parameter:
 
 * `Absolute Max` - this defines an absolute value for heart rates, and will smooth any values above this absolute value that have been identified as being anomalies (i.e. at odds with the data surrounding it).
 
+## Edit tool: Fix Lap Swim from Length Data
+
+Occasionally swim watches can fail to detect a lap or add an extra one, the process to fix this has 2 steps:
+1. via Edit SWIM tab add or remove lengths and correct length TYPE/DURATION/STROKES, there is no need to fix the accumulated Time and Distance (columns 1 and 2) since the fix tool will recompute these, pause lengths (Type=0) are used to mark start/end of laps.
+2. run Edit->Fix Lap Swim from Length Data, Pool Length parameter can be left to 0 if Pool Length was correctly configured and imported, otherwise you can specify the value here, all second-by-second samples will be recreated based on length-by-length info and laps marked using pause lengths, all metrics will be automatically recomputed.
+
 ## Edit tool: Set SmO2/tHb from Speed and Cadence
 
 When recording from the Moxy in Speed and cadence mode the SmO2 and tHb data is sent as cadence and speed respectively. This tool will update the activity file to move the values from speed and cadence into the Moxy series.
