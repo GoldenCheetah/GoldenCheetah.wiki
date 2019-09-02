@@ -2,7 +2,7 @@ General: UI Layout and terminology (Version 3.2)
 ***
 Before you start using GoldenCheetah let's get familiar with the general UI concept / screen layout and the terminology used for the different sections of the screen. This will help you in walking through the further documentation.
 
-The good news - the UI Layout and user interaction is basically the same on all GoldenCheetah views. But each view has his specific purpose and thus deviates in the content shown to the user.
+The good news - the UI Layout and user interaction is basically the same on all GoldenCheetah views. But each view has its specific purpose and thus deviates in the content shown to the user.
 
 ![Main Window Elements](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/UILayout_MainWindowElements.JPG)
 
@@ -16,14 +16,14 @@ _Note:_ The 'Menu Bar' layout and content is the same for all views and not conf
 More information on the 'Menu Bar' and the different menu functions is provided here: [Menu Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
 
 ### Tool Bar 
-The 'Tool Bar' contains buttons to get quick access to functions that also available within the menu bar. We place them in the 'Tool Bar' because they are used very commonly, and it is handy to be able to get at them quickly and easily.
+The 'Tool Bar' contains buttons to get quick access to functions that are also available within the menu bar. We place them in the 'Tool Bar' because they are used very commonly, and it is handy to be able to get at them quickly and easily.
 
 _Note: The 'Tool Bar' layout and content is the same for all views and not configurable._
 
 More information on the 'Tool Bar' and the available functions is provided here: [Tool Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool-Bar_Functions)
 
 ### Scope Bar
-The 'Scope Bar' is used to select the GoldenCheetah view. Each view offers different functionality as their names suggest. 
+The 'Scope Bar' is used to select the GoldenCheetah view. Each view offers different functionality, as their names suggest. 
 
 _Note: The 'Scope Bar' layout and content is the same for all views and not configurable._
 
@@ -48,7 +48,7 @@ More information on the 'Side Bar' in general and the variants per view is provi
 
 ### Compare Pane
 
-The 'Compare Pane' appears at the lower border of the 'Main View' - if activated. It allows comparison of date ranges or activities and intervals (dependent whether you are on 'Trends' or 'Activities'). In 'Diary' and 'Train' the 'Compare Pane' is not available.
+The 'Compare Pane' appears at the lower border of the 'Main View' - if activated. It allows comparison of date ranges or activities and intervals (depending on whether you are on 'Trends' or 'Activities'). In 'Diary' and 'Train' the 'Compare Pane' is not available.
 
 More information on the 'Compare Pane' in general and the variants per view is provided here: [Compare Pane: General handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)
 
