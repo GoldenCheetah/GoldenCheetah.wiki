@@ -81,6 +81,8 @@
 * [I want to plot month -1,-2 and -3 how do I do that?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#I-want-to-plot-month--1-2-and--3-how-do-I-do-that)
 * [How should I use Aerolab?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#How-should-I-use-Aerolab)
 * [My map doesn't show?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#My-map-doesnt-show)
+* [My map shows 'For Development Purpose Only']
+(https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#my-map-shows-for-development-purpose-only)
 * [What is the treemap plot used for?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#What-is-the-treemap-plot-used-for)
 * [Can I change the colors in plot x ?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#Can-I-change-the-colors-in-plot-x-)
 * [How do you zoom in on a chart?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#How-do-you-zoom-in-on-a-chart)
