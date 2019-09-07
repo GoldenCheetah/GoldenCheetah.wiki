@@ -50,6 +50,10 @@ This is most likely because you have a proxy that requires authentication or ses
 details. We do not have sophisticated support for internet proxy servers. We will
 re-use the operating system settings where they are configured.
 
+### My map shows 'For Development Purpose Only'
+Due the change of the license model of Goolge the message 'For Development Purpose Only' is shown. Which is meaning no longer a default API can be used to render the map you either obtain you own google API key and insert that in the chart settings or change the chart settings to OpenStreetMap, shown in the figure below.
+
+<TODO add image >
 
 
 ### What is the treemap plot used for?
