@@ -51,7 +51,8 @@ details. We do not have sophisticated support for internet proxy servers. We wil
 re-use the operating system settings where they are configured.
 
 ### My map shows 'For Development Purpose Only'
-Google has changed the licensing of maps. In v3.5 you can change the maps provider to OpenStreetMap (OSM) or add you Google API key if you prefer so, all in map chart properties.
+
+Google has changed the licensing of maps. In v3.5 you can change the maps provider to OpenStreetMap (OSM), or add your Google API key if you prefer so, in map chart properties.
 
 ### What is the treemap plot used for?
 
