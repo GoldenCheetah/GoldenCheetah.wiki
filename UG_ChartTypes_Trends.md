@@ -24,7 +24,7 @@ The first screen of the dialog box to add a 'Metric Trends' chart are the basic 
 * [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific 'Search/Filter' criteria 
 * [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific 'Date Range' settings
 * `Group by` - defines the default grouping setting of the metrics - you can interactively change the grouping when displaying the chart
-* `Data Table` - if checked, not curves, but a table with the data / curve values used is shown
+* `Data Table` - if checked, not curves, but a table with the data / curve values used is shown. **Note:** table rows are truncated to the shortest data series, unlike the curves plot, there is no zero padding.
 * `Show Stack` - if checked, the different curves are shown separately one above the other (see also 'Stack Zoom')
 * `Shade Zones` - if checked / and the chart has a power related metrics - shows the power-zones
 * `Show Legend` - if checked, shows the legend of the curves included in the chart
