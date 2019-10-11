@@ -8,7 +8,7 @@ After creating your first athlete, GoldenCheetah will by default start with open
 * open the selected athlete in a separate window (or)
 * open the selected athlete as separate "tab" in the same window
 
-You can see all athletes available in your athlete library when choosing `Open Window` or `Open Tab`. Athletes, which are already opened (either in a separate window, or on a tab) are "light grey" and are not selectable any more.
+You can see all athletes available in your athlete library when choosing `Open Window` or `Open Tab`. Athletes, which are already opened (either in a separate window, or on a tab) are "light grey" and are not selectable any more. There you can also delete an Athlete and his/her data.
 
 You can also create a new athlete in the active athlete library here. The other functions (Close, Quit) are self-explanatory. 
 
