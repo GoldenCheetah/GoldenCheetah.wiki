@@ -33,7 +33,7 @@ Even when these files are text and could be modified using any text editor there
 
 ## What do you need?
 Install the last development version for your OS from https://github.com/GoldenCheetah/GoldenCheetah/releases to test your work.
-Download the source code from: https://github.com/GoldenCheetah/GoldenCheetah to acess the translation file (at the location listed above)
+Download the source code from the same place to access the translation file (at the location listed above)
 Install QT for your OS from: https://www.qt.io/download/ to use the linguist tool
 
 ## How to translate?
