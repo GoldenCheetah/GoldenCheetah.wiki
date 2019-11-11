@@ -108,9 +108,11 @@ As parameter you need to choose the metric for which the Stress shall be calcula
 
 For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#curve-settings)
 
-### User Data
+### Curves - Details - Formula
 
-... to be completed ...
+In this case the curve is generated form a formula written in the same language used for filters, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details and beware all metric values are returned in SI units, independently of unit preferences.
+
+Formulas are computed for each activity and the aggregation method specifies how the computed values for each activity are combined when there are more than one activity for the aggregation period. The value will be zero if no activities are included in the aggregation period (Day/Week/Month/Year).
 
 
 ## Collection Tree Map
