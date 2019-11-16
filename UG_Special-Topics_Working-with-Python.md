@@ -22,7 +22,7 @@ After you configure Python in GoldenCheetah, restart GoldenCheetah and check Pyt
 We recommend using `pip' to install and manage python modules and expect the pip module to have been installed. We highly recommend installing this following modules since they are assumed to be available when developing charts:
 
 Integration
-* sip (__must be version 4.19.x__)
+* sip (__must be version 4.19.x__, e.g. `pip install sip==4.19.8`)
 
 Data processing
 * numpy
