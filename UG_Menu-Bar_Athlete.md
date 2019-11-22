@@ -14,7 +14,7 @@ You can also create a new athlete in the active athlete library here. The other 
 
 For further details on "Athlete library" read [Setting the athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library)
 
-* `Backup Athlete Data` - open a dialog asking for a directory in which is will create a .ZIP file containing all files from the athlete directory of the selected athlete - the .ZIP get the timestamp of creation as file name. The default directory for the backup is the one configured for automatic backups in athlete settings.
+* `Backup Athlete Data` - open a dialog asking for a directory in which is will create a .ZIP file containing all files from the athlete directory of the selected athlete - the .ZIP get the timestamp of creation as file name. The default directory for the backup is the one configured for automatic backups in athlete settings. This folder can be located on a network drive provided it is mounted on the local computer.
 
 BACK: [Menu Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
 
