@@ -17,7 +17,7 @@ Fields which you have to maintain on this view are:
 
 * `Wheelsize` - is the default value for the wheel size in GoldenCheetah used in the 'Train' view (e.g. if not a device specific wheel size is configured) - and the wheel size used in 'Train' view in (some) for which no explicite wheel size can be maintained
 
-* `Auto Backup Folder`- is a folder where GoldenCheetah will store .ZIP files containing the relevant athlete data on closing the Athlete Window. This folder can be located on a network drive provided it is mounted or mapped on the local computer. The number of times a athlete needs to be closed before such an .ZIP file is created has to be maintained in field...
+* `Auto Backup Folder`- is a folder where GoldenCheetah will store .ZIP files containing the relevant athlete data on closing the Athlete Window. This folder can be located on a network drive provided it is mounted on the local computer. The number of times a athlete needs to be closed before such an .ZIP file is created has to be maintained in field...
 * `Auto Backup execution every` <xxx> times - if this value is set to 1 each time you close the athlete a .ZIP file is created - setting it to 0 de-activates the auto backup
 
 _Note_: The backup file contains you activity data, athlete specific configuration,... - but not any /cache files and non of the configuration files which are valid for all athletes_
