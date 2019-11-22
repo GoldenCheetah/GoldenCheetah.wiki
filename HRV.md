@@ -31,6 +31,7 @@ The expected file format is documented [here](https://github.com/GoldenCheetah/G
 R-R data files can be imported from Garmin, Suunto and Polar devices in their native formats (FIT for Garmin, SML for Suunto and HRM for Polar) as standard activity files as explained in [Import Activity Files](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file).
 
 For Garmin Edge devices (like this Edge 830 example), please activate "Log HRV" in [Data Recording Settings](https://www8.garmin.com/manuals/webhelp/edge830/EN-US/GUID-5BF2156B-9740-47F1-A564-FA22D55FDEB1.html): 
+
 ![](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/wiki/HRV-Garmin_Edge_Data_Recording_Settings.bmp)
 
 txt files are also supported, the input text file can include RR interval values in one or two column format. That is, the RR interval values can be given as:  
