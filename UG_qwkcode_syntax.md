@@ -26,10 +26,10 @@ Please add to or correct this as you feel is useful.
 `[Nx]ttt[m or s]@iii-ppp[rttt@rrr-sss]`
 
 e.g.
-4x10@90r3@60 4 time 10 mins at 90 watts followed by 3m at 60 watts
-5x30s@150r30s@70  - 5 times 30seconds at 150 watts followed by 30s at 70 watts
-20m@60-140  - 20 minutes going from 60 watts to 140 watts
-3x5m@200-300r5@300-200 - 3 times 5 minutes ramp from 200 to 300 watts and back.
+4x10@90r3@60 4 time 10 mins at 90 watts followed by 3m at 60 watts  
+5x30s@150r30s@70  - 5 times 30seconds at 150 watts followed by 30s at 70 watts  
+20m@60-140  - 20 minutes going from 60 watts to 140 watts  
+3x5m@200-300r5@300-200 - 3 times 5 minutes ramp from 200 to 300 watts and back.  
 
 A complete workout example;  
 3m@65  
