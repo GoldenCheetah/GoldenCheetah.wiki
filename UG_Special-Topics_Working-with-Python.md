@@ -487,7 +487,7 @@ This allows to retrieve xdata series group names when name="" or the individual 
 This allows to retrieve xdata series specified by its group and series name on its own sampling interval, "secs" and "km" are used to retrieve the time and distance base, for example to retrieve R-R intervals from HRV data:
 
 ```
->>> print(list(GC.xdataNames('HRV', 'R-R')))
+>>> print(list(GC.xdataSeries('HRV', 'R-R')))
 [0.406, 0.405, 0.407, ... , 0.436]
 ```
 
