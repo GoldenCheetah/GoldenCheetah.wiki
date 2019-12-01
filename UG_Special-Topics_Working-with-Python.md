@@ -1000,7 +1000,7 @@ You can specify the measure group to fetch, for v3.5 "Body" and "Hrv" are availa
 Example:
 
 ```
-hrv = seasonMeasures(group="Hrv")
+hrv = GC.seasonMeasures(group="Hrv")
 print(hrv.keys())
 dict_keys(['SDNN', 'HF', 'RMSSD', 'AVNN', 'RecoveryPoints', 'date', 'LF', 'PNN50', 'HR'])
 import pandas as pd
