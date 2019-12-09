@@ -83,13 +83,16 @@ the LTM plots.
 
 From v3.2 we publish binaries using QT5, from v3.3 we only publish binaries using QT5. You must use a QT5 based build on a high resolution display since it has builtin support for such devices. General advice regarding this can be found here: (http://doc.qt.io/qt-5/highdpi.html).
 
+**GoldenCheetah v3.5 has font scaling on Options/Preferences > Appearance**
+
+
 #### Windows
 When you start GoldenCheetah from the command line you need to pass a parameter to it to force text and graphics to be scaled to the higher resolution you have available. This means running:
 ```
 $ GoldenCheetah -platform windows:dpiawareness=0
 ```
 
-GoldenCheetah v3.5 has font scaling on Preferencs > Appearance, but on Windows 10 some issues remain on Summary chart and  the mini-calendar in Activities view, to solve them, from the context menu on the GoldenCheetah shortcut, select properties and change high DPI settings to Override high DPI scalling / Scaling perfomed by System as shown below:
+On Windows 10 some issues remain on Summary chart and  the mini-calendar in Activities view, to solve them, from the context menu on the GoldenCheetah shortcut, select properties and change high DPI settings to Override high DPI scalling / Scaling perfomed by System as shown below:
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/7e788aa50cef23b5fe16940e19bf3f2515cc4783/doc/wiki/WindowsHighDPISettings.png)
 
