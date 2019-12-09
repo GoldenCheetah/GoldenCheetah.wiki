@@ -147,6 +147,19 @@ Training Peaks have asked that their trademarks are removed, so starting with v3
 
 For backward compatibility the original names still work for existing charts but, for new ones, it is recommended to use the new names or to switch to Skiba's BikeScore, RelativeIntensity and xPower which are similar by design.
 
+### Can I use hrTSS or a similar HR based stress metric when my rides don't have power data?
+
+hrTSS is not directly available but there is a HR based metric (TRIMP Zonal Points) which gives similar results and even be customized to your taste using the Trimp k coefficients for each zone in Options/Preferences.
+
+If you want to use a power based stress metric when power data is present, but automatically fallback to HR based stress metric otherwise, you can use TriScore which will use BikeScore when it is greater than zero and TRIMP Zonal Points otherwise.
+
+If you prefer TSS/BikeStress instead of BikeScore, a similar logic can be setup in a total type Custom Metric with this formula:
+```
+{
+    value { BikeStress>0 ? BikeStress : TRIMP_Zonal_Points; }
+}
+```
+
 ### Why my Stress metrics (TSS/TriScore/TRIMPS/etc.) are zero?
 
 Stress metrics typically depend on some measure of intensity (Power, Pace, HR, etc.) and some intensity reference (CP, CV, LTHR, etc.), they can be zero due to the lack of the data required (this can be verified at the Editor tab) or due to the lack of reference settings for the date of the activity which tends to happen when activities older than the first zone range are added (See https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
