@@ -58,6 +58,15 @@ The information can be viewed in the Editor:
 and selecting the R-R Rate curve on the Activity chart.
 The data can also be accessed using the formula XDATA("HRM", "R-R", sparse|repeat|interpolate|resample) in User Data series for the Activity chart and/or in User Metrics.
 
+To plot only filtered R-R data (see below) in Activity chart the following formula can be do that as User Data:
+```
+# R-R in ms replacing "bad" samples with last know good ones
+{
+    if (XDATA("HRV", "R-R?flag", sparse)=1) R_R <- XDATA("HRV", "R-R", sparse);
+    R_R;
+}
+```
+
 Additionally Standard HRV metrics based on R-R data s.t. rMSSD, Fraction of normal RR intervals, Average of all NN intervals, Standard deviation of NN and pNN5 to pNN50 are available as built in metrics. Spectral analysis metrics s.t. LF and HR are not implemented yet.
 
 ## Filtering R-R data and generating HRV measures at rest
