@@ -55,8 +55,7 @@ The information can be viewed in the Editor:
 
 ![](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/wiki/HRV_xData.png)
 
-and selecting the R-R Rate curve on the Activity chart.
-The data can also be accessed using the formula XDATA("HRM", "R-R", sparse|repeat|interpolate|resample) in User Data series for the Activity chart and/or in User Metrics.
+The data can also be accessed using the formula `XDATA("HRM", "R-R", sparse)` in User Data series for the Activity chart and/or in User Metrics.
 
 To plot only filtered R-R data (see below) in Activity chart the following formula can be do that as User Data:
 ```
