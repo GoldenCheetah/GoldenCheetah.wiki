@@ -55,9 +55,9 @@ The information can be viewed in the Editor:
 
 ![](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/wiki/HRV_xData.png)
 
-The data can also be accessed using the formula `XDATA("HRM", "R-R", sparse)` in User Data series for the Activity chart and/or in User Metrics.
+The data can also be accessed using the formula `XDATA("HRM", "R-R", sparse)` as User Data series in the Activity chart and Custom Metrics.
 
-To plot only filtered R-R data (see below) in Activity chart the following formula can be do that as User Data:
+To plot only filtered R-R data (see below) in Activity chart the following formula can be used as User Data:
 ```
 # R-R in ms replacing "bad" samples with last know good ones
 {
