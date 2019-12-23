@@ -4,6 +4,10 @@
 
 The R chart is introduced with v3.4 of GoldenCheetah. The chart can be added to the activity view and the trend view. 
 
+Since R is embedded the runtime must match the versions supported by each release of GoldenCheetah
+* GC v3.4 supports R < 3.4
+* GC v3.5 supports R >= 3.4
+
 This 10 minute tutorial video introduces the R chart and setup and shows it in use.
 
 [![Tutorial](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Rvideo.png)](https://vimeo.com/164812094)
