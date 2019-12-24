@@ -7,4 +7,7 @@ At startup, pass the following on the command line (or in the shortcut parameter
 * ```--no-r``` to disable embedded R
 * ```--no-python``` to disable embedded Python
 
-In addition, once you are up and running you can disable these permanently in preferences.
+Once you are up and running you can disable these permanently in preferences.
+
+In macOS the open command allows to add parameters, for example:
+```$ open /Applications/GoldenCheetah.app --args --no-r```
