@@ -34,7 +34,7 @@ To access activity data the Python script uses the [GC activity API](https://git
 
 Additionally the objects returned by xdataSeries objects support append and remove methods.
 
-### New methods for the Python-API available for custom data processors:
+### New Python-API methods available for custom data processors:
 
 * `GC.deleteActivitySample(index, activity)` to delete standard data rows
 * `GC.deleteSeries(type, activity)` to delete standard data columns
