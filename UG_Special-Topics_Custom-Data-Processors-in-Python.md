@@ -30,3 +30,4 @@ This is handy since it allows to preview the data, both standard and XData, run 
 
 ![Create and Edit Python Fixes](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PythonFixesEdit.png)
 
+To access activity data the Python script uses the [GC activity API](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python#activity), which in the context of a custom data processor is augmented with the ability to modify the objects returned by GC.series  and GC.xdataSeries by assignment to object[index], as shown in the example, since they implement [\_\_setitem__](https://docs.python.org/3/reference/datamodel.html#object.__setitem__).
