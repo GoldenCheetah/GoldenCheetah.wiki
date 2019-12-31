@@ -39,4 +39,4 @@ Additionally the objects returned by xdataSeries support append and remove metho
 * `GC.postProcess(processor)` to execute a data processor (python or builtin)
 * `GC.createXDataSeries(xdata, series, unit)` to create a new XData series
 
-All of them return a bool to indicate success or failure.
+All of them return True or False to indicate success or failure.
