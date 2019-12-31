@@ -38,3 +38,5 @@ Additionally the objects returned by xdataSeries support append and remove metho
 * `GC.deleteSeries(type, activity)` to delete standard data columns
 * `GC.postProcess(processor)` to execute a data processor (python or builtin)
 * `GC.createXDataSeries(xdata, series, unit)` to create a new XData series
+
+All of them return a bool to indicate success or failure.
