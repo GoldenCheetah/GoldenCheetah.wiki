@@ -40,3 +40,68 @@ Additionally the objects returned by xdataSeries support append and remove metho
 * `GC.createXDataSeries(xdata, series, unit)` to create a new XData series
 
 All of them return True or False to indicate success or failure.
+
+## Examples
+
+The following examples were motivated by users requests, the first is a simple one: Garmin 800 devices are slow to start to report temperature so at the start there are several samples without the data which messes some charts, this script search for the first valid temperature data and uses it to fill the missing values from the start:
+
+```
+# pad temperature (assuming -255 == unset)
+activity = GC.activity()
+if ('temperature' in activity.keys()):
+	temp = activity['temperature']
+
+	# find first Temp
+	firstTemp = None
+	for i, a in enumerate(temp):
+		if a != -255:
+			firstTemp = (i, a)
+			break
+	# pad missing vals
+	for i in range(0, firstTemp[0]):
+		temp[i] = firstTemp[1]
+```
+
+This one is slightly more complex, it creates a WEATHER XData series with TEMPERATURE, HUMIDITY, WINDSPEED and WINDHEADING and it adds a Weather record at 15' intervals, the placeholder function getWeatherData it is assumed to use an external service to fetch weather data from date, time and location, for example using https://openweathermap.org/api.
+
+```
+# Get Weather data for date/time and location
+def getWeatherData(when, lat, lon):
+    print("Getting Weather data for:", when, lat, lon)
+    temperature, humidity, windspeed, windheading = 20, 50, 10, 90
+    return (temperature, humidity, windspeed, windheading)
+
+
+# Weather XData series, compatible with FIT Importer
+GC.createXDataSeries("WEATHER","TEMPERATURE", "celsius")
+GC.createXDataSeries("WEATHER","HUMIDITY", "%")
+GC.createXDataSeries("WEATHER","WINDSPEED", "kmh")
+GC.createXDataSeries("WEATHER","WINDHEADING", "degrees")
+
+act_date = GC.activityMetrics()["date"]
+act_time = GC.activityMetrics()["time"]
+from datetime import timedelta
+from datetime import datetime
+
+# Standard activity data to get lat/long
+seconds = list(GC.series(GC.SERIES_SECS))
+lat = GC.series(GC.SERIES_LAT)
+lon = GC.series(GC.SERIES_LON)
+
+# Wheater interval update in seconds
+W_int = 15*60
+
+for idx in range(int(GC.activityMetrics()["Duration"]/W_int)+1):
+    secs = idx * W_int
+
+    # Use service API to get weather data
+    std_idx = seconds.index(secs)
+    when = datetime.combine(act_date, act_time) + timedelta(seconds=secs)
+    te, hu, ws, wh = getWeatherData(when, lat[std_idx], lon[std_idx]) 
+
+    GC.xdataSeries("WEATHER", "secs").append(secs)
+    GC.xdataSeries("WEATHER","TEMPERATURE")[idx] = te
+    GC.xdataSeries("WEATHER","HUMIDITY")[idx] = hu
+    GC.xdataSeries("WEATHER","WINDSPEED")[idx] = ws
+    GC.xdataSeries("WEATHER","WINDHEADING")[idx] = wh
+```
