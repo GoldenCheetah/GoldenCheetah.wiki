@@ -5,7 +5,5 @@
   * [[Strava Configuration]]
 * [[Guidelines for translators]]
 * [[Dev Howto - Ubuntu 17.10 and QtCreator (debug mode) setup]]
-
-## Windows
 * [[Building Golden Cheetah for Windows]]
 
