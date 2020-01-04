@@ -4,7 +4,7 @@
 
 To search the Wiki pages use the search bar at the top and navigate to "Wikis" in the left column.
  
-## [User's Guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide) based on version 3.2 (partly upgrade to 3.3)
+## [User's Guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide) based on version 3.2 (partly upgrade to 3.5)
   
   * [Site Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map)
   * [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents) 
