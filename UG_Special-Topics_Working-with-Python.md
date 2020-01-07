@@ -1,8 +1,8 @@
 # Working with Python
 
-Python embedding is likely the most powerful and flexible extension to GoldenCheetah, but that flexibility comes with a cost, to use it you need to know or be willing to learn about Python, even to use charts developed by others the minimum is to be able to install Python and to manage Python packages using the standard Python package manager (PIP).
+Python embedding is likely the most powerful and flexible GoldenCheetah's extension, but that flexibility comes with a price; to use it you need to know or be willing to learn about Python. Even to use Python charts developed by others, the minimum is to be able to install Python and manage Python packages using the standard Python package manager (PIP).
 
-Simpler alternatives are available, s.t. in increasing order of facility of use: R Charts, Metrics Trends Charts and User Data/Custom Metrics with formulas and configurable standard charts.
+Simpler alternatives are available, s.t. in decreasing order of complexity: R Charts, Metrics Trends Charts and User Data/Custom Metrics with formulas and configurable standard charts.
 
 ![python chart screenshot]( https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/plotlypythongc.PNG )
 
