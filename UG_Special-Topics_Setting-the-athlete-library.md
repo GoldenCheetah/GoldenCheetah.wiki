@@ -1,4 +1,4 @@
-Special Topics: Setting the athlete library (Version 3.5)
+Special Topics: Setting the athlete library
 ***
 
 Overall GoldenCheetah configuration is explained here: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
