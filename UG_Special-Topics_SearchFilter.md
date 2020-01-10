@@ -133,8 +133,6 @@ The supported `<tiz_series>` are: "power" and "hr"
 
 Example: You want to select all activities, where you have spend 60min or more in power zone 4. This query then looks: `TIZ ( power, 4 ) > 3600`. Again the duration (60min) has to be entered in seconds (3600sec) into the query.
 
-### NEW with 3.2
-
  * `SB` or `TSB`- (Stress Balance / Training Stress Balance) - syntax is `SB(<metric>)` or `TSB(<metric>)`  and returns the PMC value for the metric in question for the date of the activity and therefore allows to select activities based upon PMC data.
 
  * `LTS` or `CTL`- (Long Term Stress / Continuous Training Load ) - syntax is `LTS(<metric>)` or `CTS(<metric>)` and returns the PMC value for the metric in question for the date of the activity and therefore allows to select activities based upon PMC data.
