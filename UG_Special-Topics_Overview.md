@@ -10,7 +10,15 @@ The topics are:
 * [Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - explains how to use the 'Search/Filter' field and the structure of 'Search' queries as well as 'Filter' queries
 * [Activity Processing - Fix/Correct/Adjust](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing) - explains the available correction tools for activity data and how to use them
 * [Weight settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings) - explains where athlete weight data is stored and how the data is used (in case multiple weight values are available)
-* [Other information source](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special%20Topics_Other%20information) - this is a list of links to other valuable information about GoldenCheetah
+* [Heart Rate Variability (HRV)](https://github.com/GoldenCheetah/GoldenCheetah/wiki/HRV)
+* [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
+* [Creating User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics)
+* [Working with R](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R)
+* [Working with Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
+* [Custom Data Processors in Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python)
+* [REST API documentation](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_REST-API-documentation)
+* [Train Mode Controller Keys](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Train-Mode-Controller-Keys)
+* [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special%20Topics_Other%20information) - this is a list of links to other valuable information about GoldenCheetah
 
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
 
