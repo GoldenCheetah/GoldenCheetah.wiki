@@ -116,4 +116,4 @@
 * [Dialog buttons don't react on KDE, due to automatic shortcut injection. Here is a workaround.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Working-around-KDE-shortcut-injection)
 * [Severe Performance Issues](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Severe-Performance-Issues)
 * [Powertap and Joule usb permissions on linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Powertap-and-Joule-usb-permissions-on-linux)
-
+* [GoldenCheetah memory consumption and recommendations](https://github.com/GoldenCheetah/GoldenCheetah/wiki/GoldenCheetah-memory-consumption-and-recommendations)
