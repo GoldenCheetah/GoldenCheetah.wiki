@@ -1,4 +1,4 @@
-Special Topics: Search & Filter (Version 3.2) 
+Special Topics: Search & Filter
 ****
 
 Searching and Filtering are ways to find activities which fulfill specific criteria (e.g. to limit the number of activities shown in the activity navigator - or to find a particular activity). But also to only consider specific activities in summary and cumulative charts, like on the 'Trends' view.
@@ -141,7 +141,7 @@ Example: You want to select all activities, where you have spend 60min or more i
 
 The supported `<metric>` are e.g. `TSS`, and the similar ones.
 
-### NEW with 3.5
+# NEW with 3.5
 
 ## SET/UNSET FUNCTIONS
 * set(symbol, value, filter) - set 'symbol' to 'value' for activities that match 'filter', e.g. set(Sport, "Bike", "Data contains 'P'")
