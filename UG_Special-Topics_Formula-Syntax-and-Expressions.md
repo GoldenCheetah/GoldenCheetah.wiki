@@ -465,7 +465,7 @@ We have introduced the ability to define your own metrics, by writing code to pe
 * value { } is called at the end to get the metric value
 * count { } is called at the end to get the count to use when aggregating averages
 
-In 3.4.1 we also added the following user metric functions, useful when working with intervals:
+In 3.5 we also added the following user metric functions, useful when working with intervals:
 * before { } is called for every sample before an interval starts
 * after { } is called for every sample after an interval starts
 
