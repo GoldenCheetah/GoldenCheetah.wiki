@@ -1,10 +1,12 @@
-Below are instructions to create a base install of GC on a clean install of Raspbian Buster using QT5. You can download the latest version of Raspbian from "Download Raspbian":https://www.raspberrypi.org/downloads/raspbian/. This walk-through assumes the user has successfully installed a fresh version of Raspbian Buster ("Installing OS images on Raspberry Pi":https://www.raspberrypi.org/documentation/installation/installing-images/README.md). On the 2GB Rpi4 the compilation of GC takes about 1.5 hours. 
+Below are instructions to create a base install of GC on a clean install of Raspbian Buster using QT5. You can download the latest version of Raspbian from "Download Raspbian":https://www.raspberrypi.org/downloads/raspbian/. This walk-through assumes the user has successfully installed a fresh version of Raspbian Buster ("Installing OS images on Raspberry Pi":https://www.raspberrypi.org/documentation/installation/installing-images/README.md). 
+
+There are cues in the walk-trhough where you need to take action to include ANT+ and Strava support.
 
 *Status of environments, OS, and GC version combinations that have been tried*
 <pre><code>Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
 Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
 </code></pre>
-*Update Software*
+*1. Update Software*
 <pre><code>     $ sudo apt update  {if you not run yet updated, it may fail saying library date is in future, just run it again}
      $ sudo apt -yf full-upgrade
      $ sudo apt-get -y --purge autoremove 
@@ -13,13 +15,13 @@ Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not
      $ sudo reboot now
 </code></pre>
 
-*Install QT5 and necessary libraries*
+*2. Install QT5 and necessary libraries*
 <pre><code>     $ sudo apt-get install qt5-default qtcreator libqt5svg5-dev libqt5serialport5-dev 
      $ sudo apt-get install libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev
      $ sudo apt-get install libqt5webkit5-dev libusb-1.0-0-dev bison flex
 </code></pre>
 
-*Add ANT+ stick support* {not necessary if you do not plan to use an ANT+ stick/devices}
+*3. Add ANT+ stick support* {not necessary if you do not plan to use an ANT+ stick/devices}
 To allow GC to write to the USB device you need to create the following file {as root}: /etc/udev/rules.d/52-garmin-usb.rules
 Add the following six lines to the file. After saving the file I recommend you exit and then reboot.
 ```
@@ -30,8 +32,9 @@ ATTRS{idVendor}==”0fcf”, ATTRS{idProduct}==”1008″, MODE=”0666″
 # hLine USB2 ANT2
 ATTRS{idVendor}==”0fcf”, ATTRS{idProduct}==”1009″, MODE=”0666″
 ```
-*Download GoldenCheetah, configure, and start compiling*
-<pre><code>
+*4. Download GoldenCheetah and configure*
+Important note: if you want to sync with Strava, you will need to add custom lines to the gcconfig.pri file below prior to compiling. Follow "Configure Strava":To install Strava upload/download/sync you need to create your own API keys. See "Strava Sync for GC":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration. 
+```
      Git should already be installed if not ‘$ sudo apt-get install git’
      $ cd ~
      $ mkdir projects
@@ -49,18 +52,21 @@ ATTRS{idVendor}==”0fcf”, ATTRS{idProduct}==”1009″, MODE=”0666″
         > Change the value Of the LIBUSB_INSTALL (line above this one) to “= /usr/lib” instead of “= /usr/local”
         > uncomment line #LIB_USE_V_1
         > uncomment line #LIBS += -lz
+```
+*5. Compile GC*
+```
      $ cd ~/projects/GoldenCheetah
      $ qmake -recursive  {if you see translation language and missing file errors, ignore them}
      $ make
-</code></pre>
+```
 
 Now just sit back and wait. Should take about 1.5 hours with a good heat sink on a 2 gig Rpi4
 When it is all done you will have a GoldenCheetah executable file in your projects/GoldenCheetah/src directory. You can copy it wherever you like, if you want to run it from the command line here just type:
 ```
      $ ~/projects/GoldenCheetah/src/GoldenCheetah
 ```
-
-*Make a Raspbian desktop icon*
+----
+*Make a Raspbian desktop icon* {optional}
 ```
      $ cd ~/Desktop
      $ nano GoldenCheetah.desktop
@@ -86,5 +92,6 @@ Every time you use the desktop icon it will ask if you want to execute it. Selec
 
 *Things left to do*
 * BlueTooth operation not verified (I only use ANT+ with Wahoo Kickr, Candence, HR)
+* To install Strava upload/download/sync you need to create your own API keys. See "Strava Sync for GC":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration.
 * Video functions not installed, configured, or tested
 * iCal not installed, configured, or tested
