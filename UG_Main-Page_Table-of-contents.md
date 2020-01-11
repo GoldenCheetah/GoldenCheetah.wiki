@@ -50,7 +50,7 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 * [General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General)
 * [Athlete: About/Measures/Auto Import](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
   * [Athlete: Training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
-* [Passwords](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Accounts)
+* [Accounts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Accounts)
 * [Appearance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Appearance)
 * [Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields)
 * [Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Metrics)
