@@ -1,5 +1,7 @@
 Below are instructions to create a base install of GC on a clean install of Raspbian Buster using QT5. You can download the latest version of Raspbian from "Download Raspbian":https://www.raspberrypi.org/downloads/raspbian/. This walk-through assumes the user has successfully installed a fresh version of Raspbian Buster ("Installing OS images on Raspberry Pi":https://www.raspberrypi.org/documentation/installation/installing-images/README.md). 
 
+If you configure a swapfile you can get the code to compile and run on a Raspberry Pi 3b+, but it is pretty slow and you are almost out of memory just starting the app. 
+
 There are cues in the walk-trhough where you need to take action to include ANT+ and Strava support.
 
 *Status of environments, OS, and GC version combinations that have been tried*
@@ -91,6 +93,7 @@ Every time you use the desktop icon it will ask if you want to execute it. Selec
 ----
 
 *Things left to do*
+* See if a Raspberry Pi 3b+ has the power to run the trainer
 * BlueTooth operation not verified (I only use ANT+ with Wahoo Kickr, Candence, HR)
 * To install Strava upload/download/sync you need to create your own API keys. See "Strava Sync for GC":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration.
 * Video functions not installed, configured, or tested
