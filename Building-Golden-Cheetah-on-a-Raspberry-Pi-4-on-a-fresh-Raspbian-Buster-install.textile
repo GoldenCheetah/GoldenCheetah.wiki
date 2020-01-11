@@ -1,4 +1,4 @@
-Below are instructions to create a base install of GC on a clean install of Raspbian Buster. You can download the latest version of Raspbian from "Download Raspbian":https://www.raspberrypi.org/downloads/raspbian/. This walk-through assumes the user has successfully installed a fresh version of Raspbian Buster ("Installing OS images on Raspberry Pi":https://www.raspberrypi.org/documentation/installation/installing-images/README.md). On the 2GB Rpi4 the compilation of GC takes about 1.5 hours. 
+Below are instructions to create a base install of GC on a clean install of Raspbian Buster using QT5. You can download the latest version of Raspbian from "Download Raspbian":https://www.raspberrypi.org/downloads/raspbian/. This walk-through assumes the user has successfully installed a fresh version of Raspbian Buster ("Installing OS images on Raspberry Pi":https://www.raspberrypi.org/documentation/installation/installing-images/README.md). On the 2GB Rpi4 the compilation of GC takes about 1.5 hours. 
 
 *Status of environments, OS, and GC version combinations that have been tried*
 <pre><code>Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
@@ -60,12 +60,12 @@ When it is all done you will have a GoldenCheetah executable file in your projec
      $ ~/projects/GoldenCheetah/src/GoldenCheetah
 ```
 
-I made a Desktop icon on Raspbian by doing the following:
+*Make a Raspbian desktop icon*
 ```
      $ cd ~/Desktop
      $ nano GoldenCheetah.desktop
 ```
-    Add (copy/paste) the following nine lines to the file. The exit and save file. The icon should show up on your desktop immediately
+Add (copy/paste) the following nine lines to the file. The exit and save file. 
 ```    [Desktop Entry]
     Name=GoldenCheetah
     Comment=Built for suffering
@@ -77,9 +77,8 @@ I made a Desktop icon on Raspbian by doing the following:
     StartUpNotify=true
     Categories=None;
 ```
-Now, every time you use the desktop icon it will ask what you want to do with it. Select execute. You can disable this in Raspbian config files, but that is beyond the scope of this document.
-
-
+Every time you use the desktop icon it will ask if you want to execute it. Select execute. You can disable this in Raspbian config files, but that is beyond the scope of this document.
+----
 *Notes*
 ```
 * I highly advise disabling the screen saver on your Pi trainer.
@@ -88,27 +87,5 @@ Now, every time you use the desktop icon it will ask what you want to do with it
 
 *Things left to do*
 * BlueTooth operation not verified (I only use ANT+ with Wahoo Kickr, Candence, HR)
-* Video functions not tested
-
-
-
-
-# The required packages
-apt-get install libboost-dev  libkml-dev libical-dev vlc  libclucene-dev libexpat1-dev libvlc-dev libz-dev  libvlccore-dev libssl-dev libcrypto++  libcurl4-openssl-dev libgnome2-common libudev-dev qt5-default qt5-qmake qt5-assistant qtbase5-dev qttools5-dev libqt5sql5-sqlite libqwt-headers libqt5svg5 libqt5svg5-dev libqt5serialport5-dev libqt5serialport5 qtconnectivity5-dev qtmultimedia5-dev libqtwebkit-dev libqt5charts5 libqt5charts5-dev  libqt5webkit5-dev libusb-dev
-
-# A few fixes
-#cp /usr/lib/i386-linux-gnu/CLucene/clucene-config.h /usr/include/CLucene/
-#cd /usr/lib/i386-linux-gnu/qt4/bin/ ; ln -s lrelease lrelease-qt4 ; cd
-</code></pre>
-
-Then as a regular user you can build GC
-<pre><code># User
-mkdir build; cd build
-git clone https://github.com/GoldenCheetah/GoldenCheetah.git
-cd GoldenCheetah/ ; cp  src/gcconfig.pri.in  src/gcconfig.pri ; cp qwt/qwtconfig.pri.in qwt/qwtconfig.pri
-
-#Edit the config files . I used kml, boost, ical,libusb , vlc, clucene, libz
-#I could not get clucene working on RaspberryPi
-vim src/gcconfig.pri
-vim qwt/qwtconfig.pri
-</code></pre>
+* Video functions not installed, configured, or tested
+* iCal not installed, configured, or tested
