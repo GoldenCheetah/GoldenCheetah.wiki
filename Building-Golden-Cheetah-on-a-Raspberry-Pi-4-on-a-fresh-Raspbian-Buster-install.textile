@@ -1,0 +1,114 @@
+Below are instructions to create a base install of GC on a clean install of Raspbian Buster. You can download the latest version of Raspbian from "Download Raspbian":https://www.raspberrypi.org/downloads/raspbian/. This walk-through assumes the user has successfully installed a fresh version of Raspbian Buster ("Installing OS images on Raspberry Pi":https://www.raspberrypi.org/documentation/installation/installing-images/README.md). On the 2GB Rpi4 the compilation of GC takes about 1.5 hours. 
+
+*Status of environments, OS, and GC version combinations that have been tried*
+<pre><code>Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
+Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
+</code></pre>
+*Update Software*
+<pre><code>     $ sudo apt update  {if you not run yet updated, it may fail saying library date is in future, just run it again}
+     $ sudo apt -yf full-upgrade
+     $ sudo apt-get -y --purge autoremove 
+     $ sudo apt-get autoclean
+     $ sudo timedatectl set-timezone America/Chicago {pick your own time zone, see them all with $timedatectl list-timezones}
+     $ sudo reboot now
+</code></pre>
+
+*Install QT5 and necessary libraries*
+<pre><code>     $ sudo apt-get install qt5-default qtcreator libqt5svg5-dev libqt5serialport5-dev 
+     $ sudo apt-get install libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev
+     $ sudo apt-get install libqt5webkit5-dev libusb-1.0-0-dev bison flex
+</code></pre>
+
+*Add ANT+ stick support* {not necessary if you do not plan to use an ANT+ stick/devices}
+To allow GC to write to the USB device you need to create the following file {as root}: /etc/udev/rules.d/52-garmin-usb.rules
+Add the following six lines to the file. After saving the file I recommend you exit and then reboot.
+```
+# Garmin ANT+ – USB1
+ATTRS{idVendor}==”0fcf”, ATTRS{idProduct}==”1004″, MODE=”0666″
+# Garmin ANT+ – USB2
+ATTRS{idVendor}==”0fcf”, ATTRS{idProduct}==”1008″, MODE=”0666″
+# hLine USB2 ANT2
+ATTRS{idVendor}==”0fcf”, ATTRS{idProduct}==”1009″, MODE=”0666″
+```
+*Download GoldenCheetah, configure, and start compiling*
+<pre><code>
+     Git should already be installed if not ‘$ sudo apt-get install git’
+     $ cd ~
+     $ mkdir projects
+     $ cd projects
+     $ git clone git://github.com/GoldenCheetah/GoldenCheetah.git
+     $ cd ~/projects/GoldenCheetah/qwt
+     $ cp qwtconfig.pri.in qwtconfig.pri
+     $ cd ~/projects/GoldenCheetah/src
+     $ cp gcconfig.pri.in gcconfig.pri
+     $ nano gcconfig.pri
+        > uncomment line #CONFIG += release
+        > uncomment line #QMAKE_LRELEASE = /usr/bin/lrelease
+        > uncomment line #QMAKE_CXXFLAGS += -03
+        > uncomment line #LIBUSB_INSTALL = /usr/local
+        > Change the value Of the LIBUSB_INSTALL (line above this one) to “= /usr/lib” instead of “= /usr/local”
+        > uncomment line #LIB_USE_V_1
+        > uncomment line #LIBS += -lz
+     $ cd ~/projects/GoldenCheetah
+     $ qmake -recursive  {if you see translation language and missing file errors, ignore them}
+     $ make
+</code></pre>
+
+Now just sit back and wait. Should take about 1.5 hours with a good heat sink on a 2 gig Rpi4
+When it is all done you will have a GoldenCheetah executable file in your projects/GoldenCheetah/src directory. You can copy it wherever you like, if you want to run it from the command line here just type:
+```
+     $ ~/projects/GoldenCheetah/src/GoldenCheetah
+```
+
+I made a Desktop icon on Raspbian by doing the following:
+```
+     $ cd ~/Desktop
+     $ nano GoldenCheetah.desktop
+```
+    Add (copy/paste) the following nine lines to the file. The exit and save file. The icon should show up on your desktop immediately
+```    [Desktop Entry]
+    Name=GoldenCheetah
+    Comment=Built for suffering
+    Icon=/usr/share/pixmaps/openbox.xpm
+    Exec=/home/pi/projects/GoldenCheetah/src/GoldenCheetah
+    Type=Application
+    Encoding=UTF-8
+    Terminal=false
+    StartUpNotify=true
+    Categories=None;
+```
+Now, every time you use the desktop icon it will ask what you want to do with it. Select execute. You can disable this in Raspbian config files, but that is beyond the scope of this document.
+
+
+*Notes*
+```
+* I highly advise disabling the screen saver on your Pi trainer.
+* Troubles with ANT+ or BTLE> "ANT and BTLE Troubleshooting":https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting
+```
+
+*Things left to do*
+* BlueTooth operation not verified (I only use ANT+ with Wahoo Kickr, Candence, HR)
+* Video functions not tested
+
+
+
+
+# The required packages
+apt-get install libboost-dev  libkml-dev libical-dev vlc  libclucene-dev libexpat1-dev libvlc-dev libz-dev  libvlccore-dev libssl-dev libcrypto++  libcurl4-openssl-dev libgnome2-common libudev-dev qt5-default qt5-qmake qt5-assistant qtbase5-dev qttools5-dev libqt5sql5-sqlite libqwt-headers libqt5svg5 libqt5svg5-dev libqt5serialport5-dev libqt5serialport5 qtconnectivity5-dev qtmultimedia5-dev libqtwebkit-dev libqt5charts5 libqt5charts5-dev  libqt5webkit5-dev libusb-dev
+
+# A few fixes
+#cp /usr/lib/i386-linux-gnu/CLucene/clucene-config.h /usr/include/CLucene/
+#cd /usr/lib/i386-linux-gnu/qt4/bin/ ; ln -s lrelease lrelease-qt4 ; cd
+</code></pre>
+
+Then as a regular user you can build GC
+<pre><code># User
+mkdir build; cd build
+git clone https://github.com/GoldenCheetah/GoldenCheetah.git
+cd GoldenCheetah/ ; cp  src/gcconfig.pri.in  src/gcconfig.pri ; cp qwt/qwtconfig.pri.in qwt/qwtconfig.pri
+
+#Edit the config files . I used kml, boost, ical,libusb , vlc, clucene, libz
+#I could not get clucene working on RaspberryPi
+vim src/gcconfig.pri
+vim qwt/qwtconfig.pri
+</code></pre>
