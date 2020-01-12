@@ -54,16 +54,11 @@ The Google Calendar (CALDAV access) requires the Google Calendar ID - which you 
 After entering a proper CalID you need to authorize GoldenCheetah to access this Calendar - by pressing `Authorize`, login on to Google with your User/PW and granting GoldenCheetah the right to access your calendar.
 
 
-
-* Trainingstagebuch
-
-* Selfloops
-
-* Velo Hero
-
 ## Execution
 
 Most of the execution (Upload or Download) functions are self-explanatory.
+
+### Activities 
 
 To upload the activity currently selected in Activities View you can use `Share->Upload—>Strava`, one entry will be added to this menu for each service configured.
 
@@ -71,12 +66,15 @@ In a similar way, `Share->Sync->Strava` (or any other configured service) will s
 
 ![Strava sync](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudSyncStrava.png)
 
-* Withings Wifi Scales - `Tools -> Get Withings Data`
+### Measurements
 
-* Web Calendar - ...
+Download can be performed manually via the menu option `'Share->Get Body Measurements...'`:
 
-* CALDAV Calendar - ...
+![Body Measurements Download](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/BodyMeasurementsDownload.png)
 
+where you can select the data source and the date range and if you wish to merge with existing data or to discard them. The imported data is used to update the local measures database.
+
+### Calendar 
 
 
 
