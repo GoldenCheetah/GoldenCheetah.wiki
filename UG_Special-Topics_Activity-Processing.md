@@ -32,7 +32,6 @@ Derive torque when power and cadence data is available.
 Adjusting power values allows you to uplift or degrade the power values by a percentage and/or a fix value. It takes two parameters:
 
 * `Percent Adjustment` - this defines percentage  to modify values by. Negative values are supported.
-
 * `Fix Adjustment` - this defines an fix amount  to modify values by. Negative values are supported.
 
 If both parameters are given, first the relative adjustment takes place, then the fix value adjustment is applied on the result.
@@ -63,14 +62,10 @@ Derive estimated power data based on speed/elevation/weight etc
 
 `Bike Weight` parameter is added to athlete's weight to compound total mass, it should include apparel, shoes, etc
 
-`CRR parameter` is the coefficient of rolling resistance, it depends on tires and surface
-
-`CdA parameter` is the effective frontal area in m^2, it depends on position and equipment. If 0 estimated from anthropometric data
-
-`Draft Mult.` parameter is the multiplier to adjust for drafting, 1 is no drafting  and 0.7 seems legit for drafting in a group
-
+* `CRR parameter` is the coefficient of rolling resistance, it depends on tires and surface
+* `CdA parameter` is the effective frontal area in m^2, it depends on position and equipment. If 0 estimated from anthropometric data
+* `Draft Mult.` parameter is the multiplier to adjust for drafting, 1 is no drafting  and 0.7 seems legit for drafting in a group
 * `wind speed` shall be indicated in kph
-
 * `wind direction` (origin) unit is degrees from -179 to +180 (-90=W, 0=N, 90=E, 180=S)
 
 Note: if the ride file already contain wind data it will be overridden if wind is entered manually
@@ -80,11 +75,8 @@ Note: if the ride file already contain wind data it will be overridden if wind i
 Derive estimated running power data based on speed/elevation/weight etc using di Prampero coefficcients
 
 * `Equipment Weight` parameter is added to athlete's weight to compound total mass, it should include apparel, shoes, etc
-
 * `Draft Mult.` parameter is the multiplier to adjust for drafting, 1 is no drafting  and 0.7 seems legit for drafting in a group
-
 * `wind speed` shall be indicated in kph
-
 * `wind direction` (origin) unit is degrees from -179 to +180 (-90=W, 0=N, 90=E, 180=S)
 
 Note: if the file already contain wind data it will be overridden if wind is entered
@@ -96,11 +88,8 @@ Filter R-R outliers (see "R-R flag" in HRV Xdata). Non outliers are marked "1".
 It takes 4 parameters:
 
 * ``R-R min and maximum` exclude samples outside (flag -1). Also excluded when filtering range.`
-
 * ``Filter range` of the average within a window (flag 0)`
-
 * ``Filter window size` distance on either side of the current interval`
-
 * ``Set Rest HRV` if checked the computed HRV metrics are set as Rest HRV Measures`
 
 ## Edit tool: Fix Elevation errors
@@ -176,9 +165,7 @@ Occasionally SmO2 (%) and/or tHb (%) will erroneously report missing or high val
 This function will look for those anomalies in SmO2 and tHb data and depending on the configuration replace the erroneous data by smoothing/interpolating the data from either side of the 3 points in question. It takes the following parameters:
 
 * `Fix SmO2` - check to fix anomalies in SmO2 data
-
 * `Fix tHb` - check to fix anomalies in tHb data
-
 * `Max. tHb` - any tHb above is considered an outlier
 
 
