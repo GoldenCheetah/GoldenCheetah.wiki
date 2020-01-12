@@ -15,9 +15,17 @@ Once you select the activity type, Activities in this case, the next panel allow
 
 ![Activity Services ](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudAddAccountActivities.png)
 
-The next step is authorization, which may include to enter user and password directly or, in more advanced systems using OAuth2, to initiate an authorization dialogue clicking the Authorize button:
+The next step is authorization, which may include to enter user and password directly or, in more advanced systems using OAuth2, to initiate an authorization dialogue:
 
 ![Strava Authorization start](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava0.png)
+
+Clicking the Authorize button will open a window provided by the service to identify and validate the user, in Strava case it looks like:
+
+![Strava identification ](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava1.png)
+
+Once you login to Strava they will present an authorization window informing the permissions solicited by GoldenCheetah and giving you the option to authorize:
+
+![Strava Authorization ](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava2.png)
 
 ### CALDAV Calendar
 
