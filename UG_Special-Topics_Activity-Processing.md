@@ -51,7 +51,7 @@ Derive estimated power data based on speed/elevation/weight etc.
 
 ## Edit tool: Estimate Running Power
 
-## Filter R-R Outliers
+## Edit tool: Filter R-R Outliers
 
 ## Edit tool: Fix Elevation errors
 
@@ -64,7 +64,7 @@ INTERNET CONNECTION REQUIRED.
 
 * No parameters.
 
-## Fix Freewheeling Power/Cadence
+## Edit tool: Fix Freewheeling Power/Cadence
 
 ## Edit tool: Fix GPS errors
 
@@ -109,5 +109,9 @@ It takes the following parameters:
 
 * `Absolute Max` - this defines an absolute value for watts, and will smooth any values above this absolute value that have been identified as being anomalies (i.e. at odds with the data surrounding it)
 * `Variance (%)` - this will smooth any values which are higher than this percentage of the rolling average wattage for the 30 seconds leading up to the spike.
+
+## Edit tool: Fix Running Cadence
+
+
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
