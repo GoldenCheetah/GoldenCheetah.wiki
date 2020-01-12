@@ -76,6 +76,9 @@ where you can select the data source and the date range and if you wish to merge
 
 ### Calendar 
 
+Calendar sync is automatic when a calendar service is configured:
+* At startup calendar entries are looked for and displayed in the mini calendar of Activity View and, with more detail, in the full calendar of Diary View.
+* Each time an event is created in Trends sidebar, it will be uploaded to the configured calendar service.
 
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special%20Topics_Overview)
