@@ -39,11 +39,19 @@ Adjusting power values allows you to uplift or degrade the power values by a per
 
 * `Power Adjustment` - this defines percentage  to modify values by. Negative values are supported.
 
+## Edit tool: Estimate Distance Values
+
+## Edit tool: Estimate Headwind Values
+
 ## Edit tool: Estimate Power
 
 Derive estimated power data based on speed/elevation/weight etc.
 
 * No parameters.
+
+## Edit tool: Estimate Running Power
+
+## Filter R-R Outliers
 
 ## Edit tool: Fix Elevation errors
 
@@ -55,6 +63,8 @@ _Note: The web-site does not provide exact information which elevation source da
 INTERNET CONNECTION REQUIRED.
 
 * No parameters.
+
+## Fix Freewheeling Power/Cadence
 
 ## Edit tool: Fix GPS errors
 
