@@ -7,9 +7,11 @@ The first step is to authorize and configure the service you want to use, Golden
 
 ![Cloud Add Account](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudAddAccount.png)
 
-Most of the configuration is self-explanatory (like defining User/Password or authorizing), therefore additional info is only given for 'special cases' needing extra explanations, and an example using a typical case: Strava.
+Most of the configuration is self-explanatory (like defining User/Password or authorizing), therefore additional info is only given for 'special cases' needing extra explanations.
 
+### Configuration Example: Strava
 
+TBA
 
 ### CALDAV Calendar
 
