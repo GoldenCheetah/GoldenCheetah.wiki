@@ -63,13 +63,13 @@ After entering a proper CalID you need to authorize GoldenCheetah to access this
 
 ## Execution
 
-Most of the execution (Upload or Download) functions are self-explanatory. Here only the menu path is provided. More info is only given for 'special cases' which need extra explanations.
+Most of the execution (Upload or Download) functions are self-explanatory.
 
-* Twitter - `Activity -> Tweet Activity`
+To upload the activity currently selected in Activities View you can use `Share->Upload—>Strava`, one entry will be added to this menu for each service configured.
 
-* Strava, Cycling Analytics, RideWithGPS, Selfloops, Trainingstagebuch, Velo Hero - `Activity -> Share Online...`
+In a similar way, `Share->Sync->Strava` (or any other configured service) will show a dialogue to guide the sync process:
 
-![Share](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Share_Activity.jpg)
+![Strava sync](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudSyncStrava.png)
 
 * Withings Wifi Scales - `Tools -> Get Withings Data`
 
