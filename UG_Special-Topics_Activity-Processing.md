@@ -188,11 +188,6 @@ When recording with an iBike AeroPod (in HR mode) the CdA data is sent as HR. Th
 
 ## Edit tool: Snippet Export
 
-BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
-## Edit tool: Set XData.CdA from HR
-
-## Edit tool: Snippet Export
-
 Dump metrics for the ride to Athlete_Home/Snippets
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
