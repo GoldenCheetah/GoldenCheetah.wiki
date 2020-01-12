@@ -27,31 +27,81 @@ Derive torque when power and cadence data is available.
 
 * No parameters.
 
+## Edit tool: Adjust Power
+
+Adjusting power values allows you to uplift or degrade the power values by a percentage and/or a fix value. It takes two parameters:
+
+* `Percent Adjustment` - this defines percentage  to modify values by. Negative values are supported.
+
+* `Fix Adjustment` - this defines an fix amount  to modify values by. Negative values are supported.
+
+If both parameters are given, first the relative adjustment takes place, then the fix value adjustment is applied on the result.
+
 ## Edit tool: Adjust Torque
 
 Adjusting torque values allows you to uplift or degrade the torque values when the calibration of your power meter was incorrect. It takes a single parameter: 
 
 * `Torque Adjust` - this defines an absolute value in poinds per square inch or newton meters to modify values by. Negative values are supported. (e.g. enter "1.2 nm" or "-0.5 pi").
 
-## Edit tool: Adjust Power
-
-Adjusting power values allows you to uplift or degrade the power values by a percentage. It takes a single parameter:
-
-* `Power Adjustment` - this defines percentage  to modify values by. Negative values are supported.
-
 ## Edit tool: Estimate Distance Values
 
-## Edit tool: Estimate Headwind Values
+Derive distance based on ridefile's GPS locations
 
-## Edit tool: Estimate Power
-
-Derive estimated power data based on speed/elevation/weight etc.
+This process will populate distance information (and override existing distance information if present. The cubic splines processing estimates distance across polynomial curve, otherwise this feature will compute geometric arc distance between ride points.
 
 * No parameters.
 
+## Edit tool: Estimate Headwind Values
+
+Use weather broadcasted data in FIT file to derive Headwind.
+
+* No parameters.
+
+## Edit tool: Estimate Power Values
+
+Derive estimated power data based on speed/elevation/weight etc
+
+`Bike Weight` parameter is added to athlete's weight to compound total mass, it should include apparel, shoes, etc
+
+`CRR parameter` is the coefficient of rolling resistance, it depends on tires and surface
+
+`CdA parameter` is the effective frontal area in m^2, it depends on position and equipment. If 0 estimated from anthropometric data
+
+`Draft Mult.` parameter is the multiplier to adjust for drafting, 1 is no drafting  and 0.7 seems legit for drafting in a group
+
+* `wind speed` shall be indicated in kph
+
+* `wind direction` (origin) unit is degrees from -179 to +180 (-90=W, 0=N, 90=E, 180=S)
+
+Note: if the ride file already contain wind data it will be overridden if wind is entered manually
+
 ## Edit tool: Estimate Running Power
 
+Derive estimated running power data based on speed/elevation/weight etc using di Prampero coefficcients
+
+* `Equipment Weight` parameter is added to athlete's weight to compound total mass, it should include apparel, shoes, etc
+
+* `Draft Mult.` parameter is the multiplier to adjust for drafting, 1 is no drafting  and 0.7 seems legit for drafting in a group
+
+* `wind speed` shall be indicated in kph
+
+* `wind direction` (origin) unit is degrees from -179 to +180 (-90=W, 0=N, 90=E, 180=S)
+
+Note: if the file already contain wind data it will be overridden if wind is entered
+
 ## Edit tool: Filter R-R Outliers
+
+Filter R-R outliers (see "R-R flag" in HRV Xdata). Non outliers are marked "1".
+
+It takes 4 parameters:
+
+* ``R-R min and maximum` exclude samples outside (flag -1). Also excluded when filtering range.`
+
+* ``Filter range` of the average within a window (flag 0)`
+
+* ``Filter window size` distance on either side of the current interval`
+
+* ``Set Rest HRV` if checked the computed HRV metrics are set as Rest HRV Measures`
 
 ## Edit tool: Fix Elevation errors
 
@@ -65,6 +115,10 @@ INTERNET CONNECTION REQUIRED.
 * No parameters.
 
 ## Edit tool: Fix Freewheeling Power/Cadence
+
+ANT+ crank based power meters will send  3 duplicate values for power and cadence when the  rider starts to freewheel. The duplicates should  not be retained. This tool removes the duplicates.
+
+* No parameters.
 
 ## Edit tool: Fix GPS errors
 
@@ -112,10 +166,33 @@ It takes the following parameters:
 
 ## Edit tool: Fix Running Cadence
 
+Some file report cadence in steps per minutes.
+This tools convert to revolutions or cycles per minute
+
 ## Edit tool: Fix SmO2 and/or tHb Anomaly
+
+Occasionally SmO2 (%) and/or tHb (%) will erroneously report missing or high values (SmO2: 0% or >100% / tHb: 0% or > max. tHb parameter). 
+
+This function will look for those anomalies in SmO2 and tHb data and depending on the configuration replace the erroneous data by smoothing/interpolating the data from either side of the 3 points in question. It takes the following parameters:
+
+* `Fix SmO2` - check to fix anomalies in SmO2 data
+
+* `Fix tHb` - check to fix anomalies in tHb data
+
+* `Max. tHb` - any tHb above is considered an outlier
+
 
 ## Edit tool: Set XData.CdA from HR
 
+When recording with an iBike AeroPod (in HR mode) the CdA data is sent as HR. This tool will update the activity file to move the values from HR into the XData.CdA series.
+
 ## Edit tool: Snippet Export
+
+BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
+## Edit tool: Set XData.CdA from HR
+
+## Edit tool: Snippet Export
+
+Dump metrics for the ride to Athlete_Home/Snippets
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
