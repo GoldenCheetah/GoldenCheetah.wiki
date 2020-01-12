@@ -43,18 +43,20 @@ The last step allows to configure the service, in this case it allows to select 
 
 It is possible to change this options following the same steps, but without the need to redo the authorization part since the token is preserved.
 
-### CALDAV Calendar
+### Special considerations for some services
+
+#### CALDAV Calendar
 
 For a generic CALDAV Calendar you need to enter the URL (please check with your CALDAV provider) and Username/Password for the authorization. If you CALDAV Calender has a different authorization approach than Username/Password it can't be accessed by GoldenCheetah (only exception is the Google Calendar).
 
-### Google Calendar
+#### Google Calendar
 
 The Google Calendar (CALDAV access) requires the Google Calendar ID - which you find in your Google Calendar settings - the 'default' CalID is your Google e-mail address.
 
 After entering a proper CalID you need to authorize GoldenCheetah to access this Calendar - by pressing `Authorize`, login on to Google with your User/PW and granting GoldenCheetah the right to access your calendar.
 
 
-## Execution
+## Execution - Upload, Download and Sync
 
 Most of the execution (Upload or Download) functions are self-explanatory.
 
