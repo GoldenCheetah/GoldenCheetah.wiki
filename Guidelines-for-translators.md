@@ -34,7 +34,9 @@ Even when these files are text and could be modified using any text editor there
 ## What do you need?
 Install the last development version for your OS from https://github.com/GoldenCheetah/GoldenCheetah/releases to test your work.
 Download the source code from the same place to access the translation file (at the location listed above)
-Install QT for your OS from: https://www.qt.io/download/ to use the linguist tool
+
+Install QT for your OS from: https://www.qt.io/download/ to use the linguist tool, for Windows you can download and install just the linguist tool from: [https://download.qt.io/linguist_releases/](https://download.qt.io/linguist_releases/)
+
 
 ## How to translate?
 
