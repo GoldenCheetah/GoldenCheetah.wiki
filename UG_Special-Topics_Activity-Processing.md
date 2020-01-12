@@ -1,4 +1,4 @@
-Special Topics: Activity Processing (Version 3.2)
+Special Topics: Activity Processing (Version 3.5)
 ***
 
 GoldenCheetah provides a number of tools to fix/adjust/correct activity data. The adjustments can either be executing manually for a specific activity, or automatically during import of activities.
@@ -112,6 +112,10 @@ It takes the following parameters:
 
 ## Edit tool: Fix Running Cadence
 
+## Edit tool: Fix SmO2 and/or tHb Anomaly
 
+## Edit tool: Set XData.CdA from HR
+
+## Edit tool: Snippet Export
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
