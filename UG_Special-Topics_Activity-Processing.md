@@ -87,10 +87,10 @@ Filter R-R outliers (see "R-R flag" in HRV Xdata). Non outliers are marked "1".
 
 It takes 4 parameters:
 
-* ``R-R min and maximum` exclude samples outside (flag -1). Also excluded when filtering range.`
-* ``Filter range` of the average within a window (flag 0)`
-* ``Filter window size` distance on either side of the current interval`
-* ``Set Rest HRV` if checked the computed HRV metrics are set as Rest HRV Measures`
+* `R-R min and maximum` exclude samples outside (flag -1). Also excluded when filtering range.`
+* `Filter range` of the average within a window (flag 0)`
+* `Filter window size` distance on either side of the current interval`
+* `Set Rest HRV` if checked the computed HRV metrics are set as Rest HRV Measures`
 
 ## Edit tool: Fix Elevation errors
 
