@@ -11,7 +11,13 @@ Most of the configuration is self-explanatory (like defining User/Password or au
 
 ### Configuration Example: Strava
 
-TBA
+Once you select the activity type, Activities in this case, the next panel allows to select the service provider from a list of supported services:
+
+![Activity Services ](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudAddAccountActivities.png)
+
+The next step is authorization, which may include to enter user and password directly or, in more advanced systems using OAuth2, to initiate an authorization dialogue clicking the Authorize button:
+
+![Strava Authorization start](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava0.png)
 
 ### CALDAV Calendar
 
