@@ -27,6 +27,22 @@ Once you login to Strava they will present an authorization window informing the
 
 ![Strava Authorization ](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava2.png)
 
+Once you confirm the authorization, a confirmation message box will be displayed:
+
+![Authorization Success ](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava3.png)
+
+Closing the information message using Ok will return to the authorization panel, but now showing the newly acquired Authorization Token:
+
+![Authorization Token](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava4.png)
+
+This completes the authorization process and the token will be used in future interactions with Strava.
+
+The last step allows to configure the service, in this case it allows to select which existing metadata field in GoldenCheetah will be used as Strava activity name. Also is is possible to select automatic sync options on startup and on import:
+
+![Strava configuration](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava5.png)
+
+It is possible to change this options following the same steps, but without the need to redo the authorization part since the token is preserved.
+
 ### CALDAV Calendar
 
 For a generic CALDAV Calendar you need to enter the URL (please check with your CALDAV provider) and Username/Password for the authorization. If you CALDAV Calender has a different authorization approach than Username/Password it can't be accessed by GoldenCheetah (only exception is the Google Calendar).
