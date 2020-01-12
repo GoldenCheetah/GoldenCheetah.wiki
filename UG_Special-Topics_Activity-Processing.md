@@ -92,6 +92,8 @@ It takes 4 parameters:
 * `Filter window size` distance on either side of the current interval`
 * `Set Rest HRV` if checked the computed HRV metrics are set as Rest HRV Measures`
 
+For more information see [Heart Rate Variability (HRV)](https://github.com/GoldenCheetah/GoldenCheetah/wiki/HRV)
+
 ## Edit tool: Fix Elevation errors
 
 Fix or add elevation data. If elevation data is present it will be removed and overwritten.
