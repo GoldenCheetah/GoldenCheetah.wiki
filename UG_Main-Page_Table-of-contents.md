@@ -43,7 +43,7 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
   * [Chart Types for Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities)
   * [R Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R)
   * [Python Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
-  * [Web Chart for Activities, Train and Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
+  * [Web Chart for Activities and Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
 
 ## Preferences
 
@@ -71,7 +71,7 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 * [Working with R](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R)
 * [Working with Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
 * [Custom Data Processors in Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python)
-* [Web Chart for Activities, Train and Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
+* [Web Chart for Activities and Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
 * [REST API documentation](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_REST-API-documentation)
 * [Train Mode Controller Keys](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Train-Mode-Controller-Keys)
 * [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Other-information)
