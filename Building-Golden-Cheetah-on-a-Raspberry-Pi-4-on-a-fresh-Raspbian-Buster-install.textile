@@ -87,7 +87,7 @@ Add (copy/paste) the following nine lines to the file. The exit and save file.
 Every time you use the desktop icon it will ask if you want to execute it. Select execute. You can disable this in Raspbian config files, but that is beyond the scope of this document.
 ----
 *Updating GoldenCheetah on the Raspberry Pi*
-Before you compile, make sure you update the software/libraries on the Pi. You can do this by re-performing step one above. Then recompile
+Before you compile, make sure you update the software/libraries on the Pi. You can do this by re-performing step 1 from the instructions above. Then:
 ```
      $ cd ~/projects/GoldenCheetah
      $ git pull
