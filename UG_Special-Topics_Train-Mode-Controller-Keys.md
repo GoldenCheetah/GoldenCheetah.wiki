@@ -10,3 +10,6 @@
   * F3 and F1 = fast forward to next Lap marker 
 
 (https://groups.google.com/d/msg/golden-cheetah-users/eGVuPJPhICE/71FGrHNKBwAJ)
+
+BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
