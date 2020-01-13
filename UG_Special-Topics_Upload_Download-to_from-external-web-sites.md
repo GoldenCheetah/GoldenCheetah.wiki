@@ -83,4 +83,5 @@ Calendar sync is automatic when a calendar service is configured:
 * Each time an event is created in Trends sidebar, it will be uploaded to the configured calendar service.
 
 
-BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special%20Topics_Overview)
+BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
