@@ -21,5 +21,5 @@ The local measures database can be managed via Preferences->Athlete->Measurement
 
 _Note: When calculating W/KG the weight from last entry previous to activity day in the local measures database is used, if there are none, then the activity specific value is used if present, and if that is not available we then fall back to the default value for the athlete. The weight from the local measures database and weight from the activity can both be plotted separately in the 'Metric Trends' chart(s) of 'Trends' view._
 
-
-BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
+BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
