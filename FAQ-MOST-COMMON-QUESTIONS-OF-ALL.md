@@ -58,26 +58,7 @@ you will see a 'Close' option. This is the option to remove (close) the chart.
 
 ### Can I enter my weight and track/plot it?
 
-Weight can be maintained in 3 ways;
-
-
-* Every athlete is setup with a weight value -- this is the fallback value should no
-other weight measure be available. It can be found under preferences and athlete.
-
-* The 'Weight' field can be maintained in the details screen. This is found on the
-'Workout' tab in the details screen by default. Any entry here will be used for this ride
-ONLY. If 'Weight' is not listed then you will need to add this to the 'Workout' tab - [How to add a Metric to the Details screen] (https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#how-do-i-add-a-metric-to-the-details-screen-so-i-can-override-it-)
-
-* You can download weight from a withings scale. This is performed manually via the
-menu option Tools->Get Withings Data. This is then used to update the local measures
-database.
-
-When calculating W/KG the Activity value is used if present, if not we then fall back to
-the last Withing measure that was collected, and if that is not available we then fall
-back to the default value for the athlete.
-
-The weight from withings and weight from the activity can both be plotted separately in
-the LTM plots.
+See [Weight Settings ](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings)
 
 ### How do I fix tiny text on high-DPI displays?
 
