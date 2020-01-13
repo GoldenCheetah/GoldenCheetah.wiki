@@ -28,8 +28,10 @@ Configuration and closing (= removing from 'Chart Bar') of a chart is done using
 
 Depending on the type of chart, one or many options available on 'More...". In our example you have:
 
-* `Close` - this is available for ANY chart: 'Close' removes the chart from the 'Charts Bar' after asking if you really want to do this. You can remove any of the charts - whether they are origi
-* `Export Chart Image...` - for charts which have graphics/plots: 'Export Chart Image...' opens a dialog to export the graphic/plot as a graphics file (in .png) format. The export basically creates an internal screenshot of the VISIBLE area of the 'Main View'. If your chart is bigger than the visible area, only the visible part will be exported.
+* `Close / Remove Chart` - this is available for ANY chart: 'Close' removes the chart from the 'Charts Bar' after asking if you really want to do this. You can remove any of the charts, but beware if you remove the “Library” chart you will loose the Chart Library functionality.
+* `Export Chart...` - it allows to export the chart definition to a .gchart file, which can be imported using `Import Chart`, parallel to `Add Chart`, or by drag and drop the file over GoldenCheetah chart bar.
+* `Export Chart Image...` - for charts which have graphics/plots: 'Export Chart Image...' opens a dialog to export the graphic/plot as a graphics file, in .png or .svg (for high resolution printing) formats. The export basically creates an internal screenshot of the VISIBLE area of the 'Main View'. If your chart is bigger than the visible area, only the visible part will be exported.
+* `Upload Chart...` - it allows to upload the chart definition to the CloudDB chart repository. Charts can be downloaded from CloudDB using `Download Chart`, parallel to Add Chart.
 * `All Chart Settings` - for charts having specific settings, 'All Chart Settings' opens the chart type specific 'Chart Settings' dialog box. These dialog boxes have the same parameter like those when adding a chart. (See [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)  )
 
 ![Chart Bar More 2](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsBar_Activities_More.jpg)
