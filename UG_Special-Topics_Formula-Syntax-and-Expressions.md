@@ -515,3 +515,6 @@ data = np.asarray(GC.series(GC.SERIES_WATTS))
 GC.result(data.mean())
 %%
 ```
+
+BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
