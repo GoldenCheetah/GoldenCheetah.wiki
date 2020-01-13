@@ -13,4 +13,5 @@ The aim of the page is collect links to additional documents,... which are relat
 
 * [Sufferfest Video ERG Spreadsheet](https://docs.google.com/spreadsheets/d/1ehIbV4Kldv_k82JtadNavpeZaI7o9JGHoWghDitrM-4/)
 
+BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
