@@ -76,3 +76,6 @@ There is a tool to filter R-R data, accessible from the main menu: Edit > Filter
 
 which implements standard filtering options for R-R data and allows to set HRV Measures at Rest, when this option is checked a new record will be added to HRV Measures with the date/time of the activity.
 This option should be used only when the data was taken in the recommended conditions for tracking recovery: first thing in the morning during 1 to 5 minutes at rest.
+
+BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
