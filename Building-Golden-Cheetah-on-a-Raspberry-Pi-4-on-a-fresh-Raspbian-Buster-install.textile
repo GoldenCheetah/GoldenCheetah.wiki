@@ -13,7 +13,6 @@ Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not
      $ sudo apt -yf full-upgrade
      $ sudo apt-get -y --purge autoremove 
      $ sudo apt-get autoclean
-     $ sudo timedatectl set-timezone America/Chicago {pick your own time zone, see them all with $timedatectl list-timezones}
      $ sudo reboot now
 </code></pre>
 
