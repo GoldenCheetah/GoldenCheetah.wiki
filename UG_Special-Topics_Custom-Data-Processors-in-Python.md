@@ -105,3 +105,6 @@ for idx in range(int(GC.activityMetrics()["Duration"]/W_int)+1):
     GC.xdataSeries("WEATHER","WINDSPEED")[idx] = ws
     GC.xdataSeries("WEATHER","WINDHEADING")[idx] = wh
 ```
+
+BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
