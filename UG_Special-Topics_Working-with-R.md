@@ -1510,3 +1510,6 @@ e.g. Hrv measures for the selected date range:
  $ HF            : num  0.0207 0.0223 ...
  $ RecoveryPoints: num  7.46 8.09 ...
 ```
+
+BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
