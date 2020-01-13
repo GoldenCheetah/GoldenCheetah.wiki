@@ -73,7 +73,8 @@ When it is all done you will have a GoldenCheetah executable file in your projec
      $ nano GoldenCheetah.desktop
 ```
 Add (copy/paste) the following nine lines to the file. The exit and save file. 
-```    "[Desktop Entry]"
+```
+    [Desktop Entry]
     Name=GoldenCheetah
     Comment=Built for suffering
     Icon=/usr/share/pixmaps/openbox.xpm
