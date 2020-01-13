@@ -8,7 +8,7 @@ There are cues in the walk-trhough where you need to take action to include ANT+
 <pre><code>Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
 Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
 </code></pre>
-*1. Update Software*
+*1. Update the Raspberry Pi's Software*
 <pre><code>     $ sudo apt update  {if you not run yet updated, it may fail saying library date is in future, just run it again}
      $ sudo apt -yf full-upgrade
      $ sudo apt-get -y --purge autoremove 
@@ -86,6 +86,15 @@ Add (copy/paste) the following nine lines to the file. The exit and save file.
     Categories=None;
 ```
 Every time you use the desktop icon it will ask if you want to execute it. Select execute. You can disable this in Raspbian config files, but that is beyond the scope of this document.
+----
+*Updating GoldenCheetah on the Raspberry Pi*
+Before you compile, make sure you update the software/libraries on the Pi. You can do this by re-performing step one above. Then recompile
+```
+     $ cd ~/projects/GoldenCheetah
+     $ git pull
+     $ qmake -recursive
+     $ make 
+```
 ----
 *Notes*
 * I highly advise disabling the screen saver on your Pi trainer.
