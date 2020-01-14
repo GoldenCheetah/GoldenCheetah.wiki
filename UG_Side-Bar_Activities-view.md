@@ -1,4 +1,4 @@
-Side Bar: Activities view (Version 3.2)
+Side Bar: Activities view (Version 3.2, partial update to v3.5)
 ***
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities.JPG)
@@ -78,6 +78,17 @@ The intervals menu offers the following functions:
 
 _Note: The interval list allows "multi-selection" by using `SHIFT+Mouse-Click` or `CRTL+Mouse-Click`(on Windows 7 - other OS might use different keys for that). If you have selected multiple intervals some functions are applied to all intervals, E.g. 'Delete selected intervals' deletes ALL marked intervals, and 'Rename selected intervals" opens a dialog box to edit the base name for the interval group._
 
+#### New in v3.4:
+
+* `Create a Route Segment` on the context menu will enable tracking of this segment if GPS coordinates are available; so when you drag and drop it to the compare pane all other instances of the same course, in the same or other activities, will be automatically available for comparisons.
+
+#### New in v3.5:
+
+Two new options are available in Edit Interval: `Color Selection` and `Performance Test`, both properties are used in some standard charts, s.t. Activity, CP and Banister; and they are available for custom charts in R or Python.
+
+The Performance Test checkbox can also be activated using the context menu:
+* `Mark as a Performance Test` on User intervals is equivalent to use Edit Interval checkbox.
+* `Create Performance Test` on automatically detected intervals creates a new User interval marked as a Performance Test from the selected one.
 
 ### Intervals - find intervals
 
@@ -98,5 +109,12 @@ Since this dialog is mostly self-explanatory just a view details here:
 And you will have set of new intervals (based on your criteria) available.
 
 _Note: Interval information is stored with your activity data. So you need to save your activity if you want to keep you intervals._
+
+#### New in v3.5:
+
+Additional options to search for intervals:
+* `Heart Rate` - similar to Peak Power, but using the HR channel.
+* `Peak Speed` - similar to Peak Power, but using the speed channel, it may differ from average speed, which is computed from distance and time.
+* `Peak Pace` - similar to Peak Power, but using the speed channel in pace units, it may differ from average pace, which is computed from time and distance.
 
 BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
