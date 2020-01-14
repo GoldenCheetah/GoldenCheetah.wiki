@@ -300,15 +300,18 @@ The set of colored points / the colored line in the center of the chart shows th
 
 The Power@150 value is estimation of your PWC150 value based on activity data. PWC150 (Physical Work Capacity at HR 150) is a measure in diagnostics - it follows a tiered test protocol but ends with the HR of its name (here 150). For further details, please use the search engine of your choice with the given key words.
 
-## Google Map / Bing Map
+## Map Chart (OSM or Google in v3.5)
 
-If GPS data is available, the activity is shown on a Google Map, or a Bing Map. _Note: You need to be connected to the internet._
+If GPS data is available, the activity is shown on a Google Map, or an Open Street Map. _Note: You need to be connected to the internet._
 
-The functionality provided on the maps differs on what Google or Bing is offering (e.g. multiple views, zoom, rotate). GoldenCheetah itself adds capabilities to:
+In v3.5 the Map chart defaults to OSM, due to a change in Google Maps licencing you need to register your own API key and configure it in chart options if you want to use them with full resolution.
+
+The functionality provided on the maps differs on what Google or OSM is offering (e.g. multiple views, zoom, rotate). GoldenCheetah itself adds capabilities to:
 
 * Show Start/End point of the track - special icons for start/end point of track appears
-* Show Intervals - by marking one or more interval in the 'Side Bar'- 'Intervals' pane, the part of the track belonging to the intervals is 'highlighted'. The start points of all intervals are always marked in a track - and you can also 'Mouse-Click' on the markers to 'highlight' and interval (only for Google).
+* Show Intervals - by marking one or more interval in the 'Side Bar'- 'Intervals' pane, the part of the track belonging to the intervals is 'highlighted'. The start points of all intervals are always marked in a track - and you can also 'Mouse-Click' on the markers to 'highlight' and interval.
 * Color - the color of the track gives an indication about the Power Zone you have been riding a certain track - colors are the same like in the color shading of the power-curves
+
 
 ## 2d Plot
 
@@ -323,7 +326,7 @@ The '2d Plot' - also called 'Scatter Plot' - displays the activity data as a col
 * `Frame Intervals` - if checked, and you select one or more intervals in the 'Side Bar', the data points belonging to the interval are highlighted
 
 
-## 3d Plot
+## 3d Plot (deprecated for v3.5)
 
 The '3d Plot' displays the activity data in a 3d graphics - which you can zoom and rotate.
 
