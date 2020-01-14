@@ -1,4 +1,4 @@
-Side Bar: Activities view (Version 3.2, partial update to v3.5)
+Side Bar: Activities view (v3.5)
 ***
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities.JPG)
