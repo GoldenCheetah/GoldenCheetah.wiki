@@ -14,5 +14,7 @@ For example this web chart is configured for Garmin Connect website and when `Ex
 
 ![Web Chart Download](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/WebChartDownload.png)
 
+Standard browser actions to go back, forward and reload the web page are available on the context menu, typically accessible via mouse right click. 
+
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
