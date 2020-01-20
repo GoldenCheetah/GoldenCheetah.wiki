@@ -62,48 +62,206 @@ if ('temperature' in activity.keys()):
 		temp[i] = firstTemp[1]
 ```
 
-This one is slightly more complex, it creates a WEATHER XData series with TEMPERATURE, HUMIDITY, WINDSPEED and WINDHEADING and it adds a Weather record at 15' intervals, the placeholder function getWeatherData it is assumed to use an external service to fetch weather data from date, time and location, for example using https://openweathermap.org/api.
+This one is slightly more complex, it creates a WEATHER XData series with TEMPERATURE, HUMIDITY, WINDSPEED and WINDHEADING and it adds a Weather record at 1h intervals, it uses the Meteostat api so you need to get your own API key from [https://api.meteostat.net/](https://api.meteostat.net/) and insert in the code.
 
 ```
-# Get Weather data for date/time and location
-def getWeatherData(when, lat, lon):
-    print("Getting Weather data for:", when, lat, lon)
-    temperature, humidity, windspeed, windheading = 20, 50, 10, 90
-    return (temperature, humidity, windspeed, windheading)
-
-
-# Weather XData series, compatible with FIT Importer
-GC.createXDataSeries("WEATHER","TEMPERATURE", "celsius")
-GC.createXDataSeries("WEATHER","HUMIDITY", "%")
-GC.createXDataSeries("WEATHER","WINDSPEED", "kmh")
-GC.createXDataSeries("WEATHER","WINDHEADING", "degrees")
-
-act_date = GC.activityMetrics()["date"]
-act_time = GC.activityMetrics()["time"]
+import requests
 from datetime import timedelta
 from datetime import datetime
 
-# Standard activity data to get lat/long
-seconds = list(GC.series(GC.SERIES_SECS))
-lat = GC.series(GC.SERIES_LAT)
-lon = GC.series(GC.SERIES_LON)
+BASE_URL = "https://api.meteostat.net/"
+VERSION = "v1/"
+STATION = "stations/"
+NEARBY = "nearby/"
+HISTORY = "history/"
+HOURLY = "hourly/"
+QUERY = "?"
+API_KEY = "__GET_IT_VIA_https://api.meteostat.net/"
+timezone= "Europe/London"
 
-# Wheater interval update in seconds
-W_int = 15*60
+def main():
+    # Weather XData series, compatible with FIT Importer
+    GC.createXDataSeries("WEATHER", "TEMPERATURE", "celsius")
+    GC.createXDataSeries("WEATHER", "HUMIDITY", "%")
+    GC.createXDataSeries("WEATHER", "WINDSPEED", "kmh")
+    GC.createXDataSeries("WEATHER", "WINDDIRECTION", "degrees")
+    GC.createXDataSeries("WEATHER", "DEWPOINT", "celsius")
 
-for idx in range(int(GC.activityMetrics()["Duration"]/W_int)+1):
-    secs = idx * W_int
+    act_date = GC.activityMetrics()["date"]
+    act_time = GC.activityMetrics()["time"]
+    act_duration = GC.activityMetrics()["Duration"]
 
-    # Use service API to get weather data
-    std_idx = seconds.index(secs)
-    when = datetime.combine(act_date, act_time) + timedelta(seconds=secs)
-    te, hu, ws, wh = getWeatherData(when, lat[std_idx], lon[std_idx]) 
+    # Standard activity data to get lat/long
+    seconds = list(GC.series(GC.SERIES_SECS))
+    lat = GC.series(GC.SERIES_LAT)
+    lon = GC.series(GC.SERIES_LON)
 
-    GC.xdataSeries("WEATHER", "secs").append(secs)
-    GC.xdataSeries("WEATHER","TEMPERATURE")[idx] = te
-    GC.xdataSeries("WEATHER","HUMIDITY")[idx] = hu
-    GC.xdataSeries("WEATHER","WINDSPEED")[idx] = ws
-    GC.xdataSeries("WEATHER","WINDHEADING")[idx] = wh
+    # Get weather information once on center or your ride
+    station, station_name = get_station_id_nearby((sum(lat)/len(lat)), (sum(lon)/len(lon)))
+    print("Station found Number: " + str(station) + " Name: " + str(station_name))
+    weather = get_weather_info(station, act_date.strftime("%Y-%m-%d"), act_date.strftime("%Y-%m-%d"))
+
+    # Determine if not an whole hour is found get nearest
+    act_datetime = datetime.combine(act_date, act_time)
+    i = 1
+    duration_in_ride=0
+    while duration_in_ride <= act_duration:
+        next_hour = datetime(act_date.year, act_date.month, act_date.day, act_time.hour + i, 0)
+        duration_in_ride = (next_hour - act_datetime).seconds
+        if duration_in_ride <= act_duration:
+            # find weather record
+            when = act_datetime + timedelta(seconds=duration_in_ride)
+            found = False
+            for weather_record in weather['data']:
+                local_time = weather_record['time_local']
+                local_time = datetime.strptime(local_time, "%Y-%m-%d %H:%M")
+                if local_time == when:
+                    found = True
+                    print("Weather_record: " + str(weather_record))
+                    GC.xdataSeries("WEATHER", "secs").append(duration_in_ride)
+                    index = len(GC.xdataSeries("WEATHER", "secs"))-1
+                    GC.xdataSeries("WEATHER", "TEMPERATURE")[index] = weather_record['temperature']
+                    GC.xdataSeries("WEATHER", "HUMIDITY")[index] = weather_record['humidity']
+                    GC.xdataSeries("WEATHER", "WINDSPEED")[index] = weather_record['windspeed']
+                    GC.xdataSeries("WEATHER", "WINDDIRECTION")[index] = weather_record['winddirection']
+                    GC.xdataSeries("WEATHER", "DEWPOINT")[index] = weather_record['dewpoint']
+                    break
+            if not found:
+                print("NO WEAHTER RECORD FOUND AT TIME: " + str(when))
+        else:
+            print("Next retrial is outside ride so skip")
+        i += 1
+
+
+def get_station_id_nearby(lat, lon):
+    source = {"lat": lat,
+              "lon": lon,
+              "limit": 1,
+              "key": API_KEY,
+              }
+    resp = requests.get(BASE_URL + VERSION + STATION + NEARBY + QUERY, params=source)
+    if resp.status_code != 200:
+        raise Exception("GET " + BASE_URL + VERSION + STATION + NEARBY + QUERY + " ret: " + str(resp.status_code))
+    return resp.json()['data'][0]['id'], resp.json()['data'][0]['name']
+
+
+def get_weather_info(station, start, end):
+    station_history = {"station": station,
+                       "start": start,
+                       "end": end,
+                       "time_zone": timezone,
+                       "time_format": "Y-m-d H:i",
+                       "key": API_KEY,
+                       }
+
+    resp = requests.get(BASE_URL + VERSION + HISTORY + HOURLY + QUERY, params=station_history)
+    if resp.status_code != 200:
+        raise Exception("GET " + BASE_URL + VERSION + STATION + NEARBY + QUERY + " ret: " + str(resp.status_code))
+    return resp.json()
+
+
+if __name__ == "__main__":
+    main()
+```
+
+This is an alternative implementation of the above using dark_sky API, therefore an extra package is need darksky_weather ([https://github.com/Detrous/darksky](https://github.com/Detrous/darksky)), and you need to get your own API key to insert in the code from [https://darksky.net](https://darksky.net) too.
+
+```
+from darksky.api import DarkSky
+from darksky.types import units, weather
+from datetime import timedelta
+from datetime import datetime
+
+DARK_SKY_API_KEY = "YOUR_OWN_API_KEY_FROM_https://darksky.net"
+
+
+def main():
+    # Weather XData series, compatible with FIT Importer
+    # GC.createXDataSeries("WEATHER", "SUMMERY", "str")
+    # GC.createXDataSeries("WEATHER", "ICON", "str")
+    GC.createXDataSeries("WEATHER", "TEMPERATURE", "celsius")
+    GC.createXDataSeries("WEATHER", "PRESSURE", "hPa")
+    GC.createXDataSeries("WEATHER", "HUMIDITY", "pct")
+    GC.createXDataSeries("WEATHER", "WINDSPEED", "mps")
+    GC.createXDataSeries("WEATHER", "WINDGUST", "mps")
+    GC.createXDataSeries("WEATHER", "WINDBEARING", "degrees")
+    GC.createXDataSeries("WEATHER", "CLOUDCOVER", "pct")
+    GC.createXDataSeries("WEATHER", "UVINDEX", "index")
+    GC.createXDataSeries("WEATHER", "VISIBILITY", "km")
+    GC.createXDataSeries("WEATHER", "OZONE", "Dobson")
+    GC.createXDataSeries("WEATHER", "DEWPOINT", "celsius")
+
+    act_date = GC.activityMetrics()["date"]
+    act_time = GC.activityMetrics()["time"]
+    act_duration = GC.activityMetrics()["Duration"]
+    act_datetime = datetime.combine(act_date, act_time)
+
+    # Standard activity data to get lat/long
+    seconds = list(GC.series(GC.SERIES_SECS))
+    lat = GC.series(GC.SERIES_LAT)
+    lon = GC.series(GC.SERIES_LON)
+
+    dark_sky = DarkSky(DARK_SKY_API_KEY)
+
+    # Get weather information once on center or your ride
+    history = dark_sky.get_time_machine_forecast(
+        (sum(lat) / len(lat)), (sum(lon) / len(lon)),
+        extend=False,  # default `False`
+        units=units.SU,
+        exclude=[weather.ALERTS, weather.DAILY, weather.CURRENTLY, weather.MINUTELY],  # default `[]`,
+        time=act_datetime
+    )
+
+    # Determine if not an whole hour is found get nearest
+    i = 1
+    duration_in_ride = 0
+    while duration_in_ride <= act_duration:
+        next_hour = datetime(act_date.year, act_date.month, act_date.day, act_time.hour + i, 0)
+        duration_in_ride = (next_hour - act_datetime).seconds
+        if duration_in_ride <= act_duration:
+            # find weather record
+            when = act_datetime + timedelta(seconds=duration_in_ride)
+            found = False
+            for weather_record in history.hourly.data:
+                local_time = weather_record.time
+                # Take over timezone infor determined by dark_sky
+                when = when.replace(tzinfo=weather_record.time.tzinfo)
+
+                # local_time = datetime.strftime(local_time, "%Y-%m-%d %H:%M")
+                if local_time == when:
+                    found = True
+                    print("Weather_record: " + str(weather_record))
+                    GC.xdataSeries("WEATHER", "secs").append(duration_in_ride)
+                    index = len(GC.xdataSeries("WEATHER", "secs")) - 1
+                    # GC.xdataSeries("WEATHER", "SUMMERY")[index] = weather_record.summary
+                    # GC.xdataSeries("WEATHER", "ICON")[index] = weather_record.icon
+                    GC.xdataSeries("WEATHER", "TEMPERATURE")[index] = weather_record.temperature
+                    GC.xdataSeries("WEATHER", "PRESSURE")[index] = weather_record.pressure
+                    GC.xdataSeries("WEATHER", "HUMIDITY")[index] = weather_record.humidity
+                    GC.xdataSeries("WEATHER", "WINDSPEED")[index] = weather_record.wind_speed
+                    GC.xdataSeries("WEATHER", "WINDGUST")[index] = weather_record.wind_gust
+                    GC.xdataSeries("WEATHER", "WINDBEARING")[index] = weather_record.wind_bearing
+                    GC.xdataSeries("WEATHER", "CLOUDCOVER")[index] = weather_record.cloud_cover
+                    GC.xdataSeries("WEATHER", "UVINDEX")[index] = weather_record.uv_index
+                    GC.xdataSeries("WEATHER", "VISIBILITY")[index] = weather_record.visibility
+                    GC.xdataSeries("WEATHER", "OZONE")[index] = weather_record.ozone
+                    GC.xdataSeries("WEATHER", "DEWPOINT")[index] = weather_record.dew_point
+                    # Also Possible
+                    # precip_intensity: float
+                    # precip_probability: float
+                    # precip_type: str
+                    # precipAccumulation: float
+                    # apparent_temperature: float
+                    break
+            if not found:
+                print("NO WEATHER RECORD FOUND AT TIME: " + str(when))
+        else:
+            print("Next retrieval is outside ride so skip")
+        i += 1
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
