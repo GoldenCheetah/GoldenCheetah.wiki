@@ -6,6 +6,8 @@ The Web Chart configuration is very simple, just the URL which the chart will lo
 
 ![Web Chart Config](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/WebChartConfig.png)
 
+For Garmin Connect once you are logged in, using https://connect.garmin.com/modern/ as URL, avoids to enter your credentials each time.
+
 ## Download intercept
 
 The Web Chart intercepts downloads and takes the predefined action according to the file type, this is useful to download activities and workouts.
