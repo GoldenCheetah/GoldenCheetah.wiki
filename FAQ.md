@@ -89,6 +89,10 @@
 * [I zoomed in but can't zoom out?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#I-zoomed-in-but-cant-zoom-out)
 * [GoldenCheetah is saying there is no data for a chart, but I'm sure there is?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#GoldenCheetah-is-saying-there-is-no-data-for-a-chart-but-Im-sure-there-is)
 
+## TRAIN
+
+* [How can I recover my data after an abnormally terminated session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-recover-my-data-after-an-abnormally-terminated-session)
+
 ## RUNNING & SWIMMING
 
 * [How are runs and swims identified?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-are-runs-and-swims-identified)
