@@ -37,13 +37,15 @@ Closing the information message using Ok will return to the authorization panel,
 
 This completes the authorization process and the token will be used in future interactions with Strava.
 
-The last step allows to configure the service, in this case it allows to select which existing metadata field in GoldenCheetah will be used as Strava activity name.  For some services it is possible to select some automatic sync options:
+The last step allows to configure the service, in this case it allows to select which existing metadata field in GoldenCheetah will be used as Strava activity name.  For some activity services it is possible to select automatic sync options:
 * on GoldenCheetah startup
 * on activity file import
 
 ![Strava configuration](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava5.png)
 
 It is possible to change this options following the same steps, but without the need to redo the authorization part since the token is preserved.
+
+This options are not currently available for Measures (always manual) or Calendar (always automatic).
 
 ### Special considerations for some services
 
