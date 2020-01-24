@@ -37,7 +37,7 @@ Closing the information message using Ok will return to the authorization panel,
 
 This completes the authorization process and the token will be used in future interactions with Strava.
 
-The last step allows to configure the service, in this case it allows to select which existing metadata field in GoldenCheetah will be used as Strava activity name.  Also it is possible to select some automatic sync options:
+The last step allows to configure the service, in this case it allows to select which existing metadata field in GoldenCheetah will be used as Strava activity name.  For all the services it is possible to select some automatic sync options:
 * on GoldenCheetah startup
 * on activity file import
 
@@ -64,6 +64,8 @@ Most of the execution (Upload or Download) functions are self-explanatory.
 
 ### Activities 
 
+Activities sync can happen automatically on GoldenCheetah startup and/or on file import if configured in Add Account, additionally this manual options are available:
+
 To upload the activity currently selected in Activities View you can use `Share->Upload—>Strava`, one entry will be added to this menu for each service configured.
 
 In a similar way, `Share->Sync->Strava` (or any other configured service) will show a dialogue to guide the sync process:
@@ -72,7 +74,7 @@ In a similar way, `Share->Sync->Strava` (or any other configured service) will s
 
 ### Measurements
 
-Download can be performed manually via the menu option `'Share->Get Body Measurements...'`:
+Download can be performed automatically on GoldenChetah startup if configured in Add Account... or manually via the menu option `'Share->Get Body Measurements...'`:
 
 ![Body Measurements Download](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/BodyMeasurementsDownload.png)
 
