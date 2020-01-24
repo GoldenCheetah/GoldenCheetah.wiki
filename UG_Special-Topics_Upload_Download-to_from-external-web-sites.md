@@ -74,7 +74,7 @@ In a similar way, `Share->Sync->Strava` (or any other configured service) will s
 
 ### Measurements
 
-Download can be performed automatically on GoldenChetah startup if configured in Add Account... or manually via the menu option `'Share->Get Body Measurements...'`:
+Download can be performed manually via the menu option `'Share->Get Body Measurements...'`:
 
 ![Body Measurements Download](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/BodyMeasurementsDownload.png)
 
