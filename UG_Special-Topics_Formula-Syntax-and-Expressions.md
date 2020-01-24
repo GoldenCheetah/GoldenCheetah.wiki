@@ -95,6 +95,8 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 
 ## RIDE SAMPLE DATA
 
+For User Data in Activity chart and Custom Metrics only, don’t use in filters or formulas in Metric Trends charts.
+
 * SECS
 * CADENCE
 * CADENCED
