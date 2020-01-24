@@ -45,7 +45,7 @@ The last step allows to configure the service, in this case it allows to select 
 
 It is possible to change this options following the same steps, but without the need to redo the authorization part since the token is preserved.
 
-This options are not currently available for Measures (always manual) or Calendar (always automatic).
+This options are not currently available for Measures (always manual) or Calendar (always automatic) services.
 
 ### Special considerations for some services
 
