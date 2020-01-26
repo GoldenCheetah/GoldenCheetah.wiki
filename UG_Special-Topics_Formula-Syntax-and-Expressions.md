@@ -42,8 +42,8 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * vdottime(VDOT, distance)
 
 ## MEAN MAX and ZONE FUNCTIONS
-* best(...)
-* tiz(...)
+* best(apower|power|hr|cadence|speed|torque|vam|xpower|isopower|wpk, duration)
+* tiz(power|hr, zone-number)
 * besttime(distance[km]) - result is seconds
 
 ## PMC FUNCTIONS
