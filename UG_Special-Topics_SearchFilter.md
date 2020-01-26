@@ -141,26 +141,25 @@ Example: You want to select all activities, where you have spend 60min or more i
 
 The supported `<metric>` are e.g. `TSS`, and the similar ones.
 
-# NEW with 3.5
+## NEW with 3.5
 
-## SET/UNSET FUNCTIONS
+### SET/UNSET FUNCTIONS
 * set(symbol, value, filter) - set 'symbol' to 'value' for activities that match 'filter', e.g. set(Sport, "Bike", "Data contains 'P'")
 * unset(symbol, filter) - clear 'symbol' for activities that match 'filter'
 * isset(symbol) - if 'symbol' is set to nonzero or non-blank returns true
 
-## DATA PROCESSOR FUNCTIONS
+### DATA PROCESSOR FUNCTIONS
 * autoprocess(filter) - run filters configured as automatic/import on activities selected by the filter parameter.
 * postprocess(processor, filter) - run the specified processor on activities selected by the filter parameter,  the processor parameter is the data processor name in English as an string constant.
 
-## PERFORMANCE TESTS
+### PERFORMANCE TESTS
 * tests() - returns the number of intervals in the activity that are marked as performance tests.
 
-## DATE RANGE SELECTION
-
+### DATE RANGE SELECTION
 * daterange(start)
 * daterange(stop)
 
-## New language syntax to access extra and developer series
+### New language syntax to access extra and developer series
 
 XDATA("name","series", sparse|repeat|interpolate|resample) will return true/false when filtering rides to indicate if the xdata is present in the activity.
 
