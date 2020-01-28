@@ -61,22 +61,31 @@ There are a good number of alternatives to plotly you might consider using such 
 A simple example to plot a cadence and power scatter plot:
 
 ```
+##
+## Python program will run on selection.
+##
 import numpy as np
 import plotly
 from plotly.graph_objs import Scatter, Layout
+import tempfile
+import pathlib
+
 
 ## Retrieve power and cadence
 xx = np.asarray(GC.series(GC.SERIES_WATTS))
 yy = np.asarray(GC.series(GC.SERIES_CAD))
 
+# Define temporary file
+temp_file = tempfile.NamedTemporaryFile(mode="w+t", prefix="GC_", suffix=".html", delete=False)
+
 ## Prepare Plot
-f =plotly.offline.plot({
+plotly.offline.plot({
     "data": [Scatter(x=xx, y=yy, mode = 'markers')],
     "layout": Layout(title="Power / Cadence")
-}, auto_open = False)
+}, auto_open = False, filename=temp_file.name)
 
 ## Load Plot
-GC.webpage(f)
+GC.webpage(pathlib.Path(temp_file.name).as_uri())
 ```
 This basically calls a GC function to fetch the data for the current ride and then puts the data into numpy arrays so that plotly can prepare a plot, before rendering it on the chart webpage.
 
