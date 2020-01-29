@@ -21,4 +21,16 @@ The controller keys do the following when running an ERG file:
   * F3 and -  = rewind back in workout 
   * F3 and F1 = fast forward to next Lap marker 
 
-(https://groups.google.com/d/msg/golden-cheetah-users/eGVuPJPhICE/71FGrHNKBwAJ)
+Reference: https://groups.google.com/d/msg/golden-cheetah-users/eGVuPJPhICE/71FGrHNKBwAJ
+
+### How to use an ANT+ remote to control the Train session?
+
+It is possible to control the trainer session using an ANT+ Remote Control (just add a Remote Control sensor type in the pairing dialog).
+
+The `Training > Remote Controls` option tab allows to define mappings for the supported commands.
+
+There are a couple of hardware devices in this category s.t. the "O-Synce ANT+ remote" and Garmin Edge Ant+ Remote (for this one you just need to hold any 2 buttons for a few seconds to start the pairing process every time you start the ant+ in train view).
+
+There is an Android App useful for phones with ANT+ support: https://github.com/dresco/ANTRemote
+
+Reference: https://groups.google.com/d/msg/golden-cheetah-users/Z_fsdLVzTs0/CLHMUgnrCAAJ
