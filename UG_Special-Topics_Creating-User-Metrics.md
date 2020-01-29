@@ -79,7 +79,7 @@ If the ```relevant``` function returns zero then no other computation takes plac
 Example for a power based metric for rides only:
 ```
 {
-   relevant { Data contains "P" && isRide; }
+   relevant { Data contains "P" && isRun=0 && isSwim=0; }
 }
 ```
 
