@@ -92,6 +92,7 @@
 ## TRAIN
 
 * [How can I recover my data after an abnormally terminated session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-recover-my-data-after-an-abnormally-terminated-session)
+* [Can I use the Computrainer controller buttons during a workout?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-use-the-computrainer-controller-buttons-during-a-workout)
 
 ## RUNNING & SWIMMING
 
