@@ -8,6 +8,19 @@ During training, data is saved to disk each second using a file with yyyy_MM_dd_
 
 In the event of abnormal termination you can manually import that file using the standard procedures for [Importing from a file](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file).
 
+### Can I use the keyboard to control the Train session?
+
+If your keyboard has multimedia keys, some of these can be used to control the Train session:
+
+* Media Previous Button = Connect and Rewind Back in workout
+* Media Stop Button = End the workout
+* Media Play/Pause Button = Play/Pause the workout
+* Media Next Button = Fast forward through workout
+* Key 0 = New lap/interval
+* Key C = Calibration
+* Key + = increase load/gradient 
+* Key - = decrease load/gradient 
+
 ### Can I use the Computrainer controller buttons during a workout?
 
 The controller keys do the following when running an ERG file:
