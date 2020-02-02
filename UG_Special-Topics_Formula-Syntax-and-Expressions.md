@@ -201,7 +201,7 @@ For User Data in Activity chart and Custom Metrics only, don’t use in filters 
 * __90_min_Peak_Pace__ -	90 min Peak Pace
 * __90_min_Peak_Pace_Swim__ -	90 min Peak Pace Swim
 * __90_min_Peak_Power__ -	90 min Peak Power
-* __95%_Heartrate__ -	Heart Rate for which 95% of activity samples has lower HR values
+* __95%\_Heartrate__ -	Heart Rate for which 95% of activity samples has lower HR values
 * __aBikeScore__ -	Skiba's altitude adjusted stress score taking into account both the intensity and the duration of the training session plus the altitude effect, similar to aTSS it can be computed as 100 * hours * (aPower Relative Intensity)^2
 * __Activities__ -	Activity Count
 * __Aerobic_Decoupling__ -	Aerobic decoupling is a measure of how much heart rate rises or how much power/pace falls off during the course of a long ride/run.
@@ -359,13 +359,13 @@ For User Data in Activity chart and Custom Metrics only, don’t use in filters 
 * __Max_Speed__ -	Maximum Speed
 * __Max_Temp__ -	Maximum Temperature
 * __Max_tHb__ -	Maximum total hemoglobin concentration. The total grams of hemoglobin per deciliter.
-* __Max_W'_Expended__ -	Maximum W' bal Expended expressed as percentage of W', W' bal tracks the level of W' according to CP model during intermitent exercise.
+* __Max_W'\_Expended__ -	Maximum W' bal Expended expressed as percentage of W', W' bal tracks the level of W' according to CP model during intermitent exercise.
 * __Maximum_W'bal_Match__ -	Maximum W' bal Match, W' bal tracks the level of W' according to CP model during intermitent exercise.
 * __Min_Heartrate__ -	Minimum Heart Rate.
 * __Min_SmO2__ -	Minimum Muscle Oxygen Saturation, the percentage of hemoglobin that is carrying oxygen.
 * __Min_Temp__ -	Minimum Temperature
 * __Min_tHb__ -	Minimum total hemoglobin concentration. The total grams of hemoglobin per deciliter.
-* __Minimum_W'_bal__ -	Minimum W' bal, W' bal tracks the level of W' according to CP model during intermitent exercise.
+* __Minimum_W'\_bal__ -	Minimum W' bal, W' bal tracks the level of W' according to CP model during intermitent exercise.
 * __MMP_Percentage__ -	Average Power as Percent of Mean Maximal Power for Duration.
 * __Nonzero_Average_Power__ -	Average Power without zero values, it gives inflated values when frecuent coasting is present
 * __NP__ -	Normalized Power is an estimate of the power that you could have maintained for the same physiological 'cost' if your power output had been perfectly constant.
@@ -407,22 +407,22 @@ For User Data in Activity chart and Custom Metrics only, don’t use in filters 
 * __Swim_Pace__ -	Average Swim Pace, computed only when Cadence > 0 to avoid kick/drill lengths
 * __SwimScore__ -	SwimScore swimming stress metric as defined by Dr. Skiba
 * __SWolf__ -	Strokes per length, counting the arm using the watch plus time in seconds, Pool Length defaults to 50m for open water swims
-* __Time_Carrying_(Est)__ -	Time with low speed and elevation gain but no power nor cadence
+* __Time_Carrying\_(Est)__ -	Time with low speed and elevation gain but no power nor cadence
 * __Time_Moving__ -	Time with speed or cadence different from zero
 * __TISS_Aerobicity__ -	TISS Aerobicity is a percentage of Aerobic TISS of the total TISS
 * __To_Exhaustion__ -	Count of exhaustion points marked by the user in an activity
 * __TPace__ -	Daniels' TPace, computed as 90%vVDOT from VDOT metric, in min/km or min/mile
 * __TRIMP_Points__ -	Training Impulse according to Morton/Banister with Green et al coefficient.
 * __TRIMP_Zonal_Points__ -	Training Impulse with time in zones weighted according to coefficients defined in Heart Rate Zones.
-* __TRIMP(100)_Points__ -	TRIMP Points normalized to assign 100 points to 1 hour at threshold heart rate.
+* __TRIMP(100)\_Points__ -	TRIMP Points normalized to assign 100 points to 1 hour at threshold heart rate.
 * __TriScore__ -	TriScore combined stress metric based on Dr. Skiba stress metrics, defined as BikeScore for cycling, GOVSS for running and SwimScore for swimming
 * __TSS__ -	Training Stress Score takes into account both the intensity and the duration of the training session, it can be computed as 100 * hours * IF^2
 * __TSS_per_hour__ -	Training Stress Score divided by Duration in hours
 * __VAM__ -	Velocita Ascensionale Media, average ascent speed in vertical meters per hour
 * __VDOT__ -	Daniels' VDOT computed from best average pace for durations from 4 min 4 hr
 * __VI__ -	Variability Index is the ratio between NP and Average Power.
-* __W'_Power__ -	W' Power is the average power produce while power is above CP.
-* __W'_Work__ -	W' Work is the amount of kJ produced while power is above CP.
+* __W'\_Power__ -	W' Power is the average power produce while power is above CP.
+* __W'\_Work__ -	W' Work is the amount of kJ produced while power is above CP.
 * __W'bal_Matches__ -	Number of W' balance Matches higher than 2kJ, W' bal tracks the level of W' according to CP model during intermitent exercise.
 * __W'bal_TAU__ -	W' bal TAU is the recovery time constant for W' bal, W' bal tracks the level of W' according to CP model during intermitent exercise.
 * __W1_Above_CP_W'bal_Low_Fatigue__ -	Time expended when Power is above CP and W' bal is below 25% of W'.
