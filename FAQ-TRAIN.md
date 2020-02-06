@@ -18,8 +18,8 @@ If your keyboard has multimedia keys, some of these can be used to control the T
 * Media Next Button = Fast forward through workout
 * Key 0 = New lap/interval
 * Key C = Calibration
-* Key + = increase load/gradient 
-* Key - = decrease load/gradient 
+* Key + = increase load by 5w or gradient by 0.1%
+* Key - = decrease load by 5w or gradient by 0.1%
 
 ### Can I use the Computrainer controller buttons during a workout?
 
@@ -28,7 +28,7 @@ The controller keys do the following when running an ERG file:
 * STOP/Reset = Stop 
 * F1  = new lap/interval 
 * F2  = change display size *** DEFUNCT ***
-* +/- = increase/decrease load/gradient 
+* +/- = increase/decrease load by 5w or gradient by 0.1%
 * F3  = shift key so... 
   * F3 and +  = fast forward through workout 
   * F3 and -  = rewind back in workout 
