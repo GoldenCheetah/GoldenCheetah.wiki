@@ -69,7 +69,7 @@ The curves are what is actually shown on the charts. The curves can either come 
 
 ### Curves Details
 
-### Curves - Details - Metric
+#### Curves - Details - Metric
 
 'Metric's are pre-defined in GoldenCheetah. Each metric determines the data to be shown in the curve/diagram.
 
@@ -77,7 +77,7 @@ The curves are what is actually shown on the charts. The curves can either come 
 
 For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#curve-settings)
 
-### Curves - Details - Best
+#### Curves - Details - Best
 
 'Best's are user-defined metrics. 'Best' delivers curves which show the best value / for a defined period in time / for a defined data series.
 
@@ -88,7 +88,7 @@ Supported data series are visible in the drop-down list - starting with `Power`,
 For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#curve-settings)
 
 
-### Curves - Details - Estimates
+#### Curves - Details - Estimates
 
 'Estimate's are metric curves derived based on the CP models.
 
@@ -96,9 +96,11 @@ For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/
 
 As parameter you need to choose the CP model to use and the data series to estimate on that model. Since not all models support all data series, depending on the selected model, some data series cannot be selected.
 
+Estimates are computed weekly based on the last 6 weeks of data.
+
 For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#curve-settings)
 
-### Curves - Details - Stress
+#### Curves - Details - Stress
 
 'Stress' metrics allows to have user defined stress metric (like Long Term Stress, Short Term Stress, Stress Balance and Stress Ramp Rate) depending on any other metric as an input parameter. So you can e.g. define a Stress Metric which only considers "Duration" if you training as an input parameter - (probably not the best example - but just to illustrate the option). 
 
@@ -108,12 +110,39 @@ As parameter you need to choose the metric for which the Stress shall be calcula
 
 For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#curve-settings)
 
-### Curves - Details - Formula
+#### Curves - Details - Formula
 
 In this case the curve is generated form a formula written in the same language used for filters, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details and beware all metric values are returned in SI units, independently of unit preferences.
 
 Formulas are computed for each activity and the aggregation method specifies how the computed values for each activity are combined when there are more than one activity for the aggregation period. The value will be zero if no activities are included in the aggregation period (Day/Week/Month/Year).
 
+### Curve Settings
+
+The 'Curve' settings configure how a 'Metric', 'Best', 'Estimate', etc. curve is plotted in your diagram. 
+
+![Curve - Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Details.jpg)
+
+* General
+  * `Name` - is a user defined name for the curve 
+  * `Axis/Label / Units` - is the description shown on the axis labels
+
+* Style and Color
+  * `Style` - is the plot style (you can have a line, dots, bars,...)
+  * `Symbol` - is an additional marker for the single data point - works for the style, where adding a symbol makes sense
+  * `Stack` - is special - it works only for curves where the style is set to 'Bar' AND you need to define more that one curve where style is 'Bar' - when checking 'Stack' for such 2 or more curves then, there is just ONE bar which contains the different curve data as sections in the bar 
+  * `Color` - the color to be used for the curve (to select a color, "Mouse-Click" on the color box to open a 'Color Chooser' dialog box
+  * `Fill curve` - fills the area "below" the curve with a color shade
+
+* Special Options
+  * `Highlight Highest` - puts markers on the curve for the 'X' highest values (if '0' - no point is marked)
+  * `Highlight Lowest` - puts markers on the curve for the 'X' lowest values (if '0' - no point is marked)
+  * `Highlight Outliers` - puts markers on the curve for the 'X' outliers (if '0' - no point is marked)
+  * `Baseline` - sets a value for the curve which is considered as '0' regarding the Y-Axis scale (Example: If you set 100 as the 'Baseline' for your TSS curve, any value above 100 will be treated as positive, every value below 100 negative so 150 TSS shows +50 on the Y-Axis, 70 TSS shows -30 on the Y-Axis.)
+  * `Trend Line` - 'No trend Line' or 'Linear Trend' or 'Quadratic Trend' decides if a 'Trend Line' for the curve data is shown at all, and if yes, how the trend is calculated
+  * `Smooth Curve` - makes curves with many small peaks/changes better readable/understandable  
+  * `Data labels` - if checked, also the value for a data point is shown in the plot
+
+***
 
 ## Collection Tree Map
 
@@ -214,7 +243,7 @@ A summary chart is chart with fixed structure, which displays a summary about th
   * [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific 'Date Range' settings
 
 
-## Date Range Selection
+### Date Range Selection
 
 ![Date Range](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsGeneral_DateRange.jpg)
 
@@ -224,34 +253,5 @@ A summary chart is chart with fixed structure, which displays a summary about th
 * `Between 'from' and 'to'` - does what is says
 * `Last 'x' (days, weeks, months or years)` - goes backward the given time frame
 * T`his (week, month, year) prior 'x'` - subtracts a number of (weeks, months, years) from the actual (week, month, year) to define the new date range (e.g. "This 'month' prior '3'" - means the time range 3 month back - so if it is 'July', date range will be 'April'). 
-
-
-## Curve Settings
-
-The 'Curve' settings configure how a 'Metric', 'Best', or 'Estimate' curve is plotted in your diagram. 
-
-![Curve - Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Details.jpg)
-
-* General
-  * `Name` - is a user defined name for the curve 
-  * `Axis/Label / Units` - is the description shown on the axis labels
-
-* Style and Color
-  * `Style` - is the plot style (you can have a line, dots, bars,...)
-  * `Symbol` - is an additional marker for the single data point - works for the style, where adding a symbol makes sense
-  * `Stack` - is special - it works only for curves where the style is set to 'Bar' AND you need to define more that one curve where style is 'Bar' - when checking 'Stack' for such 2 or more curves then, there is just ONE bar which contains the different curve data as sections in the bar 
-  * `Color` - the color to be used for the curve (to select a color, "Mouse-Click" on the color box to open a 'Color Chooser' dialog box
-  * `Fill curve` - fills the area "below" the curve with a color shade
-
-* Special Options
-  * `Highlight Highest` - puts markers on the curve for the 'X' highest values (if '0' - no point is marked)
-  * `Highlight Lowest` - puts markers on the curve for the 'X' lowest values (if '0' - no point is marked)
-  * `Highlight Outliers` - puts markers on the curve for the 'X' outliers (if '0' - no point is marked)
-  * `Baseline` - sets a value for the curve which is considered as '0' regarding the Y-Axis scale (Example: If you set 100 as the 'Baseline' for your TSS curve, any value above 100 will be treated as positive, every value below 100 negative so 150 TSS shows +50 on the Y-Axis, 70 TSS shows -30 on the Y-Axis.)
-  * `Trend Line` - 'No trend Line' or 'Linear Trend' or 'Quadratic Trend' decides if a 'Trend Line' for the curve data is shown at all, and if yes, how the trend is calculated
-  * `Smooth Curve` - makes curves with many small peaks/changes better readable/understandable  
-  * `Data labels` - if checked, also the value for a data point is shown in the plot
-
-***
 
 BACK: [Chart Types: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
