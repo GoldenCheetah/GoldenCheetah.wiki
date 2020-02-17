@@ -19,7 +19,7 @@ Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not
 *2. Install QT5 and necessary libraries*
 <pre><code>     $ sudo apt-get install qt5-default qtcreator libqt5svg5-dev libqt5serialport5-dev 
      $ sudo apt-get install libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev
-     $ sudo apt-get install libqt5webkit5-dev libusb-1.0-0-dev bison flex
+     $ sudo apt-get install libqt5webkit5-dev libusb-1.0-0-dev libical-dev libvlc-dev libvlccore-dev bison flex
 </code></pre>
 
 *3. Add ANT+ stick support* {not necessary if you do not plan to use an ANT+ stick/devices}
@@ -49,8 +49,11 @@ Important note: if you want to sync with Strava, you will need to add custom lin
         > uncomment line #CONFIG += release
         > uncomment line #QMAKE_LRELEASE = /usr/bin/lrelease
         > uncomment line #QMAKE_CXXFLAGS += -03
+        > comment out the line QMAKE_CXXFLAGS_X86_64 = $$QMAKE_CFLAGS_X86_64 by added a '#' in front of it
+        > uncomment line #ICAL_INSTALL =
+        > change the value Of the ICAL_INSTALL = (line above this one) to "ICAL_INSTALL = /usr/lib"
         > uncomment line #LIBUSB_INSTALL = /usr/local
-        > Change the value Of the LIBUSB_INSTALL (line above this one) to “= /usr/lib” instead of “= /usr/local”
+        > change the value Of the LIBUSB_INSTALL (line above this one) to “= /usr/lib” instead of “= /usr/local”
         > uncomment line #LIB_USE_V_1
         > uncomment line #LIBS += -lz
 ```
@@ -99,6 +102,7 @@ Before you compile, make sure you update the software/libraries on the Pi. You c
 *Notes*
 * I highly advise disabling the screen saver on your Pi trainer.
 * Troubles with ANT+ or BTLE> "ANT and BTLE Troubleshooting":https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting
+*updated to include iCal (libical). Tested good
 ----
 
 *Things left to do*
@@ -106,4 +110,3 @@ Before you compile, make sure you update the software/libraries on the Pi. You c
 * BlueTooth operation not verified (I only use ANT+ with Wahoo Kickr, Candence, HR)
 * To install Strava upload/download/sync you need to create your own API keys. See "Strava Sync for GC":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration.
 * Video functions not installed, configured, or tested
-* iCal not installed, configured, or tested
