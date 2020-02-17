@@ -19,7 +19,8 @@ Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not
 *2. Install QT5 and necessary libraries*
 <pre><code>     $ sudo apt-get install qt5-default qtcreator libqt5svg5-dev libqt5serialport5-dev 
      $ sudo apt-get install libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev
-     $ sudo apt-get install libqt5webkit5-dev libusb-1.0-0-dev libical-dev libvlc-dev libvlccore-dev bison flex
+     $ sudo apt-get install libqt5webkit5-dev libusb-1.0-0-dev libical-dev libvlc-dev 
+     $ sudo apt-get install libvlccore-dev bison flex
 </code></pre>
 
 *3. Add ANT+ stick support* {not necessary if you do not plan to use an ANT+ stick/devices}
