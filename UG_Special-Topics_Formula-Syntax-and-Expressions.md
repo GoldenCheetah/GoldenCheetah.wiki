@@ -38,7 +38,8 @@ Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) wo
 * which(cond, ...) - filter the values returning a vector containing values that meet the condition cond. The condition references 'x' to evaluate for each supplied value e.g. which(x>0, 1,2,-1) would return a vector containing the values 1 and 2, but not -1 since it is not greater than zero.
 
 ## MODEL FUNCTIONS
-* estimate(model, (cp|ftp|w'|pmax|x))
+* estimate(model, (cp|ftp|w'|pmax|x))  
+Supported models in v3.5 are 2p, 3p and ext
 * vdottime(VDOT, distance)
 
 ## MEAN MAX and ZONE FUNCTIONS
