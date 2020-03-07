@@ -6,5 +6,6 @@ A workaround is to indicate where to looks for certificates via the environment:
 $ export OPENSSL_CONF=~/bin/etc/openssl.cnf
 $ ./GoldenCheetah_v3.5_amd64_Linux.AppImage
 ```
+**NB:** the location of openssl.cnf file can depend on distribution and install options.
 
 The change to OpenSSL 1.1 is planed for the next version.
