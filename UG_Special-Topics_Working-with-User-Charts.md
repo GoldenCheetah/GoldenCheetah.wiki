@@ -31,4 +31,12 @@ TODO
 TODO
 
 # Getting and Preparing data
+
+## Working with Activities
+TODO
+
+## Working with Seasons
+TODO
+
+## Working with vectors
 TODO
