@@ -51,3 +51,6 @@ TODO
 
 ## Moxy Data and Smooting
 TODO
+
+## W' Fatigue Pie Chart
+TODO
