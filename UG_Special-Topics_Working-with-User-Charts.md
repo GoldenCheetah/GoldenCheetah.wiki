@@ -14,10 +14,10 @@ For this chart, the data is prepared by a fairly interesting program:
 
 ![series program](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/dataseries.png)
 
-If we ignore a bit of the detail and focus in on the heart of this, you can see that the data is prepared using what looks like a fairly simple formula:
+If we ignore a bit of the detail and focus in on the heart of this, you can see that the data is prepared using what looks like a fairly torturous formula:
 
 ```
-work <- sapply(head(meanmax(POWER),3600), (x*i)/1000)[seq(0,3600,30)];
+work <- sapply(head(meanmax(POWER),3600),(x*i)/1000)[seq(0,3600,30)];
 ```
 
 This is basically retrieving meanmax power, using the function ```meanmax(POWER)```, truncating the data retrieved to the first hour using the function ```head(..., 3600)``` and then performing a calculation on each element using the function ```sapply(..., (x*i)/1000)```. Lastly the result of this calculation filtered to one point every 30 seconds with a selection at the very end of ```[seq(0,3600,30)]```.
