@@ -40,3 +40,14 @@ TODO
 
 ## Working with vectors
 TODO
+
+# Worked Examples
+
+## Work/Time Plot
+TODO
+
+## Banister and PMC Plot
+TODO
+
+## Moxy Data and Smooting
+TODO
