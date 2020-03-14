@@ -23,3 +23,12 @@ work <- sapply(head(meanmax(POWER),3600),(x*i)/1000)[seq(0,3600,30)];
 This is basically retrieving meanmax power, using the function ```meanmax(POWER)```, truncating the data retrieved to the first hour using the function ```head(..., 3600)``` and then performing a calculation on each element using the function ```sapply(..., (x*i)/1000)```. Lastly the result of this calculation filtered to one point every 30 seconds with a selection at the very end of ```[seq(0,3600,30)]```.
 
 At first glance this probably looks like gibberish ... this page is an attempt to explain how some of this works and enable you to develop your own charts. Along the way you will learn a little about functional programming and become familiar with concepts heavily borrowed from both R and Python.
+
+# Chart Settings
+TODO
+
+# The User Chart Program
+TODO
+
+# Getting and Preparing data
+TODO
