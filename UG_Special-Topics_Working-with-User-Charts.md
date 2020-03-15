@@ -31,6 +31,11 @@ There are three sets of settings, basic _chart_ settings such as type, _series_ 
 ## Chart Settings
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartsettings.png)
 
+The title will be displayed at the top of the chart, whilst the chart type is one of ``bar``, ``pie``, ```line``` and ```scatter```.
+
+The layout direction controls whether separate charts are laid out left to right ```horizontally``` or top to bottom ```vertically```. Multiple charts are created when different x-axes are used or series are put into 'groups'.
+
+Each chart will have a separate legend which can be placed at the top, bottom, left or right of the chart. It can also be set to 'none' which hides the legend from view. 
 
 ## Series Settings
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartserieslist.png)
