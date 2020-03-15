@@ -25,7 +25,22 @@ This is basically retrieving meanmax power, using the function ```meanmax(POWER)
 At first glance this probably looks like gibberish ... this page is an attempt to explain how some of this works and enable you to develop your own charts. Along the way you will learn a little about functional programming and become familiar with concepts heavily borrowed from both R and Python.
 
 # Chart Settings
-TODO
+
+There are three sets of settings, basic _chart_ settings such as type, _series_ settings such as the formula to prepare data and the color of the curves and lastly, _axis_ settings, such as the range or axis style.
+
+## Chart Settings
+![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartsettings.png)
+
+
+## Series Settings
+![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartserieslist.png)
+
+![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartseriessettings.png)
+
+## Axis Settings
+![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxislist.png)
+
+![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxissettings.png)
 
 # The User Chart Program
 TODO
