@@ -37,15 +37,35 @@ The layout direction controls whether separate charts are laid out left to right
 
 Each chart will have a separate legend which can be placed at the top, bottom, left or right of the chart. It can also be set to 'none' which hides the legend from view. 
 
+Separate plots are created for each X-axis, so if you use the same x-axis for all data series they will be plotted together. You can force each onto its own plot by checking the 'single series per plot' checkbox.
+
+Note that each series can also be placed in a ```group``` to control this in a more detailed way (series being grouped together with a common ```group``, this is not supported yet but will be developed to support more flexible faceting in the future.
+
 ## Series Settings
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartserieslist.png)
 
+The series tab lists all the series available, they can be created, edited and removed. Additionally the sequence they appear can also be controlled by moving them up and down in the list. Series at the top of the list will be painted before series at the bottom.
+
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartseriessettings.png)
+
+When editing a series you write a small program that fetches and formats the data to plot. This program is described below.
+
+Additionally need to specify the units for the x and y axes along with the main aesthetic options, most of which should be self explanatory.
+
+Note that ```fast graphics``` means opengl will be used for rendering. This is very fast and highly recommended for plotting sample by sample data. One of the drawbacks of this is the opengl functions used tend to ignore most of the aesthetic options like transparency and datalabels. 
 
 ## Axis Settings
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxislist.png)
 
+Axes are generated from the series settings; the names you use there will be remembered and listed in the axis list. Each axis will automatically be set to continuous and max/min values will adjust to reflect the data you are plotting. You can ovverride these and maintain them directly.
+
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxissettings.png)
+
+The axis type can be ```continuous``` for normal y data such as power, cadence etc. The ```date``` axis will format in dates, and is useful for the trends view. Lastly, the ```time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45.
+
+You can use a ```log scale``` and also define the max and minimum values to use for the scale, if you would like to override the automatically generated settings.
+
+At this point it is not possible to customise major and minor ticks, but this may be added in the future.
 
 # The User Chart Program
 TODO
