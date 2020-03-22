@@ -65,10 +65,32 @@ The axis type can be ```continuous``` for normal y data such as power, cadence e
 
 You can use a ```log scale``` and also define the max and minimum values to use for the scale, if you would like to override the automatically generated settings.
 
-At this point it is not possible to customise major and minor ticks, but this may be added in the future.
+NOTE:
+* At this point it is not possible to customise major and minor ticks, but this may be added in the future.
+* Mixing log scale and date/time axes is not possible at present due to a qt bug.
 
 # The User Chart Program
-TODO
+```
+{
+    init {
+        activities<-0;
+    }
+
+    activity {
+        # as we iterate over activities
+        activities <- activities + 1;
+    }
+
+    finalise {
+        # we just fetch metrics at the end
+        xx <- metrics(date);
+        yy <- metrics(BikeStress);
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
 
 # Getting and Preparing data
 
