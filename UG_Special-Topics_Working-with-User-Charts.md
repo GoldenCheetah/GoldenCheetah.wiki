@@ -69,7 +69,7 @@ NOTE:
 * At this point it is not possible to customise major and minor ticks, but this may be added in the future.
 * Mixing log scale and date/time axes is not possible at present due to a qt bug.
 
-# The User Chart Program
+# The Series Program
 ```
 {
     init {
@@ -91,6 +91,7 @@ NOTE:
     y { yy; }
 }
 ```
+In order to retrieve, wrangle and prepare data for a series the user writes a small program. Like the user metrics program there are a number of functions available, and are all optional (although not providing an ```x``` or ```y``` function will mean ultimately nothing is plotted.
 
 # Getting and Preparing data
 
