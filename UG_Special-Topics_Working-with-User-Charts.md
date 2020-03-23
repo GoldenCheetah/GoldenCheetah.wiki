@@ -495,6 +495,8 @@ As well as the ```samples()``` function these symbols will also resolve to the c
     }
 }
 ```
+__NOTE:__
+The ```samples()``` function will only return samples for the currently selected activity (or more specifically, only for activities that have been opened). This is to avoid accidentally opening every activity if it is used when processing a date range on the trends view.
 
 ### Accessing Activity metrics
 TODO
