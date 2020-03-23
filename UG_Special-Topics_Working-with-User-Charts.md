@@ -242,6 +242,8 @@ annotate(label, "W'", round(W));
 annotate(label, "CV=", round(fit[2]*100)/100, "%");
 ```
 
+The first parameter, ```label``` is just a symbol to say what kind of annotation we are adding. At this point in time we only support labels, but will undoubtably add other kinds of annotations such as text boxes, arrows, lines and rectangles.
+
 # Working with vectors
 TODO
 
