@@ -401,19 +401,19 @@ e <- sapply(a, { x<3 ? i : -1; });
 ### Sorting using sort and argsort
 TODO
 
-### Activity samples
+### Accessing Activity samples
 TODO
 
-### Activity metrics
+### Accessing Activity metrics
 TODO
 
-## Mean-maximal data and efforts
+### Working with Mean-maximal data and efforts
 TODO
 
-## PMC
+### Working with the PMC
 TODO
 
-## Banister
+### Working with the Banister model
 TODO
 
 # Worked Examples
