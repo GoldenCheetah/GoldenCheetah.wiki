@@ -355,6 +355,17 @@ b<-sum(a,6,c(7,8,9));
 # b now contains 45
 ```
 
+The ```length()``` function will return 0 if the variable is not a vector of values. e.g.
+
+```
+a<-10
+b<-length(a);
+# b contains 0
+a<-c(10)
+b<-length(a)
+# b contains 1
+```
+
 # Worked Examples
 
 ## Work/Time Plot
