@@ -138,7 +138,7 @@ The function ```finalise``` is called just before calling ```x,y,z,d``` and ```t
 
 In many cases the ```finalise``` function might be the only thing you do (aside from ```x``` and ```y``` to return the data). If you avoid using iteration, and instead collect data using functions like ```meanmax```. ```samples``` and ```metrics``` then you should do this in the finalise function.
 
-Here is an example from a trends plot that fits a PD model to filtered MMP data to draw a PD curve. Note how ```xx``` and ```yy`` vectors are prepared together and returned in the ```x``` and ```y``` functions. We will explain the ```lm`` and ```efforts``` functions later, so don't worry too much about the details at this point.
+Here is an example from a trends plot that fits a model to filtered mean-maximal power data to draw a power-duration curve. Note how ```xx``` and ```yy`` vectors are prepared together and returned in the ```x``` and ```y``` functions. We will explain the ```lm`` and ```efforts``` functions later, so don't worry too much about the details at this point.
 
 ```
 {
