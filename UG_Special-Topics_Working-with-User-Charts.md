@@ -419,7 +419,7 @@ sort(ascend, a, b);
 # b is now [2,7,6,8,9]
 ```
 
-There is no limit to the number of vectors you can pass to sort, so that helps if we want to work with lots of aligned vectors for say returning w,y,z,d and t.
+There is no limit to the number of vectors you can pass to sort, so that helps if we want to work with lots of aligned vectors for say returning x,y,z,d and t.
 
 One other use case might be for getting the top n values, and sorting the x,y pair for those together. For this we also have ```argsort()```. It will return an order index into the vector, with each entry being a reference into the original vector. Lets look at an example;
 
