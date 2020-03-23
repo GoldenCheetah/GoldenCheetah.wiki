@@ -244,8 +244,16 @@ annotate(label, "CV=", round(fit[2]*100)/100, "%");
 
 The first parameter, ```label``` is just a symbol to say what kind of annotation we are adding. At this point in time we only support labels, but will undoubtedly add other kinds of annotations such as text boxes, arrows, lines and rectangles.
 
+## Relationship with R and Python
+
+Many of you will have noticed how much of the syntax we use is closely related to the R programming language. We did this to help experts come to this easily, give new users a gentle introduction to enable them to use R in the future and lastly, embracing a mature and well considered language instead of just inventing yet another one. 
+
+You can, of course, use R and Python charts too, this user chart is intended to be a slightly more accessible way for users to create their own analyses. 
+
 # Working with vectors
-TODO
+
+
+
 
 # Worked Examples
 
