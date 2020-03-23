@@ -402,7 +402,7 @@ e <- sapply(a, { x<3 ? i : -1; });
 
 ### Sorting using sort and argsort
 
-You can sort a vector using the ```sort()``` function, it will be sorted in __situ__. sort does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted. e.g.
+You can sort a vector using the ```sort()``` function, it will be sorted in __situ__. ```sort``` does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted. e.g.
 
 ```
 a<-c(3,6,2,6,1,99,-2);
@@ -421,7 +421,7 @@ sort(ascend, a, b);
 # b is now [2,7,6,8,9]
 ```
 
-There is no limit to the number of vectors you can pass to sort, so that helps if we want to work with lots of aligned vectors for say returning x,y,z,d and t.
+There is no limit to the number of vectors you can pass to ```sort```, so that helps if we want to work with lots of aligned vectors for say returning x,y,z,d and t.
 
 One other use case might be for getting the top n values, and sorting the x,y pair for those together. For this we also have ```argsort()```. It will return an order index into the vector, with each entry being a reference into the original vector. Lets look at an example;
 
@@ -450,10 +450,10 @@ f <- b[top2];
 # f contains [ 2, 4]
 ```
 
-We could obviously achieve the same with sort and multiple lists (and internally the sort code uses an argsort to do this), but when working with large numbers of data points this can be more efficient and we may also want to do other things besides working out the top n.
+We could obviously achieve the same with ```sort``` and multiple lists (and internally the ```sort``` code uses an ```argsort``` to do this anyway), but when working with large numbers of data points this can be more efficient and we may also want to do other things besides working out the top n.
 
 __SIDE NOTE__:
-From a purist, functional programming perspective, that sort updates the vector passed rather than returning a vector is considered very bad practice. All vectors should be immutable. If you are an 'fp purist' feel free to combine argsort and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others.
+From a purist, functional programming perspective, that ```sort``` updates the vector passed rather than returning a vector is considered very bad practice. All vectors should be immutable. If you are an 'fp purist' feel free to combine ```argsort``` and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others.
 
 ### Accessing Activity samples
 TODO
