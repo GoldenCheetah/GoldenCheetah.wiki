@@ -174,7 +174,46 @@ __IMPORTANT__: The variables ```x``` and ```i``` have special meaning (which wil
 }
 ```
 
-### Functions: sample and activity
+### Functions: iterating with sample, activity and sapply
+
+When the user chart is present on the ```Analysis``` view an additional function ```sample``` is called once for each sample in the activity in sequence. i.e. to iterate over activity data points.
+
+When the user chart is present on the ```Trends``` view, it will call ```activity``` to iterate over each activity in date range selected. 
+
+These iteration functions may be useful for collecting data and computing across the activity. In practice this is less likely, since the ```sapply``` function also allows you to iterate over activities and sample.
+
+So for example, these two programs are equivalent (put aside the ```c()``` and ```append()``` functions we will explain them later).
+
+__Iterating with sample()__
+Plotting power above CP as a data series, collecting the series by iterating.
+```
+{
+    # xx is an empty vector using
+    init { xx <- c(); yy<- c(); }
+
+    sample {
+        append(xx, POWER-config(cp));
+        append(yy, SECS);
+    }
+
+    x { return xx; }
+    y { return yy; }
+```
+
+__Iterating with samples() and sapply()__
+Plotting power above CP by using ```sapply``` with a vector of all data samples.
+When using ```sapply``` the 2nd parameter is an expression to evaluate for each element in the vector. Variables ```x``` refer to the value being evaluated and ```i``` refer to the index in the vector.
+```
+{
+    finalise {
+        xx <- samples(SECS);
+        yy <- sapply(samples(POWER), { x - config(cp); } );
+    }
+
+    x { return xx; }
+    y { return yy; }
+}
+```
 
 ### Adding annotations to the chart
 
