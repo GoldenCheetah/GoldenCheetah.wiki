@@ -445,7 +445,7 @@ top2 <- head(argsort(ascend, a),2); # only want the 2 smallest values
 e <- a[top2];
 f <- b[top2];
 # e contains [-2, 3]
-# f contains [ 2, 7]
+# f contains [ 2, 4]
 ```
 
 We could obviously achieve the same with sort and multiple lists (and internally the sort code uses an argsort to do this), but when working with large numbers of data points this can be more efficient and we may also want to do other things besides working out the top n.
