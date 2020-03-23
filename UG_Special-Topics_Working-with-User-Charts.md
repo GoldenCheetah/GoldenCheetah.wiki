@@ -385,6 +385,19 @@ remove(a, 3, 3);
 # a now contains [1,2,3,7]
 ```
 
+### Iterating using sapply
+
+The ```sapply()``` function allows us to iterate over a vector applying an expression as we go, the results of which are returned as a vector. The expression can refer to the variables ```x``` and ```i``` for the element value and position respectively. Additionally, the expression can refer to other variables. E.g:
+
+```
+a<- c(1,2,3,4,5);
+b<- c(10,20,30,40,50);
+d<- sapply(a, { b[i] / x; });
+# d contains [10, 10, 10, 10, 10]
+e <- sapply(a, { x<3 ? i : -1; });
+# e contains [ 0, 1, -1, -1, -1 ]
+```
+
 # Worked Examples
 
 ## Work/Time Plot
