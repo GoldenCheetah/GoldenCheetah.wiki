@@ -499,7 +499,33 @@ __NOTE:__
 The ```samples()``` function will only return samples for the currently selected activity (or more specifically, only for activities that have been opened). This is to avoid accidentally opening every activity if it is used when processing a date range on the trends view.
 
 ### Accessing Activity metrics
-TODO
+
+The ```metrics()``` function will return a vector for every activity in the currently selected date range. There are over 300 metrics in version 3.5 of GoldenCheetah, so rather than list them all here, we will just point out that there is an autocompleter in the program editor. Some of the more popular metrics include;
+
+* ```BikeScore``` - Skiba's stress metric for cycling
+* ```BikeStress``` - Coggan's training stress score metric for cycling
+* ```Relative_Intensity``` - Skiba's intensity metric for cycling
+* ```BikeIntensity``` - Coggan's intensity factor for cycling
+* ```xPower``` - Skiba's normalised power for cycling
+* ```IsoPower``` - Coggan's normalised power for cycling
+* ```TriScore``` - All sport training score for triathlon
+* ```TRIMP``` - Banister stress score using HR
+
+As well as the ```metrics()``` function these symbols will also resolve to the current data point value when iterating using the ```activity``` function in the series program. In the example below, the ```xx``` and ```exex``` vector will be identical (like in the samples example above).
+
+```
+{
+    init { xx <- c(); }
+
+    sample {
+       activity(xx, BikeScore);
+    }
+
+    finalise {
+       exex <- samples(BikeScore);
+    }
+}
+```
 
 ### Working with Mean-maximal data and efforts
 TODO
