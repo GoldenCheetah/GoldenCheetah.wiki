@@ -265,6 +265,18 @@ Creates a vector of 5 entries and assigns it to a. A would now contain:
 ```
 [1,2,3,4,5]
 ```
+
+### Indexing into a vector
+You can use the ```[``` and ```]``` operators to index into a vector, where the argument in the brackets lists the members of the vector by position that you want. Here are some examples:
+
+```
+a <- c(1,2,3,4,5);
+b <- a[0];
+# b will now contain the value 1, since indexes start from 0
+
+d <- a[c(1,2,3)];
+# d will now contain the values [2,3,4]
+```
  
 
 
