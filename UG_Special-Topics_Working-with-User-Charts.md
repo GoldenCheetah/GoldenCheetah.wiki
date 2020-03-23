@@ -317,7 +317,7 @@ c<-a[i>4]
 
 ### Chopping vectors with mid(), head() and tail()
 
-To get a section of a vector you can use mid(start, count), head(count) and tail(count). Of course these could easily be replaced with a selection above, but for more readable code, and ultimately convenience, these functions help you get sections of a vector. Here are some examples:
+To get a section of a vector you can use ```mid(v, start, count)```, ```head(v, count)``` and ```tail(v, count)```, where v is a vector. Of course these could easily be replaced with a selection above, but for more readable code, and ultimately convenience, these functions help you get sections of a vector. Here are some examples:
 
 ```
 dffddf
