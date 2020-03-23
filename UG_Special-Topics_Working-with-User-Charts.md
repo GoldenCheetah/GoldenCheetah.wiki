@@ -267,6 +267,7 @@ Creates a vector of 5 entries and assigns it to a. A would now contain:
 ```
 
 ### Indexing into a vector
+
 You can use the ```[``` and ```]``` operators to index into a vector, where the argument in the brackets lists the members of the vector by position that you want. Here are some examples:
 
 ```
@@ -276,9 +277,19 @@ b <- a[0];
 
 d <- a[c(1,2,3)];
 # d will now contain the values [2,3,4]
-```
- 
 
+e <- c(3,4);
+f <- a[e];
+# f will now contain the values [4,5]
+```
+
+### Selecting from a vector
+
+It is also possible to use the ```[``` and ```]``` operators with a logical expression that returns true or false, in order to select entries from a vector. Within the logical expression the values ```x``` and ```i``` are available and contain the element being evaluated and their position in the vector. Here are some examples:
+
+```
+sss
+```
 
 
 # Worked Examples
