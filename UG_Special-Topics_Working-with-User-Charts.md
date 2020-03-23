@@ -557,7 +557,7 @@ It accepts one parameter, naming the series you want to retrieve:
 * ISOPOWER - in watts
 
 Additionally, if you are on the trends view
-* efforts - indexes into the POWER vector for the peak efforts
+* efforts - indexes into the POWER vector for the peak efforts, using the same approach for filtering that is currently used on the CP chart; a mixture of filtering averaging tails by date, removing submax from a linear regression and identifying true peak efforts using the PowerIndex for each point.
 
 The returned vector starts at 1s, not 0, so the very first element in the vector is the peak 1s value. Here are some examples:
 
