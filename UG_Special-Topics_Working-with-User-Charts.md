@@ -91,7 +91,34 @@ NOTE:
     y { yy; }
 }
 ```
+
+### Functions: x,y,z,d and t
 In order to retrieve, wrangle and prepare data for a series the user writes a small program. Like the user metrics program there are a number of functions available, and are all optional (although not providing an ```x``` or ```y``` function will mean ultimately nothing is plotted.
+
+There are four functions that are expected to return data, they are called last:
+* ```x``` returns the x-axis data for all points to plot as a ```vector```
+* ```y``` returns the y-axis data for all points to plot as a ```vector```
+* ```z``` returns an optional set of data to augment the points when hovering over a data point.
+* ```d``` returns an optional date to augment the points when hovering over a data point.
+* ```t``` returns an optional time (in seconds) to augment the points when hovering over a data point.
+
+NOTE: ```z```,```d``` and ```t``` are not currently used, but will be added as an enhancement as development completes.
+
+Typically, when working with activities, ```x``` and ```y``` will be ```SECS``` and a data series like ```POWER```. When working with seasons (on the trends view) ```x``` and ```y``` might be ```DATE``` and a metric like ```BikeStress```.
+
+So, a very simple program on activities view to plot power over time would be as simple as:
+```
+{
+   x { samples(DATE); }
+   y { samples(POWER); }
+}
+```
+
+This program uses the ```samples``` function to retrieve a vector of all sample data in one go. If it needs to do more, such as work with data and perform calculations to generate x and y data then there are other options available.
+
+### Functions: relevant, init and finalise
+
+### Functions: sample and activity
 
 # Getting and Preparing data
 
