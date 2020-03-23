@@ -242,15 +242,7 @@ annotate(label, "W'", round(W));
 annotate(label, "CV=", round(fit[2]*100)/100, "%");
 ```
 
-# Getting and Preparing data
-
-## Working with Activities
-TODO
-
-## Working with Seasons
-TODO
-
-## Working with vectors
+# Working with vectors
 TODO
 
 # Worked Examples
