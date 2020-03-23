@@ -398,6 +398,24 @@ e <- sapply(a, { x<3 ? i : -1; });
 # e contains [ 0, 1, -1, -1, -1 ]
 ```
 
+### Sorting using sort and argsort
+TODO
+
+### Activity samples
+TODO
+
+### Activity metrics
+TODO
+
+## Mean-maximal data and efforts
+TODO
+
+## PMC
+TODO
+
+## Banister
+TODO
+
 # Worked Examples
 
 ## Work/Time Plot
