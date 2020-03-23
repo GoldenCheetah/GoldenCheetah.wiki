@@ -140,7 +140,7 @@ In many cases the ```finalise``` function might be the only thing you do (aside 
 
 Here is an example from a trends plot that fits a model to filtered mean-maximal power data to draw a power-duration curve. Note how the program prepares two variables ```xx``` and ```yy```, these are the values returned by ```x``` and ```y``` functions. We will explain the ```lm`` and ```efforts``` functions later, so don't worry too much about the details at this point.
 
-*IMPORTANT*: The variables ```x``` and ```i``` have special meaning (which will be covered below), you should avoid ever using variables with these names as unexpected things will happen !!.
+__IMPORTANT__: The variables ```x``` and ```i``` have special meaning (which will be covered below), you should avoid ever using variables with these names as unexpected things will happen !!.
 
 ```
 {
