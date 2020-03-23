@@ -176,6 +176,8 @@ __IMPORTANT__: The variables ```x``` and ```i``` have special meaning (which wil
 
 ### Functions: sample and activity
 
+### Adding annotations to the chart
+
 # Getting and Preparing data
 
 ## Working with Activities
