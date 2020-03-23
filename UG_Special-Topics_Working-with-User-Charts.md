@@ -455,6 +455,8 @@ We could obviously achieve the same with ```sort``` and multiple lists (and inte
 __SIDE NOTE__:
 From a purist, functional programming perspective, that ```sort``` updates the vector passed rather than returning a vector is considered very bad practice (the same can also be said for ```append``` and ```remove``` above). All vectors should be immutable. If you are an 'fp purist' feel free to combine ```argsort``` and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others.
 
+# Working with sports data and models
+
 ### Accessing Activity samples
 
 The ```samples()``` function will return a vector of the channel or data series from all of the activity data points. It has a single parameter, the data series name. There are a wide range of data series that can be present in each sample, these are:
