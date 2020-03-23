@@ -302,7 +302,7 @@ f <- a[e];
 # f will now contain the values [4,5]
 ```
 
-### Selecting from a vector
+### Selecting and filtering a vector
 
 It is also possible to use the ```[``` and ```]``` operators with a logical expression that returns true or false, in order to select entries from a vector. Within the logical expression the values ```x``` and ```i``` are available and contain the element being evaluated and their position in the vector. Here are some examples:
 
