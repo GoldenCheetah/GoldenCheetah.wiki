@@ -93,7 +93,7 @@ NOTE:
 ```
 
 ### Functions: x,y,z,d and t
-In order to retrieve, wrangle and prepare data for a series the user writes a small program. Like the user metrics program there are a number of functions available, and are all optional (although not providing an ```x``` or ```y``` function will mean ultimately nothing is plotted.
+In order to retrieve, wrangle and prepare data for a series the user writes a small program. Like the user metrics program there are a number of functions available, and are all optional. If you do not provide an ```x``` or ```y``` function nothing will be plotted.
 
 There are four functions that are expected to return data, they are called last:
 * ```x``` returns the x-axis data for all points to plot as a ```vector```
@@ -115,6 +115,8 @@ So, a very simple program on activities view to plot power over time would be as
 ```
 
 This program uses the ```samples``` function to retrieve a vector of all sample data in one go. If it needs to do more, such as work with data and perform calculations to generate x and y data then there are other options available.
+
+For obvious reasons the ```x,y,z,d``` and ```t``` functions must all return vectors of the same length. Since each element is related to the same data point. ie. ```x[0]```, ```y[0]```, ```z[0]```, ```d[0]``` and ```t[0]``` are all related to ```'point'[0]```.
 
 ### Functions: relevant, init and finalise
 
