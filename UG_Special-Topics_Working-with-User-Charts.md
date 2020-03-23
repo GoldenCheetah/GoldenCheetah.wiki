@@ -480,7 +480,7 @@ __Garmin specific series__
 * RUNVERT RUNCADENCE RUNCONTACT LEFTPCO RIGHTPCO LEFTPPB RIGHTPPB LEFTPPE
 * RIGHTPPE LEFTPPPB RIGHTPPPB LEFTPPPE RIGHTPPPE
 
-As well as the ```samples()``` function these symbols will also resolve to the current data point value when iterating using the ```sample``` function in the series program. In the example below, the ```xx``` and ```exex`` vector will be identical.
+As well as the ```samples()``` function these symbols will also resolve to the current data point value when iterating using the ```sample``` function in the series program. In the example below, the ```xx``` and ```exex``` vector will be identical.
 
 ```
 {
