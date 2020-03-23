@@ -194,7 +194,7 @@ Plotting power above CP as a data series, collecting the series by iterating.
     init { xx <- c(); yy<- c(); }
 
     sample {
-        append(xx, POWER-config(cp));
+        append(xx, max(0,POWER-config(cp)));
         append(yy, SECS);
     }
 
@@ -210,7 +210,7 @@ Plotting power above CP by using ```sapply``` with a vector of all data samples.
 {
     finalise {
         xx <- samples(SECS);
-        yy <- sapply(samples(POWER), { x - config(cp); } );
+        yy <- sapply(samples(POWER), { max(0, x - config(cp)); } );
     }
 
     x { return xx; }
@@ -219,6 +219,18 @@ Plotting power above CP by using ```sapply``` with a vector of all data samples.
 ```
 
 ### Adding annotations to the chart
+
+It is possible to display label texts next to the legend (and they will follow the legend position wherever you choose to place it). 
+
+Within the program you call the function ```annotate``` with as many paramters as you like. It will turn each parameter into a text and then join them together with a space.
+
+We saw an example above where the model fit parameter estimates are displayed at the top of the chart with the code:
+
+```
+annotate(label, "CP", round(cp));
+annotate(label, "W'", round(W));
+annotate(label, "CV=", round(fit[2]*100)/100, "%");
+```
 
 # Getting and Preparing data
 
