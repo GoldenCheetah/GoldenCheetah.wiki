@@ -1,3 +1,12 @@
+### Table of Contents
+[Introduction](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#introduction)
+[Chart Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#chart-settings)
+[Data Series Program](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#the-series-program)
+[Working with Vectors](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#working-with-vectors)
+[Working with Sports Data and Models](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#working-with-sports-data-and-models)
+[Some worked examples](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#worked-examples)
+
+
 # Introduction
 
 The user chart was introduced in version 3.6 (under development) and can be used on both analysis and trend views. Users can write small, simple formulas and programs to generate data to be plotted.
