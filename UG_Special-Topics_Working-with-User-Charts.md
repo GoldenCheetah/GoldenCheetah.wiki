@@ -536,6 +536,12 @@ TODO
 ### Working with the Banister model
 TODO
 
+### Linear Regression with lr()
+TODO
+
+### OLS Model Fitting with lm()
+TODO
+
 # Worked Examples
 
 ## Work/Time Plot
