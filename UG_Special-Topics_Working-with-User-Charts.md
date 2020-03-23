@@ -366,6 +366,25 @@ b<-length(a)
 # b contains 1
 ```
 
+### Append and Remove elements in-situ
+
+By now you will no doubt have noticed that these operations generally return copies of the data. From a functional programming perspective this is very useful, but from a performance perspective it can be rather expensive. Especially if we are performing operations over and over.
+
+For this reason, we have implemented ```append(v, expr [, pos])``` and ```remove(v, pos, count)``` functions. In both cases ```v``` __must__ reference a variable, since we are applying directly rather than working on copies.
+
+Here are some examples:
+```
+a<-c(1,2,3,4,5)
+append(a, c(6,7));
+# a now contains [1,2,3,4,5,6,7]
+append(a, 3.5, 3);
+# a now contains [1,2,3,3.5,4,5,6,7]
+remove(a, 3, 1);
+# a now contains [1,2,3,4,5,6,7]
+remove(a, 3, 3);
+# a now contains [1,2,3,7]
+```
+
 # Worked Examples
 
 ## Work/Time Plot
