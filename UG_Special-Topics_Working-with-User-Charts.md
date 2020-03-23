@@ -400,7 +400,7 @@ e <- sapply(a, { x<3 ? i : -1; });
 
 ### Sorting using sort and argsort
 
-You can sort a vector using the ```sort()``` function, it will be sorted in situ. e.g.
+You can sort a vector using the ```sort()``` function, it will be sorted in __situ__. sort does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted. e.g.
 
 ```
 a<-c(3,6,2,6,1,99,-2);
