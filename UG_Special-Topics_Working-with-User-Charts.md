@@ -92,6 +92,16 @@ NOTE:
 }
 ```
 
+The following functions are supported:
+* ```init``` - intialise called at the very start
+* ```relevant``` - return true or false if the series is relevant for this activity/date range
+* ```sample``` - called on analysis view for every data point in the activity
+* ```activity``` - called on trends view for every activity in the date range selected
+* ```finalise``` - after iterating and before calling x,y (and z,d,t)
+* ```x``` - returns the data series x values as a vector
+* ```y``` - returns the data series y values as a vector
+* ```z, d, t``` - augmenting x,y data with additional info
+
 ### Functions: x,y,z,d and t
 In order to retrieve, wrangle and prepare data for a series the user writes a small program. Like the user metrics program there are a number of functions available, and are all optional. If you do not provide an ```x``` or ```y``` function nothing will be plotted.
 
