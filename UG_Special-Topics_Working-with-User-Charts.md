@@ -120,6 +120,58 @@ For obvious reasons the ```x,y,z,d``` and ```t``` functions must all return vect
 
 ### Functions: relevant, init and finalise
 
+The ```init``` function is always called, regardless of anything else. It is an opportunity to set variables and get ready. Typically it is used to set values to a starting point. It is called _before_ ```relevant```.
+
+The ```relevant``` function returns a zero or non-zero value to indicate if this data series is relevant to the plot. For example, if you are plotting power related data and the power series is not present in the activity you might return a zero value. This means that no further processing will take place (and make your plotting a little faster.
+
+In this example, smoothed power is being plotted, but only if POWER is present in the activity:
+```
+{
+    relevant { Data contains "P"; }
+
+    x { samples(SECS); }
+    y { smooth(samples(POWER),sma,centered,25); }
+}
+```
+
+The function ```finalise``` is called just before calling ```x,y,z,d``` and ```t```. This is an excellent opportunity to either finish off calculations (see iterating with the ```sample``` or ```activity``` function below). 
+
+In many cases the ```finalise``` function might be the only thing you do (aside from ```x``` and ```y``` to return the data). If you avoid using iteration, and instead collect data using functions like ```meanmax```. ```samples``` and ```metrics``` then you should do this in the finalise function.
+
+Here is an example from a trends plot that fits a PD model to filtered MMP data to draw a PD curve. Note how ```xx``` and ```yy`` vectors are prepared together and returned in the ```x``` and ```y``` functions. We will explain the ```lm`` and ```efforts``` functions later, so don't worry too much about the details at this point.
+
+```
+{
+
+    finalise {
+        # raw data to fit with, just first 20 minutes
+        mmp <- meanmax(POWER);
+        len <- length(mmp);
+        efforts <- meanmax(efforts);
+        secs <- seq(1,1200,1)[efforts]; # limit to first 1200s
+        mmp <- mmp[i<1200][efforts];    # limit to first 1200s
+
+
+        # fit starting values, then LM fit the Morton 3p model to first 20 min data
+        cp <- 200; W<-11000; pmax <- 1000;
+        fit <- lm((W / (x - (W/(cp-pmax)))) + cp, secs, mmp);
+
+        # success, generate prediction data
+        if (fit[0] <> 0) { 
+            annotate(label, "CP", round(cp));
+            annotate(label, "W'", round(W));
+            annotate(label, "CV=", round(fit[2]*100)/100, "%");
+            xx <- seq(1, len, 1);
+            yy <- sapply(xx, (W / (x - (W/(cp-pmax)))) + cp); 
+        }
+
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
+
 ### Functions: sample and activity
 
 # Getting and Preparing data
