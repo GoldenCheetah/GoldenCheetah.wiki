@@ -65,7 +65,7 @@ The axis type can be ```continuous``` for normal y data such as power, cadence e
 
 You can use a ```log scale``` and also define the max and minimum values to use for the scale, if you would like to override the automatically generated settings.
 
-NOTE:
+__NOTE__:
 * At this point it is not possible to customise major and minor ticks, but this may be added in the future.
 * Mixing log scale and date/time axes is not possible at present due to a qt bug.
 
@@ -112,7 +112,8 @@ There are four functions that are expected to return data, they are called last:
 * ```d``` returns an optional date to augment the points when hovering over a data point.
 * ```t``` returns an optional time (in seconds) to augment the points when hovering over a data point.
 
-NOTE: ```z```,```d``` and ```t``` are not currently used, but will be added as an enhancement as development completes.
+__NOTE__: 
+```z```,```d``` and ```t``` are not currently used, but will be added as an enhancement as development completes.
 
 Typically, when working with activities, ```x``` and ```y``` will be ```SECS``` and a data series like ```POWER```. When working with seasons (on the trends view) ```x``` and ```y``` might be ```DATE``` and a metric like ```BikeStress```.
 
@@ -347,7 +348,8 @@ f<-min(a);
 # f now contains 1
 ```
 
-Note that for all of these functions except ```length()``` you can pass multiple vectors or numbers and it will operate on them all. e.g.
+__NOTE__:
+For all of these functions except ```length()``` you can pass multiple vectors or numbers and it will operate on them all. e.g.
 
 ```
 a<-c(1,2,3,4,5)
@@ -450,6 +452,8 @@ f <- b[top2];
 
 We could obviously achieve the same with sort and multiple lists (and internally the sort code uses an argsort to do this), but when working with large numbers of data points this can be more efficient and we may also want to do other things besides working out the top n.
 
+__SIDE NOTE__:
+From a purist, functional programming perspective, that sort updates the vector passed rather than returning a vector is considered very bad practice. All vectors should be immutable. If you are an 'fp purist' feel free to combine argsort and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others.
 
 ### Accessing Activity samples
 TODO
