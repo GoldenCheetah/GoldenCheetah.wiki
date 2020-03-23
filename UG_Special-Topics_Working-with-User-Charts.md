@@ -317,10 +317,42 @@ c<-a[i>4]
 
 ### Chopping vectors with mid(), head() and tail()
 
-To get a section of a vector you can use ```mid(v, start, count)```, ```head(v, count)``` and ```tail(v, count)```, where v is a vector. Of course these could easily be replaced with a selection above, but for more readable code, and ultimately convenience, these functions help you get sections of a vector. Here are some examples:
+To get a section of a vector you can use ```mid(v, pos, count)```, ```head(v, count)``` and ```tail(v, count)```, where v is a vector. Of course these could easily be replaced with a selection above, but for more readable code, and ultimately convenience, these functions help you get sections of a vector. Here are some examples:
 
 ```
-dffddf
+a<-c(1,2,3,4,5,6,7,8,9,10);
+b<-head(a,5);
+# b now contains [1,2,3,4,5]
+
+d<-tail(a,5);
+# d now contains [6,7,8,9,10]
+
+e<-mid(a,2,3);
+# e now contains [3,4,5]
+```
+
+### Simple vectorised functions
+
+There are a few functions that will be useful when working with vectors and they do as you would expect; these include ```sum(v)```, ```mean(v)```, ```max(v)```, ```min(v)```, ```count(v)``` and ```length(v)``` which respectively do pretty much what you would expect. Here are some examples:
+
+```
+a<-c(1,2,3,4,5);
+b<-length(a);
+# b now contains 5
+d<-sum(a);
+# d now contains 15
+e<-max(a);
+# e now contains 5
+f<-min(a);
+# f now contains 1
+```
+
+Note that for all of these functions except ```length()``` you can pass multiple vectors or numbers and it will operate on them all. e.g.
+
+```
+a<-c(1,2,3,4,5)
+b<-sum(a,6,c(7,8,9));
+# b now contains 45
 ```
 
 # Worked Examples
