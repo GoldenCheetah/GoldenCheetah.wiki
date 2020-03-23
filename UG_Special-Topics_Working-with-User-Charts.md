@@ -185,7 +185,9 @@ These iteration functions may be useful for collecting data and computing across
 So for example, these two programs are equivalent (put aside the ```c()``` and ```append()``` functions we will explain them later).
 
 __Iterating with sample()__
+
 Plotting power above CP as a data series, collecting the series by iterating.
+
 ```
 {
     # xx is an empty vector using
@@ -201,8 +203,9 @@ Plotting power above CP as a data series, collecting the series by iterating.
 ```
 
 __Iterating with samples() and sapply()__
-Plotting power above CP by using ```sapply``` with a vector of all data samples.
-When using ```sapply``` the 2nd parameter is an expression to evaluate for each element in the vector. Variables ```x``` refer to the value being evaluated and ```i``` refer to the index in the vector.
+
+Plotting power above CP by using ```sapply``` with a vector of all data samples. When using ```sapply``` the 2nd parameter is an expression to evaluate for each element in the vector. Variables ```x``` refer to the value being evaluated and ```i``` refer to the index in the vector.
+
 ```
 {
     finalise {
