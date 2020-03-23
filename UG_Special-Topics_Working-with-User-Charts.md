@@ -399,7 +399,57 @@ e <- sapply(a, { x<3 ? i : -1; });
 ```
 
 ### Sorting using sort and argsort
-TODO
+
+You can sort a vector using the ```sort()``` function, it will be sorted in situ. e.g.
+
+```
+a<-c(3,6,2,6,1,99,-2);
+b<-sort(ascend, a);
+# a contains [-2, 1, 2, 3, 6, 6, 99]
+# b is 7
+```
+
+But when we are working with x,y data we need to sort the x and y values together, so ```sort()``` will also accept a list of vectors to sort. Each entry will be resorted in the same way as the first list. E.g.
+
+```
+a<-c(5,4,3,2,1);
+b<-c(9,8,6,7,2);
+sort(ascend, a, b);
+# a is now [1,2,3,4,5]
+# b is now [2,7,6,8,9]
+```
+
+There is no limit to the number of vectors you can pass to sort, so that helps if we want to work with lots of aligned vectors for say returning w,y,z,d and t.
+
+One other use case might be for getting the top n values, and sorting the x,y pair for those together. For this we also have ```argsort()```. It will return an order index into the vector, with each entry being a reference into the original vector. Lets look at an example;
+
+```
+a<-c(5,7,2,-2,100,0);
+b<-argsort(ascending, a);
+# b now contains [3,5,0,1,4] 
+```
+
+So position 0 in b refers to position 3 in a, position 1 in b refers to position 5 in a and so on. We could dereference using this index to get a sorted list:
+
+```
+d<-a[b]; # remember we can index into a vector with another vector
+# d now contains [-2,0,2,5,7,100]
+```
+
+So, if we wanted to be efficient, we could use this to get the top n values from two aligned vectors:
+
+```
+a <- c(9, -2, 100, 3, 6);
+b <- c(1,  2,   3, 4, 5);
+top2 <- head(argsort(ascend, a),2); # only want the 2 smallest values
+e <- a[top2];
+f <- b[top2];
+# e contains [-2, 3]
+# f contains [ 2, 7]
+```
+
+We could obviously achieve the same with sort and multiple lists (and internally the sort code uses an argsort to do this), but when working with large numbers of data points this can be more efficient and we may also want to do other things besides working out the top n.
+
 
 ### Accessing Activity samples
 TODO
