@@ -252,6 +252,20 @@ You can, of course, use R and Python charts too, this user chart is intended to 
 
 # Working with vectors
 
+A vector is a fancy name for a 1 dimensional array, a list of numbers. It originates from mathematics, which defines a vector as an ordered set of numbers. Perhaps its easier to do this by examples.
+
+### Creating a vector 
+
+The ```c()``` function can be used to create a vector, it takes 1 or more parameters, which are numbers or names of other vectors and creates a vector containing them all.
+```
+a<-c(1,2,3,4,5);
+```
+
+Creates a vector of 5 entries and assigns it to a. A would now contain:
+```
+[1,2,3,4,5]
+```
+ 
 
 
 
