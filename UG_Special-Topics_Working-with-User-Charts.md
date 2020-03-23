@@ -532,8 +532,8 @@ As well as the ```metrics()``` function these symbols will also resolve to the c
 {
     init { xx <- c(); }
 
-    sample {
-       activity(xx, BikeScore);
+    activity {
+       append(xx, BikeScore);
     }
 
     finalise {
@@ -545,6 +545,8 @@ As well as the ```metrics()``` function these symbols will also resolve to the c
 ### Working with Mean-maximal data and efforts
 
 The ```meanmax()``` function will return a vector of mean maximal data for every second, from 1s to the longest available. On the trends view it will return bests for the date range selected and on the analysis view it will return for the currently selected activity.
+
+The returned vector starts at 1s, not 0s, so the very first element in the vector is the peak 1s value.
 
 It accepts one parameter, naming the series you want to retrieve:
 * CADENCE - in rpm 
@@ -559,7 +561,7 @@ It accepts one parameter, naming the series you want to retrieve:
 Additionally, if you are on the trends view
 * efforts - indexes into the POWER vector for the peak efforts, using the same approach for filtering that is currently used on the CP chart; a mixture of filtering averaging tails by date, removing submax from a linear regression and identifying true peak efforts using the PowerIndex for each point.
 
-The returned vector starts at 1s, not 0, so the very first element in the vector is the peak 1s value. Here are some examples:
+Here are some examples:
 
 ```
 mmp <- meanmax(POWER);
