@@ -307,9 +307,21 @@ f <- a[e];
 It is also possible to use the ```[``` and ```]``` operators with a logical expression that returns true or false, in order to select entries from a vector. Within the logical expression the values ```x``` and ```i``` are available and contain the element being evaluated and their position in the vector. Here are some examples:
 
 ```
-sss
+a<-c(1,2,3,4,5,6,7,8,9,10);
+b<-a[x<5];
+# b now contains [0,1,2,3,4]
+
+c<-a[i>4]
+# c now contains [6,7,8,9,10] remember index starts at 0
 ```
 
+### Chopping vectors with mid(), head() and tail()
+
+To get a section of a vector you can use mid(start, count), head(count) and tail(count). Of course these could easily be replaced with a selection above, but for more readable code, and ultimately convenience, these functions help you get sections of a vector. Here are some examples:
+
+```
+dffddf
+```
 
 # Worked Examples
 
