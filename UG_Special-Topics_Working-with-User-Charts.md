@@ -543,7 +543,34 @@ As well as the ```metrics()``` function these symbols will also resolve to the c
 ```
 
 ### Working with Mean-maximal data and efforts
-TODO
+
+The ```meanmax()``` function will return a vector of mean maximal data for every second, from 1s to the longest available. On the trends view it will return bests for the date range selected and on the analysis view it will return for the currently selected activity.
+
+It accepts one parameter, naming the series you want to retrieve:
+* CADENCE - in rpm 
+* HEARTRATE - in bpm 
+* SPEED - in kph 
+* TORQUE - in nm
+* POWER - in watts
+* WPK - in w/kg
+* APOWER - in watts
+* ISOPOWER - in watts
+
+Additionally, if you are on the trends view
+* efforts - indexes into the POWER vector for the peak efforts
+
+The returned vector starts at 1s, not 0, so the very first element in the vector is the peak 1s value. Here are some examples:
+
+```
+mmp <- meanmax(POWER);
+# mmp now contains the peaks from 1s to longest
+secs <- seq(1, length(mmp), 1);
+# secs now contains the x value for plotting a mmp curve
+efforts <- meanmax(efforts);
+peakmmp <- mmp[efforts];
+peaksecs <- secs[efforts];
+# peakmmp and peaksecs now contain the x,y values for plotting peak efforts
+```
 
 ### Working with the PMC
 TODO
