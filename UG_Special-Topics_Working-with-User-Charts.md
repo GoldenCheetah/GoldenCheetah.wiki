@@ -456,7 +456,45 @@ __SIDE NOTE__:
 From a purist, functional programming perspective, that ```sort``` updates the vector passed rather than returning a vector is considered very bad practice (the same can also be said for ```append``` and ```remove``` above). All vectors should be immutable. If you are an 'fp purist' feel free to combine ```argsort``` and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others.
 
 ### Accessing Activity samples
-TODO
+
+The ```samples()``` function will return a vector of the channel or data series from all of the activity data points. It has a single parameter, the data series name. There are a wide range of data series that can be present in each sample, these are:
+
+__General Data Series__
+* SECS - time of data point in ride
+* CADENCE - in rpm 
+* HEARTRATE - in bpm 
+* DISTANCE - in km
+* SPEED - in kph 
+* TORQUE - in nm
+* POWER - in watts
+* ALTITUDE - in meters
+* LON - gps longitude
+* LAT - gps latitidue
+* HEADWIND - in meter per second
+* SLOPE - in degrees
+* TEMPERATURE - in centigrade
+* BALANCE - as a percentage
+
+__Garmin specific series__
+* LEFTEFFECTIVENESS RIGHTEFFECTIVENESS LEFTSMOOTHNESS RIGHTSMOOTHNESS SMO2 THB 
+* RUNVERT RUNCADENCE RUNCONTACT LEFTPCO RIGHTPCO LEFTPPB RIGHTPPB LEFTPPE
+* RIGHTPPE LEFTPPPB RIGHTPPPB LEFTPPPE RIGHTPPPE
+
+As well as the ```samples()``` function these symbols will also resolve to the current data point value when iterating using the ```sample``` function in the series program. In the example below, the ```xx``` and ```exex`` vector will be identical.
+
+```
+{
+    init { xx <- c(); }
+
+    sample {
+       append(xx, TEMPERATURE);
+    }
+
+    finalise {
+       exex <- samples(TEMPERATURE);
+    }
+}
+```
 
 ### Accessing Activity metrics
 TODO
