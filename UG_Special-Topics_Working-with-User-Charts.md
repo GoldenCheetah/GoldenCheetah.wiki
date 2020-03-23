@@ -266,6 +266,25 @@ Creates a vector of 5 entries and assigns it to a. A would now contain:
 [1,2,3,4,5]
 ```
 
+### Creating a sequence or repeated set of numbers
+
+The ```seq()``` function can be used to create a sequence of numbers, and takes three arguments; __start__, __stop__, __step__. Here are some examples:
+
+```
+a <- seq (0, 10, 2);
+# a now contains [0,2,4,6,8,10]
+
+a <- seq(10, 0, -2);
+# a now contains [10,8,6,4,2,0]
+```
+
+The ```rep()``` function can be used to create a repeated set of numbers and takes two arguments; __value__, __count__. Here is an example:
+
+```
+a<-rep(1,10);
+# a now contains [1,1,1,1,1,1,1,1,1,1]
+```
+
 ### Indexing into a vector
 
 You can use the ```[``` and ```]``` operators to index into a vector, where the argument in the brackets lists the members of the vector by position that you want. Here are some examples:
