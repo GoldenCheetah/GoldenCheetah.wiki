@@ -484,7 +484,7 @@ bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
 # bikestress contains a smoothed trend of bikestress for the date range
 ```
 
-Trend lines can also be created using the ```lr()`` function, which is described below (or by just selecting the area on a chart, since a linear trend line is always added for the selection).
+Trend lines can also be created using the ```lr()``` function, which is described below (or by just selecting the area on a chart, since a linear trend line is always added for the selection).
 
 # Working with sports data and models
 
