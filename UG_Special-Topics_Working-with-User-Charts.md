@@ -594,7 +594,7 @@ peaksecs <- secs[efforts];
 
 ### Working with the PMC
 
-You can generate Coggan PMC data series using the ```pmc()`` function. It takes two parameters, the first is an expression to evaluate as the impulse metric, the second is the PMC curve you want returned.
+You can generate Coggan PMC data series using the ```pmc()``` function. It takes two parameters, the first is an expression to evaluate as the impulse metric, the second is the PMC curve you want returned.
 
 Classically, the metric to use for the PMC is ```BikeStress``` (our name for the proprietary TSS metric). But you can use any metric. You could even calculate something by using an expression.
 
