@@ -615,7 +615,21 @@ tsb <- pmc((Work^2)/Relative_Intensity, tsb);
 ```
 
 ### Working with the Banister model
-TODO
+
+You can generate Banister curves using any impulse metric and any performance metric. Traditionally the impulse metric might be ```TRIMP``` and the performance metric might be ```8_min_Peak_Power``` but recently we have also added ```Power_Index``` as a performance metric, which works well.
+
+The ```banister()``` function takes 3 parameters, the __impulse__ metric, __performance__ metric and curve that you want generated and returned, one of:
+* ```nte``` - negative training effect
+* ```pte``` - positive training effect
+* ```perf``` - performance curve (fit to performance)
+* ```cp``` - critical power estimate (esp. useful when working with ```Power_Index```)
+* ```date``` - data of the data point.
+
+Some examples:
+```
+yy <- smooth(banister(BikeStress, Power_Index, cp), sma, centered, 28);
+# yy has a smoothed estimate of CP over time using Coggan's stress score and PowerIndex metrics
+```
 
 ### Linear Regression with lr()
 TODO
