@@ -660,10 +660,10 @@ yy <- smooth(banister(BikeStress, Power_Index, cp), sma, centered, 28);
 ### Linear Regression with lr()
 
 The ```lr(xdata, ydata)``` function performs a linear regression on the x and y data vectors passed. it will return a vector of 4 elements:
-* [0] - the slope of the fit
-* [1] - the intercept of the fit
-* [2] - the coefficient of determination (R2)
-* [3] - standard error of estimates (SEE)
+* ```[0]``` - the slope of the fit
+* ```[1]``` - the intercept of the fit
+* ```[2]``` - the coefficient of determination (R2)
+* ```[3]``` - standard error of estimates (SEE)
 
 Here is an example:
 ```
