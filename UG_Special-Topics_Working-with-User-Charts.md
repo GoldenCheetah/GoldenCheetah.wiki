@@ -716,3 +716,35 @@ Example, fitting the __Morton 3 parameter critical power model__ in a chart:
     y { yy; }
 }
 ```
+
+__ASIDE:__
+One last tip on working with model fitting; more recently with multi-domain power duration models it has become common to have cut-offs where a continuous function applies; e.g a different formation for durations > 1800s thatn shorter. In this case you may want to include a logical expression into what is essentially a mathematical formula. To do this the function ```bool()``` allows you to embed a logical expression, for example the _Omni-domain power duration model_ fit looks like this:
+```
+{
+
+    finalise {
+        # raw data to fit with, just first 2 hours maximum
+        mmp <- head(meanmax(POWER),7200);
+        secs <- seq(1,length(mmp),1);
+        uniq(mmp,secs);
+
+        # fit starting values
+        cp <- 200; W<-11000; pmax <- 1000; a<-40;
+
+        # Fit the ODPM model 
+        fit <- lm( W/x*(1-exp(-x/(W/(pmax-cp)))) + cp - a*(log(x/1800))*(bool(x>1800)), secs, mmp);
+
+        # success, generate prediction data
+        if (fit[0] <> 0) { 
+            annotate(label, "CP", round(cp));
+            annotate(label, "W'", round(W));
+            annotate(label, "CV=", round(fit[2]*100)/100, "%");
+            yy <- sapply(secs, W/x*(1-exp(-x/(W/(pmax-cp)))) + cp - a*(log(x/1800))*(bool(x>1800))); 
+        }
+
+    }
+
+    x { secs; }
+    y { yy; }
+}
+```
