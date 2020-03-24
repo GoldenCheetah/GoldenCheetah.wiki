@@ -593,7 +593,26 @@ peaksecs <- secs[efforts];
 ```
 
 ### Working with the PMC
-TODO
+
+You can generate Coggan PMC data series using the ```pmc()`` function. It takes two parameters, the first is an expression to evaluate as the impulse metric, the second is the PMC curve you want returned.
+
+Classically, the metric to use for the PMC is ```BikeStress``` (our name for the proprietary TSS metric). But you can use any metric. You could even calculate something by using an expression.
+
+The curves supported are:
+```stress``` - the daily impulse 
+```lts``` - long term stress (aka CTL)
+```sts``` - short term stress (aka ATL)
+```sb``` - stress balance (aka TSB)
+```rr``` - ramp rate
+```date``` - date of the data point.
+
+Some examples:
+```
+ctl <- pmc(BikeStress, lts);
+# classic pmc little blue line
+tsb <- pmc((Work^2)/Relative_Intensity, tsb);
+# homebrew stress metric based on work and intensity
+```
 
 ### Working with the Banister model
 TODO
