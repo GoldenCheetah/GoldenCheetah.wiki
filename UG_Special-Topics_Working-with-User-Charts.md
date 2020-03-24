@@ -486,7 +486,7 @@ uniq(a,b);
 # b now contains [1,2,4,5,7]
 ```
 __ASIDE:__
-When fitting models to MMP data it is highly recommended to run ```uniq()``` on the input. There are large numbers of duplicated y values at longer durations that can be removed to avoid bias at longer durations and also to improve performance when fitting the model. For example:
+When fitting models to full MMP data it is highly recommended to run ```uniq()``` on the input. There are large numbers of duplicated y values at longer durations that can be removed to avoid bias at longer durations and also to improve performance when fitting the model. This is less of a problem if you choose to truncate to the first 20 minutes of data. For example:
 ```
 mmp <- meanmax(POWER);
 secs <- seq(1,length(mmp),1);
@@ -658,7 +658,21 @@ yy <- smooth(banister(BikeStress, Power_Index, cp), sma, centered, 28);
 ```
 
 ### Linear Regression with lr()
-TODO
+
+The ```lr(xdata, ydata)``` function performs a linear regression on the x and y data vectors passed. it will return a vector of 4 elements:
+* [0] - the slope of the fit
+* [1] - the intercept of the fit
+* [2] - the coefficient of determination (R2)
+* [3] - standard error of estimates (SEE)
+
+Here is an example:
+```
+# get work
+work <- sapply(meanmax(POWER), { x * (i+1); });
+time <- seq(1, length(work), 1);
+fit<- lr(time, work);
+# fit[0] is now a rough estimate of Critical Power, fit[1] is an estimate of W'
+```
 
 ### OLS Model Fitting with lm()
 TODO
