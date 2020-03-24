@@ -686,7 +686,7 @@ The ```lm()``` function returns a vector of 3 elements:
 * ```[1]``` - root mean square of errors for the fit (RMSE)
 * ```[2]``` - coefficient of variation % (CV)
 
-Example, fitting the Morton 3 parameter model in a chart:
+Example, fitting the __Morton 3 parameter critical power model__ in a chart:
 ```
 {
     finalise {
