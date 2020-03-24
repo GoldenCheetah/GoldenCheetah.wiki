@@ -485,6 +485,13 @@ uniq(a,b);
 # a now contains [3,4,6,7,2]
 # b now contains [1,2,4,5,7]
 ```
+__ASIDE:__
+When fitting models to MMP data it is highly recommended to run ```uniq()``` on the input. There are large numbers of duplicated y values at longer durations that can be removed to avoid bias at longer durations and also to improve performance when fitting the model. For example:
+```
+mmp <- meanmax(POWER);
+secs <- seq(1,length(mmp),1);
+uniq(mmp,secs); # remove duplicate y values
+```
 
 ### Smoothing noisy data
 
