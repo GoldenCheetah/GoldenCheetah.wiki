@@ -720,8 +720,11 @@ Example, fitting the __Morton 3 parameter critical power model__ in a chart:
 
 __ASIDE:__
 
-One last tip on working with model fitting; more recently with multi-domain power duration models it has become common to have cut-offs where a continuous function applies; e.g a different formation for durations > 1800s thatn shorter. In this case you may want to include a logical expression into what is essentially a mathematical formula. To do this the function ```bool()``` allows you to embed a logical expression, for example the _Omni-domain power duration model_ fit looks like this:
+One last tip on working with model fitting; more recently with multi-domain power duration models it has become common to have cut-offs where a continuous function applies; e.g a different formulation might be used at durations over 30 minutes. 
 
+In this case you may want to include a logical expression into what is essentially a mathematical formula. To do this the function ```bool()``` allows you to embed a logical expression, it converts the result into 0 or 1.
+
+For example the __Omni-domain power duration model__ fit looks like this, note the use of the ```bool()``` function:
 ```
 {
 
