@@ -628,7 +628,8 @@ The ```banister()``` function takes 3 parameters, the __impulse__ metric, __perf
 Some examples:
 ```
 yy <- smooth(banister(BikeStress, Power_Index, cp), sma, centered, 28);
-# yy has a smoothed estimate of CP over time using Coggan's stress score and PowerIndex metrics
+# yy has a smoothed estimate of CP over time using Coggan's 
+# stress score and fitting the performance curve to PowerIndex 
 ```
 
 ### Linear Regression with lr()
