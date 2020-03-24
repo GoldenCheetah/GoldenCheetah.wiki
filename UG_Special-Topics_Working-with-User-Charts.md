@@ -675,7 +675,35 @@ fit<- lr(time, work);
 ```
 
 ### OLS Model Fitting with lm()
-TODO
+
+Example, fitting the Morton 3 parameter model in a chart:
+```
+{
+    finalise {
+        # raw data to fit with, de-duped
+        mmp <- meanmax(POWER);
+        secs <- seq(1,length(mmp),1);
+        uniq(mmp,secs);
+
+        # set the fit starting values, then LM fit the Morton 3p model to first 20 min data
+        cp <- 200; W<-11000; pmax <- 1000;
+        fit <- lm((W / (x - (W/(cp-pmax)))) + cp, secs[x<1200], mmp[secs[i]<1200]);
+
+        # success, show user the parameter estimates, but to the right precision
+        if (fit[0] <> 0) { 
+            annotate(label, "CP", round(cp));
+            annotate(label, "W'", round(W));
+            annotate(label, "CV=", round(fit[2]*100)/100, "%");
+
+            # generate prediction curve based on estimates
+            yy <- sapply(secs, (W / (x - (W/(cp-pmax)))) + cp); 
+        }
+    }
+
+    x { secs; }
+    y { yy; }
+}
+```
 
 # Worked Examples
 
