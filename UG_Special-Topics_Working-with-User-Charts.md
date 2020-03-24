@@ -241,6 +241,23 @@ Plotting power above CP by using ```sapply``` with a vector of all data samples.
     y { return yy; }
 }
 ```
+### Smoothing noisy data with smooth()
+
+The ```smooth()``` function will return a vector of data with a smoothing algorithm applied. At present there are two types:
+
+* ``sma`` is the simple moving average algorithm and takes two parameters, the first defines the windowing policy: forward, backward or centered, and the second is the window size. We recommend always using an odd number for the window size when centered.
+
+* ``ewma`` is the exponentially weighted moving average algorithm and takes a single pararameter ``alpha`` which is the weighting to use, and must be between 0 and 1. The default is 0.3 if the value supplied is out of bounds.
+
+Some examples:
+```
+power <- smooth(samples(POWER), sma, centered, 15);
+# power contains sample data smoothed
+bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
+# bikestress contains a smoothed trend of bikestress for the date range
+```
+
+Trend lines can also be created using the ```lr()`` function, which is described below (or by just selecting the area on a chart, since a linear trend line is always added for the selection).
 
 ### Adding annotations to the chart
 
