@@ -241,23 +241,6 @@ Plotting power above CP by using ```sapply``` with a vector of all data samples.
     y { return yy; }
 }
 ```
-### Smoothing noisy data with smooth()
-
-The ```smooth()``` function will return a vector of data with a smoothing algorithm applied. At present there are two types:
-
-* ``sma`` is the simple moving average algorithm and takes two parameters, the first defines the windowing policy: forward, backward or centered, and the second is the window size. We recommend always using an odd number for the window size when centered.
-
-* ``ewma`` is the exponentially weighted moving average algorithm and takes a single pararameter ``alpha`` which is the weighting to use, and must be between 0 and 1. The default is 0.3 if the value supplied is out of bounds.
-
-Some examples:
-```
-power <- smooth(samples(POWER), sma, centered, 15);
-# power contains sample data smoothed
-bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
-# bikestress contains a smoothed trend of bikestress for the date range
-```
-
-Trend lines can also be created using the ```lr()`` function, which is described below (or by just selecting the area on a chart, since a linear trend line is always added for the selection).
 
 ### Adding annotations to the chart
 
@@ -484,6 +467,24 @@ We could obviously achieve the same with ```sort``` and multiple lists (and inte
 
 __SIDE NOTE__:
 From a purist, functional programming perspective, that ```sort``` updates the vector passed rather than returning a vector is considered very bad practice (the same can also be said for ```append``` and ```remove``` above). All vectors should be immutable. If you are an 'fp purist' feel free to combine ```argsort``` and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others.
+
+### Smoothing noisy data
+
+The ```smooth()``` function will return a vector of data with a smoothing algorithm applied. At present there are two types:
+
+* ``sma`` is the simple moving average algorithm and takes two parameters, the first defines the windowing policy: forward, backward or centered, and the second is the window size. We recommend always using an odd number for the window size when centered.
+
+* ``ewma`` is the exponentially weighted moving average algorithm and takes a single pararameter ``alpha`` which is the weighting to use, and must be between 0 and 1. The default is 0.3 if the value supplied is out of bounds.
+
+Some examples:
+```
+power <- smooth(samples(POWER), sma, centered, 15);
+# power contains sample data smoothed
+bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
+# bikestress contains a smoothed trend of bikestress for the date range
+```
+
+Trend lines can also be created using the ```lr()`` function, which is described below (or by just selecting the area on a chart, since a linear trend line is always added for the selection).
 
 # Working with sports data and models
 
