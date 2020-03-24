@@ -9,8 +9,6 @@
 
 [Working with Sports Data and Models](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#working-with-sports-data-and-models)
 
-[Some worked examples](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#worked-examples)
-
 # Introduction
 
 The user chart was introduced in version 3.6 (under development) and can be used on both analysis and trend views. Users can write small, simple formulas and programs to generate data to be plotted.
@@ -718,17 +716,3 @@ Example, fitting the Morton 3 parameter model in a chart:
     y { yy; }
 }
 ```
-
-# Worked Examples
-
-## Work/Time Plot
-TODO
-
-## Banister and PMC Plot
-TODO
-
-## Moxy Data and Smooting
-TODO
-
-## W' Fatigue Pie Chart
-TODO
