@@ -676,6 +676,18 @@ fit<- lr(time, work);
 
 ### OLS Model Fitting with lm()
 
+The ```lm(formula, xdata, ydata)``` function can be used to perform an ordinary least squares fit for any non-linear model using the Levenberg-Marqaurdt algorithm. It takes three parameters; 
+* ```formula``` - an expression that calculates the y-value, within the expression ```x``` will be replaced with the x value. Unlike in R you can fore-go the "y~" part of the formula, it is just a normal expression.
+* ```x data``` - fitting data points x values
+* ```y data``` - fitting data points y values
+
+The formula expression must reference __existing__ variables and their values will be used as the starting values for the fit. Once the fit is completed they will contain estimates from the fit.
+
+The ```lm()``` function returns a vector of 3 elements:
+* ```[0]``` - Success/Fail non-zero indicates success, zero indicates failure to converge.
+* ```[1]``` - root mean square of errors for the fit (RMSE)
+* ```[2]``` - coefficient of variation % (CV)
+
 Example, fitting the Morton 3 parameter model in a chart:
 ```
 {
@@ -685,8 +697,10 @@ Example, fitting the Morton 3 parameter model in a chart:
         secs <- seq(1,length(mmp),1);
         uniq(mmp,secs);
 
-        # set the fit starting values, then LM fit the Morton 3p model to first 20 min data
+        # set the fit starting values
         cp <- 200; W<-11000; pmax <- 1000;
+
+        # LM fit the Morton 3p model to first 20 min data
         fit <- lm((W / (x - (W/(cp-pmax)))) + cp, secs[x<1200], mmp[secs[i]<1200]);
 
         # success, show user the parameter estimates, but to the right precision
