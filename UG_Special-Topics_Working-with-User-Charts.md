@@ -468,6 +468,24 @@ We could obviously achieve the same with ```sort``` and multiple lists (and inte
 __SIDE NOTE__:
 From a purist, functional programming perspective, that ```sort``` updates the vector passed rather than returning a vector is considered very bad practice (the same can also be said for ```append``` and ```remove``` above). All vectors should be immutable. If you are an 'fp purist' feel free to combine ```argsort``` and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others.
 
+### De-duplicating with uniq and arguniq
+
+In a similar vein to the sort and argsort functions above, ```arguniq``` will return an index into the unique entries for a vector, it does not require the list to be sorted and is stable. ```uniq``` will de-duplicate a vector by removing duplicates, you can synchronise lists by passing more than one as parameters, in which case the same element by index will be removed in accordance with the first list.
+
+Here are some examples:
+```
+a<-c(1,3,5,3,6,7,4,5,7);
+b<-arguniq(a);
+# b now contains [0,1,2,4,5,6]
+uniq(a);
+# a now contains [1,3,5,6,7,4,5]
+a<-c(3,4,3,6,7,6,2);
+b<-c(1,2,3,4,5,6,7);
+uniq(a,b);
+# a now contains [3,4,6,7,2]
+# b now contains [1,2,4,5,7]
+```
+
 ### Smoothing noisy data
 
 The ```smooth()``` function will return a vector of data with a smoothing algorithm applied. At present there are two types:
