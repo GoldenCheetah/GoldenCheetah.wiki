@@ -738,14 +738,16 @@ For example the __Omni-domain power duration model__ fit looks like this, note t
         cp <- 200; W<-11000; pmax <- 1000; a<-40;
 
         # Fit the ODPM model 
-        fit <- lm( W/x*(1-exp(-x/(W/(pmax-cp)))) + cp - a*(log(x/1800))*(bool(x>1800)), secs, mmp);
+        fit <- lm(W/x*(1-exp(-x/(W/(pmax-cp)))) + cp - a*(log(x/1800))*(bool(x>1800)), 
+                  secs, mmp);
 
         # success, generate prediction data
         if (fit[0] <> 0) { 
             annotate(label, "CP", round(cp));
             annotate(label, "W'", round(W));
             annotate(label, "CV=", round(fit[2]*100)/100, "%");
-            yy <- sapply(secs, W/x*(1-exp(-x/(W/(pmax-cp)))) + cp - a*(log(x/1800))*(bool(x>1800))); 
+            yy <- sapply(secs, W/x*(1-exp(-x/(W/(pmax-cp)))) + cp - 
+                               a*(log(x/1800))*(bool(x>1800))); 
         }
 
     }
