@@ -493,25 +493,25 @@ Trend lines can also be created using the ```lr()``` function, which is describe
 The ```samples()``` function will return a vector of the channel or data series from all of the activity data points. It has a single parameter, the data series name. There are a wide range of data series that can be present in each sample, these are:
 
 __General Data Series__
-* SECS - time of data point in ride
-* CADENCE - in rpm 
-* HEARTRATE - in bpm 
-* DISTANCE - in km
-* SPEED - in kph 
-* TORQUE - in nm
-* POWER - in watts
-* ALTITUDE - in meters
-* LON - gps longitude
-* LAT - gps latitidue
-* HEADWIND - in meter per second
-* SLOPE - in degrees
-* TEMPERATURE - in centigrade
-* BALANCE - as a percentage
+* ```SECS``` - time of data point in ride
+* ```CADENCE``` - in rpm 
+* ```HEARTRATE``` - in bpm 
+* ```DISTANCE``` - in km
+* ```SPEED``` - in kph 
+* ```TORQUE``` - in nm
+* ```POWER``` - in watts
+* ```ALTITUDE``` - in meters
+* ```LON``` - gps longitude
+* ```LAT``` - gps latitidue
+* ```HEADWIND``` - in meter per second
+* ```SLOPE``` - in degrees
+* ```TEMPERATURE``` - in centigrade
+* ```BALANCE``` - as a percentage
 
 __Garmin specific series__
-* LEFTEFFECTIVENESS RIGHTEFFECTIVENESS LEFTSMOOTHNESS RIGHTSMOOTHNESS SMO2 THB 
-* RUNVERT RUNCADENCE RUNCONTACT LEFTPCO RIGHTPCO LEFTPPB RIGHTPPB LEFTPPE
-* RIGHTPPE LEFTPPPB RIGHTPPPB LEFTPPPE RIGHTPPPE
+* ```LEFTEFFECTIVENESS``` ```RIGHTEFFECTIVENESS``` ```LEFTSMOOTHNESS``` ```RIGHTSMOOTHNESS``` ```SMO2``` ```THB``` 
+* ```RUNVERT``` ```RUNCADENCE``` ```RUNCONTACT``` ```LEFTPCO``` ```RIGHTPCO``` ```LEFTPPB``` ```RIGHTPPB``` ```LEFTPPE```
+* ```RIGHTPPE``` ```LEFTPPPB``` ```RIGHTPPPB``` ```LEFTPPPE``` ```RIGHTPPPE```
 
 As well as the ```samples()``` function these symbols will also resolve to the current data point value when iterating using the ```sample``` function in the series program. In the example below, the ```xx``` and ```exex``` vector will be identical.
 
@@ -567,14 +567,14 @@ The ```meanmax()``` function will return a vector of mean maximal data for every
 The returned vector starts at 1s, not 0s, so the very first element in the vector is the peak 1s value.
 
 It accepts one parameter, naming the series you want to retrieve:
-* CADENCE - in rpm 
-* HEARTRATE - in bpm 
-* SPEED - in kph 
-* TORQUE - in nm
-* POWER - in watts
-* WPK - in w/kg
-* APOWER - in watts
-* ISOPOWER - in watts
+* ```CADENCE``` - in rpm 
+* ```HEARTRATE``` - in bpm 
+* ```SPEED``` - in kph 
+* ```TORQUE``` - in nm
+* ```POWER``` - in watts
+* ```WPK``` - in w/kg
+* ```APOWER``` - in watts
+* ```ISOPOWER``` - in watts
 
 Additionally, if you are on the trends view
 * efforts - indexes into the POWER vector for the peak efforts, using the same approach for filtering that is currently used on the CP chart; a mixture of filtering averaging tails by date, removing submax from a linear regression and identifying true peak efforts using the PowerIndex for each point.
