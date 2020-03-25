@@ -277,6 +277,19 @@ Creates a vector of 5 entries and assigns it to a. A would now contain:
 ```
 [1,2,3,4,5]
 ```
+### Vector arithmetic
+
+All operations are vectorized, this means that you can add, divide, perform trig functions with them. All elements in a vector are processed together. if one vector is smaller than the other (or is just a single value) then it is repeated to match the other. Here are some examples:
+
+```
+a<-c(1,2,3,4,5);
+b<-a+2;
+# b now contains [3,4,5,6,7]
+d<-a+c(1,2);
+# d now contains [2,4,4,6,6]
+b<-10/a;
+# b now contains [10,5,3.333,2.25,2]
+```
 
 ### Creating a sequence or repeated set of numbers
 
