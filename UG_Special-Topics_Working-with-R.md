@@ -109,6 +109,12 @@ __[Trends](#trends)__
 * GC.season.intervals(type="", compare=FALSE) to get metrics for all intervals
 * GC.season.measures(all=FALSE, group="Body") to get Daily measures (Body and Hrv available for v3.5)
 
+__[Charts](#charts)__
+* GC.setChart(...) to setup chart basics
+* GC.addCurve(...) to add a curve to the chart
+* GC.setAxis(...) to control axis settings
+* GC.annotate(...) to add an annotation to the chart
+
 **R Script Examples**
 * [Power Distribution Plot](#power-density-plot)
 * [Compare Mean Maximal Power](#compare-mean-maximal-power)
@@ -1510,6 +1516,8 @@ e.g. Hrv measures for the selected date range:
  $ HF            : num  0.0207 0.0223 ...
  $ RecoveryPoints: num  7.46 8.09 ...
 ```
+
+# Charts
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
