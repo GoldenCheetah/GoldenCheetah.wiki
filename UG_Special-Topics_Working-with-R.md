@@ -1533,7 +1533,7 @@ TODO
 
 TODO
 
-# GC.annotate(type="label", series="curve", strings=c())
+### GC.annotate(type="label", series="curve", strings=c())
 
 TODO
 
