@@ -239,6 +239,26 @@ Plotting power above CP by using ```sapply``` with a vector of all data samples.
     y { return yy; }
 }
 ```
+### Retrieving curve data
+
+Often you want to avoid recomputing the same data series as you plot, a good example is when plotting models and actuals and wanting to compute the residuals. In this case the ```curve(series, x|y|z|d|t)``` function is really handy. It will fetch the data from another curve to avoid having to calculate again.
+
+Here is an example, a plot of normalised residuals for a model fit against bests data, where two other curves are called _Model_ and _Bests_:
+```
+{
+
+    finalise {
+        yy <- curve(Model, y);
+        res <- curve(Bests, y) - yy;
+        sigma <- stddev(res);
+        res <- res / sigma;
+        annotate(label, "Standard Deviation", sigma);
+    }
+
+    x { yy; }
+    y { res; }
+}
+```
 
 ### Adding annotations to the chart
 
