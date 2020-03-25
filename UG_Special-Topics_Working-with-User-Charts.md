@@ -260,6 +260,8 @@ Here is an example, a plot of normalised residuals for a model fit against bests
 }
 ```
 
+__NOTE:__ You must make sure the curves data you are retrieving is ordered above this series in the series list to ensure it is computed before this curve.
+
 ### Adding annotations to the chart
 
 It is possible to display label texts next to the legend (and they will follow the legend position wherever you choose to place it). 
