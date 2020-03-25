@@ -1521,19 +1521,19 @@ e.g. Hrv measures for the selected date range:
 
 From version 3.6 onwards you can now plot into an interactive chart withing goldencheetah. This allows the user to interact with data points and axes as well as annotate. The overall user experience reflects the rest of goldencheetah and provides a more natural way for users to work. We strongly recommend that you develop new charts using this and avoid plotting to the R graphics device.
 
-### GC.setChart(title="", type=GC_LINE, animate=FALSE, legpos=GC_TOP, stack=FALSE, orientation=GC_VERTICAL)
+### GC.setChart(title, type, animate, legpos, stack, orientation)
 
 TODO
 
-### GC.addCurve (name="curve", xseries=c(), yseries=c(), xname="xaxis", yname="yaxis", min=-1, max=-1, labels=c(), colors=c(), line=1,symbol=1,size=2,color="red",opacity=100,opengl=TRUE, legend=TRUE, datalabels=FALSE)
+### GC.addCurve (name, xseries, yseries, xname, yname, min, max, labels, colors, line, symbol, size, color, opacity, opengl, legend, datalabels)
 
 TODO
 
-### GC.setAxis(name="xaxis",visible=TRUE, min=-1, max=-1, type=0, labelcolor="", color="", log=FALSE, categories=c())
+### GC.setAxis(name, visible, min, max, type, labelcolor, color, log)
 
 TODO
 
-### GC.annotate(type="label", series="curve", strings=c())
+### GC.annotate(type, series, strings)
 
 TODO
 
