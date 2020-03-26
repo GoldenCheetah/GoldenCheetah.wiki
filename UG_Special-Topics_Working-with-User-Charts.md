@@ -505,7 +505,7 @@ From a purist, functional programming perspective, that ```sort``` updates the v
 
 ### De-duplicating with uniq and arguniq
 
-In a similar vein to the sort and argsort functions above, ```arguniq``` will return an index into the unique entries for a vector, it does not require the list to be sorted and is stable. ```uniq``` will de-duplicate a vector by removing duplicates, you can synchronise lists by passing more than one as parameters, in which case the same element by index will be removed in accordance with the first list.
+In a similar vein to the sort and argsort functions above, ```arguniq``` will return an index into the unique entries for a vector, it does not require the list to be sorted and is stable; the returned index will always reference the first element by position when there are duplicates. ```uniq``` will de-duplicate a vector by removing duplicates, you can synchronise lists by passing more than one as parameters, in which case the same element by index will be removed in accordance with the first list.
 
 Here are some examples:
 ```
