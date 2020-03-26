@@ -1,5 +1,6 @@
 ![Logo](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) Main Page: Glossary (Version 3.3)
 ***
+## General
 
 `CP`: Critical Power. A power that theoretically can be maintained for a indefinitely long time without fatigue.
 
@@ -60,7 +61,7 @@
 
 `Estimated VO2MAX` : computed from 5 min Peak Power relative to Athlete Weight using new ACSM formula: 10.8 * Watts / KG + 7 (3.5 per leg).
 
-**TRIATHLON-SPECIFIC VOCABULARY**
+## Triathlon-Specific vocabulary
 
 
 `SRI` : Swimming Relative Intensity = xPower Swim / STP.
@@ -81,7 +82,7 @@
 
 `VDOT` : VDOT is an adjusted V02max (which may or may not match a laboratory-generated V02max), which tells you how you might race for other distances (in the row, associated with the same VDOT), and also tells you how first to perform different types of training.
 
-`TriScore` : a combined stress score computed according to sport: BikeScore for cycling, GOVSS for running and SwimScore for swimming.
+`TriScore` : combined stress score based on Dr. Skiba stress metrics, defined as BikeScore for cycling, GOVSS for running and SwimScore for swimming. On zero fallback to TRIMP Zonal Points for HR based score.
 
 `SwimScore`: Based on speed data channel, athletes weight and CV setting from Swim Pace Zones (both weight and CV can be overriden on activity basis). Calculated according to http://www.physfarm.com/swimscore.pdf
 
@@ -95,13 +96,3 @@
 
 `RTP` : Running Threshold Power. Based on athlete's CV.
 
-**Charts**
-
-`KPI tracker` :
-
-`Stress (TISS)` :
-
-`PMC` : Performance manager chart. 
-`(Coggan) `: 
-`(Skiba)` : 
-`(Trimp) ` :
