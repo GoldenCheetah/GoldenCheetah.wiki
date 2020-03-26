@@ -288,6 +288,8 @@ You can, of course, use R and Python charts too, this user chart is intended to 
 
 A vector is a fancy name for a 1 dimensional array, a list of numbers. It originates from mathematics, which defines a vector as an ordered set of numbers. Perhaps its easier to do this by examples.
 
+__NOTE:__ We only support vectors of numbers, you cannot create a vector of strings or boolean values. This is to simplify the interpreter. If you need more advance features then you may prefer to use the Python or R charts.
+
 ### Creating a vector 
 
 The ```c()``` function can be used to create a vector, it takes 1 or more parameters, which are numbers or names of other vectors and creates a vector containing them all.
