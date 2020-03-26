@@ -503,6 +503,19 @@ We could obviously achieve the same with ```sort``` and multiple lists (and inte
 __SIDE NOTE__:
 From a purist, functional programming perspective, that ```sort``` updates the vector passed rather than returning a vector is considered very bad practice (the same can also be said for ```append``` and ```remove``` above). All vectors should be immutable. If you are an 'fp purist' feel free to combine ```argsort``` and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others.
 
+### Binary search with lowerbound
+
+Occasionally you will want to find a value in a vector. The ```lowerbound(list, lower)``` function will search the list (it MUST be sorted ascending) for the first value that is higher than lower. Under the covers this uses a binary search so is very fast.
+
+One use-case for this might be looking at PD data to find how long you can last at a particular wattage:
+
+```
+## time to exhaustion at 300w, where model prediction is in yy
+## and time is in secs. we copy and sort then use lowerbound
+## to find TTE point at 300 watts
+lbyy <-yy; lbsecs<-secs; sort(ascend, lbyy,lbsecs);
+annotate(label, "300W TTE=", lbsecs[lowerbound(lbyy,300)]);
+```
 ### De-duplicating with uniq and arguniq
 
 In a similar vein to the sort and argsort functions above, ```arguniq``` will return an index into the unique entries for a vector, it does not require the list to be sorted and is stable; the returned index will always reference the first element by position when there are duplicates. ```uniq``` will de-duplicate a vector by removing duplicates, you can synchronise lists by passing more than one as parameters, in which case the same element by index will be removed in accordance with the first list.
