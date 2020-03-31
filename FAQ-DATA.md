@@ -159,7 +159,7 @@ The Strava Synchronization feature introduced in GoldenCheetah v3.5 uses [Strava
 
 ### How external data can be incorporated as XDATA?
 
-In v3.5 XDATA can be imported from a CSV file using a format like:
+XDATA can be added to an existing activity using the Editor, in v3.5 XDATA can also be imported from a CSV file using a format like:
 ```
 XDATA: name
 SECS, KM, serie1[:units1], serie2[:units2], ..., serienN[:unitsN]
