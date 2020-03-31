@@ -61,6 +61,7 @@
 * [Can I delete an athlete and all his/her data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Can-I-delete-an-athlete-and-all-hisher-data)
 * [How do I share data using Google Drive?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#How-do-I-share-data-using-Google-Drive)
 * [Why some data series are missing when I synchronize from Strava?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#why-some-data-series-are-missing-when-i-synchronize-from-strava)
+* [How external data can be incorporated as XDATA?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-external-data-can-be-incorporated-as-xdata)
 
 ## UPLOADING AND DOWNLOADING
 
