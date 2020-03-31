@@ -156,3 +156,18 @@ The athlete can now control exactly what data the coach has access to and revoke
 ### Why some data series are missing when I synchronize from Strava?
 
 The Strava Synchronization feature introduced in GoldenCheetah v3.5 uses [Strava API](https://developers.strava.com/docs/reference/#api-models-StreamSet) to download activities, the data streams available currently are limited and they don't include L/R Power, Running Power, Swimming Lengths, etc.
+
+### How external data can be incorporated as XDATA?
+
+In v3.5 XDATA can be imported from a CSV file using a format like:
+```
+XDATA: name
+SECS, KM, serie1[:units1], serie2[:units2], ..., serienN[:unitsN]
+secs, km, value1, value2, ..., valueN
+...
+```
+When a CSV file with starting with the XDATA keyword is imported the "name" XDATA will be created with the series specified in the second line (units are optional) and values imported accordingly.
+
+This file could then be merged using the merge activity wizard to add more standard or XDATA series.
+
+A [sample file with lap swim XDATA](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/test/swims/2019_09_23_18_30_00.csv) is available for testing.
