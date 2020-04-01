@@ -1,6 +1,15 @@
 ## TRAIN
 
+### Which devices are supported by GoldenCheetah Train?
 
+When you use the Add Device Wizard in the Train view, the first step will show a list of available options:
+
+![Add Device Wizard - Select Device](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/77cf334f8a6282f529e427b2c47381af11220c9c/doc/wiki/AddDeviceWizard-SelectDevice.png)
+
+Most are self-explicative but there are a couple with more options:
+
+* ANT+ and FE-C: includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers.
+* Bluetooth 4.0: includes support for BTLE enabled sensors (Power, Heart Rate and Speed/Cadence) and it is available on macOS and Linux in v3.5, we plan to add Windows support for v3.6. There is no support to control smart trainers via BTLE.
 
 ### How can I recover my data after an abnormally terminated session?
 
