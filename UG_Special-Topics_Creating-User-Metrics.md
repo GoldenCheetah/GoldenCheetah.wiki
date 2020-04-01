@@ -103,7 +103,7 @@ It can reference the sample values directly, these are always expressed in upper
 * RIGHTPPPB RIGHTPPPE RIGHTSMOOTHNESS RUNCADENCE RUNCONTACT RUNVERT
 * SECS SLOPE SMO2 SPEED SPEEDD TEMPERATURE THB TORQUE TORQUED
 
-Note that the ```sample``` function will only iterate over the main data, if you want to use ```XDATA``` in the computation then you should fetch and work with that separately using the DataFilter expression ``` xdata("WEATHER","HUMIDITY", repeat|sparse|interpolate|resample)```.
+Note that the ```sample``` function will only iterate over the main data, if you want to use ```XDATA``` in the computation then you should fetch and work with that separately using the DataFilter expression ``` XDATA("WEATHER","HUMIDITY", repeat|sparse|interpolate|resample)```, where the third parameter specifies the treatment of missing data: repeat just repeat the previous value, sparse returns zero and interpolate will generate a value based on the previous and posterior values while resample is a synonymous for sparse currently.
 
 ## before, after function
 
