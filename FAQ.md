@@ -92,6 +92,7 @@
 
 ## TRAIN
 
+* [Which devices are supported by GoldenCheetah Train?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#which-devices-are-supported-by-goldencheetah-train)
 * [How can I recover my data after an abnormally terminated session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-recover-my-data-after-an-abnormally-terminated-session)
 * [Can I use the keyboard to control the Train session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-use-the-keyboard-to-control-the-train-session)
 * [Can I use the Computrainer controller buttons during a workout?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-use-the-computrainer-controller-buttons-during-a-workout)
