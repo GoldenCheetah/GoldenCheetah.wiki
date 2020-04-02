@@ -62,3 +62,11 @@ There are a couple of hardware devices in this category s.t. the "O-Synce ANT+ r
 There is an Android App useful for phones with ANT+ support: https://github.com/dresco/ANTRemote
 
 Reference: https://groups.google.com/d/msg/golden-cheetah-users/Z_fsdLVzTs0/CLHMUgnrCAAJ
+
+### Why .erg2 workouts downloaded from ErgDB terminate immediately?
+
+This is a bug in v3.5, it is fixed but the fix is available only in v3.6 builds.
+
+There are a couple of workarounds:
+1) Save As the downloaded workout as .erg format
+2) Download the .erg files from [www.ErgDB.org](www.ErgDB.org) website, there is a Web Chart available on CloudDB which allows to do this from GoldenCheetah and import automatically the downloaded workout.
