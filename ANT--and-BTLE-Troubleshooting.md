@@ -33,4 +33,4 @@ When connecting your smart trainer to GC you should only connect the FE-C channe
 
 Some Linux distributions require the cap_net_admin capability for GoldenCheetah to be able to discover and use BTLE sensors, this error is reported on goldencheetah.log when the BTLE device is started in Train mode and can be fixed with the following command:
 
-`sudo setcap cap_net_admin+ep GoldenCheetah_v3.5_amd64_Linux.AppImage`
+`sudo setcap cap_net_admin+eip GoldenCheetah_v3.5_amd64_Linux.AppImage`
