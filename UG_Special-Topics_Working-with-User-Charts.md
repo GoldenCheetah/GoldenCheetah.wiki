@@ -567,11 +567,49 @@ Trend lines can also be created using the ```lr()``` function, which is describe
 
 ### Date arithmetic
 
+All dates are stored as numbers, where the value is days since 1900/01/01. These values can be negative (and  this is supported), but is generally not likely since most activity data tends to be recent and certainly since the advent of portable sensors and bike computers which is well after 1st January 1900.
+
+This scheme has been adopted to make it easy to perform arithmetic, dates can be subtracted from and added to in order to calculate ranges and day counts. Additionally, you can represent a date using a string based format ```"yyyy/mm/dd"```.
+
+It is perfectly valid to perform arithmetic on dates:
+
+```
+a<- "2020/01/01";
+# a now contains 43830
+b<- a-365;
+# b now contains 43465
+```
+
 ### daterange and today
 
-### selection 
+When plotting data for a season we typically use dates on the x-axis. If you want to get access to the current date selection (managed outside the chart on the sidebar) you can use the function ```daterange(start|stop)```. It will return a single value as days since 1900/01/01.
+
+Additionally, if you want to know what today's date is (perhaps to plot date up to and including today) you can retrieve it via the ```today``` symbol.
+
+```
+a<- today;
+# on the 5th April 2020 a would contain 43924
+b<- daterange(start);
+# for a date range starting 1st January 2020 b now contains 43829
+```
+
+### selection and comparison
+
+When working with vectors of dates you can select using the same indexing schemes you would for numbers. It is perfectly valid to compare values with dates. For example:
+
+```
+bs<-metrics(BikeStress, "1900/01/01", today);
+date<-metrics(date, "1900/01/01", today);
+# bs and date contains a value for every activity ever imported
+c <- bs[sapply(date, { x > "2020/01/01" ? i : -1 })];
+# c now contains only values from 1st January 2020
+```
 
 ### seconds and time
+
+When working with samples data the ```SECS``` value starts from ```0```, and represents the time in seconds since  the start of the activity.
+
+The recording interval for the activity can be retrieved via ```recIntSecs``` which is typically 1 but can be lower for high resolution devices e.g. 0.25s for a track SRM power meter, or longer for lower resolution devices e.g. 5 or 15s for old Heartrate devices.
 
 
 # Working with sports data and models
