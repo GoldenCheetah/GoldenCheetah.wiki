@@ -580,7 +580,7 @@ b<- a-365;
 # b now contains 43465
 ```
 
-### daterange and today
+### Getting the current daterange and today
 
 When plotting data for a season we typically use dates on the x-axis. If you want to get access to the current date selection (managed outside the chart on the sidebar) you can use the function ```daterange(start|stop)```. It will return a single value as days since 1900/01/01.
 
@@ -593,7 +593,7 @@ b<- daterange(start);
 # for a date range starting 1st January 2020 b now contains 43829
 ```
 
-### selection and comparison
+### Date selection and comparison
 
 When working with vectors of dates you can select using the same indexing schemes you would for numbers. It is perfectly valid to compare values with dates. For example:
 
@@ -605,7 +605,7 @@ c <- bs[sapply(date, { x > "2020/01/01" ? i : -1 })];
 # c now contains only values from 1st January 2020
 ```
 
-### seconds and time
+### Activity samples, seconds and time
 
 When working with samples data the ```SECS``` value starts from ```0```, and represents the time in seconds since  the start of the activity.
 
