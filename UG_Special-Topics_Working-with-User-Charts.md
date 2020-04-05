@@ -290,6 +290,8 @@ A vector is a fancy name for a 1 dimensional array, a list of numbers. It origin
 
 __NOTE:__ We only support vectors of numbers, you cannot create a vector of strings or boolean values. This is to simplify the interpreter. If you need more advance features then you may prefer to use the Python or R charts.
 
+__NOTE:__ Some functions will return a vector of __dates__. In this case the dates are returned as numerical values calculated as the number of days since 1900/01/01. When working with dates you can express them using a string such as ```"1815/06/15"``` which will evaluate as ```-30881```. 
+
 ### Creating a vector 
 
 The ```c()``` function can be used to create a vector, it takes 1 or more parameters, which are numbers or names of other vectors and creates a vector containing them all.
@@ -606,7 +608,9 @@ The ```samples()``` function will only return samples for the currently selected
 
 ### Accessing Activity metrics
 
-The ```metrics()``` function will return a vector for every activity in the currently selected date range. There are over 300 metrics in version 3.5 of GoldenCheetah, so rather than list them all here, we will just point out that there is an autocompleter in the program editor. Some of the more popular metrics include;
+The ```metrics()``` function will return a vector for every activity in the currently selected date range, or you can also (optionally) pass a start and a stop date range. Dates are numerically days since 1st January 1900, or can be declared as strings ```"yyyy/mm/dd"``` so Bastille Day is ```"1789/07/14"```.
+
+There are over 300 metrics in version 3.5 of GoldenCheetah, so rather than list them all here, we will just point out that there is an autocompleter in the program editor. Some of the more popular metrics include;
 
 * ```BikeScore``` - Skiba's stress metric for cycling
 * ```BikeStress``` - Coggan's training stress score metric for cycling
