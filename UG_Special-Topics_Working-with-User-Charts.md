@@ -7,6 +7,8 @@
 
 [Working with Vectors](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#working-with-vectors)
 
+[Working with Dates and Times](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#working-with-dates-and-times)
+
 [Working with Sports Data and Models](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#working-with-sports-data-and-models)
 
 # Introduction
@@ -560,6 +562,17 @@ bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
 ```
 
 Trend lines can also be created using the ```lr()``` function, which is described below (or by just selecting the area on a chart, since a linear trend line is always added for the selection).
+
+# Working with dates and times
+
+### Date arithmetic
+
+### daterange and today
+
+### selection 
+
+### seconds and time
+
 
 # Working with sports data and models
 
