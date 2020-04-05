@@ -608,7 +608,9 @@ The ```samples()``` function will only return samples for the currently selected
 
 ### Accessing Activity metrics
 
-The ```metrics()``` function will return a vector for every activity in the currently selected date range, or you can also (optionally) pass a start and a stop date range. Dates are numerically days since 1st January 1900, or can be declared as strings ```"yyyy/mm/dd"``` so Bastille Day is ```"1789/07/14"```.
+The ```metrics()``` function will return a vector for every activity in the currently selected date range, or you can also (optionally) pass a start and a stop date range. 
+
+When working with your own date range you will use the form: ```metrics(BikeStress, "2020/07/01", "2020/07/31")```. This will return a vector of BikeStress for July 2020. Both the start and stop dates are optional, if only one date is provided it will return a vector from that day through to the current date.
 
 There are over 300 metrics in version 3.5 of GoldenCheetah, so rather than list them all here, we will just point out that there is an autocompleter in the program editor. Some of the more popular metrics include;
 
