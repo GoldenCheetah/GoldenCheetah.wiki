@@ -52,7 +52,7 @@ Each chart will have a separate legend which can be placed at the top, bottom, l
 
 Separate plots are created for each X-axis, so if you use the same x-axis for all data series they will be plotted together. You can force each onto its own plot by checking the 'single series per plot' checkbox.
 
-Note that each series can also be placed in a ```group``` to control this in a more detailed way (series being grouped together with a common ```group``, this is not supported yet but will be developed to support more flexible faceting in the future.
+Note that each series can also be placed in a ```group``` to control this in a more detailed way (series being grouped together with a common ```group```, this is not supported yet but will be developed to support more flexible faceting in the future.
 
 ## Series Settings
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartserieslist.png)
