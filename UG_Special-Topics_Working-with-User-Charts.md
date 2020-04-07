@@ -513,8 +513,6 @@ From a purist, functional programming perspective, that ```sort``` updates the v
 
 Occasionally you will want to find a value in a vector. The ```lowerbound(list, lower)``` function will search the list (it MUST be sorted ascending) for the first value that is higher than lower. Under the covers this uses a binary search so is very fast.
 
-__ASIDE:__ lowerbound is modelled after the standard C function std::lower_bound. Internally it uses this function to perform the search.
-
 One use-case for this might be looking at PD data to find how long you can last at a particular wattage:
 
 ```
@@ -524,6 +522,9 @@ One use-case for this might be looking at PD data to find how long you can last 
 lbyy <-yy; lbsecs<-secs; sort(ascend, lbyy,lbsecs);
 annotate(label, "300W TTE=", lbsecs[lowerbound(lbyy,300)]);
 ```
+
+__ASIDE:__ lowerbound is modelled after the standard C function std::lower_bound. Internally it uses this function to perform the search.
+
 ### De-duplicating with uniq and arguniq
 
 In a similar vein to the sort and argsort functions above, ```arguniq``` will return an index into the unique entries for a vector, it does not require the list to be sorted and is stable; the returned index will always reference the first element by position when there are duplicates. ```uniq``` will de-duplicate a vector by removing duplicates, you can synchronise lists by passing more than one as parameters, in which case the same element by index will be removed in accordance with the first list.
