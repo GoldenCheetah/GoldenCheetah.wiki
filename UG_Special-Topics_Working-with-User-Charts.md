@@ -661,7 +661,7 @@ The ```samples()``` function will only return samples for the currently selected
 
 ### Accessing Activity metrics
 
-The ```metrics()``` function will return a vector for every activity in the currently selected date range, or you can also (optionally) pass a start and a stop date range. 
+The ```metrics()``` function will return a vector containing the metric value for every activity in the currently selected date range, or you can also (optionally) pass a start and a stop date range. 
 
 When working with your own date range you will use the form: ```metrics(BikeStress, "2020/07/01", "2020/07/31")```. This will return a vector of BikeStress for July 2020. Both the start and stop dates are optional, if only one date is provided it will return a vector from that day through to the current date.
 
