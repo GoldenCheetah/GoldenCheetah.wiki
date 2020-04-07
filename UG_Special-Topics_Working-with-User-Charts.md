@@ -288,7 +288,7 @@ You can, of course, use R and Python charts too, this user chart is intended to 
 
 # Working with vectors
 
-A vector is a fancy name for a 1 dimensional array, a list of numbers. It originates from mathematics, which defines a vector as an ordered set of numbers. Perhaps its easier to do this by examples.
+A vector is a fancy name for a 1 dimensional array, a list of numbers. It originates from mathematics, which defines a vector as an ordered set of numbers. In GoldenCheetah we use vectors to work with time-series data. So for example we might have a vector that contains the heartrate readings for an entire ride, or the values for ATL for an entire season.
 
 __NOTE:__ We only support vectors of numbers, you cannot create a vector of strings or boolean values. This is to simplify the interpreter. If you need more advance features then you may prefer to use the Python or R charts.
 
