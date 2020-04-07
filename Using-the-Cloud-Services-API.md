@@ -388,11 +388,3 @@ For services where the athlete needs to be selected the ```listAthletes``` metho
 ### bool selectAthlete(CloudServiceAthlete athlete)
 
 If you need to perform any further configuration setup when an athlete is selected during the service configuration you can perform it when this method is called. It is passed one of the ```CloudServiceAthlete``` objects returned by ```listAthletes```. The method should return ```true``` to indicate the athlete was selected successfully, otherwise ```false```. 
-
-## Cloud Service API - Data Structures
-
-### CloudServiceEntry
-
-### CloudServiceAthlete
-
-## Cloud Service API - OAuthDialog
