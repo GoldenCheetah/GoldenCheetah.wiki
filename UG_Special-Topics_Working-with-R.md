@@ -1553,5 +1553,77 @@ GC.annotate(type, series, strings)
 
 TODO
 
+## Example: Omni-domain power duration model 
+
+This example was written by Mike Puckowicz and Dave Clarke to support their paper, it has been adapted to use the Qt charting API.
+
+```
+## omnidomain power model
+
+## Get MMP data
+MMP <- GC.season.meanmax(all=FALSE, compare=FALSE)$power
+
+# wrangle
+len <- length(MMP)
+df <- data.frame(matrix(ncol = 2, nrow = (log(len/7.5))/.05))
+colnames(df)<- c("time", "power")
+df$power[1:20] <- MMP[2:21]
+df$time[1:20] <- seq(from = 1, to = 20, by = 1)
+
+n <- 22
+while(n <= length(df$power) ){
+  i <- 7.5*exp(n*.05)
+  df$power[n]<-MMP[round(i)]
+  df$time[n]<-round(i)
+  n <- n + 1
+}
+
+## rename df columns x and y for convenience in the model
+colnames(df)<- c("x", "y")
+
+## set start values for parameters
+startPmax <- 1000
+startW <- 10000
+startCP <- 200
+startA <- 30
+
+## Crop
+MaxTime <- 7200
+cut <- round(log(MaxTime/7.5)/.05)
+df<- df[1:cut,]
+
+## model fit
+form <- as.formula( y~W1/x*(1-exp(-x/(W1/(Pmax-CP)))) + CP - A*(log(x/1800))*(x>1800) )
+mod <- nls(form, data=df, start=list(W1=startW, Pmax=startPmax, CP=startCP, A=startA))
+mod
+
+## Plot onto Qt Chart
+GC.setChart(title="Omni-domain Power Duration Model",
+            type=GC.CHART.LINE)
+
+GC.addCurve(name="Bests", xseries=df$x, yseries=df$y,
+            xname="Seconds", yname="Watts", 
+            symbol=0, line=GC.LINE.DOT, size=2, color="gold",
+            opengl=FALSE)
+
+GC.addCurve(name="Model", xseries=df$x, 
+            yseries=predict(mod, newdata=df),
+            xname="Seconds", yname="Watts",
+            symbol=0, line=GC.LINE.SOLID, size=2, color="red")
+
+GC.annotate(type="label", series="Model", 
+            c("CP", round(coef(mod)[3])))
+GC.annotate(type="label", series="Model", 
+            c("W1", round(coef(mod)[1])))
+GC.annotate(type="label", series="Model", 
+           c("Pmax", round(coef(mod)[2])))
+GC.annotate(type="label", series="Model", 
+           c("A", round(coef(mod)[4])))
+
+
+GC.setAxis(name="Seconds", min=1,max=10000, log=TRUE)
+GC.setAxis(name="Watts", min=0, max=1000)
+```
+
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
