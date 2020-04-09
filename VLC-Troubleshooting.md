@@ -8,3 +8,4 @@ For v3.5 Linux AppImage builds you need to install vlc, current builds use versi
 export VLC_PLUGIN_PATH=/usr/lib/vlc/plugins/
 
 ```
+NB: vlc 3.x is not binary compatible with 2.x
