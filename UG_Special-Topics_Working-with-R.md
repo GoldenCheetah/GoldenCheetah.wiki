@@ -1521,6 +1521,14 @@ e.g. Hrv measures for the selected date range:
 
 From version 3.6 onwards you can now plot into an interactive chart withing goldencheetah. This allows the user to interact with data points and axes as well as annotate. The overall user experience reflects the rest of goldencheetah and provides a more natural way for users to work. We strongly recommend that you develop new charts using this and avoid plotting to the R graphics device.
 
+In general terms, the API for working with charts should be called in sequence;
+* GC.setChart(..) to define the kind of chart and basic settings first
+* GC.addCurve(..) to add data to the chart with implicit axis names
+* GC.annotate(..) to add other kinds of data to the chart
+* Gc.setAxis(..) at the end to configure the axes used by the curves
+
+__NOTE:__ Most crucially, you must call setAxis(..) AFTER adding all the curves.
+
 ### GC.setChart(title, type, animate, legpos, stack, orientation)
 
 TODO
