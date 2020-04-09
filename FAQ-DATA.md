@@ -71,7 +71,7 @@ You can either manually edit the values in the activity editor (there is full un
 redo in the editor). Or you can use the fix tools that are listed under the tool menu
 option (fix power spikes, fix gaps in recording, fix gps errors, fix torque.
 
-Each of the fix tools opens a dialog that displays texts to explain what the fix tool does.
+Each of the fix tools opens a dialog that displays texts to explain what the fix tool does. They can be configured to run automatically on import or save, with pre-defined parameters, from options/preferences.
 
 
 
