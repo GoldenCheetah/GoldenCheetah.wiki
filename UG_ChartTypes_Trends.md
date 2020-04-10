@@ -114,7 +114,10 @@ For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/
 
 In this case the curve is generated form a formula written in the same language used for filters, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details and beware all metric values are returned in SI units, independently of unit preferences.
 
-Formulas are computed for each activity and the aggregation method specifies how the computed values for each activity are combined when there are more than one activity for the aggregation period. The value will be zero if no activities are included in the aggregation period (Day/Week/Month/Year).  
+Formulas are computed for each activity and the aggregation method specifies how the computed values for each activity are combined when there are more than one activity for the aggregation period.
+
+The value will be zero if no activities are included in the aggregation period (Day/Week/Month/Year).
+
 _NB:_ Average aggregation is weighted by Duration, so it correctly averages formulas computing averages over duration, but may give unexpected results otherwise.
 
 ### Curve Settings
