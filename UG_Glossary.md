@@ -14,7 +14,7 @@
 
 `P-max` : maximal power over one full rotation of the cranks.
 
-`TSS` : Training Stress Score®. A quantification of the training session that takes into account the duration and intensity of the training based on the power data. It's intended to estimate the training load and physiological stress created by that session (it's conceptually modeled after the heart rate-based training load, TRIMP).
+`BikeStress/TSS` : Training Stress Score®. A quantification of the training session that takes into account the duration and intensity of the training based on the power data. It's intended to estimate the training load and physiological stress created by that session (it's conceptually modeled after the heart rate-based training load, TRIMP).
 
 `ATL/STS` : Acute Training Load/Short Term Stress. The dose of training that you accumulated over a short period of time, computed as an exponentially weighted moving average of the selected Training Load metric from 3 to 10 days in general, 7 by default. It is claimed to relate to your fatigue.
 
@@ -31,13 +31,13 @@
 
 `QA` : Quadrant Analysis. It tells you how you created the watts, since the same quantinty of watts can be created by a different percentage of force and cadence. It helps to give you an understanding of the muscular and cardiovascular demands created by each ride. It can also help you determine if in training you are creating wattage in the same quadrants that you would in a race. If not, you can change the way you create the wattage so you’re training just as specifically as you race.  Quadrant 1 (upper right: high force and high cadence. Quadrant 2 (upper left): high force and low cadence. Quadrant 3 (lower left): low force and low cadence. Quadrant 4 (lower right): low force and high cadence.
 
-`NP` : Normalized Power. It's an estimate of the power an athlete could have maintained for the same physiological cost if power had been perfectly constant instead of highly variable. In general, it's not valid for shorter efforts; in these cases average power should be used instead.
+`IsoPower/NP` : Normalized Power. It's an estimate of the power an athlete could have maintained for the same physiological cost if power had been perfectly constant instead of highly variable. In general, it's not valid for shorter efforts; in these cases average power should be used instead.
 
 `xPower` : In practice, NP and xPower are largely the same, whilst Daniels EqP place much higher emphasis on upper intensity work. For more info on xPower see Dr Skiba's paper on BikeScore http://perfprostudio.com/webhelp/studio/scr/BikeScore.htm
 
 `TISS` : Training Impact Scoring System. It's a metric to quantify the training strain or response, as opposed to the training load/stress (like TSS and TRIMP).
 
-`Relative intensity` : This is how your xPower relates to your FTP. When xPower = FTP, the intensity is 1.
+`Relative intensity` : This is how your xPower relates to your CP. When xPower = CP, the intensity is 1.
 
 `BikeScore` :  A quantification of the training session that takes into account the duration and intensity of the training (it's based on the power data). It's intended to estimate the training load and physiological stress created by that session. See TSS, Trimp.
 
@@ -55,7 +55,7 @@
 
 `VI` : Variability Index. The ratio of NP divided by average power is called Variability Index (VI). The closer your VI is to 1.0, or the more similar your NP and average power, or the "smoother" your power output was.
 
-`IF` : Intensity Factor. IF is calculated as NP divided by FTP, or in other words, it's the percentage of your individual FTP that you maintained, on a normalized basis.
+`BikeIntensity/IF` : Intensity Factor. IF is calculated as NP divided by FTP, or in other words, it's the percentage of your individual FTP that you maintained, on a normalized basis.
 
 `VAM` : average ascent speed. VAM = (metres ascended x 60) / Minutes it took to ascend. A standard unit term with the same meaning is Vm/h, vertical metres per hour; the two are used interchangeably.The relationship between VAM and relative power output is expressed as follows:Relative power (Watts/kg) = VAM (metres/hour) / (Gradient factor x 100).
 
