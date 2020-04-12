@@ -41,7 +41,7 @@ A metric has a number of functions, which are optional, that are called when the
 * ```before``` called for every data sample before the start of an interval
 * ```after``` called for every data sample after the end of an interval
 * ```value``` called to get the final value computed for the interval
-* ```count``` called to get the `size` of the interval
+* ```count``` called to get the averaging base of the interval
 
 The functions can be declared within the program block, and are all optional. Below is an example to compute average power:
 ```
