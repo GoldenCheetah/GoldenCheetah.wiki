@@ -696,11 +696,11 @@ As well as the ```metrics()``` function these symbols will also resolve to the c
 ```
 ### Aggregating, Averages and Totals
 
-When working with metrics you will need to take care that you recognise how to aggregate their values. For example ```BikeStress``` is accumulated over the course of a ride, so it makes sense to aggregate over a season through summation. The average ```BikeStress``` per ride might be interesting, but does not take into account the duration of the ride, so may be misleading.
+When working with metrics you will need to take care that you recognise how to aggregate their values. For example ```BikeStress``` is cumulative (it is accumulated over the course of a ride), so it makes sense to aggregate over a season through summation; equally the average ```BikeStress``` per ride might be interesting, and does not need to take into account the duration of the ride so can be calculated as a ```mean```.
 
-On the other hand, a metric like ```Average Power``` should be aggregated as an average, this means taking into account the length of each ride when aggregating. For example, a ride of 1 hour at an average power of 200 watts, followed by a ride of 5 minutes with an average power of 400 watts should not be calculated in aggregate as an overall average power of 300 watts. Instead, the duration needs to be taken into account (in this case the Average Power is ((200 * 60) + (300 * 5)) / 65, which is 207.7.
+On the other hand, a metric like ```Average Power``` should be aggregated taking into account the length of each ride. For example, a ride of 1 hour at an average power of 200 watts, followed by a ride of 5 minutes with an average power of 400 watts should not be calculated as a ```mean``` value of 300 watts. Instead, the duration needs to be taken into account (in this case the Average Power is ```((200 * 60) + (300 * 5)) / 65```, which is ```207.7```).
 
-Here is an example, calculating an aggregate for ```Average Power``` and ```BikeStress``` for a date range chart:
+Here is an example, calculating an season average for ```Average Power``` and a total for ```BikeStress``` over the course of a season:
 ```
 finalise {
     # everage BikeStress for date range
