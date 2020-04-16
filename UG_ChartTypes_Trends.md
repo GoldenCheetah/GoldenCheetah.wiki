@@ -90,7 +90,7 @@ For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/
 
 #### Curves - Details - Estimates
 
-'Estimate's are metric curves derived based on the CP models.
+_Estimates_ are metric curves derived based on the CP models.
 
 ![Metric Trends - New Curve - Metric](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit_Estimates.jpg)
 
