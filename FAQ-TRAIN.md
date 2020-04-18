@@ -8,9 +8,9 @@ When you use the Add Device Wizard in the Train view, the first step will show a
 
 Most are self-explicative but there are a couple with more options:
 
-* ANT+ and FE-C: includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers.
-* Bluetooth 4.0: includes support for BTLE enabled sensors (Power, Heart Rate and Speed/Cadence) and it is available on macOS and Linux in v3.5, we plan to add Windows support for v3.6. There is no support to control smart trainers via BTLE.
-
+* ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers.
+* Bluetooth 4.0 includes support for BTLE enabled sensors (Power, Heart Rate and Speed/Cadence) and it is available on macOS and Linux in v3.5, we plan to add Windows support for v3.6. There is no support to control smart trainers via BTLE.
+* Robot may not be included in release builds.
 ### How to "pair" BTLE sensors?
 
 In GoldenCheetah v3.5 BTLE sensor are supported only on macOS and Linux, and there is no explicit "pairing" step, the Add Device Wizard just informs the user which kind of sensors are supported (Power, Heart Rate and Speed/Cadence) and will be used automatically when the created device is started to begin a training session, these sensor need to be active at that time and the data will start to be displayed.
