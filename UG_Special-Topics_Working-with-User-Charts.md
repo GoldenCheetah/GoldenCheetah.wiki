@@ -713,6 +713,18 @@ finalise {
 }
 ```
 
+### Cumulative Summation
+
+The ```cumsum(vector)``` function will return a cumulative sum for the vector. This is useful to keep running totals for series. This is particularly useful for watching how stress, load, work or distance type metrics are building over time.
+
+Here is an example of accumulating ```BikeStress```:
+```
+bs <- metrics(BikeStress);
+# bs contains a vector of daily bikestress scores for the season
+agg <- cumsum(bs);
+# agg now contains a running total of bikestress accumulated for the season
+```
+
 ### Working with Mean-maximal data and efforts
 
 The ```meanmax()``` function will return a vector of mean maximal data for every second, from 1s to the longest available. On the trends view it will return bests for the date range selected and on the analysis view it will return for the currently selected activity.
