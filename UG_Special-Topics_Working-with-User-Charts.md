@@ -756,7 +756,7 @@ peakmmp <- mmp[efforts];
 peaksecs <- secs[efforts];
 # peakmmp and peaksecs now contain the x,y values for plotting peak efforts
 ```
-### Working with Measurements
+### Accessing HRV and Body Measurements
 
 Access to body measurements and HRV data is performed via the ```measure``` and ```measures``` functions.
 * ```measure("group",date, "field")``` access a measurement on the date of a specific activity
