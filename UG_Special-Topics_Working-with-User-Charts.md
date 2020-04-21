@@ -756,6 +756,27 @@ peakmmp <- mmp[efforts];
 peaksecs <- secs[efforts];
 # peakmmp and peaksecs now contain the x,y values for plotting peak efforts
 ```
+### Working with Measurements
+
+Access to body measurements and HRV data is performed via the ```measure``` and ```measures``` functions.
+* ```measure("group",date, "field")``` access a measurement on the date of a specific activity
+* ```measures("group", "field" | "date")``` get a vector of measures for the current date selection
+
+Typically the ```measure``` function is called in a user metric to get the value for the date of an activity, or in the ```activity``` function of a user chart series program. It just retrieves the value for the date of an activity.
+
+In contrast, the ```measures``` function can be called to get measurements independent of any activities. This is useful to plot measurements alongside other data.
+
+The group field will be one of ```"Hrv"``` or ```"Body"``` to access HRV or Body measurements, and the field value will include ```"RMSSD"``` for HRV measurements and ```"Weight"``` for Body measurements respectively.
+
+As new groups and fields are likely to be added over time you can use the autocompleter in the editor to get a list of the current values that are supported.
+
+Here is an example user series program to plot weight over time:
+```
+{
+    x { measures("Body", "date"); }
+    y { measures("Body", "Weight"); }
+}
+```
 
 ### Working with the PMC
 
