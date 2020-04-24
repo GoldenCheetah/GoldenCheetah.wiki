@@ -585,6 +585,21 @@ b<- a-365;
 # b now contains 43465
 ```
 
+### Days since, Weeks since, Months since
+
+Dates are stored internally as days since 1900/01/01. We can use ```week(date)``` to convert a date from days since 1900/01/01 to weeks since 1900/01/01. This is useful for grouping by weeks. To convert back to a date we can use ```weekdate(week)``` to get the date for the start of that week.
+
+Similarly ```month(date)``` will convert a date to the number of months since 1900/01/01 and ```monthdate(month)`` will revert back to a date for the first day of the month. Here are some examples;
+
+```
+a<-"2020/04/20";
+# a now contains 43939, the number of days since 1900/01/01
+b<-month(a);
+# b now contains 1443, the number of months since 1900/01/01
+d<-monthdate(b);
+# d now contains 43920, which is "2020/04/01" as days since 1900/01/01
+```
+
 ### Getting the current daterange and today
 
 When plotting data for a season we typically use dates on the x-axis. If you want to get access to the current date selection (managed outside the chart on the sidebar) you can use the function ```daterange(start|stop)```. It will return a single value as days since 1900/01/01.
