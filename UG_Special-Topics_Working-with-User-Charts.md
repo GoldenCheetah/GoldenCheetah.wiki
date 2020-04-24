@@ -589,7 +589,7 @@ b<- a-365;
 
 Dates are stored internally as days since 1900/01/01. We can use ```week(date)``` to convert a date from days since 1900/01/01 to weeks since 1900/01/01. This is useful for grouping by weeks. To convert back to a date we can use ```weekdate(week)``` to get the date for the start of that week.
 
-Similarly ```month(date)``` will convert a date to the number of months since 1900/01/01 and ```monthdate(month)`` will revert back to a date for the first day of the month. Here are some examples;
+Similarly ```month(date)``` will convert a date to the number of months since 1900/01/01 and ```monthdate(month)``` will revert back to a date for the first day of the month. Here are some examples;
 
 ```
 a<-"2020/04/20";
