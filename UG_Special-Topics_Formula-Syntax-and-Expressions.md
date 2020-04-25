@@ -142,7 +142,27 @@ The ```?:``` elvis operator allows us to do this with a shorthand. Every place w
 val <- xx ?: zz
 ```
 
+## Variables and Assignment 
 
+No doubt you will have noticed that to assign a value to a variable we use the ```<-``` operator. This is borrowed from R, where the ```=``` operator is used for other purposes (named function parameters). We have retained it for readability to those familiar with R.
+
+You do not need to declare variables before you assign a value to them, the simple act of performing an assignment will ensure the variable enters scope. But you must do this before you attempt to use a variable in an expression.
+
+This is correct:
+```
+xx <- 1;
+if (xx > 0) {
+  # do something
+}
+```
+
+This is incorrect, xx is not known when checking if greater that 0:
+```
+if (xx > 0) {
+   # do something, but the line above is a syntax error
+}
+xx <- 1;
+```
 
 # OLD PAGE BELOW (will transfer content as we go)
 
