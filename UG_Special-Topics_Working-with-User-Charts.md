@@ -740,6 +740,28 @@ agg<-aggregate(vals,by,mean);
 # agg now contains 2, 4.5, 6, 7
 ```
 
+Here is a user chart program for a series that plots the ```mean``` monthly ```PeakPowerIndex```:
+```
+{
+
+    finalise {
+
+        # all dates as month numbers
+        by <- month(metrics(date));
+
+        # get daily metrics and aggregate to monthly average
+        yy <- aggregate(metrics(PeakPowerIndex)*2.61, by, mean);
+
+        # aggregate dates to 1 per month (max/min return the same thing)
+        xx <- monthdate(aggregate(by,by,max));
+
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
+
 ### Cumulative Summation
 
 The ```cumsum(vector)``` function will return a cumulative sum for the vector. This is useful to keep running totals for series. This is particularly useful for watching how stress, load, work or distance type metrics are building over time.
