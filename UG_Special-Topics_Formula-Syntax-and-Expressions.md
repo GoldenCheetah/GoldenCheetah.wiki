@@ -20,6 +20,34 @@ In some respects you don't need to. Our users are developing charts all the time
 
 But if you are interested in exploring your data and generating new insights, or metrics, then you will find these expressions very useful. Additionally, they are very close to the R programming language, so time spent to understand and learn this will help as a stepping stone to a more mature and sophisticated programming language.
 
+# The Basics
+
+You can mix a functional style of programming where functions are the only building blocks alongside imperative programming styles where logical conditions control the execution of code blocks. As always, its easier to show by example:
+
+__Imperative Style__
+```
+# an imperative style with logic and code blocks
+if (a = 10) {
+   # code goes here
+} else {
+   # other code goes here
+}
+```
+
+__Functional Style__
+```
+# inside-out cascade of functions to compute work from meanmax data
+work <- sapply(head(meanmax(POWER),3600),(x*i)/1000)[seq(0,3600,30)]
+```
+
+Don't worry if at this point you don't fully follow these examples, they are to highlight the fundamental compromise we have made (following R): both styles are valid. We want the expression language to be useful and also usable.
+
+As a result it is really comprised of three things;
+1. Imperative style constructs: loops, conditions, code blocks
+2. Functional style constructs: built-in functions, user-defined functions and lambda functions
+3. Built-in metrics and models: access to pre-computed metrics and mmp alongside banister, pmc, CP models 
+
+In this tutorial we are going to work through the language in that order.
 
 # OLD PAGE BELOW (will transfer content as we go)
 
