@@ -122,19 +122,24 @@ if (xx >= 5) {
 
 ### User functions
 
-User defined functions can be declared, but not called. This is because we only use functions to interact with user metrics and user chart programs. We may add this ability in future releases.
-
-To declare a function:
+User defined functions can be declared and called, to declare a function:
 
 ```
 fname {
    # code here
+   5;
 }
 ```
 
-The function ```fname``` above will execute the code block when it is called by user metrics, charts etc.
+And to call the new function, assigning 5 to a:
+```
+a <- fname();
+```
+
+Note the result of a code block is always the numeric value of the last expression evaluated.
+
 A function can only be declared at global scope, and cannot be declared within any other code block.
-it is possible to encapsulate functionality as a lambda (unnamed) function, see ```sapply``` below.
+it is possible to encapsulate functionality as a lambda function (an unnamed function), see ```sapply``` below.
 
 ### Tertiary operator ?, : and Elvis 
 
@@ -178,6 +183,26 @@ if (xx > 0) {
    # do something, but the line above is a syntax error
 }
 xx <- 1;
+```
+
+## Scripting with Python
+
+From version 3.5 onwards it is possible to embed code using Python. This is done by inserting code between ```%%python``` and ```%%``` .
+
+A couple of things to note:
+* the code is passed to the interpreter unchanged, so for Python scripts you should take care with indentation since the python interpreter is sensitive to this.
+* the code block is evaluated as an expression, so can be included into one.
+
+The script itself will need to call ```GC.result(x)``` to return the value computed. At present only numeric values are supported.
+
+Here is a simple example for Average Power in Python to demonstrate:
+```
+%%python
+# calculate average power
+import numpy as np
+data = np.asarray(GC.series(GC.SERIES_WATTS))
+GC.result(data.mean())
+%%
 ```
 
 ## Data types
@@ -508,108 +533,13 @@ d<-monthdate(b);
 # d now contains 43920, which is "2020/04/01" as days since 1900/01/01
 ```
 
+# Function Reference
 
-# OLD PAGE BELOW (will transfer content as we go)
+Below is an alphabetical list of all built-in functions available, along with a description and example.
 
-## MATHS FUNCTIONS
+# Activity Data Reference
 
-Each of the maths functions returns a high precision value (double), where acos, atan et al return the arc cosine, tan etc and the acosh, atanh return the arc cosine of the hypoteneuse etc.
-
-The exp() functions returns e raised to the power of p1. Lastly, isinf returns true if the expression evaluates to an infinite value and isnan if the expression evaluates to an undefined value (not a number).
-
-* cos(p1)
-* tan(p1)
-* sin(p1)
-* acos(p1)
-* atan(p1)
-* asin(p1)
-* cosh(p1)
-* tanh(p1)
-* sinh(p1)
-* acosh(p1)
-* atanh(p1)
-* asinh(p1)
-* exp(p1)
-* log(p1)
-* log10(p1)
-* ceil(p1)
-* floor(p1)
-* round(p1)
-* fabs(p1)
-* isinf(p1)
-* isnan(p1)
-
-## LIST / VECTOR REDUCE FUNCTIONS
-
-Each of the reduce functions operate on a variable list of inputs; sum(1,2,3) would return 6. You can also supply a vector or list of vectors to reduce them.
-
-* sum(...) - evaluate a sum of all supplied values
-* mean(...) - evaluate the mean average of all supplied values
-* max(...) - return the maximal value in the supplied values
-* min(...) - return the minimal value in the supplied values
-* count(...) - return a count of values supplied
-* which(cond, ...) - filter the values returning a vector containing values that meet the condition cond. The condition references 'x' to evaluate for each supplied value e.g. which(x>0, 1,2,-1) would return a vector containing the values 1 and 2, but not -1 since it is not greater than zero.
-
-## MODEL FUNCTIONS
-* estimate(model, (cp|ftp|w'|pmax|x))  
-Supported models in v3.5 are 2p, 3p and ext
-* vdottime(VDOT, distance)
-
-## MEAN MAX and ZONE FUNCTIONS
-* best(apower|power|hr|cadence|speed|torque|vam|xpower|isopower|wpk, duration)
-* tiz(power|hr, zone-number)
-* besttime(distance[km]) - result is seconds
-
-## PMC FUNCTIONS
-* lts(p1)
-* sts(p1)
-* sb(p1)
-* rr(p1)
-* ctl
-* tsb
-* atl
-
-## SET/UNSET FUNCTIONS
-* set(symbol, value, filter) - set 'symbol' to 'value' for activities that match 'filter', e.g. set(Sport, "Bike", "Data contains 'P'")
-* unset(symbol, filter) - clear 'symbol' for activities that match 'filter'
-* isset(symbol) - if 'symbol' is set to nonzero or non-blank returns true
-
-## DATA PROCESSOR FUNCTIONS
-* autoprocess(filter) - run filters configured as automatic/import on activities selected by the filter parameter.
-* postprocess(processor, filter) - run the specified processor on activities selected by the filter parameter,  the processor parameter is the data processor name in English as an string constant.
-
-## CONFIGURED PARAMETERS
-* config(cranklength)
-* config(cp)
-* config(w)
-* config(pmax)
-* config(cv)
-* config(scv)
-* config(height)
-* config(weight)
-* config(lthr)
-* config(maxhr)
-* config(rhr)
-* config(units)
-
-## DAILY MEASURES ACCESS
-* measure(date, "group", "field") - group can be Body or Hrv in v3.5 and field depends on group, for example WeightKg for Body and RMSSD for Hrv, all valid combinations are offered by the auto-completer.
-
-## PERFORMANCE TESTS
-* tests() - returns the number of intervals in the activity that are marked as performance tests.
-
-## HIGH PRECISION CONSTANTS
-* const(e)
-* const(pi)
-
-## DATE RANGE SELECTION
-
-* daterange(start)
-* daterange(stop)
-
-## RIDE SAMPLE DATA
-
-For User Data in Activity chart and Custom Metrics only, don’t use in filters or formulas in Metric Trends charts.
+The following data streams are available when working with activity data:
 
 * SECS
 * CADENCE
@@ -651,7 +581,9 @@ For User Data in Activity chart and Custom Metrics only, don’t use in filters 
 * LEFTPPPE
 * RIGHTPPPE
 
-## BUILT-IN METRICS
+# Metric Reference
+
+The following metrics are available, computed for intervals and entire activities.
 
 * __1_min_Peak_Pace__ -	1 min Peak Pace
 * __1_min_Peak_Pace_Swim__ -	1 min Peak Pace Swim
@@ -960,19 +892,8 @@ For User Data in Activity chart and Custom Metrics only, don’t use in filters 
 * __xPower__ -	xPower is an estimate of the power that you could have maintained for the same physiological 'cost' if your power output had been perfectly constant, similar to NP.
 * __xPower_Swim__ -	Swimming power normalized for variations in speed as defined by Dr. Skiba in the SwimScore algorithm
 
-## OPERATORS
 
-Operators are the glue to building meaningful expressions
-* + - / * ^ arithmetic operators evaluate to a numeric value
-* && || logical operators evaluate to true or false
-* < <= > >= <> = comparison operators evaluate to true or false. _Note:_ '=' is used to compare not assign.
-* matches contains startsWith endsWith string comparisons evaluate to true or false
-* x ? a : b evaluates to a if x is non-zero, otherwise b
-* a ?: b evaluates to a if a is non-zero, otherwise b (new in v3.4)
-
-## VERSION 3.4 UPDATES
-
-### User Metrics
+# User Metrics
 
 We have introduced the ability to define your own metrics, by writing code to perform calculations against a workout. The user defines some named expressions (user functions) that are called on certain conditions:
 
@@ -988,50 +909,7 @@ In 3.5 we also added the following user metric functions, useful when working wi
 
 All the named functions are optional, but if no value { } function is defined the metric will always be zero.
 
-### New language syntax to access extra and developer series
 
-* XDATA("name","series", sparse|repeat|interpolate|resample) - gets access to any xdata series.
-* XDATA(..) will return true/false when filtering rides to indicate if the xdata is present in the activity.
-* XDATA(..) will return the sample data value when iterating across activity samples (outer join).
-* XDATA(..) repeat - repeat last observed value, sparse - only return observed points, interpolate - smooth values between observations, resample - resample the xdata to the samplerate of the activity.
-
-__NOTE__: XDATA "name" and "series" can be specified using wildcards. such as "\*" or "[Pp][Oo][Ww][Ee][Rr]\*".
-This is NOT a regular expression, it is the same format of pattern used to match filenames.
-
-* INDEX when iterating samples (user metrics/data) its the current index
-* symbol[x] treats symbol as an array and returns xth item (zero if out of bounds)
-* POWER[x] when iterating samples get xth sample value for POWER
-* POWER[INDEX-x] example using [] and INDEX to access the datapoint values by index
-* symbol[x] <- y update xth sample in symbol with the value y (will not work on ride data like POWER)
-* x ?: y evaluates to y if x is zero otherwise x (equivalent to: x ? x : y)
-* !expr logical not, evaluates false if expr true, true if expr false
-* symbol <- expr user symbols to hold assigned values, evaluate to the value assigned
-* { expr; .. expr; } compound statements that evaluate to last expression
-* if (cond) stmt; else stmt; if/else logic where statement can also be a compound statement
-* name { ... } a named expression that can be called e.g. fn { p <- 1; } called as fn()
-* bestime(x) returns the fastest time (seconds) to cover distance x (km)
-
-## VERSION 3.5 UPDATES
-
-### Scripting with Python
-
-From version 3.5 onwards it is possible to embed code using Python. This is done by inserting code between ```%%python``` and ```%%``` .
-
-A couple of things to note:
-* the code is passed to the interpreter unchanged, so for Python scripts you should take care with indentation since the python interpreter is sensitive to this.
-* the code block is evaluated as an expression, so can be included into one.
-
-The script itself will need to call ```GC.result(x)``` to return the value computed. At present only numeric values are supported.
-
-Here is a simple example for Average Power in Python to demonstrate:
-```
-%%python
-# calculate average power
-import numpy as np
-data = np.asarray(GC.series(GC.SERIES_WATTS))
-GC.result(data.mean())
-%%
-```
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
