@@ -49,6 +49,39 @@ As a result it is really comprised of three things;
 
 In this tutorial we are going to work through the language in that order.
 
+## Conditional and Logical expressions
+
+You can control execution of code based upon a conditional expression. A conditional expression evaluates to zero or non-zero, where zero indicates ```False``` and non-zero indicates ```True```. Some examples;
+
+```
+x > 5
+```
+
+This expression evaluates to ```True``` if the variable ```x``` has any value greater than 5. There are a wide range of conditional operators you can use:
+
+* ```<``` and ```<=``` less than and less than or equal to
+* ```>``` and ```>=``` greater than and greater than or equal to
+* ```=``` equal to (not this is __not__ and assignment operator)
+* ```<>``` not equal to (we do not support ```!=``` as an operator)
+
+As well as operators used to compare numbers there are a number of other operators for comparing strings:
+* ```matches``` performs a regular expression match on strings
+* ```endsWith``` if a string ends with another string
+* ```beginsWith``` if a string begins with another string
+* ```contains``` if a string contains another string
+
+It is also possible to combine conditions using logical operators ```&&``` and ```||``` for logical ```AND``` and ```OR```. Here are some examples:
+
+```
+if (x > 5 && x < 10) {
+    # do this if x is between 5 and 10
+}
+
+if (x > 5 || y > 10) {
+   # do this if either x is greater than 5 or y is greater than 10
+}
+```
+
 # OLD PAGE BELOW (will transfer content as we go)
 
 ## MATHS FUNCTIONS
