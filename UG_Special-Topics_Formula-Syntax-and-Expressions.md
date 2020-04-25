@@ -541,7 +541,7 @@ Below is an alphabetical list of all built-in functions available, along with a 
 
 The arcus, inverse cosine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### acosh
+### acosh(v)
 
 The arcus, inverse hyperbolic cosine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
@@ -558,9 +558,11 @@ Will aggregate ```vector```, grouping by the vector ```by``` (which will be repe
 
 todo - pending 
 
-### append
+### append(vector, v [,pos])
 
-todo - pending 
+Appends value ```v``` into the ```vector```, by default the value is placed at the end of the vector but you can optionally supply the ```pos``` as an index (starting from 0).
+
+It returns the number of items appended and updates the vector passed -- for this reason the vector passed must be a user symbol (you cannot pass it as an expression e.g. c(1,2,3)).
 
 ### argsort
 
