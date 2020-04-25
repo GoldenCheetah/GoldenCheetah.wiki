@@ -1,3 +1,28 @@
+### Introduction
+
+Around version 3.3 in 2015 the old filtering code was extended to allow full blown programs and analyses to be written. Largely focused on preparing data to plot, the expressions became more sophisticated over time. Now with version 3.6 development, the expressions have been extended to support a new user chart with syntax and functions heavily borrowed from the R Programming Language.
+
+These expressions are still intended to be a gentle introduction into more sophisticated analytics, they allow you to wrange data, work with vectors, work with sports models and data managed in GC. For richer analytics, perhaps involving machine learning, matrices and statistics we would recommend using either the R Chart or the Python Chart.
+
+### Where can these expressions be used ?
+
+Expressions can be used in the search/filter box at the top right of the screen using very simple logical expressions e.g. ```Average_Power > 200``` will filter activities with an average power of the entire activity that is over 200 watts.
+
+Many charts also have a filter box that can be used to limit what data is shown on the chart. For example a trends chart might only show run type activities with ```isRun```.
+
+User Metrics are written using expressions, a small program consisting of a number of functions that control when a metric is computed and a small piece of code to calculate the metric for an interval or activity.
+
+User Charts are comprosed of curves which each have a small program which again has a number of functions that return different aspects such as the x-values, y-values.
+
+### Why should I learn about this ?
+
+In some respects you don't need to. Our users are developing charts all the time and uploading them to the cloud DB so you can download and use them. There are a number of builtin charts that can be configured without the need to write code.
+
+But if you are interested in exploring your data and generating new insights, or metrics, then you will find these expressions very useful. Additionally, they are very close to the R programming language, so time spent to understand and learn this will help as a stepping stone to a more mature and sophisticated programming language.
+
+
+# OLD PAGE BELOW (will transfer content as we go)
+
 ## MATHS FUNCTIONS
 
 Each of the maths functions returns a high precision value (double), where acos, atan et al return the arc cosine, tan etc and the acosh, atanh return the arc cosine of the hypoteneuse etc.
