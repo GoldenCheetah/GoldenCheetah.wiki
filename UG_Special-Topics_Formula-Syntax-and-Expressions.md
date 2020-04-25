@@ -90,6 +90,24 @@ if ((x > 5 && x <10) || y > 0) {
 }
 ```
 
+## Conditionals and Looping
+
+We limited the conditional constructs to just ```while```, ```if-then-else``` and declaring a ```function```. In the future we might add ```for``` loops, but for now we believe most use-cases are covered.
+
+### while
+
+The ```while``` statement will execute a block of code while a condition is evaluated to true. For example:
+
+```
+while (xx < 5) {
+    # do something, but only whilst xx is less than 5
+}
+```
+
+Obviously the block of code will need to modify the variable ```xx``` otherwise the loop will run forever and the code will never complete (actually we limit while loops to 1 million iterations as a fail-safe).
+
+### if-then-else
+
 # OLD PAGE BELOW (will transfer content as we go)
 
 ## MATHS FUNCTIONS
