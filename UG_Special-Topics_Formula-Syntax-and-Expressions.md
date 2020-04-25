@@ -82,6 +82,14 @@ if (x > 5 || y > 10) {
 }
 ```
 
+In some instances you may want to combine logical operators in which case expressions can be enclosed by ```(``` and ```)``` to indicate grouping and order of expression evaluation, e.g.:
+
+```
+if ((x > 5 && x <10) || y > 0) {
+   # do this if x between 5 and 10 -or- if y is greater than zero
+}
+```
+
 # OLD PAGE BELOW (will transfer content as we go)
 
 ## MATHS FUNCTIONS
