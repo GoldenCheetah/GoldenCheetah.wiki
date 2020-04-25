@@ -728,6 +728,18 @@ finalise {
 }
 ```
 
+### Aggregating
+
+The ```aggregate(v, by, sum|mean|max|min|count)``` function will return an aggregated vector for ```v``` grouped by values in vector ```by```, the values in each group will be aggregated by applying the function supplied as the third parameter (sum, mean, max, min or count). It is not possible to supply your own aggregating function at this point (this may be added later).
+
+Here is an example:
+```
+by<-c(1,1,1,2,2,3,4); 
+vals<-c(1,2,3,4,5,6,7); 
+agg<-aggregate(vals,by,mean);
+# agg now contains 2, 4.5, 6, 7
+```
+
 ### Cumulative Summation
 
 The ```cumsum(vector)``` function will return a cumulative sum for the vector. This is useful to keep running totals for series. This is particularly useful for watching how stress, load, work or distance type metrics are building over time.
