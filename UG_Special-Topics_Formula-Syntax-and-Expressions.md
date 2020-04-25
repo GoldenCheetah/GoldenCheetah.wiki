@@ -537,6 +537,87 @@ d<-monthdate(b);
 
 Below is an alphabetical list of all built-in functions available, along with a description and example.
 
+### acos
+### acosh
+### aggregate
+### annotate
+### append
+### argsort
+### arguniq
+### asin
+### asinh
+### atan
+### atanh
+### autoprocess
+### banister
+### besttime
+### bool
+### c
+### ceil
+### cos
+### cosh
+### count
+### cumsum
+### curve
+### estimate
+### exp
+### fabs
+### floor
+### head
+### isinf
+### isnan
+### isset
+### length
+### lm
+### log
+### log10
+### lowerbound
+### lr
+### lts
+### max
+### mean
+### meanmax
+### measure
+### measures
+### metrics
+### mid
+### min
+### month
+### monthdate
+### pmc
+### postprocess
+### print
+### remove
+### rep
+### round
+### rr
+### samples
+### sapply
+### sb
+### seq
+### set
+### sin
+### sinh
+### smooth
+### sort
+### sqrt
+### stddev
+### sts
+### sum
+### tail
+### tan
+### tanh
+### tests
+### uniq
+### unset
+### variance
+### vdottime
+### week
+### weekdate
+### which
+### XDATA
+### XDATA_UNITS
+
 # Activity Data Reference
 
 The following data streams are available when working with activity data:
