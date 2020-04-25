@@ -180,7 +180,7 @@ if (xx > 0) {
 xx <- 1;
 ```
 
-### Data types
+## Data types
 
 There are four basic data types;
 * a string such as "this is a string"
@@ -194,7 +194,321 @@ Dates are stored as number of days since 1900/01/01 allowing for lots of possibl
 
 Vectors and numeric values are the main use of variables in code and can be used interchangeably; wherever a number can be used a vector can be used; however note that when performing a comparative operation with a vector the sum of the vectors elements are used.
 
- 
+# Working with vectors
+
+A vector is a fancy name for a 1 dimensional array, a list of numbers. It originates from mathematics, which defines a vector as an ordered set of numbers. 
+
+In GoldenCheetah we use vectors to work with time-series data. So for example we might work with a vector that contains the heartrate readings for an entire ride, or the values for CTL for an entire season.
+
+__NOTE:__ We only support vectors of numbers, you cannot create a vector of strings or boolean values. This is to simplify the interpreter. If you need more advance features then you may prefer to use the Python or R charts.
+
+__NOTE:__ Some functions will return a vector of __dates__. In this case the dates are returned as numerical values calculated as the number of days since 1900/01/01. When working with dates you can express them using a string such as ```"1815/06/15"``` which will evaluate as ```-30881```. The [Working with Dates section](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#working-with-dates-and-times) below describes how you can manipulate dates and perform simple arithmetic with them.
+
+### Creating a vector 
+
+The ```c()``` function can be used to create a vector, it takes 1 or more parameters, which are numbers or names of other vectors and creates a vector containing them all.
+```
+a<-c(1,2,3,4,5);
+```
+
+Creates a vector of 5 entries and assigns it to a. A would now contain:
+```
+[1,2,3,4,5]
+```
+### Vector arithmetic
+
+All operations are vectorized, this means that you can add, divide, perform trig functions with them. All elements in a vector are processed together. if one vector is smaller than the other (or is just a single value) then it is repeated to match the other. Here are some examples:
+
+```
+a<-c(1,2,3,4,5);
+b<-a+2;
+# b now contains [3,4,5,6,7]
+d<-a+c(1,2);
+# d now contains [2,4,4,6,6]
+b<-10/a;
+# b now contains [10,5,3.333,2.25,2]
+```
+
+### Creating a sequence or repeated set of numbers
+
+The ```seq()``` function can be used to create a sequence of numbers, and takes three arguments; __start__, __stop__, __step__. Here are some examples:
+
+```
+a <- seq (0, 10, 2);
+# a now contains [0,2,4,6,8,10]
+
+a <- seq(10, 0, -2);
+# a now contains [10,8,6,4,2,0]
+```
+
+The ```rep()``` function can be used to create a repeated set of numbers and takes two arguments; __value__, __count__. Here is an example:
+
+```
+a<-rep(1,10);
+# a now contains [1,1,1,1,1,1,1,1,1,1]
+```
+
+### Indexing into a vector
+
+You can use the ```[``` and ```]``` operators to index into a vector, where the argument in the brackets lists the members of the vector by position that you want. Here are some examples:
+
+```
+a <- c(1,2,3,4,5);
+b <- a[0];
+# b will now contain the value 1, since indexes start from 0
+
+d <- a[c(1,2,3)];
+# d will now contain the values [2,3,4]
+
+e <- c(3,4);
+f <- a[e];
+# f will now contain the values [4,5]
+```
+
+### Selecting and filtering a vector
+
+It is also possible to use the ```[``` and ```]``` operators with a logical expression that returns true or false, in order to select entries from a vector. Within the logical expression the values ```x``` and ```i``` are available and contain the element being evaluated and their position in the vector. Here are some examples:
+
+```
+a<-c(1,2,3,4,5,6,7,8,9,10);
+b<-a[x<5];
+# b now contains [0,1,2,3,4]
+
+c<-a[i>4]
+# c now contains [6,7,8,9,10] remember index starts at 0
+```
+
+### Chopping vectors with mid(), head() and tail()
+
+To get a section of a vector you can use ```mid(v, pos, count)```, ```head(v, count)``` and ```tail(v, count)```, where v is a vector. Of course these could easily be replaced with a selection above, but for more readable code, and ultimately convenience, these functions help you get sections of a vector. Here are some examples:
+
+```
+a<-c(1,2,3,4,5,6,7,8,9,10);
+b<-head(a,5);
+# b now contains [1,2,3,4,5]
+
+d<-tail(a,5);
+# d now contains [6,7,8,9,10]
+
+e<-mid(a,2,3);
+# e now contains [3,4,5]
+```
+
+### Simple vectorised functions
+
+There are a few functions that will be useful when working with vectors and they do as you would expect; these include ```sum(v)```, ```mean(v)```, ```max(v)```, ```min(v)```, ```count(v)``` and ```length(v)``` which respectively do pretty much what you would expect. Here are some examples:
+
+```
+a<-c(1,2,3,4,5);
+b<-length(a);
+# b now contains 5
+d<-sum(a);
+# d now contains 15
+e<-max(a);
+# e now contains 5
+f<-min(a);
+# f now contains 1
+```
+
+__NOTE__:
+For all of these functions except ```length()``` you can pass multiple vectors or numbers and it will operate on them all. e.g.
+
+```
+a<-c(1,2,3,4,5)
+b<-sum(a,6,c(7,8,9));
+# b now contains 45
+```
+
+The ```length()``` function will return 0 if the variable is not a vector of values. e.g.
+
+```
+a<-10
+b<-length(a);
+# b contains 0
+a<-c(10)
+b<-length(a)
+# b contains 1
+```
+
+### Append and Remove elements in-situ
+
+By now you will no doubt have noticed that these operations generally return copies of the data. From a functional programming perspective this is very useful, but from a performance perspective it can be rather expensive. Especially if we are performing operations over and over.
+
+For this reason, we have implemented ```append(v, expr [, pos])``` and ```remove(v, pos, count)``` functions. In both cases ```v``` __must__ reference a variable, since we are applying directly rather than working on copies.
+
+Here are some examples:
+```
+a<-c(1,2,3,4,5)
+append(a, c(6,7));
+# a now contains [1,2,3,4,5,6,7]
+append(a, 3.5, 3);
+# a now contains [1,2,3,3.5,4,5,6,7]
+remove(a, 3, 1);
+# a now contains [1,2,3,4,5,6,7]
+remove(a, 3, 3);
+# a now contains [1,2,3,7]
+```
+
+### Iterating using sapply
+
+The ```sapply()``` function allows us to iterate over a vector applying an expression as we go, the results of which are returned as a vector. The expression can refer to the variables ```x``` and ```i``` for the element value and position respectively. Additionally, the expression can refer to other variables. E.g:
+
+```
+a<- c(1,2,3,4,5);
+b<- c(10,20,30,40,50);
+d<- sapply(a, { b[i] / x; });
+# d contains [10, 10, 10, 10, 10]
+e <- sapply(a, { x<3 ? i : -1; });
+# e contains [ 0, 1, -1, -1, -1 ]
+```
+
+### Sorting using sort and argsort
+
+You can sort a vector using the ```sort()``` function, it will be sorted in __situ__. ```sort``` does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted. e.g.
+
+```
+a<-c(3,6,2,6,1,99,-2);
+b<-sort(ascend, a);
+# a contains [-2, 1, 2, 3, 6, 6, 99]
+# b is 7
+```
+
+But when we are working with x,y data we need to sort the x and y values together, so ```sort()``` will also accept a list of vectors to sort. Each entry will be resorted in the same way as the first list. E.g.
+
+```
+a<-c(5,4,3,2,1);
+b<-c(9,8,6,7,2);
+sort(ascend, a, b);
+# a is now [1,2,3,4,5]
+# b is now [2,7,6,8,9]
+```
+
+There is no limit to the number of vectors you can pass to ```sort```, so that helps if we want to work with lots of aligned vectors for say returning x,y,z,d and t.
+
+One other use case might be for getting the top n values, and sorting the x,y pair for those together. For this we also have ```argsort()```. It will return an order index into the vector, with each entry being a reference into the original vector. Lets look at an example;
+
+```
+a<-c(5,7,2,-2,100,0);
+b<-argsort(ascending, a);
+# b now contains [3,5,0,1,4] 
+```
+
+So position 0 in b refers to position 3 in a, position 1 in b refers to position 5 in a and so on. We could dereference using this index to get a sorted list:
+
+```
+d<-a[b]; # remember we can index into a vector with another vector
+# d now contains [-2,0,2,5,7,100]
+```
+
+So, if we wanted to be efficient, we could use this to get the top n values from two aligned vectors:
+
+```
+a <- c(9, -2, 100, 3, 6);
+b <- c(1,  2,   3, 4, 5);
+top2 <- head(argsort(ascend, a),2); # only want the 2 smallest values
+e <- a[top2];
+f <- b[top2];
+# e contains [-2, 3]
+# f contains [ 2, 4]
+```
+
+We could obviously achieve the same with ```sort``` and multiple lists (and internally the ```sort``` code uses an ```argsort``` to do this anyway), but when working with large numbers of data points this can be more efficient and we may also want to do other things besides working out the top n.
+
+__SIDE NOTE__:
+From a purist, functional programming perspective, that ```sort``` updates the vector passed rather than returning a vector is considered very bad practice (the same can also be said for ```append``` and ```remove``` above). All vectors should be immutable. If you are an 'fp purist' feel free to combine ```argsort``` and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others. Lastly, the ```argsort``` function is modelled on the Python numpy function with the same name, there are a lot of tutorials on-line explaining how it might be used, if you are struggling to follow they may be of use.
+
+### Binary search with lowerbound
+
+Occasionally you will want to find a value in a vector. The ```lowerbound(list, lower)``` function will search the list (it MUST be sorted ascending) for the first value that is higher than lower. Under the covers this uses a binary search so is very fast.
+
+One use-case for this might be looking at PD data to find how long you can last at a particular wattage:
+
+```
+## time to exhaustion at 300w, where model prediction is in yy
+## and time is in secs. we copy and sort then use lowerbound
+## to find TTE point at 300 watts
+lbyy <-yy; lbsecs<-secs; sort(ascend, lbyy,lbsecs);
+annotate(label, "300W TTE=", lbsecs[lowerbound(lbyy,300)]);
+```
+
+__ASIDE:__ lowerbound is modelled after the standard C function std::lower_bound. Internally it uses this function to perform the search.
+
+### De-duplicating with uniq and arguniq
+
+In a similar vein to the sort and argsort functions above, ```arguniq``` will return an index into the unique entries for a vector, it does not require the list to be sorted and is stable; the returned index will always reference the first element by position when there are duplicates. ```uniq``` will de-duplicate a vector by removing duplicates, you can synchronise lists by passing more than one as parameters, in which case the same element by index will be removed in accordance with the first list.
+
+Here are some examples:
+```
+a<-c(1,3,5,3,6,7,4,5,7);
+b<-arguniq(a);
+# b now contains [0,1,2,4,5,6]
+uniq(a);
+# a now contains [1,3,5,6,7,4,5]
+a<-c(3,4,3,6,7,6,2);
+b<-c(1,2,3,4,5,6,7);
+uniq(a,b);
+# a now contains [3,4,6,7,2]
+# b now contains [1,2,4,5,7]
+```
+__ASIDE:__
+When fitting models to full MMP data it is highly recommended to run ```uniq()``` on the input. There are large numbers of duplicated y values at longer durations that can be removed to avoid bias at longer durations and also to improve performance when fitting the model. This is less of a problem if you choose to truncate to the first 20 minutes of data. For example:
+```
+mmp <- meanmax(POWER);
+secs <- seq(1,length(mmp),1);
+uniq(mmp,secs); # remove duplicate y values
+```
+
+### Smoothing noisy data
+
+The ```smooth()``` function will return a vector of data with a smoothing algorithm applied. At present there are two types:
+
+* ``sma`` is the simple moving average algorithm and takes two parameters, the first defines the windowing policy: forward, backward or centered, and the second is the window size. We recommend always using an odd number for the window size when centered.
+
+* ``ewma`` is the exponentially weighted moving average algorithm and takes a single pararameter ``alpha`` which is the weighting to use, and must be between 0 and 1. The default is 0.3 if the value supplied is out of bounds.
+
+Some examples:
+```
+power <- smooth(samples(POWER), sma, centered, 15);
+# power contains sample data smoothed
+bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
+# bikestress contains a smoothed trend of bikestress for the date range
+```
+
+Trend lines can also be created using the ```lr()``` function, which is described below (or by just selecting the area on a chart, since a linear trend line is always added for the selection).
+
+# Working with dates and times
+
+### Date arithmetic
+
+All dates are stored as numbers, where the value is days since 1900/01/01. These values can be negative (and  this is supported), but is generally not likely since most activity data tends to be recent and certainly since the advent of portable sensors and bike computers which is well after 1st January 1900.
+
+This scheme has been adopted to make it easy to perform arithmetic, dates can be subtracted from and added to in order to calculate ranges and day counts. Additionally, you can represent a date using a string based format ```"yyyy/mm/dd"```.
+
+It is perfectly valid to perform arithmetic on dates:
+
+```
+a<- "2020/01/01";
+# a now contains 43830
+b<- a-365;
+# b now contains 43465
+```
+
+### Days since, Weeks since, Months since
+
+Dates are stored internally as days since 1900/01/01. We can use ```week(date)``` to convert a date from days since 1900/01/01 to weeks since 1900/01/01. This is useful for grouping by weeks. To convert back to a date we can use ```weekdate(week)``` to get the date for the start of that week.
+
+Similarly ```month(date)``` will convert a date to the number of months since 1900/01/01 and ```monthdate(month)``` will revert back to a date for the first day of the month. Here are some examples;
+
+```
+a<-"2020/04/20";
+# a now contains 43939, the number of days since 1900/01/01
+b<-month(a);
+# b now contains 1443, the number of months since 1900/01/01
+d<-monthdate(b);
+# d now contains 43920, which is "2020/04/01" as days since 1900/01/01
+```
+
+
 # OLD PAGE BELOW (will transfer content as we go)
 
 ## MATHS FUNCTIONS
