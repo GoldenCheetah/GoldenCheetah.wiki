@@ -106,7 +106,42 @@ while (xx < 5) {
 
 Obviously the block of code will need to modify the variable ```xx``` otherwise the loop will run forever and the code will never complete (actually we limit while loops to 1 million iterations as a fail-safe).
 
-### if-then-else
+### if-else
+
+As you have seen already ```if``` clauses support ```if``` and also ```else``` and ```else if``` blocks. These can be combined to select code-blocks to execute according to any condition:
+
+```
+if (xx >= 5) {
+    # do this when xx >= 5
+} else if (xx<0) {
+   # do this when xx < 0
+} else {
+   # only get here if xx>0 but < 5
+}
+
+### Tertiary operator ?, : and Elvis 
+
+Often we want to assign a value based upon a binary condition, the ```?``` operator can be used as a shorthand. It evaluates a conditional expression to decide which of two possible expressions to evaluate next. As ever, an example helps:
+
+```
+# set val to xx if xx is greater than 5, otherwise set to 0
+val <- xx > 5 ? xx : 0;
+```  
+
+There is a shorthand version of the above, the so-called Elvis operator. It is a shorthand of the tertiary operator above. For example it is very common to do the following:
+
+```
+# set val to x if it is non-zero otherwise set to zz
+val <- xx ? xx : zz;
+```
+
+The ```?:``` elvis operator allows us to do this with a shorthand. Every place where you would use ```A ? A : B``` you can use ```A ?: B```, so the example above can be re-written as:
+
+```
+val <- xx ?: zz
+```
+
+
 
 # OLD PAGE BELOW (will transfer content as we go)
 
