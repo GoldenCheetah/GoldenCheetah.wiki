@@ -116,8 +116,9 @@ if (xx >= 5) {
 } else if (xx<0) {
    # do this when xx < 0
 } else {
-   # only get here if xx>0 but < 5
+   # only get here if xx>0 and xx< 5
 }
+```
 
 ### Tertiary operator ?, : and Elvis 
 
