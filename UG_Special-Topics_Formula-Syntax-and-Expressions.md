@@ -120,6 +120,22 @@ if (xx >= 5) {
 }
 ```
 
+### User functions
+
+User defined functions can be declared, but not called. This is because we only use functions to interact with user metrics and user chart programs. We may add this ability in future releases.
+
+To declare a function:
+
+```
+fname {
+   # code here
+}
+```
+
+The function ```fname``` above will execute the code block when it is called by user metrics, charts etc.
+A function can only be declared at global scope, and cannot be declared within any other code block.
+it is possible to encapsulate functionality as a lambda (unnamed) function, see ```sapply``` below.
+
 ### Tertiary operator ?, : and Elvis 
 
 Often we want to assign a value based upon a binary condition, the ```?``` operator can be used as a shorthand. It evaluates a conditional expression to decide which of two possible expressions to evaluate next. As ever, an example helps:
