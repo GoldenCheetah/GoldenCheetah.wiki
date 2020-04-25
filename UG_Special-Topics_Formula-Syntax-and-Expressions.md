@@ -2,7 +2,7 @@
 
 Around version 3.3 in 2015 the old filtering code was extended to allow full blown programs and analyses to be written. Largely focused on preparing data to plot, the expressions became more sophisticated over time. Now with version 3.6 development, the expressions have been extended to support a new user chart with syntax and functions heavily borrowed from the R Programming Language.
 
-These expressions are still intended to be a gentle introduction into more sophisticated analytics, they allow you to wrange data, work with vectors, work with sports models and data managed in GC. For richer analytics, perhaps involving machine learning, matrices and statistics we would recommend using either the R Chart or the Python Chart.
+These expressions are still intended to be a gentle introduction into more sophisticated analytics, they allow you to wrangle data, work with vectors, work with sports models, and data managed in GC. For richer analytics, perhaps involving machine learning, matrices and statistics we would recommend using either the R Chart or the Python Chart.
 
 ### Where can these expressions be used ?
 
