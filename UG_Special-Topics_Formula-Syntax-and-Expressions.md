@@ -537,86 +537,330 @@ d<-monthdate(b);
 
 Below is an alphabetical list of all built-in functions available, along with a description and example.
 
-### acos
+### acos(v)
+
+The arcus, inverse cosine operation is performed for the value or vector passed. Returning either a value or a vector of values.
+
 ### acosh
-### aggregate
+
+The arcus, inverse hyperbolic cosine operation is performed for the value or vector passed. Returning either a value or a vector of values.
+
+### aggregate(vector, by, function)
+
+Will aggregate ```vector```, grouping by the vector ```by``` (which will be repeated if not the same length), the aggregate will be calculated using the passed ```function```, which should be one of:
+* sum - the sum of all the values in the group
+* mean - the average of all the values in the group
+* max - the maximum value in the group
+* min - the minimum value in the group
+* count - the number of values in the group
+
 ### annotate
+
+todo - pending 
+
 ### append
+
+todo - pending 
+
 ### argsort
+
+todo - pending 
+
 ### arguniq
+
+todo - pending 
+
 ### asin
+
+todo - pending 
+
 ### asinh
+
+todo - pending 
+
 ### atan
+
+todo - pending 
+
 ### atanh
+
+todo - pending 
+
 ### autoprocess
+
+todo - pending 
+
 ### banister
+
+todo - pending 
+
 ### besttime
+
+todo - pending 
+
 ### bool
+
+todo - pending 
+
 ### c
+
+todo - pending 
+
 ### ceil
+
+todo - pending 
+
 ### cos
+
+todo - pending 
+
 ### cosh
+
+todo - pending 
+
 ### count
+
+todo - pending 
+
 ### cumsum
+
+todo - pending 
+
 ### curve
+
+todo - pending 
+
 ### estimate
+
+todo - pending 
+
 ### exp
+
+todo - pending 
+
 ### fabs
+
+todo - pending 
+
 ### floor
+
+todo - pending 
+
 ### head
+
+todo - pending 
+
 ### isinf
+
+todo - pending 
+
 ### isnan
+
+todo - pending 
+
 ### isset
+
+todo - pending 
+
 ### length
+
+todo - pending 
+
 ### lm
+
+todo - pending 
+
 ### log
+
+todo - pending 
+
 ### log10
+
+todo - pending 
+
 ### lowerbound
+
+todo - pending 
+
 ### lr
+
+todo - pending 
+
 ### lts
+
+todo - pending 
+
 ### max
+
+todo - pending 
+
 ### mean
+
+todo - pending 
+
 ### meanmax
+
+todo - pending 
+
 ### measure
+
+todo - pending 
+
 ### measures
+
+todo - pending 
+
 ### metrics
+
+todo - pending 
+
 ### mid
+
+todo - pending 
+
 ### min
+
+todo - pending 
+
 ### month
+
+todo - pending 
+
 ### monthdate
+
+todo - pending 
+
 ### pmc
+
+todo - pending 
+
 ### postprocess
+
+todo - pending 
+
 ### print
+
+todo - pending 
+
 ### remove
+
+todo - pending 
+
 ### rep
+
+todo - pending 
+
 ### round
+
+todo - pending 
+
 ### rr
+
+todo - pending 
+
 ### samples
+
+todo - pending 
+
 ### sapply
+
+todo - pending 
+
 ### sb
+
+todo - pending 
+
 ### seq
+
+todo - pending 
+
 ### set
+
+todo - pending 
+
 ### sin
+
+todo - pending 
+
 ### sinh
+
+todo - pending 
+
 ### smooth
+
+todo - pending 
+
 ### sort
+
+todo - pending 
+
 ### sqrt
+
+todo - pending 
+
 ### stddev
+
+todo - pending 
+
 ### sts
+
+todo - pending 
+
 ### sum
+
+todo - pending 
+
 ### tail
+
+todo - pending 
+
 ### tan
+
+todo - pending 
+
 ### tanh
+
+todo - pending 
+
 ### tests
+
+todo - pending 
+
 ### uniq
+
+todo - pending 
+
 ### unset
+
+todo - pending 
+
 ### variance
+
+todo - pending 
+
 ### vdottime
+
+todo - pending 
+
 ### week
+
+todo - pending 
+
 ### weekdate
+
+todo - pending 
+
 ### which
+
+todo - pending 
+
 ### XDATA
+
+todo - pending 
+
 ### XDATA_UNITS
+
+todo - pending 
 
 # Activity Data Reference
 
