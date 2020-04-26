@@ -1040,21 +1040,41 @@ mmpdata <- head(meanmax(POWER), 1200);
 
 Returns non-zero if the value passed is infinite. Uses std::isinf internally.
 
-### isnan
+### isnan(v)
 
 Returns non-zero if the value pass is not a number. Uses std::isnan internally.
 
-### isset
+### isset(meta)
 
-todo - pending 
+Returns non-zero if the metadata field ```meta``` has a value. See also ```unset()``` and ```set()```. 
 
-### length - since v3.6
+### length(v) - since v3.6
 
-todo - pending 
+Will return the number of elements in a vector. If the passed value is not a vector then a value of 0 will be returned. See also ```count()```.
 
-### lm - since v3.6
+### lm(formula, xseries, yseries) - since v3.6
 
-todo - pending 
+Will fit a formula using the Levenberg-Marquardt weighted least squares and return fit goodness. The formula is an expression involving existing user symbols, their current values will be used as the starting values by the fit. 
+
+Once the fit has been completed the user symbols will contain the estimated parameters and lm will return some diagnostics goodness of fit measures [ success, RMSE, CV ] where a non-zero value for success means the fit was successful. if success is false, RMSE and CV will be set to -1.
+
+Here is an example fitting the 3 parameter Critical Power model:
+```
+# fit starting values, then LM fit the Morton 3p model to first 20 min data
+cp <- 200; W<-11000; pmax <- 1000;
+fit <- lm((W / (x - (W/(cp-pmax)))) + cp, secs[x<1200], mmp[secs[i]<1200]);
+
+# success, generate prediction data
+if (fit[0] <> 0) {
+
+    annotate(label, "CP", round(cp));
+    annotate(label, "W'", round(W));
+    annotate(label, "CV=", round(fit[2]*100)/100, "%");
+
+    # general model prediction using parameter estimates
+    yy <- sapply(secs, (W / (x - (W/(cp-pmax)))) + cp); 
+}
+```
 
 ### log
 
