@@ -925,9 +925,13 @@ The arcus, inverse tan operation is performed for the value or vector passed. Re
 
 The arcus, inverse hyperbolic tan operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### autoprocess
+### autoprocess(expression)
 
-todo - pending 
+This will typically be run from the search/filter box in the toolbar. The expression is used to select the activities we want to work with, and those that are selected will have the data processors re-run for them.
+
+As part of global configuration, you can setup data processors to do things like fix gaps in recording, fix elevation and so on.
+
+Since this function needs to open the ride and process it, the overall process will take some time if you apply to all your activities. So the expression helps to limit the scope of work. For example you might only want to reprocess runs since a specific data, so you might use a filter like; ```isRun && Date > "2020/04/01"```.
 
 ### banister
 
