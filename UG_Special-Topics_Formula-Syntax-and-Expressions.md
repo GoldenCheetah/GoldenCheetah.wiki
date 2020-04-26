@@ -1,3 +1,20 @@
+
+The Basics
+
+Working with Vectors
+
+Working with Dates and Times
+
+Working with Sports data and Models
+
+Working with User Metrics
+
+Alphabetical Function Reference
+
+Activity Data Reference
+
+Alphabetical List of Metrics
+
 ### Introduction
 
 Around version 3.3 in 2015 the old filtering code was extended to allow full blown programs and analyses to be written. Largely focused on preparing data to plot, the expressions became more sophisticated over time. Now with version 3.6 development, the expressions have been extended to support a new user chart with syntax and functions heavily borrowed from the R Programming Language.
