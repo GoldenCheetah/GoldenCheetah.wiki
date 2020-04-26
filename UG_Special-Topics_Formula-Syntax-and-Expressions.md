@@ -1,19 +1,19 @@
 
-The Basics
+[The Basics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#the-basics)
 
-Working with Vectors
+[Working with Vectors](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-vectors)
 
-Working with Dates and Times
+[Working with Dates](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-dates-and-times)
 
-Working with Sports data and Models
+[Working with Sports Data and Models](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-sports-data-and-models)
 
-Working with User Metrics
+[Writing User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#user-metrics)
 
-Alphabetical Function Reference
+[Alphabetical Function Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#function-reference)
 
-Activity Data Reference
+[Activity Data Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#activity-data-reference)
 
-Alphabetical List of Metrics
+[Alphabetical List of Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)
 
 ### Introduction
 
