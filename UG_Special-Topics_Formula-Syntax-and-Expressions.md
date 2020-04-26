@@ -950,9 +950,16 @@ As part of global configuration, you can setup data processors to do things like
 
 Since this function needs to open the ride and process it, the overall process will take some time if you apply to all your activities. So the expression helps to limit the scope of work. For example you might only want to reprocess runs since a specific data, so you might use a filter like; ```isRun && Date > "2020/04/01"```.
 
-### banister - since v3.6
+### banister(stressmetric, performancemetric, nte|pte|perf|cp|date) - since v3.6
 
-todo - pending 
+Returns a vector of values for the curve selected; one of ```nte```, ```pte``` for negative and positive effect, ```perf``` or ```cp``` for the performance curve or related cp estimate or just the ```date``` for each data point.
+
+Typically, the performance metric will be ```TRIMPS``` or ```BikeStress``` and the performance metric will be ```PowerIndex``` or ```5_min_Peak_Power``` or similar. The CP estimate is only meaningful if the performance metric used is ```PowerIndex```.
+
+A worked example looks like this:
+```
+cp <- banister(BikeStress, PowerIndex, cp);
+```
 
 ### besttime
 
