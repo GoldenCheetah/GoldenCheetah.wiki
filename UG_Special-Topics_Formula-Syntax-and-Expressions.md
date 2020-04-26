@@ -888,7 +888,7 @@ For example the __Omni-domain power duration model__ fit looks like this, note t
 ```
 
 # Function Reference
-### Functions grouped by type
+## Functions grouped by type
 #### Maths & Stats
 acos
 acosh
@@ -980,7 +980,7 @@ smooth
 unset
 
 
-Below is an alphabetical list of all built-in functions available, along with a description and example.
+## Alphabetical
 
 ### acos(v)
 
