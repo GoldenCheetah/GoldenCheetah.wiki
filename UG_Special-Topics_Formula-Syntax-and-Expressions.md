@@ -908,6 +908,9 @@ lm
 log
 log10
 lr
+max
+mean
+min
 round
 sin
 sinh
@@ -929,10 +932,7 @@ cumsum
 head
 length
 lowerbound
-max
-mean
 mid
-min
 remove
 rep
 sapply
