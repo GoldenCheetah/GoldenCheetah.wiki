@@ -908,9 +908,15 @@ Will aggregate ```vector```, grouping by the vector ```by``` (which will be repe
 * min - the minimum value in the group
 * count - the number of values in the group
 
-### annotate - since v3.6
+### annotate(type, parms) - since v3.6
 
-todo - pending 
+Add an annotation to the chart. At present this only suppoerts a type ```label```, where the remaining parameters passed are treated as texts and numbers, which will be concatenated together to make a label. The label is then shown at the top of a chart.
+
+This is only meaningful in a user chart, an example might be:
+
+```
+annotate(label, "CP ", config(cp), " watts");
+```
 
 ### append(vector, v [,pos]) - since v3.6
 
@@ -961,69 +967,82 @@ A worked example looks like this:
 cp <- banister(BikeStress, PowerIndex, cp);
 ```
 
-### besttime
+### besttime(distance)
 
-todo - pending 
+Returns the best time in seconds for covering the distance as passed (in kilometers). Particularly useful for running you might use besttime(10) to get your 10k PB, or for cycling TT perhaps besttime(40) for a 25 mile TT.
 
-### bool - since v3.6
+### bool(expr) - since v3.6
 
-todo - pending 
+Converts an expression to either 0 or 1. The expression can be a logical expression such as ```x>1800```. It effectively truncates all non-zero values to 1.
 
-### c - since v3.6
+### c(elements) - since v3.6
 
-todo - pending 
+Will return a vector containing the elements passed. There is no limit to the number of elements passed and they may be either vectors or numeric values or expressions. This is the standard way to create a vector.
 
-### ceil
+An example:
+```
+a <- c(10,12,45);
+# creates vector a with values [ 10, 12, 45 ]
+```
 
-todo - pending 
+### ceil(v)
 
-### cos
+Computes the smallest integer value not less than ```v```. This is effective for rounding values up to the nearest integer. See also ```floor``` below.
 
-todo - pending 
+### cos(v)
 
-### cosh
+The cosine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-todo - pending 
+### cosh(v)
 
-### count
+The hyperboliccosine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-todo - pending 
+### count(v)
 
-### cumsum - since v3.6
+Returns the number of elements in a variable, if it is a vector a count of the elements in the vector, if it is a numeric value it will return 1. See also ```length```. 
 
-todo - pending 
+### cumsum(v) - since v3.6
 
-### curve - since v3.6
+Returns a cumulative sum for the passed vector.
 
-todo - pending 
+### curve(series, x|y|z|d|t) - since v3.6
 
-### estimate
+Fetch the computed values for another curve on a user chart. The series will need to have already been computed. This is useful to avoid recomputing data in a user chart which may have been computationally expensive, e.g. fitting a model and producting a prediction.
 
-todo - pending 
+### estimate(model, (cp|ftp|w'|pmax|x))
 
-### exp
+Relevant when iterating over activities, this will retrieve the interna GC estimate for a model parameter for the date of the activity being worked on. As at v3.5 the model can be one of: ```cp2```, ```cp3```, ```WS``` or ```Ext``` for the Critical Power 2 and 3 parameter models, Ward-Smith and the Extended GC model respectively.
 
-todo - pending 
+The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```. 
 
-### fabs
+### exp(v)
 
-todo - pending 
+The base-e exponential of ```v``` is calculated, this is the same as ```constant(e)^v```. Will return a value or a vector depending upon what was passed.
 
-### floor
+### fabs(v)
 
-todo - pending 
+Will return the absolute value for v; negative and positive numbers will always be positive in value. 
 
-### head - since v3.6
+### floor(v)
 
-todo - pending 
+Will compute the largest integer value that is not larger than v. It is effectively a way to round floating point numbers down to the nearest integer. See also ```ceil()```.
 
-### isinf
+### head(vector, count) - since v3.6
 
-todo - pending 
+Returns the first ```count``` elements in the vector passed. Useful when looking for top n, or working with MMP data up to a particular time e.g:
+
+```
+# get first 20 minutes (1200 seconds)
+mmpdata <- head(meanmax(POWER), 1200);
+```
+
+### isinf(v)
+
+Returns non-zero if the value passed is infinite. Uses std::isinf internally.
 
 ### isnan
 
-todo - pending 
+Returns non-zero if the value pass is not a number. Uses std::isnan internally.
 
 ### isset
 
