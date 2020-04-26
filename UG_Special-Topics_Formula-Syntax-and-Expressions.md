@@ -1076,21 +1076,35 @@ if (fit[0] <> 0) {
 }
 ```
 
-### log
+### log(v)
 
-todo - pending 
+Computes the natural (base e) logarithm of v, returning the computed value or values if a vector is passed. 
 
-### log10
+### log10(v)
 
-todo - pending 
+Computes the base 10 logarithm of v, returning the computed value or values if a vector is passed.
 
-### lowerbound - since v3.6
+### lowerbound(vector, value) - since v3.6
 
-todo - pending 
+Returns the index of the first entry in ```vector``` that does not compare less than ```value```, analogous to std::lower_bound, it will return -1 if no value found. The vector should be sorted first.
 
-### lr - since v3.6
+### lr(xvector, yvector) - since v3.6
 
-todo - pending 
+Performs a linear regression on x,y co-ords in ```xvector``` and ```yvector``` respectively. it returns a vector of results [slope, intercept, r2, see]. A worked example:
+
+```
+# looking at relationship between power and cadence
+xx <- samples(CADENCE);
+yy <- samples(POWER);
+
+# linear regression
+fit <- lr(xx,yy);
+
+# using the lr results lets compute two
+# points one at x=10, one at y=120 so we
+# can draw a straight line
+yy <- c((10*fit[0])+fit[1], (120*fit[0])+fit[1]);
+```
 
 ### lts
 
