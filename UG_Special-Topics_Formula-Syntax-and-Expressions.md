@@ -533,7 +533,7 @@ d<-monthdate(b);
 # d now contains 43920, which is "2020/04/01" as days since 1900/01/01
 ```
 
-## Working with sports data and models
+# Working with sports data and models
 
 ### Accessing Activity samples
 
