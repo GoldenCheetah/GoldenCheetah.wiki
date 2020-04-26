@@ -899,7 +899,7 @@ The arcus, inverse cosine operation is performed for the value or vector passed.
 
 The arcus, inverse hyperbolic cosine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### aggregate(vector, by, function)
+### aggregate(vector, by, function) - since v3.6
 
 Will aggregate ```vector```, grouping by the vector ```by``` (which will be repeated if not the same length), the aggregate will be calculated using the passed ```function```, which should be one of:
 * sum - the sum of all the values in the group
@@ -908,21 +908,21 @@ Will aggregate ```vector```, grouping by the vector ```by``` (which will be repe
 * min - the minimum value in the group
 * count - the number of values in the group
 
-### annotate
+### annotate - since v3.6
 
 todo - pending 
 
-### append(vector, v [,pos])
+### append(vector, v [,pos]) - since v3.6
 
 Appends value ```v``` into the ```vector```, by default the value is placed at the end of the vector but you can optionally supply the ```pos``` as an index (starting from 0).
 
 It returns the number of items appended and updates the vector passed -- for this reason the vector passed must be a user symbol (you cannot pass it as an expression e.g. c(1,2,3)).
 
-### argsort(ascending|descending, vector)
+### argsort(ascending|descending, vector) - since v3.6
 
 Returns an index into the vector supplied sorted either ``ascending``` or ```descending```. The first element in the returned vector is an index to the first item in the sorted vector and the last element in the returned vector being an index to the last item in the sorted vector. This is modelled after numpy.argsort().
 
-### arguniq(vector)
+### arguniq(vector) - since v3.6
 
 Returns a vector into the unique items in the vector, with the first occurence of a duplicate always selected. 
 
@@ -950,7 +950,7 @@ As part of global configuration, you can setup data processors to do things like
 
 Since this function needs to open the ride and process it, the overall process will take some time if you apply to all your activities. So the expression helps to limit the scope of work. For example you might only want to reprocess runs since a specific data, so you might use a filter like; ```isRun && Date > "2020/04/01"```.
 
-### banister
+### banister - since v3.6
 
 todo - pending 
 
@@ -958,11 +958,11 @@ todo - pending
 
 todo - pending 
 
-### bool
+### bool - since v3.6
 
 todo - pending 
 
-### c
+### c - since v3.6
 
 todo - pending 
 
@@ -982,11 +982,11 @@ todo - pending
 
 todo - pending 
 
-### cumsum
+### cumsum - since v3.6
 
 todo - pending 
 
-### curve
+### curve - since v3.6
 
 todo - pending 
 
@@ -1006,7 +1006,7 @@ todo - pending
 
 todo - pending 
 
-### head
+### head - since v3.6
 
 todo - pending 
 
@@ -1022,11 +1022,11 @@ todo - pending
 
 todo - pending 
 
-### length
+### length - since v3.6
 
 todo - pending 
 
-### lm
+### lm - since v3.6
 
 todo - pending 
 
@@ -1038,11 +1038,11 @@ todo - pending
 
 todo - pending 
 
-### lowerbound
+### lowerbound - since v3.6
 
 todo - pending 
 
-### lr
+### lr - since v3.6
 
 todo - pending 
 
@@ -1066,15 +1066,15 @@ todo - pending
 
 todo - pending 
 
-### measures
+### measures - since v3.6
 
 todo - pending 
 
-### metrics
+### metrics - since v3.6
 
 todo - pending 
 
-### mid
+### mid - since v3.6
 
 todo - pending 
 
@@ -1082,15 +1082,15 @@ todo - pending
 
 todo - pending 
 
-### month
+### month - since v3.6
 
 todo - pending 
 
-### monthdate
+### monthdate - since v3.6
 
 todo - pending 
 
-### pmc
+### pmc - since v3.6
 
 todo - pending 
 
@@ -1102,11 +1102,11 @@ todo - pending
 
 todo - pending 
 
-### remove
+### remove - since v3.6
 
 todo - pending 
 
-### rep
+### rep - since v3.6
 
 todo - pending 
 
@@ -1118,11 +1118,11 @@ todo - pending
 
 todo - pending 
 
-### samples
+### samples - since v3.6
 
 todo - pending 
 
-### sapply
+### sapply - since v3.6
 
 todo - pending 
 
@@ -1130,7 +1130,7 @@ todo - pending
 
 todo - pending 
 
-### seq
+### seq - since v3.6
 
 todo - pending 
 
@@ -1146,11 +1146,11 @@ todo - pending
 
 todo - pending 
 
-### smooth
+### smooth - since v3.6
 
 todo - pending 
 
-### sort
+### sort - since v3.6
 
 todo - pending 
 
@@ -1158,7 +1158,7 @@ todo - pending
 
 todo - pending 
 
-### stddev
+### stddev - since v3.6
 
 todo - pending 
 
@@ -1170,7 +1170,7 @@ todo - pending
 
 todo - pending 
 
-### tail
+### tail - since v3.6
 
 todo - pending 
 
@@ -1186,7 +1186,7 @@ todo - pending
 
 todo - pending 
 
-### uniq
+### uniq - since v3.6
 
 todo - pending 
 
@@ -1194,7 +1194,7 @@ todo - pending
 
 todo - pending 
 
-### variance
+### variance - since v3.6
 
 todo - pending 
 
@@ -1202,11 +1202,11 @@ todo - pending
 
 todo - pending 
 
-### week
+### week - since v3.6
 
 todo - pending 
 
-### weekdate
+### weekdate - since v3.6
 
 todo - pending 
 
