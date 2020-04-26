@@ -564,29 +564,29 @@ Appends value ```v``` into the ```vector```, by default the value is placed at t
 
 It returns the number of items appended and updates the vector passed -- for this reason the vector passed must be a user symbol (you cannot pass it as an expression e.g. c(1,2,3)).
 
-### argsort
+### argsort(ascending|descending, vector)
 
-todo - pending 
+Returns an index into the vector supplied sorted either ``ascending``` or ```descending```. The first element in the returned vector is an index to the first item in the sorted vector and the last element in the returned vector being an index to the last item in the sorted vector. This is modelled after numpy.argsort().
 
-### arguniq
+### arguniq(vector)
 
-todo - pending 
+Returns a vector into the unique items in the vector, with the first occurence of a duplicate always selected. 
 
-### asin
+### asin(v)
 
-todo - pending 
+The arcus, inverse sine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### asinh
+### asinh(v)
 
-todo - pending 
+The arcus, inverse hyperbolic sine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### atan
+### atan(v)
 
-todo - pending 
+The arcus, inverse tan operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### atanh
+### atanh(v)
 
-todo - pending 
+The arcus, inverse hyperbolic tan operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
 ### autoprocess
 
