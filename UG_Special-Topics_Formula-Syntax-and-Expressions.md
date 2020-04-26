@@ -888,6 +888,97 @@ For example the __Omni-domain power duration model__ fit looks like this, note t
 ```
 
 # Function Reference
+### Functions grouped by type
+#### Maths & Stats
+acos
+acosh
+asin
+asinh
+atan
+atanh
+ceil
+cos
+cosh
+exp
+fabs
+floor
+isinf
+isnan
+lm
+log
+log10
+lr
+round
+sin
+sinh
+sqrt
+stddev
+sum
+tan
+tanh
+variance
+
+#### Vectors
+aggregate
+append
+argsort
+arguniq
+c
+count
+cumsum
+head
+length
+lowerbound
+max
+mean
+mid
+min
+remove
+rep
+sapply
+seq
+sort
+tail
+uniq
+which
+
+#### Date and Time
+month
+monthdate
+week
+weekdate
+
+#### Sports Data and Models
+banister
+besttime
+estimate
+meanmax
+measure
+measures
+metrics
+lts
+pmc
+rr
+samples
+sb
+sts
+tests
+vdottime
+XDATA
+XDATA_UNITS
+
+#### Charts and General
+annotate
+autoprocess
+bool
+curve
+isset
+postprocess
+print
+set
+smooth
+unset
+
 
 Below is an alphabetical list of all built-in functions available, along with a description and example.
 
