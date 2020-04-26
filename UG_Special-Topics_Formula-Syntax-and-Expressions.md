@@ -533,6 +533,343 @@ d<-monthdate(b);
 # d now contains 43920, which is "2020/04/01" as days since 1900/01/01
 ```
 
+## Working with sports data and models
+
+### Accessing Activity samples
+
+The ```samples()``` function will return a vector of the channel or data series from all of the activity data points. It has a single parameter, the data series name. There are a wide range of data series that can be present in each sample, these are:
+
+__General Data Series__
+* ```SECS``` - time of data point in ride
+* ```CADENCE``` - in rpm 
+* ```HEARTRATE``` - in bpm 
+* ```DISTANCE``` - in km
+* ```SPEED``` - in kph 
+* ```TORQUE``` - in nm
+* ```POWER``` - in watts
+* ```ALTITUDE``` - in meters
+* ```LON``` - gps longitude
+* ```LAT``` - gps latitidue
+* ```HEADWIND``` - in meter per second
+* ```SLOPE``` - in degrees
+* ```TEMPERATURE``` - in centigrade
+* ```BALANCE``` - as a percentage
+
+__Garmin specific series__
+* ```LEFTEFFECTIVENESS``` ```RIGHTEFFECTIVENESS``` ```LEFTSMOOTHNESS``` ```RIGHTSMOOTHNESS``` ```SMO2``` ```THB``` 
+* ```RUNVERT``` ```RUNCADENCE``` ```RUNCONTACT``` ```LEFTPCO``` ```RIGHTPCO``` ```LEFTPPB``` ```RIGHTPPB``` ```LEFTPPE```
+* ```RIGHTPPE``` ```LEFTPPPB``` ```RIGHTPPPB``` ```LEFTPPPE``` ```RIGHTPPPE```
+
+As well as the ```samples()``` function these symbols will also resolve to the current data point value when iterating using the ```sample``` function in the series program. In the example below, the ```xx``` and ```exex``` vector will be identical.
+
+```
+{
+    init { xx <- c(); }
+
+    sample {
+       append(xx, TEMPERATURE);
+    }
+
+    finalise {
+       exex <- samples(TEMPERATURE);
+    }
+}
+```
+__NOTE:__
+The ```samples()``` function will only return samples for the currently selected activity (or more specifically, only for activities that have been opened). This is to avoid accidentally opening every activity if it is used when processing a date range on the trends view.
+
+### Accessing Activity metrics
+
+The ```metrics()``` function will return a vector containing the metric value for every activity in the currently selected date range, or you can also (optionally) pass a start and a stop date range. 
+
+When working with your own date range you will use the form: ```metrics(BikeStress, "2020/07/01", "2020/07/31")```. This will return a vector of BikeStress for July 2020. Both the start and stop dates are optional, if only one date is provided it will return a vector from that day through to the current date.
+
+There are over 300 metrics in version 3.5 of GoldenCheetah, so rather than list them all here, we will just point out that there is an autocompleter in the program editor. Some of the more popular metrics include;
+
+* ```BikeScore``` - Skiba's stress metric for cycling
+* ```BikeStress``` - Coggan's training stress score metric for cycling
+* ```Relative_Intensity``` - Skiba's intensity metric for cycling
+* ```BikeIntensity``` - Coggan's intensity factor for cycling
+* ```xPower``` - Skiba's normalised power for cycling
+* ```IsoPower``` - Coggan's normalised power for cycling
+* ```TriScore``` - All sport training score for triathlon
+* ```TRIMP``` - Banister stress score using HR
+
+As well as the ```metrics()``` function these symbols will also resolve to the current data point value when iterating using the ```activity``` function in the series program. In the example below, the ```xx``` and ```exex``` vector will be identical (like in the samples example above).
+
+```
+{
+    init { xx <- c(); }
+
+    activity {
+       append(xx, BikeScore);
+    }
+
+    finalise {
+       exex <- samples(BikeScore);
+    }
+}
+```
+### Aggregating, Averages and Totals
+
+When working with metrics you will need to take care that you recognise how to aggregate their values. For example ```BikeStress``` is cumulative (it is accumulated over the course of a ride), so it makes sense to aggregate over a season through summation; equally the average ```BikeStress``` per ride might be interesting, and does not need to take into account the duration of the ride so can be calculated as a ```mean```.
+
+On the other hand, a metric like ```Average Power``` should be aggregated taking into account the length of each ride. For example, a ride of 1 hour at an average power of 200 watts, followed by a ride of 5 minutes with an average power of 400 watts should not be calculated as a ```mean``` value of 300 watts. Instead, the duration needs to be taken into account (in this case the Average Power is ```((200 * 60) + (300 * 5)) / 65```, which is ```207.7```).
+
+Here is an example, calculating an season average for ```Average Power``` and a total for ```BikeStress``` over the course of a season:
+```
+finalise {
+    # everage BikeStress for date range
+    bs <- metrics(BikeStress);
+    ap <- metrics(Average_Power);
+    time <- metrics(Duration);
+    avg <- sum(ap * time) / sum(time);
+    annotate(label, "Power", round(avg));
+    annotate(label, "BikeStress", round(sum(bs)));
+}
+```
+
+### Aggregating
+
+The ```aggregate(v, by, sum|mean|max|min|count)``` function will return an aggregated vector for ```v``` grouped by values in vector ```by```, the values in each group will be aggregated by applying the function supplied as the third parameter (sum, mean, max, min or count). It is not possible to supply your own aggregating function at this point (this may be added later).
+
+Here is an example:
+```
+by<-c(1,1,1,2,2,3,4); 
+vals<-c(1,2,3,4,5,6,7); 
+agg<-aggregate(vals,by,mean);
+# agg now contains 2, 4.5, 6, 7
+```
+
+Here is a user chart program for a series that plots the ```mean``` monthly ```PeakPowerIndex```:
+```
+{
+
+    finalise {
+
+        # all dates as month numbers
+        by <- month(metrics(date));
+
+        # get daily metrics and aggregate to monthly average
+        yy <- aggregate(metrics(PeakPowerIndex)*2.61, by, mean);
+
+        # aggregate dates to 1 per month (max/min return the same thing)
+        xx <- monthdate(aggregate(by,by,max));
+
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
+
+### Cumulative Summation
+
+The ```cumsum(vector)``` function will return a cumulative sum for the vector. This is useful to keep running totals for series. This is particularly useful for watching how stress, load, work or distance type metrics are building over time.
+
+Here is an example of accumulating ```BikeStress```:
+```
+bs <- metrics(BikeStress);
+# bs contains a vector of daily bikestress scores for the season
+agg <- cumsum(bs);
+# agg now contains a running total of bikestress accumulated for the season
+```
+
+### Working with Mean-maximal data and efforts
+
+The ```meanmax()``` function will return a vector of mean maximal data for every second, from 1s to the longest available. On the trends view it will return bests for the date range selected and on the analysis view it will return for the currently selected activity.
+
+The returned vector starts at 1s, not 0s, so the very first element in the vector is the peak 1s value.
+
+It accepts one parameter, naming the series you want to retrieve:
+* ```CADENCE``` - in rpm 
+* ```HEARTRATE``` - in bpm 
+* ```SPEED``` - in kph 
+* ```TORQUE``` - in nm
+* ```POWER``` - in watts
+* ```WPK``` - in w/kg
+* ```APOWER``` - in watts
+* ```ISOPOWER``` - in watts
+
+Additionally, if you are on the trends view
+* efforts - indexes into the POWER vector for the peak efforts, using the same approach for filtering that is currently used on the CP chart; a mixture of filtering averaging tails by date, removing submax from a linear regression and identifying true peak efforts using the PowerIndex for each point.
+
+Here are some examples:
+
+```
+mmp <- meanmax(POWER);
+# mmp now contains the peaks from 1s to longest
+secs <- seq(1, length(mmp), 1);
+# secs now contains the x value for plotting a mmp curve
+efforts <- meanmax(efforts);
+peakmmp <- mmp[efforts];
+peaksecs <- secs[efforts];
+# peakmmp and peaksecs now contain the x,y values for plotting peak efforts
+```
+### Accessing HRV and Body Measurements
+
+Access to body measurements and HRV data is performed via the ```measure``` and ```measures``` functions.
+* ```measure("group",date, "field")``` access a measurement on the date of a specific activity
+* ```measures("group", "field" | "date")``` get a vector of measures for the current date selection
+
+Typically the ```measure``` function is called in a user metric to get the value for the date of an activity, or in the ```activity``` function of a user chart series program. It just retrieves the value for the date of an activity.
+
+In contrast, the ```measures``` function can be called to get measurements independent of any activities. This is useful to plot measurements alongside other data.
+
+The group field will be one of ```"Hrv"``` or ```"Body"``` to access HRV or Body measurements, and the field value will include ```"RMSSD"``` for HRV measurements and ```"Weight"``` for Body measurements respectively.
+
+As new groups and fields are likely to be added over time you can use the autocompleter in the editor to get a list of the current values that are supported.
+
+Here is an example user series program to plot weight over time:
+```
+{
+    x { measures("Body", "date"); }
+    y { measures("Body", "Weight"); }
+}
+```
+
+### Working with the PMC
+
+You can generate Coggan PMC data series using the ```pmc()``` function. It takes two parameters, the first is an expression to evaluate as the impulse metric, the second is the PMC curve you want returned.
+
+Classically, the metric to use for the PMC is ```BikeStress``` (our name for the proprietary TSS metric). But you can use any metric. You could even calculate something by using an expression.
+
+The curves supported are:
+```stress``` - the daily impulse 
+```lts``` - long term stress (aka CTL)
+```sts``` - short term stress (aka ATL)
+```sb``` - stress balance (aka TSB)
+```rr``` - ramp rate
+```date``` - date of the data point.
+
+Some examples:
+```
+ctl <- pmc(BikeStress, lts);
+# classic pmc little blue line
+tsb <- pmc((Work^2)/Relative_Intensity, tsb);
+# homebrew stress metric based on work and intensity
+```
+
+### Working with the Banister model
+
+You can generate Banister curves using any impulse metric and any performance metric. Traditionally the impulse metric might be ```TRIMP``` and the performance metric might be ```8_min_Peak_Power``` but recently we have also added ```Power_Index``` as a performance metric, which works well.
+
+The ```banister()``` function takes 3 parameters, the __impulse__ metric, __performance__ metric and curve that you want generated and returned, one of:
+* ```nte``` - negative training effect
+* ```pte``` - positive training effect
+* ```perf``` - performance curve (fit to performance)
+* ```cp``` - critical power estimate (esp. useful when working with ```Power_Index```)
+* ```date``` - data of the data point.
+
+Some examples:
+```
+yy <- smooth(banister(BikeStress, Power_Index, cp), sma, centered, 28);
+# yy has a smoothed estimate of CP over time using Coggan's 
+# stress score and fitting the performance curve to PowerIndex 
+```
+
+### Linear Regression with lr()
+
+The ```lr(xdata, ydata)``` function performs a linear regression on the x and y data vectors passed. it will return a vector of 4 elements:
+* ```[0]``` - the slope of the fit
+* ```[1]``` - the intercept of the fit
+* ```[2]``` - the coefficient of determination (R2)
+* ```[3]``` - standard error of estimates (SEE)
+
+Here is an example:
+```
+# get work
+work <- sapply(meanmax(POWER), { x * (i+1); });
+time <- seq(1, length(work), 1);
+fit<- lr(time, work);
+# fit[0] is now a rough estimate of Critical Power, fit[1] is an estimate of W'
+```
+
+### OLS Model Fitting with lm()
+
+The ```lm(formula, xdata, ydata)``` function can be used to perform an ordinary least squares fit for any non-linear model using the Levenberg-Marqaurdt algorithm. It takes three parameters; 
+* ```formula``` - an expression that calculates the y-value, within the expression ```x``` will be replaced with the x value. Unlike in R you can fore-go the "y~" part of the formula, it is just a normal expression.
+* ```x data``` - fitting data points x values
+* ```y data``` - fitting data points y values
+
+The formula expression must reference __existing__ variables and their values will be used as the starting values for the fit. Once the fit is completed they will contain estimates from the fit.
+
+The ```lm()``` function returns a vector of 3 elements:
+* ```[0]``` - Success/Fail non-zero indicates success, zero indicates failure to converge.
+* ```[1]``` - root mean square of errors for the fit (RMSE)
+* ```[2]``` - coefficient of variation % (CV)
+
+Example, fitting the __Morton 3 parameter critical power model__ in a chart:
+```
+{
+    finalise {
+        # raw data to fit with, de-duped
+        mmp <- meanmax(POWER);
+        secs <- seq(1,length(mmp),1);
+        uniq(mmp,secs);
+
+        # set the fit starting values
+        cp <- 200; W<-11000; pmax <- 1000;
+
+        # LM fit the Morton 3p model to first 20 min data
+        fit <- lm((W / (x - (W/(cp-pmax)))) + cp, secs[x<1200], mmp[secs[i]<1200]);
+
+        # success, show user the parameter estimates, but to the right precision
+        if (fit[0] <> 0) { 
+            annotate(label, "CP", round(cp));
+            annotate(label, "W'", round(W));
+            annotate(label, "CV=", round(fit[2]*100)/100, "%");
+
+            # generate prediction curve based on estimates
+            yy <- sapply(secs, (W / (x - (W/(cp-pmax)))) + cp); 
+        }
+    }
+
+    x { secs; }
+    y { yy; }
+}
+```
+
+
+__ASIDE:__
+
+One last tip on working with model fitting; more recently with multi-domain power duration models it has become common to have cut-offs where a continuous function applies; e.g a different formulation might be used at durations over 30 minutes. 
+
+In this case you may want to include a logical expression into what is essentially a mathematical formula. To do this the function ```bool()``` allows you to embed a logical expression, it converts the result into 0 or 1.
+
+For example the __Omni-domain power duration model__ fit looks like this, note the use of the ```bool()``` function:
+```
+{
+
+    finalise {
+        # raw data to fit with, just first 2 hours maximum
+        mmp <- head(meanmax(POWER),7200);
+        secs <- seq(1,length(mmp),1);
+        uniq(mmp,secs);
+
+        # fit starting values
+        cp <- 200; W<-11000; pmax <- 1000; a<-40;
+
+        # Fit the ODPM model 
+        fit <- lm(W/x*(1-exp(-x/(W/(pmax-cp)))) + cp - a*(log(x/1800))*(bool(x>1800)), 
+                  secs, mmp);
+
+        # success, generate prediction data
+        if (fit[0] <> 0) { 
+            annotate(label, "CP", round(cp));
+            annotate(label, "W'", round(W));
+            annotate(label, "CV=", round(fit[2]*100)/100, "%");
+            yy <- sapply(secs, W/x*(1-exp(-x/(W/(pmax-cp)))) + cp - 
+                               a*(log(x/1800))*(bool(x>1800))); 
+        }
+
+    }
+
+    x { secs; }
+    y { yy; }
+}
+```
+
 # Function Reference
 
 Below is an alphabetical list of all built-in functions available, along with a description and example.
