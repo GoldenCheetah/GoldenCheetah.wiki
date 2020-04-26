@@ -888,8 +888,8 @@ For example the __Omni-domain power duration model__ fit looks like this, note t
 ```
 
 # Function Reference
-## Functions grouped by type
-#### Maths & Stats
+
+### Maths & Stats
 acos
 acosh
 asin
@@ -918,7 +918,7 @@ tan
 tanh
 variance
 
-#### Vectors
+### Vectors
 aggregate
 append
 argsort
@@ -942,13 +942,13 @@ tail
 uniq
 which
 
-#### Date and Time
+### Date and Time
 month
 monthdate
 week
 weekdate
 
-#### Sports Data and Models
+### Sports Data and Models
 banister
 besttime
 estimate
@@ -967,7 +967,7 @@ vdottime
 XDATA
 XDATA_UNITS
 
-#### Charts and General
+### Charts and General
 annotate
 autoprocess
 bool
@@ -978,7 +978,6 @@ print
 set
 smooth
 unset
-
 
 ## Alphabetical
 
