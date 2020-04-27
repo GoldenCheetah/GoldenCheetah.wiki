@@ -5,4 +5,6 @@ GoldenCheetah uses OpenGL and this may trigger display drivers bugs not affectin
 The first recommendation is to update your display device drivers.
 
 An alternative is to disable OpenGL, this can be done setting the environment variable `QT_OPENGL=software`, 
-this makes QT doing pure software rendering avoiding most driver issues, at a performance cost.  
+this makes QT doing pure software rendering avoiding most driver issues, at a performance cost.
+
+On Windows another option is to set `QT_OPENGL=angle` to map the OpenGL calls to DirectX calls - so that also no OpenGL driver is used.
