@@ -129,3 +129,4 @@
 * [GoldenCheetah memory consumption and recommendations](https://github.com/GoldenCheetah/GoldenCheetah/wiki/GoldenCheetah-memory-consumption-and-recommendations)
 * [[SSL problems in some Linux distributions]]
 * [[GoldenCheeetah locked in Full Screen mode and menus don't work]]
+* [[GoldenCheetah crashes on exit or when saving files]]
