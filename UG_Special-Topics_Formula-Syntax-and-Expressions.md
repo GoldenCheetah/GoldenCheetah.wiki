@@ -1264,33 +1264,33 @@ For the passed date value (vector or single value) converts from days since 1900
 
 For the passed month value (vector or single value) converts from months since 1900/01/01 to days since 1900/01/01. See also ```month()```.
 
-### pmc - since v3.6
+### pmc(symbol, stress|lts|sts|sb|rr|date) - since v3.6
 
-todo - pending 
+Returns a vector of values for the current date range using the metric in ```symbol```. As with the other pmc based functions symbol can be a formula expression e.g. ```BikeStress/Duration```.
 
-### postprocess
+### postprocess(expression)
 
-todo - pending 
+Runs the post-processing (default metadata etc) for activities that match the expression passed. See also: ```autoprocess()```.
 
-### print
+### print(expression)
 
-todo - pending 
+Outputs onto the console, helpful for debugging programs and seeing what the contents of vectors etc contain.
 
-### remove - since v3.6
+### remove(vector, pos, count) - since v3.6
 
-todo - pending 
+Remove elements from the ```vector``` starting at position ```pos`` (indexes start at 0), removing ```count``` elements. See also: ```append()```.
 
-### rep - since v3.6
+### rep(v, count) - since v3.6
 
-todo - pending 
+Returns a vector of ```count``` values repeating the value passed in ```v```. See also: ```seq()```.
 
-### round
+### round(v)
 
-todo - pending 
+Returns v rounded to the nearest integer. See also: ```ceil()``` and ```floor()```. 
 
-### rr
+### rr(expression)
 
-todo - pending 
+Returns the ramp rate value on the day of the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```. See also: ```lts()```, ```sts()``` and ```sb()```.
 
 ### samples - since v3.6
 
@@ -1300,25 +1300,25 @@ todo - pending
 
 todo - pending 
 
-### sb
+### sb(expression)
 
-todo - pending 
+Returns the stress balance (aka TSB) value on the day of the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```. See also: ```lts()```, ```sts()``` and ```rr()```.
 
-### seq - since v3.6
+### seq(start, stop, step) - since v3.6
 
-todo - pending 
+Returns a vector of values starting at value ```start``` and ending at ```stop``` in increments of ```step```. Step can be positive or negative. See also: ```rep()```.
 
-### set
+### set(symbol, value, filter)
 
-todo - pending 
+Set the metadata field ```symbol``` to ```value``` where the ```filter``` selects the activity. See also: ```unset()``` and ```isset()```.
 
-### sin
+### sin(v)
 
-todo - pending 
+The sine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
 ### sinh
 
-todo - pending 
+The hyperbolic sine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
 ### smooth - since v3.6
 
@@ -1338,7 +1338,7 @@ todo - pending
 
 ### sts
 
-todo - pending 
+Returns the short term stress (aka ATL) value on the day of the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```. See also: ```lts()```, ```sb()``` and ```rr()```.
 
 ### sum
 
@@ -1350,23 +1350,23 @@ todo - pending
 
 ### tan
 
-todo - pending 
+The tan operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
 ### tanh
 
-todo - pending 
+The hyperbolic tan operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### tests
+### tests()
 
-todo - pending 
+Returns the number of performance tests that have been marked in the activity. Useful for finding activities that are relevant for performace modelling.
 
 ### uniq - since v3.6
 
 todo - pending 
 
-### unset
+### unset(symbol, filter)
 
-todo - pending 
+Remove the metadata field ```symbol``` where the ```filter``` selects the activity. See also: ```set()``` and ```isset()```.
 
 ### variance - since v3.6
 
