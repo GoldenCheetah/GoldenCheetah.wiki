@@ -23,13 +23,17 @@ These expressions are still intended to be a gentle introduction into more sophi
 
 ### Where can these expressions be used ?
 
-Expressions can be used in the search/filter box at the top right of the screen using very simple logical expressions e.g. ```Average_Power > 200``` will filter activities with an average power of the entire activity that is over 200 watts.
+Expressions can be used in a number of places, from just searching and filtering through to full blow user defined charts and metrics:
 
-Many charts also have a filter box that can be used to limit what data is shown on the chart. For example a trends chart might only show run type activities with ```isRun```.
+* Expressions can be used in the search/filter box at the top right of the screen using very simple logical expressions e.g. ```Average_Power > 200``` will filter activities with an average power of the entire activity that is over 200 watts.
 
-User Metrics are written using expressions, a small program consisting of a number of functions that control when a metric is computed and a small piece of code to calculate the metric for an interval or activity.
+* Many charts also have a filter box that can be used to limit what data is shown on the chart. For example a trends chart might only show run type activities with ```isRun```.
 
-User Charts are comprised of curves which each have a small program which again has a number of functions that return different aspects such as the x-values, y-values.
+* Working with the trends chart and performance (ride) chart you can create a formula to prepare data to plot; on trends the formula is applied for every activity, on the performance chart it is applied once for every data point (sample) in the ride.
+
+* User Metrics are written using expressions, a small program consisting of a number of functions that control when a metric is computed and a small piece of code to calculate the metric for an interval or activity.
+
+* User Charts are comprised of curves which each have a small program which again has a number of functions that return different aspects such as the x-values, y-values.
 
 ### Why should I learn about this ?
 
