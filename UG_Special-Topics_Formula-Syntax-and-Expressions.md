@@ -1196,33 +1196,52 @@ fit <- lr(xx,yy);
 yy <- c((10*fit[0])+fit[1], (120*fit[0])+fit[1]);
 ```
 
-### lts
+### lts(expression)
 
-todo - pending 
+Returns the long term stress value (from the PMC concept called ```CTL```) for the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```.
 
-### max
+### max(v, ...)
 
-todo - pending 
+Returns the maximum value for the values passed, you can pass multiple vectors or values. For example:
 
-### mean
+```
+a<-max(1,2,3,c(4,5,6));
+# a contains 6
+```
 
-todo - pending 
+### mean(v ...)
 
-### meanmax
+Returns the mean value for the values passed, you can pass multiple vectors or values. For example:
 
-todo - pending 
+```
+a<-mean(1,2,3,c(4,5,6));
+# a contains 3.5
+```
 
-### measure
+### meanmax(POWER|WPK|HR|CADENCE|SPEED|date|efforts)
 
-todo - pending 
+Will return a vector of mean maximal values from 1s onwards, in 1 second incremements. Element 0 represents the mean maximal value for 1 second. The parameter passed represents the data series we require or the dates for each maximal effort if using ```date```.
 
-### measures - since v3.6
+The ```efforts``` series returns a set of indexes into the power mean maximal data for peaks filtered by date, removing averaging tails and filtering by power index. This is to remove data that is provably sub-maximal (to avoid low-bias when fitting power duration models).
+ 
+When used on in the trends view it returns an array for the entire date range, on activities view it returns for the currently selected ride.
 
-todo - pending 
+### measure(group, field)
 
-### metrics - since v3.6
+Returns the value for the current activity; where group is one of ```"Body"``` or ```"Hrv"``` and the associated fields are ```"Weight"``` and ```"RMSSD"``` respectively. See also ```measures()``` below.
 
-todo - pending 
+### measures(group, field|"date") - since v3.6
+
+As above but returns a vector of values for the measure for the current date range in trends view. You can additionally pass the field "date" to get the dates of the measures. At present it is no possible to distinguish between measures taken on a specific date with the continued (non-interpolated) values.
+
+### metrics(symbol|date [,start [,stop]]) - since v3.6
+
+Returns a vector of values for the ```symbol``` specified. If no start/stop is supplied it uses the currently selected date range, otherwise start thru today or start till stop. e.g.:
+
+```
+a<- metrics(BikeStress, "2019/01/01", "2020/01/01");
+a contains the bikestress values for every ride in 2019
+```
 
 ### mid - since v3.6
 
