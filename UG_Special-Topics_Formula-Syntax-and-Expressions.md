@@ -1329,39 +1329,71 @@ The sine operation is performed for the value or vector passed. Returning either
 
 The hyperbolic sine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### smooth - since v3.6
+### smooth(algorithm, ...) - since v3.6
 
-todo - pending 
+The ```smooth()``` function will return a vector of data with a smoothing algorithm applied. At present there are two types:
 
-### sort - since v3.6
+* ``sma`` is the simple moving average algorithm and takes two parameters, the first defines the windowing policy: forward, backward or centered, and the second is the window size. We recommend always using an odd number for the window size when centered.
 
-todo - pending 
+* ``ewma`` is the exponentially weighted moving average algorithm and takes a single pararameter ``alpha`` which is the weighting to use, and must be between 0 and 1. The default is 0.3 if the value supplied is out of bounds.
 
-### sqrt
+Some examples:
+```
+power <- smooth(samples(POWER), sma, centered, 15);
+# power contains sample data smoothed
+bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
+# bikestress contains a smoothed trend of bikestress for the date range
+```
 
-todo - pending 
+### sort(ascend|descend, vector1 .. vectorn) - since v3.6
 
-### stddev - since v3.6
 
-todo - pending 
+You can sort a vector using the ```sort()``` function, it will be sorted in __situ__. ```sort``` does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted. e.g.
 
-### sts
+```
+a<-c(3,6,2,6,1,99,-2);
+b<-sort(ascend, a);
+# a contains [-2, 1, 2, 3, 6, 6, 99]
+# b is 7
+```
+
+But when we are working with x,y data we need to sort the x and y values together, so ```sort()``` will also accept a list of vectors to sort. Each entry will be resorted in the same way as the first list. E.g.
+
+```
+a<-c(5,4,3,2,1);
+b<-c(9,8,6,7,2);
+sort(ascend, a, b);
+# a is now [1,2,3,4,5]
+# b is now [2,7,6,8,9]
+```
+
+There is no limit to the number of vectors you can pass to ```sort```, so that helps if we want to work with lots of aligned vectors for say returning x,y,z,d and t sorted together in a user chart.
+
+### sqrt(v)
+
+Returns the square root of values passed, you can pass multiple vectors or values.
+
+### stddev(vector) - since v3.6
+
+Returns the standard deviation for the values passed in the vector. See also: ```variance()```.
+
+### sts(expression)
 
 Returns the short term stress (aka ATL) value on the day of the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```. See also: ```lts()```, ```sb()``` and ```rr()```.
 
-### sum
+### sum(v)
 
-todo - pending 
+Returns the square root of values passed, you can pass multiple vectors or values.
 
-### tail - since v3.6
+### tail(vector, count) - since v3.6
 
-todo - pending 
+Returns a vector of the last ```count``` elements in ```vector```.
 
-### tan
+### tan(v)
 
 The tan operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### tanh
+### tanh(v)
 
 The hyperbolic tan operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
@@ -1369,35 +1401,43 @@ The hyperbolic tan operation is performed for the value or vector passed. Return
 
 Returns the number of performance tests that have been marked in the activity. Useful for finding activities that are relevant for performace modelling.
 
-### uniq - since v3.6
+### uniq(vector1 .. vectorn) - since v3.6
 
-todo - pending 
+Will modify ```vector1``` by removing all duplicate values, retaining the first element found in sequence (from first to last). The vector does not need to be sorted and the function is stable (it sorts data internally and also uses arguniq). It removes __in-situ__ and can remove the same elements from all other vectors passed. See also: ```arguniq()```, ```sort()``` and ```argsort()```.
 
 ### unset(symbol, filter)
 
 Remove the metadata field ```symbol``` where the ```filter``` selects the activity. See also: ```set()``` and ```isset()```.
 
-### variance - since v3.6
+### variance(vector) - since v3.6
 
-todo - pending 
+Returns the variance for the values passed in vector. See also: ```stddev()```.
 
-### vdottime
+### vdottime(VDOT, distance)
 
-todo - pending 
+Returns the equivalent time (in seconds) for ```VDOT``` at ```distance``` (in kilometers), estimated by Newton-Raphson method. See also: ```besttime()```.
 
-### week - since v3.6
+### week(date) - since v3.6
 
 For the passed date value (vector or single value) converts from days since 1900/01/01 to weeks since 1900/01/01. See also ```weekdate()```.
 
 
-### weekdate - since v3.6
+### weekdate(week) - since v3.6
 
 For the passed week value (vector or single value) converts from weeks since 1900/01/01 to days since 1900/01/01. See also ```week()```.
 
-### which
+### which(expression, values)
 
-todo - pending 
+Superceded either ```sapply()``` or selection using ```[lexpr]```, ```which``` returns a vector of elements from ```values``` (which can in turn be a number of parameter values) that pass the ```expression```.
 
+For example:
+```
+a<-which(x>5, 1,2,3,c(4,5,6,7),c(8,9,10))
+# a now contains [6, 7, 8, 9, 10)
+
+# this is equivalent to:
+a<- c(1,2,3,c(4,5,6,7),c(8,9,10))[x>5]
+```
 ### XDATA
 
 todo - pending 
