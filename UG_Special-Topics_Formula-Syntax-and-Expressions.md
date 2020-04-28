@@ -1292,13 +1292,22 @@ Returns v rounded to the nearest integer. See also: ```ceil()``` and ```floor()`
 
 Returns the ramp rate value on the day of the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```. See also: ```lts()```, ```sts()``` and ```sb()```.
 
-### samples - since v3.6
+### samples(POWER|HR etc) - since v3.6
 
-todo - pending 
+Returns a vector of samples for the current ride, if the ride is not open (has never been selected by the user) it will return an empty vector. This is to avoid accidentally opening all activities by accident in an errant data filter. The full list of data series and their names are listed below in the Activity Sample Data Reference section.
 
-### sapply - since v3.6
+### sapply(vector, expression) - since v3.6
 
-todo - pending 
+The ```sapply()``` function allows us to iterate over a vector applying an expression as we go, the results of which are returned as a vector. The expression can refer to the variables ```x``` and ```i``` for the element value and position respectively. Additionally, the expression can refer to other variables. E.g:
+
+```
+a<- c(1,2,3,4,5);
+b<- c(10,20,30,40,50);
+d<- sapply(a, { b[i] / x; });
+# d contains [10, 10, 10, 10, 10]
+e <- sapply(a, { x<3 ? i : -1; });
+# e contains [ 0, 1, -1, -1, -1 ]
+```
 
 ### sb(expression)
 
