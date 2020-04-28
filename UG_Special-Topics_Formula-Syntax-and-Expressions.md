@@ -1097,9 +1097,9 @@ The cosine operation is performed for the value or vector passed. Returning eith
 
 The hyperboliccosine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### count(v)
+### count(v ..)
 
-Returns the number of elements in a variable, if it is a vector a count of the elements in the vector, if it is a numeric value it will return 1. See also ```length```. 
+Returns the number of elements in a variable or list of variables, if it is a vector a count of the elements in the vector, if it is a numeric value it will return 1. See also ```length```. 
 
 ### cumsum(v) - since v3.6
 
@@ -1257,7 +1257,7 @@ a contains the bikestress values for every ride in 2019
 
 Returns a vector of elements taken from the passed vector starting at ```pos``` (indexes start from 0) and taking ```count``` number of items.
 
-### min(v)
+### min(v ...)
 
 Returns the minimum value for the values passed, you can pass multiple vectors or values. For example:
 
@@ -1391,7 +1391,7 @@ Returns the standard deviation for the values passed in the vector. See also: ``
 
 Returns the short term stress (aka ATL) value on the day of the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```. See also: ```lts()```, ```sb()``` and ```rr()```.
 
-### sum(v)
+### sum(v ...)
 
 Returns the square root of values passed, you can pass multiple vectors or values.
 
