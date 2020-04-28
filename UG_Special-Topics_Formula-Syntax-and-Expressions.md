@@ -107,6 +107,16 @@ if ((x > 5 && x <10) || y > 0) {
 }
 ```
 
+## Unary and Binary Operators
+
+The usual operators are available for multiplication, subtraction etc, these are vectorized and will work element wise when operating on a vector, or can be used when working on a single value. Operators are:
+* ```*``` multiplication eg. 2*3 (is 6)
+* ```/``` division eg. 10/5 (is 2)
+* ```+``` addition eg. 3+4 (is 7)
+* ```-``` subtraction eg. 19-16 (is 3)
+* ```^``` raise to the power eg. 2^2 (is 4)
+* ```!``` not, eg. !0 (is 1) and !1 (is 0), also see ```bool()```
+
 ## Conditionals and Looping
 
 We limited the conditional constructs to just ```while```, ```if-then-else``` and declaring a ```function```. In the future we might add ```for``` loops, but for now we believe most use-cases are covered.
