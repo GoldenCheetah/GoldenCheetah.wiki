@@ -29,7 +29,7 @@ Many charts also have a filter box that can be used to limit what data is shown 
 
 User Metrics are written using expressions, a small program consisting of a number of functions that control when a metric is computed and a small piece of code to calculate the metric for an interval or activity.
 
-User Charts are comprosed of curves which each have a small program which again has a number of functions that return different aspects such as the x-values, y-values.
+User Charts are comprised of curves which each have a small program which again has a number of functions that return different aspects such as the x-values, y-values.
 
 ### Why should I learn about this ?
 
