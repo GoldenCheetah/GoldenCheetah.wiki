@@ -1294,7 +1294,7 @@ Returns the ramp rate value on the day of the current activity. The input metric
 
 ### samples(POWER|HR etc) - since v3.6
 
-Returns a vector of samples for the current ride, if the ride is not open (has never been selected by the user) it will return an empty vector. This is to avoid accidentally opening all activities by accident in an errant data filter. The full list of data series and their names are listed below in the Activity Sample Data Reference section.
+Returns a vector of samples for the current ride, if the ride is not open (has never been selected by the user) it will return an empty vector. This is to avoid accidentally opening all activities by accident in an errant data filter. The full list of data series and their names are listed below in the [Activity Data Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#activity-data-reference) section.
 
 ### sapply(vector, expression) - since v3.6
 
