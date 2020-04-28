@@ -1245,7 +1245,7 @@ a contains the bikestress values for every ride in 2019
 
 ### mid(vector, pos, count) - since v3.6
 
-Returns a vector of elements taken from the passed vector starting at ```pos`` (indexes start from 0) and taking ```count``` number of items.
+Returns a vector of elements taken from the passed vector starting at ```pos``` (indexes start from 0) and taking ```count``` number of items.
 
 ### min(v)
 
