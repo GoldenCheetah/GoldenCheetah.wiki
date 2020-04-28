@@ -1243,21 +1243,26 @@ a<- metrics(BikeStress, "2019/01/01", "2020/01/01");
 a contains the bikestress values for every ride in 2019
 ```
 
-### mid - since v3.6
+### mid(vector, pos, count) - since v3.6
 
-todo - pending 
+Returns a vector of elements taken from the passed vector starting at ```pos`` (indexes start from 0) and taking ```count``` number of items.
 
-### min
+### min(v)
 
-todo - pending 
+Returns the minimum value for the values passed, you can pass multiple vectors or values. For example:
 
-### month - since v3.6
+```
+a<-min(1,2,3,c(4,5,6));
+# a contains 1
+```
 
-todo - pending 
+### month(dates) - since v3.6
+
+For the passed date value (vector or single value) converts from days since 1900/01/01 to months since 1900/01/01. See also ```monthdate()```.
 
 ### monthdate - since v3.6
 
-todo - pending 
+For the passed month value (vector or single value) converts from months since 1900/01/01 to days since 1900/01/01. See also ```month()```.
 
 ### pmc - since v3.6
 
@@ -1373,11 +1378,12 @@ todo - pending
 
 ### week - since v3.6
 
-todo - pending 
+For the passed date value (vector or single value) converts from days since 1900/01/01 to weeks since 1900/01/01. See also ```weekdate()```.
+
 
 ### weekdate - since v3.6
 
-todo - pending 
+For the passed week value (vector or single value) converts from weeks since 1900/01/01 to days since 1900/01/01. See also ```week()```.
 
 ### which
 
