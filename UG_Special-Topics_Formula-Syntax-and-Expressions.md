@@ -971,6 +971,8 @@ XDATA_UNITS
 annotate
 autoprocess
 bool
+config
+constant
 curve
 isset
 postprocess
@@ -1078,6 +1080,14 @@ a <- c(10,12,45);
 ### ceil(v)
 
 Computes the smallest integer value not less than ```v```. This is effective for rounding values up to the nearest integer. See also ```floor``` below.
+
+### config(cranklength|cp|ftp|w'|pmax|cv|d'|scv|sd'|height|weight|lthr|maxhr|rhr|units)
+
+Returns the configured value for the current athlete and time, in metric units.
+
+### constant(pi|e)
+
+Returns hi-precision values for the well known mathematical constants.
 
 ### cos(v)
 
@@ -1438,13 +1448,13 @@ a<-which(x>5, 1,2,3,c(4,5,6,7),c(8,9,10))
 # this is equivalent to:
 a<- c(1,2,3,c(4,5,6,7),c(8,9,10))[x>5]
 ```
-### XDATA
+### XDATA ("XDATANAME", "XDATASERIES", sparse|repeat|interpolate|resample)
 
-todo - pending 
+Only available from user metrics when iterating over an activity with the ```sample()``` function. It returns XDATA values for the associated XDATANAME and XDATASERIES passed. Since  the XDATA can also have a different recording interval the third parameter controls how data will be interpolated.
 
 ### XDATA_UNITS
 
-todo - pending 
+It is a meta string of the units in which XDATA values are recorded.
 
 # Activity Data Reference
 
