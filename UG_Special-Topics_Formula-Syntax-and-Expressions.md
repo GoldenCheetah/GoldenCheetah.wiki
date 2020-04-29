@@ -82,7 +82,7 @@ This expression evaluates to ```True``` if the variable ```x``` has any value gr
 
 * ```<``` and ```<=``` less than and less than or equal to
 * ```>``` and ```>=``` greater than and greater than or equal to
-* ```=``` equal to (not this is __not__ and assignment operator)
+* ```=``` equal to (not this is __not__ the assignment operator)
 * ```<>``` not equal to (we do not support ```!=``` as an operator)
 
 As well as operators used to compare numbers there are a number of other operators for comparing strings:
