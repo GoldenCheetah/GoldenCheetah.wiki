@@ -988,6 +988,7 @@ bool
 config
 constant
 curve
+exists
 isset
 postprocess
 print
@@ -1128,6 +1129,19 @@ Fetch the computed values for another curve on a user chart. The series will nee
 Relevant when iterating over activities, this will retrieve the interna GC estimate for a model parameter for the date of the activity being worked on. As at v3.5 the model can be one of: ```cp2```, ```cp3```, ```WS``` or ```Ext``` for the Critical Power 2 and 3 parameter models, Ward-Smith and the Extended GC model respectively.
 
 The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```. 
+
+### exists("symbol") - since v3.6
+
+Will return non-zero if ```symbol``` is a known variable or function. Since variables do not have local or global scope it can be used to introduce and initialise a variable. This is particularly useful when working with user data formulas on the performance chart. E.g;
+
+```
+{
+# accumulating work in a user data formula
+if (!exists("work")) { work <- 0; }
+work <- work + (POWER * RECINTSECS);
+work/1000;
+}
+```
 
 ### exp(v)
 
