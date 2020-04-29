@@ -1478,11 +1478,11 @@ a<- c(1,2,3,c(4,5,6,7),c(8,9,10))[x>5]
 ```
 ### XDATA ("XDATANAME", "XDATASERIES", sparse|repeat|interpolate|resample)
 
-Only available from user metrics when iterating over an activity with the ```sample()``` function. It returns XDATA values for the associated XDATANAME and XDATASERIES passed. Since  the XDATA can also have a different recording interval the third parameter controls how data will be interpolated.
+Only available from user metrics when iterating over an activity with the ```sample()``` function. It returns XDATA values for the associated XDATANAME and XDATASERIES passed. Since  the XDATA can also have a different recording interval the third parameter controls how data will be interpolated. See Also: ```XDATA_UNITS()```.
 
-### XDATA_UNITS
+### XDATA_UNITS("XDATANAME", "XDATASERIES")
 
-It is a meta string of the units in which XDATA values are recorded.
+Returns a string of the units in which XDATA values are recorded. See also: ```XDATA()```.
 
 # Activity Data Reference
 
