@@ -1038,7 +1038,7 @@ It returns the number of items appended and updates the vector passed -- for thi
 
 ### argsort(ascending|descending, vector) - since v3.6
 
-Returns an index into the vector supplied sorted either ``ascending``` or ```descending```. The first element in the returned vector is an index to the first item in the sorted vector and the last element in the returned vector being an index to the last item in the sorted vector. This is modelled after numpy.argsort().
+Returns an index into the vector supplied sorted either ```ascending``` or ```descending```. The first element in the returned vector is an index to the first item in the sorted vector and the last element in the returned vector being an index to the last item in the sorted vector. This is modelled after numpy.argsort().
 
 ### arguniq(vector) - since v3.6
 
