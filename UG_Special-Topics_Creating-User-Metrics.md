@@ -2,6 +2,8 @@
 
 From version 3.4 it has been possible for the user to write their own metrics using datafilters, as of version 3.5 it is now possible to use Python and R scripts to perform computations as well.
 
+For an in-depth explanation of using datafilter, formulas and expressions to develop programs [see the reference guide.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
+
 # How metrics work
 
 When an activity is imported or changed the metrics associated with the activity are recomputed. This is automatically triggered within GC and is performed in parallel in background threads, whilst the user cam continue working within GC uninterrupted.
