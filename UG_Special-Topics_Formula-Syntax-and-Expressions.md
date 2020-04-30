@@ -1,3 +1,4 @@
+__CONTENTS__
 
 [The Basics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#the-basics)
 
@@ -13,7 +14,7 @@
 
 [Alphabetical List of Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)
 
-See Also:
+__RELATED TOPICS__
 
 [Creating User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics)
 
