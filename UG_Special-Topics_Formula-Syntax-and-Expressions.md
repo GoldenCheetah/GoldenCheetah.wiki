@@ -7,13 +7,17 @@
 
 [Working with Sports Data and Models](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-sports-data-and-models)
 
-[Writing User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#user-metrics)
-
 [Alphabetical Function Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#function-reference)
 
 [Activity Data Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#activity-data-reference)
 
 [Alphabetical List of Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)
+
+See Also:
+
+[Creating User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics)
+
+[Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 
 ### Introduction
 
@@ -1838,24 +1842,6 @@ The following metrics are available, computed for intervals and entire activitie
 * __xPace_Swim__ -	Normalized Swim Pace in min/100m or min/100yd, defined as the constant pace which requires the same xPowerSwim
 * __xPower__ -	xPower is an estimate of the power that you could have maintained for the same physiological 'cost' if your power output had been perfectly constant, similar to NP.
 * __xPower_Swim__ -	Swimming power normalized for variations in speed as defined by Dr. Skiba in the SwimScore algorithm
-
-
-# User Metrics
-
-We have introduced the ability to define your own metrics, by writing code to perform calculations against a workout. The user defines some named expressions (user functions) that are called on certain conditions:
-
-* init { } is called to initialise any variables before working with the ride
-* relevant { } is called to check if  this metric is relevant for the ride
-* sample { } is called for every sample in the ride
-* value { } is called at the end to get the metric value
-* count { } is called at the end to get the count to use when aggregating averages
-
-In 3.5 we also added the following user metric functions, useful when working with intervals:
-* before { } is called for every sample before an interval starts
-* after { } is called for every sample after an interval starts
-
-All the named functions are optional, but if no value { } function is defined the metric will always be zero.
-
 
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
