@@ -971,6 +971,8 @@ weekdate
 banister
 besttime
 estimate
+isRun
+isSwim
 meanmax
 measure
 measures
@@ -1168,6 +1170,25 @@ Returns the first ```count``` elements in the vector passed. Useful when looking
 # get first 20 minutes (1200 seconds)
 mmpdata <- head(meanmax(POWER), 1200);
 ```
+
+### isRun
+
+This is a symbol, rahter than a function. It returns non-zero if the activity is a Run. This is determined from the ```Sport``` metadata field and the presence of Garmin running metrics or data in the activity. See also: ```isSwim```.
+
+e.g:
+```
+if (isRun || isSwim) {
+   # use speed not power values
+   xx <- metrics(xPace);
+} else {
+   # use power values
+   xx <- metrics(BikeScore);
+}
+```
+
+### isSwim
+
+This is a symbol, rather than a function. It returns non-zero value if the activity is a Swim. This is determined from the ```Sport`` metadata field. See also: ```isRun```.
 
 ### isinf(v)
 
