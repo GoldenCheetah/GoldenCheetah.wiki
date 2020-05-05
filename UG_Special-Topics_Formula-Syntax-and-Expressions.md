@@ -339,6 +339,21 @@ c<-a[i>4]
 # c now contains [6,7,8,9,10] remember index starts at 0
 ```
 
+### Nozero using filtering
+
+A really common need is to filter out zero values, you'd probably expect a function called ```nozero``` to do this for you. But in fact, you can already do this (or more complex filtering) using the selection filtering described above. For example:
+
+```
+# get metric and date vectors
+dates <- metric(date);
+values <- metric(BikeStress);
+
+# use x and i to reference across vectors 
+# so we can remove zero values
+dates <- dates[values[i] > 0];
+values <- values[x>0]
+```
+
 ### Chopping vectors with mid(), head() and tail()
 
 To get a section of a vector you can use ```mid(v, pos, count)```, ```head(v, count)``` and ```tail(v, count)```, where v is a vector. Of course these could easily be replaced with a selection above, but for more readable code, and ultimately convenience, these functions help you get sections of a vector. Here are some examples:
