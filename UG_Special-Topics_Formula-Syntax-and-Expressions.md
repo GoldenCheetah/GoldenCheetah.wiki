@@ -1385,7 +1385,7 @@ Outputs onto the console, helpful for debugging programs and seeing what the con
 
 ### remove(vector, pos, count) - since v3.6
 
-Remove elements from the ```vector``` starting at position ```pos`` (indexes start at 0), removing ```count``` elements. See also: ```append()```.
+Remove elements from the ```vector``` starting at position ```pos``` (indexes start at 0), removing ```count``` elements. See also: ```append()```.
 
 ### rep(v, count) - since v3.6
 
