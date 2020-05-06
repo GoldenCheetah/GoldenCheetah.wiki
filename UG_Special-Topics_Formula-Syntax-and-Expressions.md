@@ -836,6 +836,29 @@ fit<- lr(time, work);
 # fit[0] is now a rough estimate of Critical Power, fit[1] is an estimate of W'
 ```
 
+### Multiple linear regression with mlr()
+
+The ```mlr(yvector, xvector1 .. xvectorn)``` function will perform a multiple linear regression and calculate the coefficients (beta) for each predictor (xvector1 thru xvectorn). The coefficients are returned as a vector. At present the chi-squared and covariance matrix is calculated internally and discarded, this may be fixed in future releases.
+
+One use of ```mlr()``` when working with sports data is to use a combination of metrics to make predictions e.g. to estimate HR based TRIMP when HR data is not available. In this case the coefficients would be calculated from data where power and HR data is available and use to estimate TRIMP where power but no HR data is available.
+
+e.g.
+```
+# get trimp and some predictors; work, duration and distance
+trimp <- metrics(TRIMP);
+work <- metrics(work);
+duration <- metrics(Duration);
+distance <- metrics(Distance);
+
+# calculate coeff when trimp is available
+coef <- mlr(trimp[x>0], work[trimp[i]>0], duration[trimp[i]>0], distance[trimp[i]>0]);
+
+# now apply when trimp isn't available
+ptrimp <- sapply(trimp, x > 0 ? x : coeff[0]*work[i] + coeff[1]*duration[i] + coeff[2] * distance[i]);
+
+# ptrimp now contains a mix of metrics computed from HR and metrics predicted using coefficients
+```
+
 ### OLS Model Fitting with lm()
 
 The ```lm(formula, xdata, ydata)``` function can be used to perform an ordinary least squares fit for any non-linear model using the Levenberg-Marqaurdt algorithm. It takes three parameters; 
@@ -945,6 +968,7 @@ lr
 max
 mean
 min
+mlr
 round
 sin
 sinh
@@ -1334,6 +1358,10 @@ Returns the minimum value for the values passed, you can pass multiple vectors o
 a<-min(1,2,3,c(4,5,6));
 # a contains 1
 ```
+
+### mlr(yv, xv1 .. xvn) - since v3.6
+
+The ```mlr(yvector, xvector1 .. xvectorn)``` function will perform a multiple linear regression and calculate the coefficients (beta) for each predictor (xvector1 thru xvectorn). The coefficients are returned as a vector. At present the chi-squared and covariance matrix is calculated internally and discarded, this may be fixed in future releases.
 
 ### month(dates) - since v3.6
 
