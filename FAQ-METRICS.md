@@ -156,7 +156,7 @@ If you want to use a power based stress metric when power data is present, but a
 If you prefer TSS/BikeStress instead of BikeScore, a similar logic can be setup in a total type Custom Metric with this formula:
 ```
 {
-    value { BikeStress>0 ? BikeStress : TRIMP_Zonal_Points; }
+    value { BikeStress ?: TRIMP_Zonal_Points; }
 }
 ```
 
