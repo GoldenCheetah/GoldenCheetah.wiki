@@ -846,15 +846,17 @@ e.g.
 ```
 # get trimp and some predictors; work, duration and distance
 trimp <- metrics(TRIMP);
+constant <- rep(1, length(trimp)); # the constant term or intercept
 work <- metrics(work);
 duration <- metrics(Duration);
 distance <- metrics(Distance);
 
 # calculate coeff when trimp is available
-coef <- mlr(trimp[x>0], work[trimp[i]>0], duration[trimp[i]>0], distance[trimp[i]>0]);
+coef <- mlr(trimp[x>0], constant[trimp[i]>0], work[trimp[i]>0], duration[trimp[i]>0], distance[trimp[i]>0]);
 
-# now apply when trimp isn't available
-ptrimp <- sapply(trimp, x > 0 ? x : coeff[0]*work[i] + coeff[1]*duration[i] + coeff[2] * distance[i]);
+# now apply when trimp isn't available, remember the formula is of the form
+# y = c1 + c2x1 + c3x2 + c4x3
+ptrimp <- sapply(trimp, x > 0 ? x : coeff[0] + coeff[1]*work[i] + coeff[2]*duration[i] + coeff[3] * distance[i]);
 
 # ptrimp now contains a mix of metrics computed from HR and metrics predicted using coefficients
 ```
