@@ -1319,10 +1319,10 @@ Returns the long term stress value (from the PMC concept called ```CTL```) for t
 
 ### match(v1, v2) - since v3.6
 
-This returns an index of values; for each value in vector ```v1``` it will return the index into the first element in vector ```v2`` that matches. if no match is found no entry will be added to the returned index.
+This returns an index of values; for each value in vector ```v1``` it will return the index into the first element in vector ```v2`` that matches. Elements that are not in ```v2``` are ignored.
 
 ```
-a <- c(4,6,9);
+a <- c(4,6,11,9);
 b <- c(1,2,3,4,5,6,7,8,9);
 d <- match(a,b);
 # d now contains 3,5,8 since indexes start from 0
