@@ -354,6 +354,17 @@ dates <- dates[values[i] > 0];
 values <- values[x>0]
 ```
 
+### Matching vectors with match()
+
+To check if elements in one vector are present in another we can use ```match(vector1, vector2)```. This returns an index of values; for each value in vector1 it will return the index into vector2 if there. if the element in vector1 is not found in vector2 no entry will be added to the returned index.
+
+```
+a <- c(4,6,9);
+b <- c(1,2,3,4,5,6,7,8,9);
+d <- match(a,b);
+# d now contains 3,5,8 since indexes start from 0
+```
+
 ### Chopping vectors with mid(), head() and tail()
 
 To get a section of a vector you can use ```mid(v, pos, count)```, ```head(v, count)``` and ```tail(v, count)```, where v is a vector. Of course these could easily be replaced with a selection above, but for more readable code, and ultimately convenience, these functions help you get sections of a vector. Here are some examples:
@@ -992,6 +1003,7 @@ cumsum
 head
 length
 lowerbound
+match
 mid
 remove
 rep
@@ -1304,6 +1316,17 @@ yy <- c((10*fit[0])+fit[1], (120*fit[0])+fit[1]);
 ### lts(expression)
 
 Returns the long term stress value (from the PMC concept called ```CTL```) for the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```.
+
+### match(v1, v2) - since v3.6
+
+This returns an index of values; for each value in vector ```v1``` it will return the index into the first element in vector ```v2`` that matches. if no match is found no entry will be added to the returned index.
+
+```
+a <- c(4,6,9);
+b <- c(1,2,3,4,5,6,7,8,9);
+d <- match(a,b);
+# d now contains 3,5,8 since indexes start from 0
+```
 
 ### max(v, ...)
 
