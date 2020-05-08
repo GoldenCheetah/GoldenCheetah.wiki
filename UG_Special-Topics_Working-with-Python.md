@@ -154,6 +154,12 @@ __[Trends](#trends)__
 * GC.seasonIntervals(type="", compare=False) to get metrics for all intervals
 * GC.seasonMeasures(all=False, group="Body") to get Daily measures (Body and Hrv available for v3.5)
 
+__[Charts](#charts)__
+* GC.setChart(...) to setup chart basics
+* GC.addCurve(...) to add a curve to the chart
+* GC.setAxis(...) to control axis settings
+* GC.annotate(...) to add an annotation to the chart
+
 # Basics
 
 All methods to access and work with GC objects and data within a Python chart are prefixed with "GC." this is to ensure there is no namespace clash with other packages you may have installed. There are a number of methods available as listed below.
@@ -1146,6 +1152,46 @@ print(pd.DataFrame(hrv))
 
 [84 rows x 9 columns]
 ```
+
+# Charts
+
+From version 3.6 onwards you can now plot into an interactive chart withing goldencheetah. This allows the user to interact with data points and axes as well as annotate. The overall user experience reflects the rest of goldencheetah and provides a more natural way for users to work. We strongly recommend that you develop new charts using this and avoid plotting using the web page.
+
+In general terms, the API for working with charts should be called in sequence;
+* ```GC.setChart(..)``` to define the kind of chart and basic settings first
+* ```GC.addCurve(..)``` to add data to the chart with implicit axis names
+* ```GC.annotate(..)``` to add other kinds of data to the chart
+* ```GC.setAxis(..)``` at the end to configure the axes used by the curves
+
+__NOTE:__ Most crucially, you must call setAxis(..) AFTER adding all the curves.
+
+### GC.setChart(..)
+
+GC.setChart(title, type, animate, legpos, stack, orientation)
+
+TODO
+
+### GC.addCurve(..)
+
+GC.addCurve (name, xseries, yseries, xname, yname, min, max, labels, colors, line, symbol, size, color, opacity, opengl, legend, datalabels)
+
+TODO
+
+### GC.setAxis(..)
+
+GC.setAxis(name, visible, min, max, type, labelcolor, color, log)
+
+TODO
+
+### GC.annotate(..)
+
+GC.annotate(type, series, strings)
+
+TODO
+
+## Example:
+
+TODO
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
