@@ -580,6 +580,26 @@ b<- a-365;
 # b now contains 43465
 ```
 
+### ```today``` and ```Date```
+
+When working with an activity or perhaps when writing a user metric, its useful to know about the date of the activity or what today's date is. The two builtin variables ```today``` and ```Date``` provide this. ```today``` unsurprisingly gives today's date, whilst ```Date``` is the date of the activity. So in activity view and when writing a user metric ```Date``` is available to you. If you are on trends view then you will instead be working with a date range (see below).
+
+```
+# when working with user metrics, get last 90 days values
+bs <- metrics(BikeStress, Date-90);
+```
+
+### Season daterange
+
+The function ```daterange(start|stop)``` will return the currently selected date range. When calling functions like ```measures``` or ```metrics``` the currently selected date range is automatically honored. But if you want to work differently or need to calculate the length of the current season then this function will help. e.g.
+
+```
+# calculate season duration in days
+days <- daterange(stop) - daterange(start);
+```
+
+__NOTE:__ The season ```All Dates``` is automatically created and ranges from the first to the last activity available.
+
 ### Days since, Weeks since, Months since
 
 Dates are stored internally as days since 1900/01/01. We can use ```week(date)``` to convert a date from days since 1900/01/01 to weeks since 1900/01/01. This is useful for grouping by weeks. To convert back to a date we can use ```weekdate(week)``` to get the date for the start of that week.
