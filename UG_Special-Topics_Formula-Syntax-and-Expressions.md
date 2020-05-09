@@ -341,7 +341,7 @@ c<-a[i>4]
 
 ### Nozero using filtering
 
-A really common need is to filter out zero values, you'd probably expect a function called ```nozero``` to do this for you. But in fact, you can already do this (or more complex filtering) using the selection filtering described above. For example:
+A really common need is to filter out zero values, you can already do this (or more complex filtering) using the selection filtering described above. For example:
 
 ```
 # get metric and date vectors
@@ -353,6 +353,16 @@ values <- metric(BikeStress);
 dates <- dates[values[i] > 0];
 values <- values[x>0]
 ```
+
+### Filtering out zeroes with the nozero()
+
+Although it's relatively simple to filter out zero values using ```sapply``` there is also a convenience function called ```nozero(v1)``` that will return an index of all non-zero values in v1. e.g.
+
+```
+a <- c(1,2,3,0,5,6,0,8,9,10);
+nz <- nozero(a)
+# nz contains [ 0, 1, 2, 4, 7, 8, 9 ] remember indexes start at 0
+``` 
 
 ### Matching vectors with match()
 
@@ -1023,6 +1033,7 @@ cumsum
 head
 length
 lowerbound
+nozero
 match
 mid
 remove
@@ -1446,6 +1457,16 @@ For the passed date value (vector or single value) converts from days since 1900
 ### monthdate - since v3.6
 
 For the passed month value (vector or single value) converts from months since 1900/01/01 to days since 1900/01/01. See also ```month()```.
+
+### nozero(v) - since 3.6
+
+nozero(v1) returns a vector of indexes into v1 for non-zero values. Whilst it is possible to do this with sapply() this convenience function is faster - and is useful since this use-case is common.
+
+```
+a <- c(1,2,3,0,5,6,0,8,9,10);
+nz <- nozero(a)
+# nz contains [ 0, 1, 2, 4, 7, 8, 9 ] remember indexes start at 0
+``` 
 
 ### pmc(symbol, stress|lts|sts|sb|rr|date) - since v3.6
 
