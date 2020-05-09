@@ -1047,6 +1047,7 @@ weekdate
 ### Sports Data and Models
 banister
 besttime
+Device
 estimate
 isRide
 isRun
@@ -1227,6 +1228,10 @@ Retrieves the ```start``` or ```stop``` of the currently selected date range. Fo
 Relevant when iterating over activities, this will retrieve the interna GC estimate for a model parameter for the date of the activity being worked on. As at v3.5 the model can be one of: ```cp2```, ```cp3```, ```WS``` or ```Ext``` for the Critical Power 2 and 3 parameter models, Ward-Smith and the Extended GC model respectively.
 
 The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```. 
+
+### Device
+
+Returns a string describing the device the activity was recorded with. This is typically the bike computer or sports watch device rather than sensor details (such as power meter or foot-pod).
 
 ### exists("symbol") - since v3.6
 
