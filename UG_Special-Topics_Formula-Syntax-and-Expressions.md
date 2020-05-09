@@ -393,7 +393,7 @@ e<-mid(a,2,3);
 
 ### Simple vectorised functions
 
-There are a few functions that will be useful when working with vectors and they do as you would expect; these include ```sum(v)```, ```mean(v)```, ```max(v)```, ```min(v)```, ```count(v)``` and ```length(v)``` which respectively do pretty much what you would expect. Here are some examples:
+There are a few functions that will be useful when working with vectors and they do as you would expect; these include ```sum(v)```, ```mean(v)```, ```mode(v)```, ```median(v)```, ```max(v)```, ```min(v)```, ```count(v)``` and ```length(v)``` which respectively do pretty much what you would expect. Here are some examples:
 
 ```
 a<-c(1,2,3,4,5);
@@ -1036,8 +1036,10 @@ log10
 lr
 max
 mean
+median
 min
 mlr
+mode
 round
 sin
 sinh
@@ -1455,6 +1457,10 @@ Returns the value for the current activity; where group is one of ```"Body"``` o
 
 As above but returns a vector of values for the measure for the current date range in trends view. You can additionally pass the field "date" to get the dates of the measures. At present it is no possible to distinguish between measures taken on a specific date with the continued (non-interpolated) values.
 
+### median(v ...) - since v3.6
+
+Returns the median value for the values passed, you can pass multiple vectors or values. The values do not have to be sorted.
+
 ### metrics(symbol|date [,start [,stop]]) - since v3.6
 
 Returns a vector of values for the ```symbol``` specified. If no start/stop is supplied it uses the currently selected date range, otherwise start thru today or start till stop. e.g.:
@@ -1480,6 +1486,10 @@ a<-min(1,2,3,c(4,5,6));
 ### mlr(yv, xv1 .. xvn) - since v3.6
 
 The ```mlr(yvector, xvector1 .. xvectorn)``` function will perform a multiple linear regression and calculate the coefficients (beta) for each predictor (xvector1 thru xvectorn). The coefficients are returned as a vector. At present the chi-squared and covariance matrix is calculated internally and discarded, this may be fixed in future releases.
+
+### mode(v ...) - since v3.6
+
+Returns the mode value for the values passed, you can pass multiple vectors or values. The values do not have to be sorted.
 
 ### month(dates) - since v3.6
 
