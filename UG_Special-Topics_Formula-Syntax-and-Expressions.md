@@ -580,9 +580,9 @@ b<- a-365;
 # b now contains 43465
 ```
 
-### ```today``` and ```Date```
+### today and Date
 
-When working with an activity or perhaps when writing a user metric, its useful to know about the date of the activity or what today's date is. The two builtin variables ```today``` and ```Date``` provide this. ```today``` unsurprisingly gives today's date, whilst ```Date``` is the date of the activity. So in activity view and when writing a user metric ```Date``` is available to you. If you are on trends view then you will instead be working with a date range (see below).
+When working with an activity or perhaps when writing a user metric, its useful to know about the date of the activity or what today's date is. The two built-in variables ```today``` and ```Date``` provide this. ```today``` unsurprisingly gives today's date, whilst ```Date``` is the date of the activity. So in activity view and when writing a user metric ```Date``` is available to you. If you are on trends view then you will instead be working with a date range (see below).
 
 ```
 # when working with user metrics, get last 90 days values
