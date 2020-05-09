@@ -354,13 +354,13 @@ dates <- dates[values[i] > 0];
 values <- values[x>0]
 ```
 
-### Filtering out zeroes with the nozero()
+### Filtering out zeroes with the nonzero()
 
-Although it's relatively simple to filter out zero values using ```sapply``` there is also a convenience function called ```nozero(v1)``` that will return an index of all non-zero values in v1. e.g.
+Although it's relatively simple to filter out zero values using ```sapply``` there is also a convenience function called ```nonzero(v1)``` that will return an index of all non-zero values in v1. e.g.
 
 ```
 a <- c(1,2,3,0,5,6,0,8,9,10);
-nz <- nozero(a)
+nz <- nonzero(a)
 # nz contains [ 0, 1, 2, 4, 7, 8, 9 ] remember indexes start at 0
 ``` 
 
@@ -1033,7 +1033,7 @@ cumsum
 head
 length
 lowerbound
-nozero
+nonzero
 match
 mid
 remove
@@ -1458,13 +1458,13 @@ For the passed date value (vector or single value) converts from days since 1900
 
 For the passed month value (vector or single value) converts from months since 1900/01/01 to days since 1900/01/01. See also ```month()```.
 
-### nozero(v) - since 3.6
+### nonzero(v) - since 3.6
 
-nozero(v1) returns a vector of indexes into v1 for non-zero values. Whilst it is possible to do this with sapply() this convenience function is faster - and is useful since this use-case is common.
+nonzero(v1) returns a vector of indexes into v1 for non-zero values. Whilst it is possible to do this with sapply() this convenience function is faster - and is useful since this use-case is common.
 
 ```
 a <- c(1,2,3,0,5,6,0,8,9,10);
-nz <- nozero(a)
+nz <- nonzero(a)
 # nz contains [ 0, 1, 2, 4, 7, 8, 9 ] remember indexes start at 0
 ``` 
 
