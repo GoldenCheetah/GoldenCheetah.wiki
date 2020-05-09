@@ -580,9 +580,9 @@ b<- a-365;
 # b now contains 43465
 ```
 
-### today and Date
+### today, Date and Current
 
-When working with an activity or perhaps when writing a user metric, its useful to know about the date of the activity or what today's date is. The two built-in variables ```today``` and ```Date``` provide this. ```today``` unsurprisingly gives today's date, whilst ```Date``` is the date of the activity. So in activity view and when writing a user metric ```Date``` is available to you. If you are on trends view then you will instead be working with a date range (see below).
+When working with an activity or perhaps when writing a user metric, its useful to know about the date of the activity or what today's date is. The two built-in variables ```today``` and ```Date``` provide this. ```today``` unsurprisingly gives today's date, whilst ```Date``` is the date of the activity. So in activity view and when writing a user metric ```Date``` is available to you. If you are on trends view then you will instead be working with a date range (see below). As an edge case you may occasionally want to know the date of the currently selected activity, this is available in the ```Current``` built-in variable.
 
 ```
 # when working with user metrics, get last 90 days values
@@ -1035,6 +1035,7 @@ uniq
 which
 
 ### Date and Time
+Current
 Date
 daterange
 month
@@ -1202,6 +1203,10 @@ Returns the number of elements in a variable or list of variables, if it is a ve
 ### cumsum(v) - since v3.6
 
 Returns a cumulative sum for the passed vector.
+
+### Current
+
+Returns the date of the currently selected activity on the activity view. Depending upon the context this may or may not be available in ```Date```. Use with caution. See also: ```Date```, ```today``` and ```daterange```.
 
 ### curve(series, x|y|z|d|t) - since v3.6
 
