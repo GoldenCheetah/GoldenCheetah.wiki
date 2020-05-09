@@ -1048,8 +1048,10 @@ weekdate
 banister
 besttime
 estimate
+isRide
 isRun
 isSwim
+isXTrain
 meanmax
 measure
 measures
@@ -1260,9 +1262,13 @@ Returns the first ```count``` elements in the vector passed. Useful when looking
 mmpdata <- head(meanmax(POWER), 1200);
 ```
 
+### isRide
+
+Will evaluation to true if the activity is a bike ride. Uses the ```Sport``` field and the presence of cycling related data series (e.g. Garmin Cycling Metrics).
+
 ### isRun
 
-This is a symbol, rahter than a function. It returns non-zero if the activity is a Run. This is determined from the ```Sport``` metadata field and the presence of Garmin running metrics or data in the activity. See also: ```isSwim```.
+This is a symbol, rather than a function. It returns non-zero if the activity is a Run. This is determined from the ```Sport``` metadata field and the presence of Garmin running metrics or data in the activity. See also: ```isSwim```.
 
 e.g:
 ```
@@ -1278,6 +1284,10 @@ if (isRun || isSwim) {
 ### isSwim
 
 This is a symbol, rather than a function. It returns non-zero value if the activity is a Swim. This is determined from the ```Sport`` metadata field. See also: ```isRun```.
+
+## isXTRain
+
+Returns true if the activity is not a Bike, Run or Swim.
 
 ### isinf(v)
 
