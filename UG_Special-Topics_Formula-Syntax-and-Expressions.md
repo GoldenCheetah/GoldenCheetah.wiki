@@ -1115,7 +1115,7 @@ Will aggregate ```vector```, grouping by the vector ```by``` (which will be repe
 
 ### annotate(type, parms) - since v3.6
 
-Add an annotation to the chart. At present this only suppoerts a type ```label```, where the remaining parameters passed are treated as texts and numbers, which will be concatenated together to make a label. The label is then shown at the top of a chart.
+Add an annotation to the chart. At present this only supports a type ```label```, where the remaining parameters passed are treated as texts and numbers, which will be concatenated together to make a label. The label is then shown at the top of a chart.
 
 This is only meaningful in a user chart, an example might be:
 
