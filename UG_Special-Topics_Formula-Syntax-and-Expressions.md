@@ -798,6 +798,32 @@ peakmmp <- mmp[efforts];
 peaksecs <- secs[efforts];
 # peakmmp and peaksecs now contain the x,y values for plotting peak efforts
 ```
+
+### Working with distributions
+
+Access to precomputed distributions of the main data series is made possible via the ```dist()``` function.
+It accepts two parameters ```dist(series, data|bins)```. ```series``` is one of the usual data series; ```HEARTRATE```, ```POWER``` etc, whilst ```data``` will return the duration spent in a particular bin, and ```bins``` will use the actual bins. You could then plot a distribution like this, in  user chart:
+
+```
+{
+finalise {
+    # basic distribution
+    yy <- dist(POWER, data);
+    xx <- dist(POWER, bins);
+
+    # time spent at zero value
+    yy[0] <- 0;
+
+    # remove all empty bins
+    nz <- nonzero(yy);
+}
+
+x { xx[nz]; }
+y { smooth(yy[nz], ewma, 0.1); }
+
+}
+```
+
 ### Accessing HRV and Body Measurements
 
 Access to body measurements and HRV data is performed via the ```measure``` and ```measures``` functions.
@@ -1059,6 +1085,7 @@ weekdate
 banister
 besttime
 Device
+dist
 estimate
 isRide
 isRun
@@ -1233,6 +1260,10 @@ Is a built-in variable that holds the date of the current activity. This is only
 ### daterange(start|stop)
 
 Retrieves the ```start``` or ```stop``` of the currently selected date range. For the ```All Dates``` season it will return the date of the first activity available, or the last. See also: ```Date``` and ```today```.
+
+### dist(SERIES, data|bins) - since v3.6
+
+Returns vectors of the series data in bins (duration) or the actual bins.
 
 ### estimate(model, (cp|ftp|w'|pmax|x))
 
