@@ -1035,8 +1035,11 @@ uniq
 which
 
 ### Date and Time
+Date
+daterange
 month
 monthdate
+today
 week
 weekdate
 
@@ -1203,6 +1206,14 @@ Returns a cumulative sum for the passed vector.
 ### curve(series, x|y|z|d|t) - since v3.6
 
 Fetch the computed values for another curve on a user chart. The series will need to have already been computed. This is useful to avoid recomputing data in a user chart which may have been computationally expensive, e.g. fitting a model and producting a prediction.
+
+### Date
+
+Is a built-in variable that holds the date of the current activity. This is only valid when working with activities in user metrics and the ```activity {}``` function when iterating. See also: ```daterange()``` and ```today```.
+
+### daterange(start|stop)
+
+Retrieves the ```start``` or ```stop``` of the currently selected date range. For the ```All Dates``` season it will return the date of the first activity available, or the last. See also: ```Date``` and ```today```.
 
 ### estimate(model, (cp|ftp|w'|pmax|x))
 
@@ -1552,6 +1563,10 @@ The hyperbolic tan operation is performed for the value or vector passed. Return
 ### tests()
 
 Returns the number of performance tests that have been marked in the activity. Useful for finding activities that are relevant for performace modelling.
+
+### Today
+
+Returns the current date as of now. Be cautious when using this since you are likely more interested in the date range or date of the activity. It is quite rare to actually need to know today's date. See also: ```Date``` and ```daterange()```.
 
 ### uniq(vector1 .. vectorn) - since v3.6
 
