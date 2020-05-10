@@ -799,6 +799,26 @@ peaksecs <- secs[efforts];
 # peakmmp and peaksecs now contain the x,y values for plotting peak efforts
 ```
 
+### Generating a mean maximal curve from other data
+
+You can call the ```meanmax()``` function two vectors; ```time``` and ```value```. This data will be used to generate a mean-maximal curve. The supplied data should be in 1s increments and the y values should not be negative. The data will be corrected if this is not the case; negative y values will be truncated to 0 and the data will linearly interpolated to guarantee 1s intervals.
+
+Since the mean-max algorithm has been optimized for integer arithmetic, the y-values will only be calculated to 3 decimal places of precision. Here is an example activity chart, generating MMP data using this approach:
+
+```
+{
+    finalise {
+        xx <- samples(SECS);
+        yy <- samples(POWER);
+        yy <- meanmax(xx,yy);
+        xx <- seq(1,length(yy),1);
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
+
 ### Working with peak values for a specific duration
 
 Whilst the ```meanmax()``` function above will return a mean-maximal curve, we also want to look at specific durations and plot or track how the peak values are changing over time. To do this we use the ```best()``` and ```bests()``` functions.
@@ -1500,6 +1520,26 @@ Will return a vector of mean maximal values from 1s onwards, in 1 second increme
 The ```efforts``` series returns a set of indexes into the power mean maximal data for peaks filtered by date, removing averaging tails and filtering by power index. This is to remove data that is provably sub-maximal (to avoid low-bias when fitting power duration models).
  
 When used on in the trends view it returns an array for the entire date range, on activities view it returns for the currently selected ride.
+
+### meanmax(time, yvalue)
+
+You can call the ```meanmax()``` function with two vectors as parameters. This data will be used to generate a mean-maximal curve. The supplied ```time``` vector should be in 1s increments and the ```yvalues``` should not be negative. The data will be corrected if this is not the case; negative y values will be truncated to 0 and the data will linearly interpolated to guarantee 1s time intervals.
+
+The returned values will only be calculated to 3 decimal places of precision. Here is an example activity chart, generating MMP data using this approach:
+
+```
+{
+    finalise {
+        xx <- samples(SECS);
+        yy <- samples(POWER);
+        yy <- meanmax(xx,yy);
+        xx <- seq(1,length(yy),1);
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
 
 ### measure(group, field)
 
