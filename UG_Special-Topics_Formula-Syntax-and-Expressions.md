@@ -610,6 +610,16 @@ days <- daterange(stop) - daterange(start);
 
 __NOTE:__ The season ```All Dates``` is automatically created and ranges from the first to the last activity available.
 
+### using daterange(...) as a closure
+
+One other use for ```daterange()``` is to set a date range for a specific expression; daterange(start, stop, expression) where ```start``` and ```stop``` are dates.
+
+For example, the ```measures``` function doesn't support providing a date range to use, instead it uses the currently selected date range. In this case we can override this:
+
+```
+# override the date range selection
+weight <- daterange("2020/01/01", "2020/05/01", measures("Body", "WeightKg"));
+```
 ### Days since, Weeks since, Months since
 
 Dates are stored internally as days since 1900/01/01. We can use ```week(date)``` to convert a date from days since 1900/01/01 to weeks since 1900/01/01. This is useful for grouping by weeks. To convert back to a date we can use ```weekdate(week)``` to get the date for the start of that week.
@@ -1335,9 +1345,19 @@ Is a built-in variable that holds the date of the current activity. This is only
 
 Retrieves the ```start``` or ```stop``` of the currently selected date range. For the ```All Dates``` season it will return the date of the first activity available, or the last. See also: ```Date``` and ```today```.
 
+### daterange(from, to, expression) - since v3.6
+
+Runs the ```expression``` setting the selected date range from ```from``` to ```to```. Any function that works with the trend view date range selection will honour this.
+
+e.g:
+```
+dist <- daterange(Today-30, Today, dist(POWER, data));
+bins <- daterange(Today-30, Today, dist(POWER, bins));
+```
+
 ### dist(SERIES, data|bins) - since v3.6
 
-Returns vectors of the series data in bins (duration) or the actual bins.
+Returns vectors of the series data in bins (duration) or the actual bins. On activity view it will return the distribution for the currently selected activity, on the trends view it will return for the currently selected season.
 
 ### estimate(model, (cp|ftp|w'|pmax|x))
 
