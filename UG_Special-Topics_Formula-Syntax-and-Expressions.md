@@ -799,6 +799,34 @@ peaksecs <- secs[efforts];
 # peakmmp and peaksecs now contain the x,y values for plotting peak efforts
 ```
 
+### Working with peak values for a specific duration
+
+Whilst the meanmax function above will return a meanmaximal curve, we also want to look at specific durations and plot or track how the peak values are changing over time. To do this we use the ```best()``` and ```bests()``` functions.
+
+The ```best()``` function returns a single value for the current ride, so useful in a user metric or when we are iterating in the ```activity()``` function on a user chart. We can get the peak 5min power for the current ride with ```best(POWER, 300)```.
+
+Alternatively the ```bests()``` function returns a vector of values for the current date range, so is useful when we want to retrieve data to plot trends, or want to manipulate the data in some way. We can also (optionally) pass a date range to control the values returned independently of the currently selected date range.
+
+Here is an example from a user chart that plots peak 5 minute power for 2020;
+```
+{
+
+    finalise {
+        # if we only wanted the current date range
+        # xx <- bests(date);
+        # yy <- bests(POWER, 300);
+
+        # but we insist on working explicitly with data from 2020 only
+        xx <- bests(date, "2020/01/01", "2020/12/31");
+        yy <- bests(POWER, 300, "2020/01/01", "2020/12/31");
+        z <- nonzero(yy);
+    }
+
+    x { xx[z]; }
+    y { yy[z]; }
+}
+```
+
 ### Working with distributions
 
 Access to precomputed distributions of the main data series is made possible via the ```dist()``` function.
@@ -1085,6 +1113,8 @@ weekdate
 
 ### Sports Data and Models
 banister
+best
+bests
 besttime
 Device
 dist
@@ -1201,6 +1231,28 @@ A worked example looks like this:
 cp <- banister(BikeStress, PowerIndex, cp);
 ```
 
+### best(SERIES, duration)
+
+Returns the peak value for the given SERIES and duration for the *current* activity.
+
+### bests(SERIES|date, [duration] [,start ,[stop] ]) - since v3.6
+
+Returns a vector of the peak values for the given ```SERIES``` and ```duration``` (in seconds) for the currently selected date range, or optionally provided ```start``` and ```stop``` dates. When retreiving the dates no duration is required. An example from a user chart plotting peak 5minute power:
+
+```
+{
+
+    finalise {
+        xx <- bests(date);
+        yy <- bests(POWER,300);
+        z <- nonzero(yy);
+    }
+
+    x { xx[z]; }
+    y { yy[z]; }
+}
+```
+ 
 ### besttime(distance)
 
 Returns the best time in seconds for covering the distance as passed (in kilometers). Particularly useful for running you might use besttime(10) to get your 10k PB, or for cycling TT perhaps besttime(40) for a 25 mile TT.
