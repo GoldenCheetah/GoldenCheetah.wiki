@@ -1513,13 +1513,26 @@ a<-mean(1,2,3,c(4,5,6));
 # a contains 3.5
 ```
 
-### meanmax(POWER|WPK|HR|CADENCE|SPEED|date|efforts)
+### meanmax(POWER|WPK|HR|CADENCE|SPEED|date|efforts [,start,stop]) - since v3.6
 
 Will return a vector of mean maximal values from 1s onwards, in 1 second incremements. Element 0 represents the mean maximal value for 1 second. The parameter passed represents the data series we require or the dates for each maximal effort if using ```date```.
 
 The ```efforts``` series returns a set of indexes into the power mean maximal data for peaks filtered by date, removing averaging tails and filtering by power index. This is to remove data that is provably sub-maximal (to avoid low-bias when fitting power duration models).
  
-When used on in the trends view it returns an array for the entire date range, on activities view it returns for the currently selected ride.
+When used on in the trends view it returns an array for the entire date range, on activities view it returns for the currently selected ride. If you want to retrieve a meanmaximal curve for a specific date range you can optionally pass that in ```start``` and ```stop```. 
+
+Plotting the last 90 days MMP for the currently selected ride in activity view:
+```
+{
+    finalise {
+        yy <- meanmax(POWER, Date-90, Date);
+        xx <- seq(1, length(yy), 1);
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
 
 ### meanmax(time, yvalue)
 
