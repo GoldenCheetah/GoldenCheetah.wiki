@@ -801,7 +801,7 @@ peaksecs <- secs[efforts];
 
 ### Working with peak values for a specific duration
 
-Whilst the meanmax function above will return a meanmaximal curve, we also want to look at specific durations and plot or track how the peak values are changing over time. To do this we use the ```best()``` and ```bests()``` functions.
+Whilst the ```meanmax()``` function above will return a mean-maximal curve, we also want to look at specific durations and plot or track how the peak values are changing over time. To do this we use the ```best()``` and ```bests()``` functions.
 
 The ```best()``` function returns a single value for the current ride, so useful in a user metric or when we are iterating in the ```activity()``` function on a user chart. We can get the peak 5min power for the current ride with ```best(POWER, 300)```.
 
