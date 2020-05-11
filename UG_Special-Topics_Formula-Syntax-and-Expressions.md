@@ -986,7 +986,7 @@ ptrimp <- sapply(trimp, x > 0 ? x : coeff[0] + coeff[1]*work[i] + coeff[2]*durat
 # ptrimp now contains a mix of metrics computed from HR and metrics predicted using coefficients
 ```
 
-Another useful application of ```mlr()``` is to determin a quadratric trend for some data points on a chart. The quadratic equation we all learned at school: ```y = a + bx + cx^2``` can be solved quickly and easily using ```mlr``` since a, b and c are the coefficients from a fit of ```1```, ```x``` and ```x*x```.
+Another useful application of ```mlr()``` is to determine the coefficients for a quadratric trend line for some data points on a chart. The quadratic equation we all learned at school: ```y = a + bx + cx^2``` can be solved quickly and easily using ```mlr()``` since ```a```, ```b``` and ```c``` are the coefficients from a fit of ```1```, ```x``` and ```x*x```.
 
 Here is a trend curve calculated on a user chart:
 ```
