@@ -1680,7 +1680,7 @@ Runs the post-processing (default metadata etc) for activities that match the ex
 
 Outputs onto the console, helpful for debugging programs and seeing what the contents of vectors etc contain.
 
-### quantile(vector, quantiles)
+### quantile(vector, quantiles) - since v3.6
 
 Returns quantile values for the ```vector``` passed. quantiles can be a single value, or vector of values. The quantile is expressed as a value between 0 and 1, where 0.5 would represent the median. Values outside this range are truncated to 0 or 1. For example:
 
