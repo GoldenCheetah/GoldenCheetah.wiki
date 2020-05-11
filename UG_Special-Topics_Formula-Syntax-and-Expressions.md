@@ -1126,6 +1126,7 @@ median
 min
 mlr
 mode
+quantile
 round
 sin
 sinh
@@ -1678,6 +1679,16 @@ Runs the post-processing (default metadata etc) for activities that match the ex
 ### print(expression)
 
 Outputs onto the console, helpful for debugging programs and seeing what the contents of vectors etc contain.
+
+### quantile(vector, quantiles)
+
+Returns quantile values for the ```vector``` passed. quantiles can be a single value, or vector of values. The quantile is expressed as a value between 0 and 1, where 0.5 would represent the median. Values outside this range are truncated to 0 or 1. For example:
+
+```
+pdata <- samples(POWER);
+quartiles <- quantile(pdata, seq(0,1,0.25));
+median <- quantile(pdata, 0.5);
+```
 
 ### remove(vector, pos, count) - since v3.6
 
