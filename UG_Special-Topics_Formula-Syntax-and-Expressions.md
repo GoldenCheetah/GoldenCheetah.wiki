@@ -1345,6 +1345,11 @@ Is a built-in variable that holds the date of the current activity. This is only
 
 Retrieves the ```start``` or ```stop``` of the currently selected date range. For the ```All Dates``` season it will return the date of the first activity available, or the last. See also: ```Date``` and ```today```.
 
+```
+# calculate current season duration in days
+days <- daterange(stop) - daterange(start);
+```
+
 ### daterange(from, to, expression) - since v3.6
 
 Runs the ```expression``` setting the selected date range from ```from``` to ```to```. Any function that works with the trend view date range selection will honour this.
