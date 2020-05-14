@@ -1142,6 +1142,7 @@ aggregate
 append
 argsort
 arguniq
+bin
 c
 count
 cumsum
@@ -1315,6 +1316,15 @@ Returns a vector of the peak values for the given ```SERIES``` and ```duration``
 ### besttime(distance)
 
 Returns the best time in seconds for covering the distance as passed (in kilometers). Particularly useful for running you might use besttime(10) to get your 10k PB, or for cycling TT perhaps besttime(40) for a 25 mile TT.
+
+### bin(data, bins) - since v3.6
+
+Returns a vector of the ```data``` binned into ```bins```, any data less than the first bin will be discarded, and data greater than the last bin will be included in the last bin. The returned bin is based upon counts, so will need to be scaled if want duration in seconds.
+
+```
+data <- samples(POWER);
+b <- bins(data, quantiles(data, c(0,0.25,5,0.75,1))) * RECINTSECS;
+```
 
 ### bool(expr) - since v3.6
 
