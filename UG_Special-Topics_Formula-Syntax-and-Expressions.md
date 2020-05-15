@@ -1154,6 +1154,7 @@ match
 mid
 remove
 rep
+rev
 sapply
 seq
 sort
@@ -1707,6 +1708,15 @@ Remove elements from the ```vector``` starting at position ```pos``` (indexes st
 ### rep(v, count) - since v3.6
 
 Returns a vector of ```count``` values repeating the value passed in ```v```. See also: ```seq()```.
+
+### rev(vector) - since v3.6
+
+Returns ```vector``` with its sequence reversed.
+
+```
+a<- rev(c(1,2,3,4);
+# a now contains [ 4, 3, 2, 1 ]
+```
 
 ### round(v)
 
