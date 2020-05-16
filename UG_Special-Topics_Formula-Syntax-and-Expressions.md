@@ -656,8 +656,8 @@ __General Data Series__
 * ```SLOPE``` - in degrees
 * ```TEMPERATURE``` - in centigrade
 * ```BALANCE``` - as a percentage
-* ```WBAL``` - in Joules [only supported in samples()]
-* ```WBALSECS``` - seconds, for plotting with WBAL
+* ```WBAL``` - in Joules __only supported in samples()__
+* ```WBALSECS``` - seconds, __only supported in samples()__
 
 __Garmin specific series__
 * ```LEFTEFFECTIVENESS``` ```RIGHTEFFECTIVENESS``` ```LEFTSMOOTHNESS``` ```RIGHTSMOOTHNESS``` ```SMO2``` ```THB``` 
