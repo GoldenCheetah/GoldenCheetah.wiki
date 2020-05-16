@@ -656,6 +656,8 @@ __General Data Series__
 * ```SLOPE``` - in degrees
 * ```TEMPERATURE``` - in centigrade
 * ```BALANCE``` - as a percentage
+* ```WBAL``` - in Joules [only supported in samples()]
+* ```WBALSECS``` - seconds, for plotting with WBAL
 
 __Garmin specific series__
 * ```LEFTEFFECTIVENESS``` ```RIGHTEFFECTIVENESS``` ```LEFTSMOOTHNESS``` ```RIGHTSMOOTHNESS``` ```SMO2``` ```THB``` 
@@ -679,6 +681,10 @@ As well as the ```samples()``` function these symbols will also resolve to the c
 ```
 __NOTE:__
 The ```samples()``` function will only return samples for the currently selected activity (or more specifically, only for activities that have been opened). This is to avoid accidentally opening every activity if it is used when processing a date range on the trends view.
+
+#### W'bal
+
+The W'bal and w'bal seconds are only available in the samples function (not available in sample) because the calculation of W'bal accounts for gaps in recording and resamples to 1s samples. So, to plot W'bal you can only use the samples function.
 
 ### Accessing Activity metrics
 
@@ -1927,6 +1933,7 @@ The following data streams are available when working with activity data:
 * RIGHTPPPB
 * LEFTPPPE
 * RIGHTPPPE
+* WBAL and WBALSECS - only made available in the ```samples()``` function
 
 # Metric Reference
 
