@@ -684,7 +684,7 @@ The ```samples()``` function will only return samples for the currently selected
 
 ### W'bal
 
-The W'bal and W'bal time are only available in the samples function (not available in sample) because the calculation of W'bal accounts for gaps in recording and resamples to 1s samples. So, to plot W'bal you can only use the samples function (i.e. you cannot access W'bal within the sample function). Use ```WBAL`` and ```WBALSECS``` to access W'bal and W'bal secs.
+The W'bal and W'bal time are only available in the samples function (not available in sample) because the calculation of W'bal accounts for gaps in recording and resamples to 1s samples. So, to plot W'bal you can only use the samples function (i.e. you cannot access W'bal within the sample function). Use ```WBAL``` and ```WBALSECS``` to access W'bal and W'bal secs respectively.
 
 Here is a user series in a user chart:
 ```
