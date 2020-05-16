@@ -682,9 +682,17 @@ As well as the ```samples()``` function these symbols will also resolve to the c
 __NOTE:__
 The ```samples()``` function will only return samples for the currently selected activity (or more specifically, only for activities that have been opened). This is to avoid accidentally opening every activity if it is used when processing a date range on the trends view.
 
-#### W'bal
+### W'bal
 
-The W'bal and w'bal seconds are only available in the samples function (not available in sample) because the calculation of W'bal accounts for gaps in recording and resamples to 1s samples. So, to plot W'bal you can only use the samples function.
+The W'bal and W'bal time are only available in the samples function (not available in sample) because the calculation of W'bal accounts for gaps in recording and resamples to 1s samples. So, to plot W'bal you can only use the samples function (i.e. you cannot access W'bal within the sample function). Use ```WBAL`` and ```WBALSECS``` to access W'bal and W'bal secs.
+
+Here is a user series in a user chart:
+```
+{
+    x { samples(WBALSECS); }
+    y { samples(WBAL)/1000; }
+}
+```
 
 ### Accessing Activity metrics
 
