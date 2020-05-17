@@ -1141,6 +1141,7 @@ min
 mlr
 mode
 quantile
+random
 round
 sin
 sinh
@@ -1713,6 +1714,17 @@ Returns quantile values for the ```vector``` passed. quantiles can be a single v
 pdata <- samples(POWER);
 quartiles <- quantile(pdata, seq(0,1,0.25));
 median <- quantile(pdata, 0.5);
+```
+
+### random(n) - since v3.6
+
+Generate a vector of ```n``` elements containing random numbers between 0 and 1. The user will need to scale to the range they require. For example:
+
+```
+{
+    x { random(1024)*1024; }
+    y { random(1024)*1024; }
+}
 ```
 
 ### remove(vector, pos, count) - since v3.6
