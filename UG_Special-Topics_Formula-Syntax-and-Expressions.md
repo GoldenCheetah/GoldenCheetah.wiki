@@ -1728,7 +1728,7 @@ Returns a vector of ```count``` values repeating the value passed in ```v```. Se
 Returns ```vector``` with its sequence reversed.
 
 ```
-a<- rev(c(1,2,3,4);
+a<- rev(c(1,2,3,4));
 # a now contains [ 4, 3, 2, 1 ]
 ```
 
