@@ -34,3 +34,11 @@ When connecting your smart trainer to GC you should only connect the FE-C channe
 Some Linux distributions require the cap_net_admin capability for GoldenCheetah to be able to discover and use BTLE sensors, this error is reported on goldencheetah.log when the BTLE device is started in Train mode and can be fixed with the following command:
 
 `sudo setcap cap_net_admin+eip GoldenCheetah_v3.5_amd64_Linux.AppImage`
+
+### BTLE on Windows
+
+GoldenCheetah v3.5 was built using Qt5.9 which doesn't support Bluetooth On Windows, but includes a dummy backend to allow the application to run anyway and BTLE functions are disabled.
+
+For v3.6-DEV we are building with Qt5.14.2, which supports BTLE on Windows 10, and including that backend in the distribution, so Windows 10 users should have the same BTLE support previously available on Linux and macOS.
+
+V3.6-DEV Users on Windows 7 and 8 are reporting failures indicating that Qt5Bluetooth.dll version only works with win10, likely because it depends on features not present in these OS versions. A workaround is to copy Qt5Bluetooth.dll from version 3.5, that would allow GC to run without BTLE support.
