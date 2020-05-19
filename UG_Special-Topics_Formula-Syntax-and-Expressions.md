@@ -573,6 +573,28 @@ bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
 
 Trend lines can also be created using the ```lr()``` function, which is described below (or by just selecting the area on a chart, since a linear trend line is always added for the selection).
 
+### Interpolating data points
+
+You can interpolate points between data points to create a smoother curve, several algorithms exist to do this, from ```cubic```, ```akima``` and ```steffen``` or just plain ```linear```. The ```interpolate()``` function is available to do this.
+
+For example, to produce a smooth curve between points, you could:
+
+```
+xx <- samples(SECS);
+yy <- samples(POWER);
+    
+first <- head(xx,1);
+last <- tail(xx,1);
+
+# use 10ths of a second resolution
+zxx <- seq(first, last, 0.1);
+zyy <- interpolate(cubic, xx, yy, zxx);
+```
+
+Bear in mind that the curve produced will pass through all the points passed, so you will need to work at a higher resolution to see the interpolation results.
+
+Also bear in mind that this does not smooth the data, so if it is particularly noisy the ```cubic``` method may fail to find a solution.
+
 # Working with dates and times
 
 ### Date arithmetic
@@ -1128,6 +1150,7 @@ cosh
 exp
 fabs
 floor
+interpolate
 isinf
 isnan
 lm
@@ -1461,6 +1484,21 @@ Returns the first ```count``` elements in the vector passed. Useful when looking
 ```
 # get first 20 minutes (1200 seconds)
 mmpdata <- head(meanmax(POWER), 1200);
+```
+
+### interpolate(linear|cubic|akima|steffen, x,y, xvalues) - since v3.6
+
+Returns a vector of yvalues for each element in xvalues where the points in x,y are interpolated using the algorithm passed in the first parameter.
+
+e.g:
+```    
+xx <- samples(SECS);
+yy <- samples(POWER);
+    
+first <- head(xx,1);
+last <- tail(xx,1);
+zxx <- seq(first, last, 0.1); # 10ths of a second
+zyy <- interpolate(cubic, xx, yy, zxx);
 ```
 
 ### isRide
