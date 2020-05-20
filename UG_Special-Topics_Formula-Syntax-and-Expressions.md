@@ -595,6 +595,27 @@ Bear in mind that the curve produced will pass through all the points passed, so
 
 Also bear in mind that this does not smooth the data, so if it is particularly noisy the ```cubic``` method may fail to find a solution.
 
+### Resampling data points
+
+You may also want to resample data, where the recording interval the data us recorded in needs to be adapted to a recording rate you can use in a calculation. A classic example would be taking data from an original powertap where the recording rate was set at 1.26s. This is far easier to work with if resampled to 1s intervals.
+
+Crucially when we resample data we do not want to lose precision- which we will do if we use interpolation. But also crucially we need to make sure the data we resample does not contain gaps in recording; so we would typically interpolate data before we resample. Here is an example, resampling from above:
+
+```
+# fetch power and time
+xx <- samples(SECS); yy <- samples(POWER);
+first <- head(xx,1); last <- tail(xx,1);
+
+# lets interpolate keeping same sample rate
+zxx <- seq(first, last, RECINTSECS);
+zyy <- interpolate(linear, xx, yy, zxx);
+
+# now lets resample to 1s intervals, if they are
+# the same, the data is returned unchanged, so no 
+# harm can be done...
+zyy <- resample(RECINTSECS, 1, zyy);
+```
+
 # Working with dates and times
 
 ### Date arithmetic
@@ -1165,6 +1186,7 @@ mlr
 mode
 quantile
 random
+resample
 round
 sin
 sinh
@@ -1488,7 +1510,7 @@ mmpdata <- head(meanmax(POWER), 1200);
 
 ### interpolate(linear|cubic|akima|steffen, x,y, xvalues) - since v3.6
 
-Returns a vector of yvalues for each element in xvalues where the points in x,y are interpolated using the algorithm passed in the first parameter.
+Returns a vector of yvalues for each element in xvalues where the points in x,y are interpolated using the algorithm passed in the first parameter. See also: ```resample()```.
 
 e.g:
 ```    
@@ -1772,6 +1794,24 @@ Remove elements from the ```vector``` starting at position ```pos``` (indexes st
 ### rep(v, count) - since v3.6
 
 Returns a vector of ```count``` values repeating the value passed in ```v```. See also: ```seq()```.
+
+### resample(old, new, yvector) - since v3.6
+
+returns yvector resampled from old sample rate to new sample rate. Assumes yvector has already been interpolated or smoothed as needed (see the interpolate function). If the old and new sample rates are the same it will return yvector unchanged.
+
+For example, resampling to 10s power samples in a user chart:
+```
+{
+   finalise {
+       t <- samples(SECS);
+       xx <- seq(head(t,1),tail(t,1),10);
+       yy <- resample(RECINTSECS, 10, samples(POWER));
+   }
+    
+   x { xx; }
+   y { yy; }
+}
+```
 
 ### rev(vector) - since v3.6
 
