@@ -914,6 +914,33 @@ Here is an example from a user chart that plots peak 5 minute power for 2020;
 }
 ```
 
+### Working with performance tests
+
+Users can mark intervals as performance tests (time to exhaustion tests) and at startup peak best efforts are identified in general data. Both of these are useful for PD model fitting. To access both the ```tests()``` function can be used.
+
+Called with no parameters the ```tests()``` function will return the number of performance tests available in the currennt date range or activity. 
+
+Additionally, you can retrieve user marked tests, or system identified bests by passing as a parameter, additionally you need to specify if you want a vector of durations or power values for the tests/bests identified.
+
+e.g:
+```
+# get the x,y pairs for all user defined test intervals
+testx <- tests(user, duration);
+testy <- tests(user, power);
+
+# get the x,y pairs for best efforts
+bestsx <- tests(bests, duration);
+bestsy <- tests(bests, power);
+``` 
+
+__NOTE__: The bests are identified for each week, so during a season the bests will improve, it is recommended that you limit the date range you use when working with bests to avoid using data that does not represent current performance. e.g:
+
+```
+# get peak power duration for the last 21 days
+bestsx <- daterange(Today-21, Today, tests(bests, duration));
+bestsy <- daterange(Today-21, Today, tests(bests, power));
+```
+
 ### Working with distributions
 
 Access to precomputed distributions of the main data series is made possible via the ```dist()``` function.
@@ -1938,6 +1965,10 @@ The hyperbolic tan operation is performed for the value or vector passed. Return
 ### tests()
 
 Returns the number of performance tests that have been marked in the activity. Useful for finding activities that are relevant for performace modelling.
+
+### tests(user|bests, power|duration) - since v3.6
+
+Returns a vector of power or duration values for the user marked performance tests, or the discovered bests within training data. Used to fit pd models. See also: ```meanmax()```.
 
 ### Today
 
