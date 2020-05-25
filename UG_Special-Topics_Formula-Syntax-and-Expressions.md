@@ -1506,7 +1506,7 @@ As per estimate above, will retrieve the PD model estimates for a date range. Fo
 {
 
     finalise {
-        # we just fetch metrics at the end
+        # Morton 3P model estimates for date range
         xx <- estimates(cp3, date);
         yy <- estimates(cp3, cp);
     }
