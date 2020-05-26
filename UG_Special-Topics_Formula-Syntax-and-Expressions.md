@@ -1239,6 +1239,7 @@ lowerbound
 nonzero
 match
 mid
+rank
 remove
 rep
 rev
@@ -1831,6 +1832,16 @@ Generate a vector of ```n``` elements containing random numbers between 0 and 1.
     x { random(1024)*1024; }
     y { random(1024)*1024; }
 }
+```
+
+### rank(ascend|descend, list) - since v3.6
+
+Will return rankings for each entry in the passed list in the order specified. Rankings range from 1 to n.
+
+```
+a<-c(4,2,1,3); 
+b<-rank(descend, a);
+# b now contains [ 1, 3, 4, 2 ]
 ```
 
 ### remove(vector, pos, count) - since v3.6
