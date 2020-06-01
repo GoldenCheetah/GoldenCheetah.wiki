@@ -18,6 +18,12 @@ In GoldenCheetah v3.5 BTLE sensor are supported only on macOS and Linux, while s
 
 Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder. See [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting) for additional information.
 
+### How can I use multiple sensors in a Train session?
+
+There are 2 scenarios to use multiple sensors s.t. Smart Trainer plus HRM:
+* Sensors use the same protocol (e.g. ANT+ FE/C Smart Trainer plus ANT+ HRM), in this case all sensors need to be added to the same device, if you want to add new sensors to an existing device, that device has to be stopped removed and re-created with all connected sensors.
+* Sensors use different protocols (e.g. ANT+ FE/C Smart Trainer plus BTLE HRM), in this case one device needs to be created for each protocol with its corresponding sensors, and `Allow multiple devices in Train View` enabled in `Options/Preferences > Training > Preferences` so both devices can be simultaneously selected before start.
+
 ### How can I recover my data after an abnormally terminated session?
 
 During training, data is saved to disk each second using a file with yyyy_MM_dd_hh_mm_ss.csv name in the records folder under the athlete's directory informed in About... On session end this file is the one offered for import.
