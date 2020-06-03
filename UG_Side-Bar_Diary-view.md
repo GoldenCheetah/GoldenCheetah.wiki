@@ -14,7 +14,7 @@ The 'Side Bar' for the 'Diary' view offers two different panes - as illustrated 
 
 The calendar allows monthly "scrolling" through your data. Days for which activities exist, are colored as defined in  preferences `Options->Data Fields->Notes Keywords`. 
 
-## Summary
+## Summary (Deprecated in v3.5)
 
 The summary shows a brief summary of your activity data for the time frame selected in the 'Calendar' pane. At the upper border you can select if the view shall show "Day Summary", "Weekly Summary" or "Monthly Summary". 
 
