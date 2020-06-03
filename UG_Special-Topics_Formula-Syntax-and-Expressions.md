@@ -1805,9 +1805,9 @@ nz <- nonzero(a)
 
 Returns a vector of values for the current date range using the metric in ```symbol```. As with the other pmc based functions symbol can be a formula expression e.g. ```BikeStress/Duration```.
 
-### postprocess(expression)
+### postprocess(processor, expression)
 
-Runs the post-processing (default metadata etc) for activities that match the expression passed. See also: ```autoprocess()```.
+Runs the named processors(see Edit menu for the available list) for activities that match the expression passed. See also: ```autoprocess()```.
 
 ### print(expression)
 
