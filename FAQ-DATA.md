@@ -171,3 +171,23 @@ When a CSV file with starting with the XDATA keyword is imported the "name" XDAT
 This file could then be merged using the merge activity wizard to add more standard or XDATA series.
 
 A [sample file with lap swim XDATA](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/test/swims/2019_09_23_18_30_00.csv) is available for testing.
+
+### What do the letters mean in the Data field?
+
+The metadata field ```Data``` contains a letter to represent each type of data that is present in an activity. If the letter is present then the data is, otherwise it is represented as a '-'.
+
+* T - Time
+* D - Distance
+* S - Speed
+* P - Power
+* H - Heartrate
+* C - Cadence
+* N - Torque
+* A - Altitude
+* G - GPS
+* L - Slope
+* W - Windspeed
+* E - Temperature
+* V - "Vector" aka Left/Right pedal data
+* O - "Moxy" SMO2/Haemoglobin
+* R - Garmin Running Dynamics
