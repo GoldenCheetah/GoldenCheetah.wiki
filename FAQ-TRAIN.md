@@ -47,7 +47,7 @@ If your keyboard has multimedia keys, some of these can be used to control the T
 
 The controller keys do the following when running an ERG file:
 
-* STOP/Reset = Stop 
+* STOP/Reset = End the workout 
 * F1  = new lap/interval 
 * F2  = change display size *** DEFUNCT ***
 * +/- = increase/decrease load by 5w or gradient by 0.1%
