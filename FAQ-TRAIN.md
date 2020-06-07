@@ -51,12 +51,7 @@ The controller keys do the following when running an ERG file:
 * F1  = new lap/interval 
 * F2  = change display size *** DEFUNCT ***
 * +/- = increase/decrease load by 5w or gradient by 0.1%
-* F3  = shift key so... 
-  * F3 and +  = fast forward through workout 
-  * F3 and -  = rewind back in workout 
-  * F3 and F1 = fast forward to next Lap marker 
-
-Reference: https://groups.google.com/d/msg/golden-cheetah-users/eGVuPJPhICE/71FGrHNKBwAJ
+* F3  = Enter/Exit Calibration Mode 
 
 ### How to use an ANT+ remote to control the Train session?
 
