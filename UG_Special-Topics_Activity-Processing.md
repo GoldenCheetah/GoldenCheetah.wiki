@@ -115,7 +115,7 @@ ANT+ crank based power meters will send  3 duplicate values for power and cadenc
 
 Remove GPS errors and interpolate positional data where the GPS device did not record any data, or the data that was recorded is invalid.
 
-* No parameters.
+For v3.6 new facilities are being incorporated to smooth altitude and route data, a detailed description can be found at https://github.com/GoldenCheetah/GoldenCheetah/issues/3320
 
 ## Edit tool: Fix Gaps in Recording
 
