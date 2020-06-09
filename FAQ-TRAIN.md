@@ -65,10 +65,28 @@ There is an Android App useful for phones with ANT+ support: https://github.com/
 
 Reference: https://groups.google.com/d/msg/golden-cheetah-users/Z_fsdLVzTs0/CLHMUgnrCAAJ
 
-### Why .erg2 workouts downloaded from ErgDB terminate immediately?
+### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
 
-This is a bug in v3.5, it is fixed but the fix is available only in v3.6 builds.
+This is a bug present in v3.5, it is fixed in v3.6 builds.
 
 There are a couple of workarounds:
 1) Save As the downloaded workout as .erg format
 2) Download the .erg files from [www.ErgDB.org](www.ErgDB.org) website, there is a Web Chart available on CloudDB which allows to do this from GoldenCheetah and import automatically the downloaded workout.
+
+### How can I have synchronized Video in my training session?
+
+Using Windows or Linux builds you can use `View > Add Chart > Video Player` to have a Video window to reproduce the video selected on the left sidebar while you train, at the most basic level the video will start/pause/stop parallel to your workout and this can be used with both types, power/time or slope/distance, workouts.
+
+If you have a videosync file (currently rlv and tts formats are supported), you can import and select it on the left sidebar so the video is reproduced in synch with your bike speed, which makes the experience much more realistic for slope/distance workouts.
+
+The setting `Use Simulated Speed in Slope Mode` enables a full bike riding simulation to compute speed based on power, terrain, bike and rider characteristics to use instead of the measured speed which may not consider all this factors.
+
+A good source of free synchronized videos to start with is: [http://rlv-alucard.de/](http://rlv-alucard.de/)
+
+Video Overlay widgets are enabled by default to display the relevant information for simulated rides:
+
+![Train Video with Overlay Widgets](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/14e6fd53932eb33aea73504ec5ec7ca7dfb00296/doc/wiki/TrainVideoOverlays.jpg)
+
+The file `config/video-layout.xml` holds the widget configuration, if you have an old version it can be removed and a new one will be created on the next start. If you don't want these widgets just delete the file contents, the presence of an empty file remove the widgets on the next start.
+
+**Note:** Most of these facilities were added or largely improved in v3.6, so the last v3.6 build may be required.
