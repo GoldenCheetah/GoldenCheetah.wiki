@@ -38,6 +38,8 @@ Expressions can be used in a number of places, from just searching and filtering
 
 * User Metrics are written using expressions, a small program consisting of a number of functions that control when a metric is computed and a small piece of code to calculate the metric for an interval or activity.
 
+* KPIs can be calculated to measure progress to a goal and displayed on an overview dashboard. The program to calculate the KPI is a datafilter. This is useful for tracking training load, performance changes as well as weight.
+
 * User Charts are comprised of curves which each have a small program which again has a number of functions that return different aspects such as the x-values, y-values.
 
 ### Why should I learn about this ?
