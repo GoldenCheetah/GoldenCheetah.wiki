@@ -79,7 +79,7 @@ Using Windows or Linux builds you can use `View > Add Chart > Video Player` to h
 
 If you have a videosync file (currently rlv and tts formats are supported), you can import and select it on the left sidebar so the video is reproduced in synch with your bike speed, which makes the experience much more realistic for slope/distance workouts.
 
-The setting `Use Simulated Speed in Slope Mode` enables a full bike riding simulation to compute speed based on power, terrain, bike and rider characteristics to use instead of the measured speed which may not consider all this factors.
+The setting `Training > Preferences > Use Simulated Speed in Slope Mode` enables a full bike riding simulation to compute speed based on power, terrain, bike and rider characteristics to use instead of the measured speed which may not consider all this factors. The parameters can be seen and modified in `Training > Virtual Bicycle Specifications`.
 
 A good source of free synchronized videos to start with is: [http://rlv-alucard.de/](http://rlv-alucard.de/)
 
