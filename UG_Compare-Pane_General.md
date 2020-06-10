@@ -1,4 +1,4 @@
-Compare Pane: General (Version 3.2)
+Compare Pane: General
 ***
 
 The compare pane is a very powerful feature of GoldenCheetah - depending on the view you are on (Trends or Activities) it allows the comparison of 
@@ -22,7 +22,7 @@ _Note: You can select items ('Activities', 'Intervals' and 'Date Ranges') not on
 * You can also sort the items by 'mouse-click' on the respective column header. With the sort, also the reference items changes (but is always the first item in the list).
 * The `Clear` button removes all items from list. 
 
-_Note: Comparison views have been implemented for most of the charts - but only for those, where a comparison makes sense. E.g. there is no comparison for the Google/Bing map chart._
+_Note: Comparison views have been implemented for most of the charts - but only for those, where a comparison makes sense. E.g. there is no comparison for the Map chart._
 
 ![Compare Pane](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ComparePane_Pane.jpg)
 
