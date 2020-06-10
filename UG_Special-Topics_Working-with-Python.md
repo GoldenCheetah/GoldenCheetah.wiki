@@ -1010,6 +1010,20 @@ print(pd.DataFrame(pmc))
 [84 rows x 6 columns]
 ```
 
+### GC.seasonIntervals(type="", compare=False)
+
+To fetch details of all intervals across all activities for a season. The response is pretty much the same as you would see for ```GC.seasonMetrics()``` with the exception that each row represents an interval and not an activity.
+
+In addition to the metrics each row also contains the interval type and the interval name. The interval type will be one of:
+* ALL - an interval that represents an entire activity
+* DEVICE - an interval specific to the device e.g. calibration points
+* USER - a user defined interval
+* PEAK PACE - a section of an activity that was peak pace for a specific duration
+* PEAK POWER - a section of an activity that was peak power for a specific duration
+* SEGMENTS - a segment found that represents a specific route using GPS
+* CLIMBING - an ascent that was automatically marked
+* EFFORTS - an automatically detected maximal effort
+
 ### GC.seasonMeasures(all=False, group="Body")
 
 To fetch daily measures for the currently selected date range, or all dates if all=True, this method returns a dict containing arrays for all the measures group fields and additionally the dates.
