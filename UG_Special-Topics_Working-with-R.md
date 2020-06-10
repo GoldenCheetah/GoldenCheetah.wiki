@@ -1490,10 +1490,11 @@ In addition to the metrics each row also contains the interval type and the inte
 * ALL - an interval that represents an entire activity
 * DEVICE - an interval specific to the device e.g. calibration points
 * USER - a user defined interval
-* PEAKPACE - a section of an activity that was peak pace for a specific duration
-* PEAKPOWER - a section of an activity that was peak power for a specific duration
-* ROUTE - a segment found that represents a specific route using GPS
-* CLIMB - an ascent that was automatically marked
+* PEAK PACE - a section of an activity that was peak pace for a specific duration
+* PEAK POWER - a section of an activity that was peak power for a specific duration
+* SEGMENTS - a segment found that represents a specific route using GPS
+* CLIMBING - an ascent that was automatically marked
+* EFFORTS - an automatically detected maximal effort
 
 ### GC.season.measures(all=FALSE, group="Body")
 
