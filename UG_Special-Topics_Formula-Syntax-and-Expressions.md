@@ -461,9 +461,9 @@ e <- sapply(a, { x<3 ? i : -1; });
 # e contains [ 0, 1, -1, -1, -1 ]
 ```
 
-### Sorting using sort and argsort
+### Sorting using multisort and argsort
 
-You can sort a vector using the ```sort()``` function, it will be sorted in __situ__. ```sort``` does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted. e.g.
+You can sort a vector using the ```multisort()``` function, it will be sorted in __situ__. ```multisort``` does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted (to just get a sorted vector use plain ```sort```).
 
 ```
 a<-c(3,6,2,6,1,99,-2);
@@ -472,12 +472,12 @@ b<-sort(ascend, a);
 # b is 7
 ```
 
-But when we are working with x,y data we need to sort the x and y values together, so ```sort()``` will also accept a list of vectors to sort. Each entry will be resorted in the same way as the first list. E.g.
+But when we are working with x,y data we need to sort the x and y values together, so ```multisort()``` will also accept a list of vectors to sort. Each entry will be resorted in the same way as the first list. E.g.
 
 ```
 a<-c(5,4,3,2,1);
 b<-c(9,8,6,7,2);
-sort(ascend, a, b);
+multisort(ascend, a, b);
 # a is now [1,2,3,4,5]
 # b is now [2,7,6,8,9]
 ```
@@ -511,10 +511,10 @@ f <- b[top2];
 # f contains [ 2, 4]
 ```
 
-We could obviously achieve the same with ```sort``` and multiple lists (and internally the ```sort``` code uses an ```argsort``` to do this anyway), but when working with large numbers of data points this can be more efficient and we may also want to do other things besides working out the top n.
+We could obviously achieve the same with ```multisort``` and multiple lists (and internally the ```multisort``` code uses an ```argsort``` to do this anyway), but when working with large numbers of data points this can be more efficient and we may also want to do other things besides working out the top n.
 
 __SIDE NOTE__:
-From a purist, functional programming perspective, that ```sort``` updates the vector passed rather than returning a vector is considered very bad practice (the same can also be said for ```append``` and ```remove``` above). All vectors should be immutable. If you are an 'fp purist' feel free to combine ```argsort``` and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others. Lastly, the ```argsort``` function is modelled on the Python numpy function with the same name, there are a lot of tutorials on-line explaining how it might be used, if you are struggling to follow they may be of use.
+From a purist, functional programming perspective, that ```multisort``` updates the vector passed rather than returning a vector is considered very bad practice (the same can also be said for ```append``` and ```remove``` above). All vectors should be immutable. If you are an 'fp purist' feel free to combine ```argsort``` and dereferencing to sort multiple lists in a pure manner, the rest of us will cheat and write code that confuses others. Lastly, the ```argsort``` function is modelled on the Python numpy function with the same name, there are a lot of tutorials on-line explaining how it might be used, if you are struggling to follow they may be of use.
 
 ### Binary search with lowerbound
 
@@ -526,7 +526,7 @@ One use-case for this might be looking at PD data to find how long you can last 
 ## time to exhaustion at 300w, where model prediction is in yy
 ## and time is in secs. we copy and sort then use lowerbound
 ## to find TTE point at 300 watts
-lbyy <-yy; lbsecs<-secs; sort(ascend, lbyy,lbsecs);
+lbyy <-yy; lbsecs<-secs; multisort(ascend, lbyy,lbsecs);
 annotate(label, "300W TTE=", lbsecs[lowerbound(lbyy,300)]);
 ```
 
@@ -1241,6 +1241,7 @@ lowerbound
 nonzero
 match
 mid
+multisort
 rank
 remove
 rep
@@ -1793,6 +1794,29 @@ For the passed date value (vector or single value) converts from days since 1900
 
 For the passed month value (vector or single value) converts from months since 1900/01/01 to days since 1900/01/01. See also ```month()```.
 
+### multisort(ascend|descend, vector1 .. vectorn) - since v3.6
+
+You can sort a vector using the ```sort()``` function, it will be sorted in __situ__. ```sort``` does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted. e.g.
+
+```
+a<-c(3,6,2,6,1,99,-2);
+b<-multisort(ascend, a);
+# a contains [-2, 1, 2, 3, 6, 6, 99]
+# b is 7
+```
+
+But when we are working with x,y data we need to sort the x and y values together, so ```sort()``` will also accept a list of vectors to sort. Each entry will be resorted in the same way as the first list. E.g.
+
+```
+a<-c(5,4,3,2,1);
+b<-c(9,8,6,7,2);
+multisort(ascend, a, b);
+# a is now [1,2,3,4,5]
+# b is now [2,7,6,8,9]
+```
+
+There is no limit to the number of vectors you can pass to ```multisort```, so that helps if we want to work with lots of aligned vectors for say returning x,y,z,d and t sorted together in a user chart. See also ```sort```.
+
 ### nonzero(v) - since 3.6
 
 nonzero(v1) returns a vector of indexes into v1 for non-zero values. Whilst it is possible to do this with sapply() this convenience function is faster - and is useful since this use-case is common.
@@ -1942,31 +1966,11 @@ bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
 # bikestress contains a smoothed trend of bikestress for the date range
 ```
 
-### sort(ascend|descend, vector1 .. vectorn) - since v3.6
+### sort(ascend|descend, list) - since v3.6
 
+Will return a vector of the list sorted. See also ```multisort```.
 
-You can sort a vector using the ```sort()``` function, it will be sorted in __situ__. ```sort``` does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted. e.g.
-
-```
-a<-c(3,6,2,6,1,99,-2);
-b<-sort(ascend, a);
-# a contains [-2, 1, 2, 3, 6, 6, 99]
-# b is 7
-```
-
-But when we are working with x,y data we need to sort the x and y values together, so ```sort()``` will also accept a list of vectors to sort. Each entry will be resorted in the same way as the first list. E.g.
-
-```
-a<-c(5,4,3,2,1);
-b<-c(9,8,6,7,2);
-sort(ascend, a, b);
-# a is now [1,2,3,4,5]
-# b is now [2,7,6,8,9]
-```
-
-There is no limit to the number of vectors you can pass to ```sort```, so that helps if we want to work with lots of aligned vectors for say returning x,y,z,d and t sorted together in a user chart.
-
-### sqrt(v)
+### sqrt(v) - since v3.6
 
 Returns the square root of values passed, you can pass multiple vectors or values.
 
@@ -2008,7 +2012,7 @@ Returns the current date as of now. Be cautious when using this since you are li
 
 ### uniq(vector1 .. vectorn) - since v3.6
 
-Will modify ```vector1``` by removing all duplicate values, retaining the first element found in sequence (from first to last). The vector does not need to be sorted and the function is stable (it sorts data internally and also uses arguniq). It removes __in-situ__ and can remove the same elements from all other vectors passed. See also: ```arguniq()```, ```sort()``` and ```argsort()```.
+Will modify ```vector1``` by removing all duplicate values, retaining the first element found in sequence (from first to last). The vector does not need to be sorted and the function is stable (it sorts data internally and also uses arguniq). It removes __in-situ__ and can remove the same elements from all other vectors passed. See also: ```arguniq()```, ```multisort()```, ```argsort()``` and ```sort```.
 
 ### unset(symbol, filter)
 
