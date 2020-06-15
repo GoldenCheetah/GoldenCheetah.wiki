@@ -16,7 +16,7 @@ Only OS/System specific settings - like Fonts, Colors, Window Position, Import P
 
 Specifically:
 * **macOS/Linux**: `$HOME/.config/goldencheetah.org/GoldenCheetah.ini`, where $HOME tipically points to /home/UserName
-* **Windows 10**: `%APPDATA%/goldencheetah.org/GoldenCheetah.ini`, where %APPDATA% tipically points to C:\Users\UserName
+* **Windows 10**: `%APPDATA%\goldencheetah.org\GoldenCheetah.ini`, where %APPDATA% tipically points to C:\Users\UserName
 
 ### How do I restore an athlete's backed up ride data?
 
