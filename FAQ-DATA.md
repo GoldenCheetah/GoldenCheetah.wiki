@@ -10,9 +10,13 @@ To assist the about dialog lists the folder where ride data is stored.
 
 ### Where are settings located?
 
-As of v3.3 most of the Settings are not stored system specific any more, but in .INI files in the Athlete Root (for general Settings) and Athlete /config (for Athlete specific settings)
+From v3.3 most of the Settings are not stored system specific any more, but in .INI files in the Athlete Root (for general Settings) and Athlete /config (for Athlete specific settings)
 
 Only OS/System specific settings - like Fonts, Colors, Window Position, Import Paths are still stored on each PC separately - but they are not stored in PLIST (OSX) or Registry (Windows) any more, but also in an .INI file which is located like described here: <http://doc.qt.io/qt-5.9/qsettings.html#platform-specific-notes>, see section "if the file format is IniFormat, the following files are used on Unix, OS X, and iOS:...", Organization is "goldencheetah.org" and application is "GoldenCheetah".
+
+Specifically:
+* **macOS/Linux**: `$HOME/.config/goldencheetah.org/GoldenCheetah.ini`, where $HOME tipically points to /home/UserName
+* **Windows 10**: `%APPDATA%/goldencheetah.org/GoldenCheetah.ini`, where %APPDATA% tipically points to C:\Users\UserName
 
 ### How do I restore an athlete's backed up ride data?
 
