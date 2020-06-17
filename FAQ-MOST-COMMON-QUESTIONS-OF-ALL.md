@@ -168,10 +168,14 @@ $ sudo apt-get remove brltty
 ```
 Then plug the device back in and it should work.
 
-### GoldenCheetah.dmg installation didn't seem to work.
+### Why the texts are in mixed languages and how it can be fixed?
 
-Are you running OS X Snow Leopard (10.6) or later? You need to be. If you are, and you're still
-having this problem, open Terminal (in Applications -> Utilities) and type this at the prompt:
+GoldenCheetah translations are largely contributed by users and some of them can be incomplete, Portuguese and Japanese are the least updated as of this writing, if you want to contribute to update please see the [Guidelines for translators](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Guidelines-for-translators)
 
-/Applications/GoldenCheetah.app/Contents/MacOS/GoldenCheetah then press \<return>
-and send an email to the mailing list with whatever it prints out. We'll help you debug it.
+Additionally, if you change languages, not all text will be changed to the new language after restart, this is by design: all texts the user can customize are translated when the object is created, if you change the language afterwards they will remain unchanged to preserve user customizations.
+
+Depending on what level of customization you want to preserve there are several alternatives:
+
+- Full reset: create a new athlete and re-import your activities to have all texts in the new language 
+- Charts reset: Use View > Reset View and Reset to Default in Charts on Trends sidebar to recreate them. To preserve customized charts: export them before reset and re-import afterwards.
+- Manual update: Metadata and Zone names can be manually updated in Options/Preferences, Metric Trends charts in chart options.
