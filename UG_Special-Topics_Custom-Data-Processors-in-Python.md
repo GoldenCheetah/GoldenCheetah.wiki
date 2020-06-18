@@ -266,7 +266,7 @@ if __name__ == "__main__":
     main()
 ```
 
-Another example for filtering spikes in Power-Data for MTB rides. Downhill segments often produce power spikes when coastin downhill on trails/rough terrain due to impacts. The filter is removing all spikes on downhill slopes that are above a certain threshold.
+Another example for filtering spikes in power data for MTB rides. Downhill segments often produce power spikes when riding downhill on trails/rough terrain due to impacts. The filter is removing all spikes on downhill slopes that are above a certain threshold.
 
 ```
 import numpy as np
