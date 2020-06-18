@@ -266,5 +266,34 @@ if __name__ == "__main__":
     main()
 ```
 
+Another example for filtering spikes in Power-Data for MTB rides. Downhill segments often produce power spikes when coastin downhill on trails/rough terrain due to impacts. The filter is removing all spikes on downhill slopes that are above a certain threshold.
+
+```
+import numpy as np
+from scipy.stats import linregress
+
+def movingWindowSlope(altitude,window=5):
+    trendMat=[0]*len(altitude)
+
+    for i in range(window,len(altitude)):
+        slope, intercept, r_value, p_value,std_err=linregress(range(0,window),altitude[i-window:i])
+        trendMat[i]=slope
+        return trendMat
+
+## import data
+ride = GC.activity()
+power=ride["power"]
+altitude=ride["altitude"]
+
+
+slope=np.array(movingWindowSlope(list(altitude)))
+powerFiltered=np.array(power)
+maxValue=np.quantile(powerFiltered,.97)
+powerFiltered[(powerFiltered>maxValue) & (slope<=0)]=0
+
+for i in range(0,len(power)):
+    power[i]=powerFiltered[i]
+```
+
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
