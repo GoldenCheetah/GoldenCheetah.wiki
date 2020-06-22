@@ -20,7 +20,7 @@
 
 `CTL/LTS` : Chronic Training Load/Long Term Stress. The the dose of training you accumulated over a longer period of time, computed as an exponentially weighted moving average of the selected Training Load metric typically from 4-8 weeks, 42 days by default. It is claimed to relate to your fitness.
 
-`RR` : Ramp Rate. The rate at which CTL/LTS increases over a given time period. Large values up and down indicate a risk of injury and aggressive taper respectively.
+`RR` : Ramp Rate. The rate at which CTL/LTS increases per day. Large values up and down indicate a risk of injury and aggressive taper respectively.
 
 `TSB/SB` : Training Stress Balance/Stress Balance. It’s the result of subtracting yesterday’s Acute Training Load/Shor Term Stress (“fatigue”) from yesterday’s Chronic Training Load/Long Term Stress (“fitness”). In general terms, if it's negative,  you're fatigued, and if it's positive you're fresh. It is claimed to relate to your form or freshness.
 
