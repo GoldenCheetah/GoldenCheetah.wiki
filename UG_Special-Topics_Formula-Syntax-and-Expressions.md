@@ -1275,7 +1275,7 @@ estimates
 isRide
 isRun
 isSwim
-isXTrain
+isXtrain
 meanmax
 measure
 measures
@@ -1596,7 +1596,7 @@ if (isRun || isSwim) {
 
 This is a symbol, rather than a function. It returns non-zero value if the activity is a Swim. This is determined from the ```Sport`` metadata field. See also: ```isRun```.
 
-## isXTRain
+## isXtrain
 
 Returns true if the activity is not a Bike, Run or Swim.
 
