@@ -41,7 +41,7 @@ A metric has a number of functions, which are optional, that are called when the
 
 * ```relevant``` return non-zero if this metric is relevant for the activity
 * ```init``` initialise any variables that will be used during the calculation
-* ```sample``` called for every data sample in the workout or interval
+* ```sample``` called for every data sample in the workout or interval __we recommend you do not use this function__
 * ```before``` called for every data sample before the start of an interval
 * ```after``` called for every data sample after the end of an interval
 * ```value``` called to get the final value computed for the interval
@@ -98,6 +98,8 @@ It is good practice, especially if you are using ``R`` or ```python``` scripts t
 ## sample function
 
 The ```sample``` function is called on every data sample in the workout (or that is in the interval, since metrics are calculated for entire workouts and intervals).
+
+We strongly recommend you do not use this function. Instead use samples() and vectors. For an explanation [see below](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics#poor-performance-using-the-sample-function).
 
 It can reference the sample values directly, these are always expressed in upper case to distinguish them from metrics and metadata. The list of sample values are shown below:
 
