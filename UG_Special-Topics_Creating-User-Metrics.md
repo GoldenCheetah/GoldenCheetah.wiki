@@ -4,6 +4,8 @@ From version 3.4 it has been possible for the user to write their own metrics us
 
 For an in-depth explanation of using datafilter, formulas and expressions to develop programs [see the reference guide.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
+__NOTE: From version 3.6 the language has been improved to allow you to work with vectors. So old code that uses the sample {} function should really use samples instead see the section poor performance using the sample function below__
+
 # How metrics work
 
 When an activity is imported or changed the metrics associated with the activity are recomputed. This is automatically triggered within GC and is performed in parallel in background threads, whilst the user cam continue working within GC uninterrupted.
@@ -121,6 +123,37 @@ It must always return the value in metric units, if imperial units are needed th
 ## count function
 
 The ```count``` function is only required if you set the metric type to ```Average``` since the total count needs to be taken into account when aggregating metrics together. For example, a ride of 1hr with an average power of 300w when aggregated with another of 2hrs with an average power of 200w would not be 250w (300+200 / 2), instead it would be (300+200)/3. So we need to provide value for ```count``` to ensure the aggregation is correct.
+
+# Poor performance using the sample function
+
+The ```sample``` function is called for every sample it the activity. Given a typical ride has a couple of hours of data, and you likely have hundreds of activities this will take a long time !
+
+From version 3.6 onwards it is possible to work with vectors- in which all the activity data can be worked with at once. As ever it is better to give an example. Here is an old style user metric:
+
+```
+# set initial values
+init { work <- 0; time <- 0 }
+
+# accumulate across the activity
+sample { 
+   work <- work + (POWER * recIntSecs);
+   time <- time + recIntSecs;
+}
+
+# return value and count
+value { work; }
+count { time; }
+```
+
+This should be rewritten to use the ```samples``` data filter function instead:
+```
+value {
+   sum(samples(power) * recIntSecs);
+}
+count { count(samples(power)) * recIntSecs; }
+```
+
+Instead, you can see in the faster version above, the entire power series is multiplied by the recording interval in a single step. This will speed up metric calculations significantly. For more details [see the documentation for working with vectors](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-vectors).
 
 # Scripting with Python
 
