@@ -1,4 +1,4 @@
-Scope Bar: Views (Version 3.2)
+Scope Bar: Views
 ***
 
 ![Scope Bar](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ScopeBar_Views.jpg)
@@ -43,5 +43,7 @@ To get more insight about 'Activities' please check:
 ## Train
 
 ... work in progress - will be updated after the planned rework is done ...
+
+For more information on Train view see [GoldenCheetah Video Tutorials](http://www.goldencheetah.org/#section-tutorials) and [FAQs on Train View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#train)
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
