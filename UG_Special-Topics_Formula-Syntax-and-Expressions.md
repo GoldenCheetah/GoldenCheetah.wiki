@@ -684,7 +684,7 @@ d<-monthdate(b);
 
 ### Accessing Activity samples
 
-The ```samples()``` function will return a vector of the channel or data series from all of the activity data points. It has a single parameter, the data series name. There are a wide range of data series that can be present in each sample, these are:
+The ```samples()``` function will return a vector of the channel or data series from all of the activity data points (except when computing metrics when it will be for the activity or the interval being worked with). It has a single parameter, the data series name. There are a wide range of data series that can be present in each sample, these are:
 
 __General Data Series__
 * ```SECS``` - time of data point in ride
@@ -725,7 +725,7 @@ As well as the ```samples()``` function these symbols will also resolve to the c
 }
 ```
 __NOTE:__
-The ```samples()``` function will only return samples for the currently selected activity (or more specifically, only for activities that have been opened). This is to avoid accidentally opening every activity if it is used when processing a date range on the trends view.
+The ```samples()``` function will only return samples for the currently selected activity (or more specifically, only for activities that have been opened). This is to avoid accidentally opening every activity if it is used when processing a date range on the trends view. One exception to this is during metric calculation where the activity is explicitly opened to compute, but also in this case when interval metrics are being computed ```samples()``` will only return values in the interval.
 
 ### W'bal
 
@@ -1916,6 +1916,8 @@ Returns the ramp rate value on the day of the current activity. The input metric
 ### samples(POWER|HR etc) - since v3.6
 
 Returns a vector of samples for the current ride, if the ride is not open (has never been selected by the user) it will return an empty vector. This is to avoid accidentally opening all activities by accident in an errant data filter. The full list of data series and their names are listed below in the [Activity Data Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#activity-data-reference) section.
+
+Additionally, when computing interval user metrics ```samples``` will only return values in the interval range. 
 
 ### sapply(vector, expression) - since v3.6
 
