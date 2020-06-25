@@ -49,7 +49,7 @@
 `Aerobic Decoupling` : When power output and heart rate are no longer parallel in a workout where one variable remains steady while the other drifts, the relationship is said to have "decoupled" (e.g. when power remains constant but heart rate goes up, or when heart rate remains constant and power drops). Excessive decoupling (much higher than 5%) would indicate a lack of aerobic endurance fitness.
 
 
-`Response Index` :
+`Response Index` : The ratio between xPower and Average HR, similar to Efficiency Factor.
 
 `Session RPE` : Rate of perceived exertion. A very useful metric because it is a measure of "rider feeling" of an effort. HR is a measure of internal load, power is a measure of external load, in this manner you can also calculate "perceived effort load" using session RPE. Very easy to compute because session RPE is RPE value multiplied time in minutes. Normally you can use Borg scale (patented) or a custom effort scale (for example from 0 to 10 define your effort) and you easily can compute also another useful training load metrics. For example if HR training load is stable and RPE training load is going up this mean you feel more fatigue with same internal load (or at the same HR you felt more fatigued). Can help to prevent/confirm overreaching or overtraining situation.
 
