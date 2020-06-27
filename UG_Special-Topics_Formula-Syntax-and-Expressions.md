@@ -532,29 +532,29 @@ annotate(label, "300W TTE=", lbsecs[lowerbound(lbyy,300)]);
 
 __ASIDE:__ lowerbound is modelled after the standard C function std::lower_bound. Internally it uses this function to perform the search.
 
-### De-duplicating with uniq and arguniq
+### De-duplicating with multiuniq and arguniq
 
-In a similar vein to the sort and argsort functions above, ```arguniq``` will return an index into the unique entries for a vector, it does not require the list to be sorted and is stable; the returned index will always reference the first element by position when there are duplicates. ```uniq``` will de-duplicate a vector by removing duplicates, you can synchronise lists by passing more than one as parameters, in which case the same element by index will be removed in accordance with the first list.
+In a similar vein to the multisort and argsort functions above, ```arguniq``` will return an index into the unique entries for a vector, it does not require the list to be sorted and is stable; the returned index will always reference the first element by position when there are duplicates. ```multiuniq``` will de-duplicate a vector by removing duplicates, you can synchronise lists by passing more than one as parameters, in which case the same element by index will be removed in accordance with the first list.
 
 Here are some examples:
 ```
 a<-c(1,3,5,3,6,7,4,5,7);
 b<-arguniq(a);
 # b now contains [0,1,2,4,5,6]
-uniq(a);
+multiuniq(a);
 # a now contains [1,3,5,6,7,4,5]
 a<-c(3,4,3,6,7,6,2);
 b<-c(1,2,3,4,5,6,7);
-uniq(a,b);
+multiuniq(a,b);
 # a now contains [3,4,6,7,2]
 # b now contains [1,2,4,5,7]
 ```
 __ASIDE:__
-When fitting models to full MMP data it is highly recommended to run ```uniq()``` on the input. There are large numbers of duplicated y values at longer durations that can be removed to avoid bias at longer durations and also to improve performance when fitting the model. This is less of a problem if you choose to truncate to the first 20 minutes of data. For example:
+When fitting models to full MMP data it is highly recommended to run ```multiuniq()``` on the input. There are large numbers of duplicated y values at longer durations that can be removed to avoid bias at longer durations and also to improve performance when fitting the model. This is less of a problem if you choose to truncate to the first 20 minutes of data. For example:
 ```
 mmp <- meanmax(POWER);
 secs <- seq(1,length(mmp),1);
-uniq(mmp,secs); # remove duplicate y values
+multiuniq(mmp,secs); # remove duplicate y values
 ```
 
 ### Smoothing noisy data
@@ -1121,7 +1121,7 @@ Example, fitting the __Morton 3 parameter critical power model__ in a chart:
         # raw data to fit with, de-duped
         mmp <- meanmax(POWER);
         secs <- seq(1,length(mmp),1);
-        uniq(mmp,secs);
+        multiuniq(mmp,secs);
 
         # set the fit starting values
         cp <- 200; W<-11000; pmax <- 1000;
@@ -1160,7 +1160,7 @@ For example the __Omni-domain power duration model__ fit looks like this, note t
         # raw data to fit with, just first 2 hours maximum
         mmp <- head(meanmax(POWER),7200);
         secs <- seq(1,length(mmp),1);
-        uniq(mmp,secs);
+        multiuniq(mmp,secs);
 
         # fit starting values
         cp <- 200; W<-11000; pmax <- 1000; a<-40;
@@ -1242,6 +1242,7 @@ nonzero
 match
 mid
 multisort
+multiuniq
 rank
 remove
 rep
@@ -1817,6 +1818,10 @@ multisort(ascend, a, b);
 
 There is no limit to the number of vectors you can pass to ```multisort```, so that helps if we want to work with lots of aligned vectors for say returning x,y,z,d and t sorted together in a user chart. See also ```sort```.
 
+### multiuniq(vector1 .. vectorn) - since v3.6
+
+Will modify ```vector1``` by removing all duplicate values, retaining the first element found in sequence (from first to last). The vector does not need to be sorted and the function is stable (it sorts data internally and also uses arguniq). It removes __in-situ__ and can remove the same elements from all other vectors passed. See also: ```arguniq()```, ```multisort()```, ```argsort()```, ```sort``` and ```uniq```.
+
 ### nonzero(v) - since 3.6
 
 nonzero(v1) returns a vector of indexes into v1 for non-zero values. Whilst it is possible to do this with sapply() this convenience function is faster - and is useful since this use-case is common.
@@ -2012,9 +2017,9 @@ Returns a vector of power or duration values for the user marked performance tes
 
 Returns the current date as of now. Be cautious when using this since you are likely more interested in the date range or date of the activity. It is quite rare to actually need to know today's date. See also: ```Date``` and ```daterange()```.
 
-### uniq(vector1 .. vectorn) - since v3.6
+### uniq(list) - since v3.6
 
-Will modify ```vector1``` by removing all duplicate values, retaining the first element found in sequence (from first to last). The vector does not need to be sorted and the function is stable (it sorts data internally and also uses arguniq). It removes __in-situ__ and can remove the same elements from all other vectors passed. See also: ```arguniq()```, ```multisort()```, ```argsort()``` and ```sort```.
+Will return the uniq values in list. it is stable and will return in the same order, retaining the first entry it finds. See also: ```arguniq()```, ```multiuniq()```, ```argsort()``` and ```sort```.
 
 ### unset(symbol, filter)
 
