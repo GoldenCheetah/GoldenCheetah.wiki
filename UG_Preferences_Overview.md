@@ -43,7 +43,7 @@ General settings on font, colors and style GoldenCheetah is using for the UI. Mo
 
 Here you defined additional activity data fields and other data related preferences. More details: 
 
-* [Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data Fields)
+* [Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)
 
 ### Metrics
 
@@ -61,7 +61,7 @@ Here you can enable and select the active types of automatic interval discovery 
 
 Here you maintain your device(s) for the 'Train' view : 
 
-* [Train Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Train Devices)
+* [Train Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Train%20Devices)
 
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
 
