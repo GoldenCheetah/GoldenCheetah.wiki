@@ -1,4 +1,4 @@
-Preferences: Overview (Version 3.3)
+Preferences: Overview
 ***
 
 _Choose:_ `Menu Bar->Tools->Options...` to open the main configuration screen of GoldenCheetah.
