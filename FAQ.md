@@ -99,7 +99,7 @@
 * [Can I use the keyboard to control the Train session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-use-the-keyboard-to-control-the-train-session)
 * [Can I use the Computrainer controller buttons during a workout?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-use-the-computrainer-controller-buttons-during-a-workout)
 * [How to use an ANT+ remote to control the Train session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-to-use-an-ant-remote-to-control-the-train-session)
-* [Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-have-synchronized-video-in-my-training-session)
+* [Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#why-erg2-workouts-downloaded-from-ergdb-terminate-immediately-in-v35)
 * [How can I have synchronized Video in my training session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-have-synchronized-video-in-my-training-session)
 
 ## RUNNING & SWIMMING
