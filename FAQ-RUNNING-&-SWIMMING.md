@@ -64,3 +64,17 @@ The most common cause is you don't have activities longer enough for the search 
 
 For running you can use your recent track or road race results from 1500 to half-marathon as input for Tools > VDOT and TPace Calculator to compute TPace as an estimate for CV, alternatively you can do shorter (s.t. 1500) and longer (s.t. 3000-5000) time trials and use them as inputs for Tools > CP and W' Estimator to obtain CV and D' estimates, the average pace for a longer time trial (not a race) around ~30' it's another possibility.  
 For swimming Tools > CP and W' Estimator can be used with shorter (s.t. 200m) and longer (s.t. 400m) tests or the average pace for a longer time trial of around 30' (known as T30) which can be standarized to 1500m, 2000m or 3000m according to the level of the swimmer.
+
+### How can I track my best times on predetermined distances?
+
+There are predefined metrics to track best times on standard distances for swimming, cycling and running s.t. Best 1500m, Best 10km and Best 40km. They can be added to Bests to be shown in Summary or added to Overview in v3.6, plotted in Trend or R/Python charts.
+If you want to track your times on other distances s.t. 1 mile, 10 miles, etc. the function besttime(km) can be used in Trend and overview charts, and to define custom metrics for that purpose. For example Best 1 mile can be defined as a `Low type` User Metric with the following formula and `time` checked for mm:ss format:
+```
+{
+    # only calculate for runs containing speed
+    relevant { isRun and Data contains "S"; }
+
+    # calculate metric value at end
+    value { besttime(1.609); }
+}
+```
