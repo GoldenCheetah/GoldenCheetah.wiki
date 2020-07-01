@@ -90,3 +90,19 @@ Video Overlay widgets are enabled by default to display the relevant information
 The file `config/video-layout.xml` holds the widget configuration, if you have an old version it can be removed and a new one will be created on the next start. If you don't want these widgets just delete the file contents, the presence of an empty file remove the widgets on the next start.
 
 **Note:** Most of these facilities were added or largely improved in v3.6, so the last v3.6 build may be required.
+
+### How can I use my Fortius trainer on Windows 10?
+
+On macOS and Linux you can connect your Fortius to an USB port and select the corresponding option on Add Device Wizard to look for it, but Windows 10 requires a device driver to be previously installed.
+
+This [Fortius Driver](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/contrib/GC_Fortius-VR_libusb-0.1_drivers.zip) has been tested with newer Fortius models and can be installed disabling driver signing or adding the digital certificate so the signature can be validated using the following procedure:
+1) Right click on VR-Interface.cat and select properties
+2) On the Digital Signatures tab select the certificate (USB\VID_ etc.) and click Details
+3) View Certificate
+4) Select Details tab then Copy to File VR-Interfase.cer
+To install you need to run the following from an elevated command prompt
+```
+> certutil -addstore "TrustedPublisher" VR-Interface.cer
+> certutil -addstore "Root" VR-Interface.cer
+```
+Then you can install the driver and the Fortius should be recognized when connected and added using Add Device Wizzard.
