@@ -68,7 +68,7 @@ For swimming Tools > CP and W' Estimator can be used with shorter (s.t. 200m) an
 ### How can I track my best times on predetermined distances?
 
 There are predefined metrics to track best times on standard distances for swimming, cycling and running s.t. Best 1500m, Best 10km and Best 40km. They can be added to Bests to be shown in Summary or added to Overview in v3.6, plotted in Trend or R/Python charts.
-If you want to track your times on other distances s.t. 1 mile, 10 miles, etc. the function besttime(km) can be used in Trend and overview charts, and to define custom metrics for that purpose. For example Best 1 mile can be defined as a `Low type` User Metric with the following formula and `time` checked for mm:ss format:
+If you want to track your times on other distances s.t. 1 mile, 10 miles, etc. the function besttime(km) can be used in Trend and overview charts, and to define custom metrics for that purpose. For example Best 1 mile can be defined as a `Low` type User Metric with the following formula and `time` checked for mm:ss format:
 ```
 {
     # only calculate for runs containing speed
