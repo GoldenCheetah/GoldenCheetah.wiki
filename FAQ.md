@@ -101,6 +101,7 @@
 * [How to use an ANT+ remote to control the Train session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-to-use-an-ant-remote-to-control-the-train-session)
 * [Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#why-erg2-workouts-downloaded-from-ergdb-terminate-immediately-in-v35)
 * [How can I have synchronized Video in my training session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-have-synchronized-video-in-my-training-session)
+* [How can I use my Fortius trainer on Windows 10?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-use-my-fortius-trainer-on-windows-10)
 
 ## RUNNING & SWIMMING
 
