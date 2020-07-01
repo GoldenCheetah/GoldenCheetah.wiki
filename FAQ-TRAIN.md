@@ -105,4 +105,4 @@ To install you need to run the following from an elevated command prompt
 > certutil -addstore "TrustedPublisher" VR-Interface.cer
 > certutil -addstore "Root" VR-Interface.cer
 ```
-Then you can install the driver and the Fortius should be recognized when connected and added using Add Device Wizzard.
+Then you can install the driver and the Fortius should be recognized when connected and added using Add Device Wizard.
