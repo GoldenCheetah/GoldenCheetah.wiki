@@ -89,6 +89,8 @@ Video Overlay widgets are enabled by default to display the relevant information
 
 The file `config/video-layout.xml` holds the widget configuration, if you have an old version it can be removed and a new one will be created on the next start. If you don't want these widgets just delete the file contents, the presence of an empty file remove the widgets on the next start.
 
+__New in v3.6__: Video Player chart options allows to select between several pre-configured layouts s.t. Graphical Meters, Graphical Meters with Live Map, Text Meters and No Meters. The `Reset Meters layout to default` button allows to replace this config with the latest included with the program.
+
 **Note:** Most of these facilities were added or largely improved in v3.6, so the last v3.6 build may be required.
 
 ### How can I use my Fortius trainer on Windows 10?
