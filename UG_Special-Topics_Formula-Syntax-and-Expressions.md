@@ -2054,9 +2054,9 @@ a<-which(x>5, 1,2,3,c(4,5,6,7),c(8,9,10))
 # this is equivalent to:
 a<- c(1,2,3,c(4,5,6,7),c(8,9,10))[x>5]
 ```
-### XDATA ("XDATANAME", "XDATASERIES", sparse|repeat|interpolate|resample)
+### XDATA("XDATANAME", "XDATASERIES", sparse|repeat|interpolate|resample)
 
-Only available from user metrics when iterating over an activity with the ```sample()``` function. It returns XDATA values for the associated XDATANAME and XDATASERIES passed. Since  the XDATA can also have a different recording interval the third parameter controls how data will be interpolated. See Also: ```XDATA_UNITS()```.
+When iterating over an activity with the ```sample {}``` function it returns XDATA values for the associated XDATANAME and XDATASERIES passed. Since  the XDATA can also have a different recording interval the third parameter controls how data will be interpolated, in other contexts s.t. filters and relevant function it indicates the presence of the XDATA series in activity. See Also: ```XDATA_UNITS()```.
 
 ### XDATA_UNITS("XDATANAME", "XDATASERIES")
 
