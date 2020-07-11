@@ -77,6 +77,7 @@
 * [Why are there different types of seasons?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-SEASONS-AND-EVENTS#Why-are-there-different-types-of-seasons)
 * [What is event used for?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-SEASONS-AND-EVENTS#What-is-event-used-for)
 * [How do create/edit/delete seasons and events?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-SEASONS-AND-EVENTS#How-do-createeditdelete-seasons-and-events)
+* [How can I plan my training and forecast my performance for an event?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-SEASONS-AND-EVENTS#how-can-i-plan-my-training-and-forecast-my-performance-for-an-event)
 
 ## CHARTS
 
