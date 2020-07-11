@@ -16,6 +16,7 @@ functions that are not available yet.
 It is only used to annotate a LTM chart -- so you can show an 'event' that happened at
 a particular date. There are no rules about what constitutes and event. It could be a
 race, a training camp or just a day that was particularly meaningful e.g. illness, crash.
+If you have a calendar service configured, new events will be uploaded to it.
 
 
 ### How do create/edit/delete seasons and events?
@@ -31,5 +32,8 @@ events are associated with a particular season.
 
 If you want to change the order of your events in your events list, 
 you must do it manually by editing the file **seasons.xml**.
-In Windows, this file is located in the following directory:
-C:\Users\YOU\AppData\Local\GoldenCheetah\YOU\config
+This file is located in the config folder in athlete's directory.
+
+### How can I plan and forecast my training for an event?
+
+In v3.5 you can create activities in future dates (manual or imported) and Trends charts s.t. PMC and Banister will extend to the future selecting an appropriate date range. To preview what is planned for future versions see [Planning Features](https://github.com/GoldenCheetah/GoldenCheetah/issues?q=is%3Aopen+is%3Aissue+label%3APlanning) and [Version 3.6 Development (UX, Planning)](https://github.com/GoldenCheetah/GoldenCheetah/projects/1)
