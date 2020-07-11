@@ -28,12 +28,6 @@ both cases they can be created and deleted from the sidebar item's drop down men
 Please note that events can only be created when a user season is selected, since
 events are associated with a particular season.
 
-### How do i sort my events list?
-
-If you want to change the order of your events in your events list, 
-you must do it manually by editing the file **seasons.xml**.
-This file is located in the config folder in athlete's directory.
-
 ### How can I plan my training and forecast my performance for an event?
 
 In v3.5 you can create activities in future dates (manual or imported) and Trends charts s.t. PMC and Banister will extend to the future selecting an appropriate date range. To preview what is planned for future versions see [Planning Features](https://github.com/GoldenCheetah/GoldenCheetah/issues?q=is%3Aopen+is%3Aissue+label%3APlanning) and [Version 3.6 Development (UX, Planning)](https://github.com/GoldenCheetah/GoldenCheetah/projects/1)
