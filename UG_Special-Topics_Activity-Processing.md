@@ -68,7 +68,9 @@ Derive estimated power data based on speed/elevation/weight etc
 * `wind speed` shall be indicated in kph
 * `wind direction` (origin) unit is degrees from -179 to +180 (-90=W, 0=N, 90=E, 180=S)
 
-Note: if the ride file already contain wind data it will be overridden if wind is entered manually
+Note: when the ride file already contain wind data it will be overridden if wind is entered manually
+
+The activity has to be a Ride with Speed, Altitude and without Power data.
 
 ## Edit tool: Estimate Running Power
 
@@ -79,7 +81,9 @@ Derive estimated running power data based on speed/elevation/weight etc using di
 * `wind speed` shall be indicated in kph
 * `wind direction` (origin) unit is degrees from -179 to +180 (-90=W, 0=N, 90=E, 180=S)
 
-Note: if the file already contain wind data it will be overridden if wind is entered
+Note: when the file already contain wind data it will be overridden if wind is entered
+
+The activity has to be a Run with Speed, Altitude and without Power data.
 
 ## Edit tool: Filter R-R Outliers
 
