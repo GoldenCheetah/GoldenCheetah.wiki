@@ -1100,6 +1100,9 @@ yy <- smooth(banister(BikeStress, Power_Index, cp), sma, centered, 28);
 # stress score and fitting the performance curve to PowerIndex 
 ```
 
+# Model fitting
+
+We support linear regression, multiple linear regression and least squares fitting of models. They provide a generalised method for working with any kind of model; from estimating TSS for rides without power, power duration modelling with Critical Power or fitting an IR model to performance tests.
 ### Linear Regression with lr()
 
 The ```lr(xdata, ydata)``` function performs a linear regression on the x and y data vectors passed. it will return a vector of 4 elements:
