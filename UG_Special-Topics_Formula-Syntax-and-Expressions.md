@@ -253,8 +253,6 @@ There are four basic data types;
 * a date (expressed as a string "yyyy/mm/dd") such as "2020/04/25"
 * a vector returned by built-in functions or created with the c() function
 
-In general only dates, vectors and numeric values can be assigned to variables - we do not support string variables. Preferring to use constants.
-
 Dates are stored as number of days since 1900/01/01 allowing for lots of possible date arithmetic (see working with dates below).
 
 Vectors and numeric values are the main use of variables in code and can be used interchangeably; wherever a number can be used a vector can be used; however note that when performing a comparative operation with a vector the sum of the vectors elements are used.
