@@ -259,11 +259,9 @@ Vectors and numeric values are the main use of variables in code and can be used
 
 # Working with vectors
 
-A vector is a fancy name for a 1 dimensional array, a list of numbers. It originates from mathematics, which defines a vector as an ordered set of numbers. 
+A vector is a fancy name for a 1 dimensional array, a list of numbers or strings. It originates from mathematics, which defines a vector as an ordered set of numbers. 
 
-In GoldenCheetah we use vectors to work with time-series data. So for example we might work with a vector that contains the heartrate readings for an entire ride, or the values for CTL for an entire season.
-
-__NOTE:__ We only support vectors of numbers, you cannot create a vector of strings or boolean values. This is to simplify the interpreter. If you need more advance features then you may prefer to use the Python or R charts.
+In GoldenCheetah we use vectors mostly to work with time-series data and metadata. So for example we might work with a vector that contains the heartrate readings for an entire ride, or the values for CTL for an entire season or breakdown of workouts by their sport.
 
 __NOTE:__ Some functions will return a vector of __dates__. In this case the dates are returned as numerical values calculated as the number of days since 1900/01/01. When working with dates you can express them using a string such as ```"1815/06/15"``` which will evaluate as ```-30881```. The [Working with Dates section](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#working-with-dates-and-times) below describes how you can manipulate dates and perform simple arithmetic with them.
 
@@ -278,6 +276,18 @@ Creates a vector of 5 entries and assigns it to a. A would now contain:
 ```
 [1,2,3,4,5]
 ```
+
+NOTE: If you create a vector which contains a string, all values will be coerced to string, e.g:
+
+```
+a <-c(1,2,3,4,"tiger",6);
+```
+
+Creates a vector of 6 strings, a would contain:
+```
+[ "1", "2", "3", "4", "tiger", "6"]
+```
+
 ### Vector arithmetic
 
 All operations are vectorized, this means that you can add, divide, perform trig functions with them. All elements in a vector are processed together. if one vector is smaller than the other (or is just a single value) then it is repeated to match the other. Here are some examples:
@@ -290,6 +300,13 @@ d<-a+c(1,2);
 # d now contains [2,4,4,6,6]
 b<-10/a;
 # b now contains [10,5,3.333,2.25,2]
+```
+
+Most mathematical operators don't apply to strings and so the result is undefined, but it is possible to concatenate strings using the ```+``` operator:
+
+```
+a<- "hello" + ", world!";
+# a now contains "hello, world!"
 ```
 
 ### Creating a sequence or repeated set of numbers
@@ -680,7 +697,60 @@ d<-monthdate(b);
 # d now contains 43920, which is "2020/04/01" as days since 1900/01/01
 ```
 
+# Working with strings
+
+It is possible to create and manipulate strings and vectors of strings. There are a number of operators that only apply to strings, such as ```contains```, ```matches```, ```beginsWith``` and ```endsWith```. Additionally there are some functions for manipulating strings.
+
+### Trimming, Joining and splitting strings
+
+You can join a group of strings into a single string using the ```join``` function, providing and separator to use when joining, and in reverse you can split strings based upon a separator.
+
+```
+a<- c("the", "quick", "brown", "fox");
+b<- join(a, " ");
+# b now contains "the quick brown fox"
+d<- split(b, " ");
+# d now contains [ "the", "quick", "brown", "fox" ]
+```
+
+It may also be useful to remove unwanted whitespace when splitting, the trim function will remove spaces at the beginning and end of a string. For example;
+
+```
+a<- "   this is a string   ";
+b<- trim(a);
+# b now contains "this is a string"
+```
+
+# Changing case and replacing values
+
+You can convert a string to upper or lower case only using the ```tolower``` and ```toupper``` functions:
+```
+a<- "This is a Sentence";
+b<- toupper(a);
+# b now contains "THIS IS A SENTENCE"
+d<- tolower(a);
+# d now contains "this is a sentence"
+```
+
+Occassionally you may want to manipulate a string replacing one valuw with another:
+```
+a<- "this is a string"
+b<- replace(a, "this", "that");
+# b now contains "that is a string"
+```
+
+All builtin functions work with both strings and numbers, or vectors of strings and vectors of numbers. Where the function clearly applies only to numeric values (e.g. ```sum()```) any string or string array will be converted to numbers (coerced). Some functions only work with strings, in which case the numbers are coerced to strings, these include: tolower, toupper, replace, join, split, trim, replace.
+
 # Working with sports data and models
+
+### Accessing metadata
+
+The ```metadata()``` function will return the string value for a ride or a list of metadata values for a season or date range. E.g:
+
+```
+wcode <- metadata("Workout Code");
+# will return a single string on analysis view, or vector of values on trends view
+```
 
 ### Accessing Activity samples
 
@@ -1264,6 +1334,16 @@ today
 week
 weekdate
 
+### Strings
+isNumber
+isString
+tolower
+toupper
+split
+join
+trim
+replace
+
 ### Sports Data and Models
 banister
 best
@@ -1280,6 +1360,7 @@ isXtrain
 meanmax
 measure
 measures
+metadata
 metrics
 lts
 pmc
@@ -1319,7 +1400,7 @@ The arcus, inverse hyperbolic cosine operation is performed for the value or vec
 
 ### aggregate(vector, by, function) - since v3.6
 
-Will aggregate ```vector```, grouping by the vector ```by``` (which will be repeated if not the same length), the aggregate will be calculated using the passed ```function```, which should be one of:
+Will aggregate ```vector```, grouping by the vector ```by``` (which will be coerced to strings and repeated if not the same length as ```vector```), the aggregate will be calculated using the passed ```function```, which should be one of:
 * sum - the sum of all the values in the group
 * mean - the average of all the values in the group
 * max - the maximum value in the group
@@ -1574,6 +1655,14 @@ zxx <- seq(first, last, 0.1); # 10ths of a second
 zyy <- interpolate(cubic, xx, yy, zxx);
 ```
 
+### isNumber - since v3.6
+
+Will return 1 if the variable is numeric, 0 if not.
+
+### isString - since v3.6
+
+Will return 0 if the variable is numeric, 1 if not.
+
 ### isRide
 
 Will evaluation to true if the activity is a bike ride. Uses the ```Sport``` field and the presence of cycling related data series (e.g. Garmin Cycling Metrics).
@@ -1612,6 +1701,10 @@ Returns non-zero if the value pass is not a number. Uses std::isnan internally.
 ### isset(meta)
 
 Returns non-zero if the metadata field ```meta``` has a value. See also ```unset()``` and ```set()```. 
+
+### join(v, sep) - since v3.6
+
+Joins v (a vector) as a string vector using ```sep``` as the separator.
 
 ### length(v) - since v3.6
 
@@ -1757,6 +1850,14 @@ As above but returns a vector of values for the measure for the current date ran
 
 Returns the median value for the values passed, you can pass multiple vectors or values. The values do not have to be sorted.
 
+### metadata(symbol) - since v3.6
+
+Returns the metadata value for the current ride or date range.
+
+```
+workoutcode <- metadata("Workout Code");
+```
+
 ### metrics(symbol|date [,start [,stop]]) - since v3.6
 
 Returns a vector of values for the ```symbol``` specified. If no start/stop is supplied it uses the currently selected date range, otherwise start thru today or start till stop. e.g.:
@@ -1883,6 +1984,17 @@ Remove elements from the ```vector``` starting at position ```pos``` (indexes st
 
 Returns a vector of ```count``` values repeating the value passed in ```v```. See also: ```seq()```.
 
+### replace(v, s1, s2) - since v3.6
+
+Will replace string ```s1``` with string ```s2``` for value or vector ```v```.
+
+E.g.:
+```
+a<-"apple";
+b<-replace(a, "pp", "nk");
+# b now contains "ankle"
+```
+
 ### resample(old, new, yvector) - since v3.6
 
 returns yvector resampled from old sample rate to new sample rate. Assumes yvector has already been interpolated or smoothed as needed (see the interpolate function). If the old and new sample rates are the same it will return yvector unchanged.
@@ -1977,6 +2089,10 @@ bikestress <- smooth(metrics(BikeStress), ewma, 0.01);
 
 Will return a vector of the list sorted. See also ```multisort```.
 
+### split(v, sep) - since v3.6
+
+Splits a string ```v``` into a vector of strings, using separator ```sep```.
+
 ### sqrt(v) - since v3.6
 
 Returns the square root of values passed, you can pass multiple vectors or values.
@@ -2017,6 +2133,17 @@ Returns a vector of power or duration values for the user marked performance tes
 
 Returns the current date as of now. Be cautious when using this since you are likely more interested in the date range or date of the activity. It is quite rare to actually need to know today's date. See also: ```Date``` and ```daterange()```.
 
+### tolower(v) - since v3.6
+
+Converts to lower case.
+
+### toupper(v) - since 3.6
+
+Converts to upper case.
+
+### trim(v) - since v3.6
+
+Trims whitespace from both ends of a string.
 ### uniq(list) - since v3.6
 
 Will return the uniq values in list. it is stable and will return in the same order, retaining the first entry it finds. See also: ```arguniq()```, ```multiuniq()```, ```argsort()``` and ```sort```.
