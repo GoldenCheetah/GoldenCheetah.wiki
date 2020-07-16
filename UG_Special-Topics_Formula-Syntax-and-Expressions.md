@@ -8,7 +8,9 @@ __CONTENTS__
 
 [Working with Strings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-strings)
 
-[Working with Sports Data and Models](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-sports-data-and-models)
+[Working with Sports Data](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-sports-data-and-models)
+
+[Working with Models and Model Fitting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#model-fitting) 
 
 [Alphabetical Function Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#function-reference)
 
