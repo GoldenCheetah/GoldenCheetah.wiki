@@ -732,7 +732,7 @@ d<- tolower(a);
 # d now contains "this is a sentence"
 ```
 
-Occasionally you may want to manipulate a string replacing one valuw with another:
+Occasionally you may want to manipulate a string replacing one value with another:
 ```
 a<- "this is a string"
 b<- replace(a, "this", "that");
@@ -1133,11 +1133,13 @@ duration <- metrics(Duration);
 distance <- metrics(Distance);
 
 # calculate coeff when trimp is available
-coef <- mlr(trimp[x>0], constant[trimp[i]>0], work[trimp[i]>0], duration[trimp[i]>0], distance[trimp[i]>0]);
+coef <- mlr(trimp[x>0], constant[trimp[i]>0], work[trimp[i]>0], 
+                        duration[trimp[i]>0], distance[trimp[i]>0]);
 
 # now apply when trimp isn't available, remember the formula is of the form
 # y = c1 + c2x1 + c3x2 + c4x3
-ptrimp <- sapply(trimp, x > 0 ? x : coeff[0] + coeff[1]*work[i] + coeff[2]*duration[i] + coeff[3] * distance[i]);
+ptrimp <- sapply(trimp, x > 0 ? x : coeff[0] + coeff[1]*work[i] + 
+                                    coeff[2]*duration[i] + coeff[3] * distance[i]);
 
 # ptrimp now contains a mix of metrics computed from HR and metrics predicted using coefficients
 ```
