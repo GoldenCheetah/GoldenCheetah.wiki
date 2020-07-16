@@ -6,6 +6,8 @@ __CONTENTS__
 
 [Working with Dates](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-dates-and-times)
 
+[Working with Strings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-strings)
+
 [Working with Sports Data and Models](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-sports-data-and-models)
 
 [Alphabetical Function Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#function-reference)
@@ -721,7 +723,7 @@ b<- trim(a);
 # b now contains "this is a string"
 ```
 
-# Changing case and replacing values
+### Changing case and replacing values
 
 You can convert a string to upper or lower case only using the ```tolower``` and ```toupper``` functions:
 ```
@@ -732,14 +734,14 @@ d<- tolower(a);
 # d now contains "this is a sentence"
 ```
 
-Occassionally you may want to manipulate a string replacing one valuw with another:
+Occasionally you may want to manipulate a string replacing one valuw with another:
 ```
 a<- "this is a string"
 b<- replace(a, "this", "that");
 # b now contains "that is a string"
 ```
 
-All builtin functions work with both strings and numbers, or vectors of strings and vectors of numbers. Where the function clearly applies only to numeric values (e.g. ```sum()```) any string or string array will be converted to numbers (coerced). Some functions only work with strings, in which case the numbers are coerced to strings, these include: tolower, toupper, replace, join, split, trim, replace.
+All built-in functions work with both strings and numbers, or vectors of strings and vectors of numbers. Where the function clearly applies only to numeric values (e.g. ```sum()```) any string or string array will be converted to numbers (coerced). Some functions only work with strings, in which case the numbers are coerced to strings, these include: tolower, toupper, replace, join, split, trim, replace.
 
 # Working with sports data and models
 
