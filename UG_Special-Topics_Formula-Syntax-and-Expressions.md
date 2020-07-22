@@ -1388,6 +1388,7 @@ config
 constant
 curve
 exists
+filename
 isset
 postprocess
 print
@@ -1633,6 +1634,10 @@ The base-e exponential of ```v``` is calculated, this is the same as ```constant
 ### fabs(v)
 
 Will return the absolute value for v; negative and positive numbers will always be positive in value. 
+
+### filename() - since v3.6
+
+Will return the filename for the curret ride on analysis view, or a vector of filenames for the currently selected date range in trends view.
 
 ### floor(v)
 
