@@ -81,7 +81,7 @@ Filtering via the 'Side Bar' is one of multiple ways, how you can select the act
 
 ![Filters - Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Filters_Settings.jpg)
 
-* Section 'Filters' - shows the list of your predefined filter queries - you can select one or multiple filters (using Windows, the multi-select is done via "Shift" or "CRTL" and "mouse-click. Other OS might work differently, but offer the same feature). Multiple filters here are applied with an logical "AND", so that only the data of activities which fulfill ALL filter rules is considered in a chart.
+* Section 'Filters' - shows the list of your predefined filter queries - you can select one or multiple filters (using Windows, the multi-select is done via "Shift" or "CTRL" and "mouse-click. Other OS might work differently, but offer the same feature). Multiple filters here are applied with an logical "AND", so that only the data of activities which fulfill ALL filter rules is considered in a chart. CTRL+Click on a selected filter allows to deselect it.
 
 * Sections 'Workout Code', 'Sport',... are the 'Autofilter's. The values shown for each 'Autofilter' is the list of values used in that particular 'Autofilter' field of your activities. You can select one or many of these values which then limit the activities to those where one of the selected values is assigned (logical "OR").
 
