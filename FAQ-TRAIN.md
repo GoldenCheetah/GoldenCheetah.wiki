@@ -40,17 +40,17 @@ If your keyboard has multimedia keys, some of these can be used to control the T
 * Media Next Button = Fast forward through workout
 * Key 0 = New lap/interval
 * Key C = Calibration
-* Key + = increase load by 5w or gradient by 0.1%
-* Key - = decrease load by 5w or gradient by 0.1%
+* Key + = increase load by 5w or gradient by 0.1% in manual mode, +5% in a workout
+* Key - = decrease load by 5w or gradient by 0.1% in manual mode, -5% in a workout
 
 ### Can I use the Computrainer controller buttons during a workout?
 
-The controller keys do the following when running an ERG file:
+The controller keys do the following when GC controls the CompuTrainer:
 
 * STOP/Reset = End the workout 
 * F1  = new lap/interval 
 * F2  = change display size *** DEFUNCT ***
-* +/- = increase/decrease load by 5w or gradient by 0.1%
+* +/- = increase/decrease load by 5w or gradient by 0.1%, in manual mode, +/-5% in a workout
 * F3  = Enter/Exit Calibration Mode 
 
 ### How to use an ANT+ remote to control the Train session?
