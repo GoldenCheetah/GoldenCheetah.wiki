@@ -17,6 +17,8 @@ You can export history (via the Settings option in TrainingPeaks) as a zip file 
 
 We recommend linking Garmin Connect with Strava and downloading from Strava using the cloud sync features in version 3.5.
 
+An alternative workflow, useful for day to day interactive download, is explained in: [Web Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
+
 ### What settings do I need to get GoldenCheetah to upload to my Google Calendar?
 
 The upload to Google Calendar uses their CalDAV API, and as such needs to specify a
