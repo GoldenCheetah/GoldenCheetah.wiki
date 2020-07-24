@@ -311,7 +311,7 @@ The functionality provided on the maps differs on what Google or OSM is offering
 * Show Start/End point of the track - special icons for start/end point of track appears
 * Show Intervals - by marking one or more interval in the 'Side Bar'- 'Intervals' pane, the part of the track belonging to the intervals is 'highlighted'. The start points of all intervals are always marked in a track - and you can also 'Mouse-Click' on the markers to 'highlight' and interval.
 * Color - the color of the track gives an indication about the Power Zone you have been riding a certain track - colors are the same like in the color shading of the power-curves
-
+* Create new intervals: Mouse-Click (Hold) and Drag over the track creates a new interval on release
 
 ## 2d Plot
 
