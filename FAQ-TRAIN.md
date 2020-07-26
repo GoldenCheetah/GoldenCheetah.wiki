@@ -93,6 +93,12 @@ __New in v3.6__: Video Player chart options allows to select between several pre
 
 **Note:** Most of these facilities were added or largely improved in v3.6, so the last v3.6 build may be required.
 
+### How can I train with power using a dumb trainer?
+
+GoldenCheetah v3.5 includes the ability to estimate power from speed data using dumb trainers power-speed curves, if your trainer is included in the list of pre-configured ones, you can just select it in the last step of Add Device Wizard to enable virtual power.
+
+New in v3.6 is the ability to enter a group of speed/power points to automatically fit a curve and enable virtual power for any dumb trainer, this video explains the setup: https://www.youtube.com/watch?v=wMuf8Zavjvw
+
 ### How can I use my Fortius trainer on Windows 10?
 
 On macOS and Linux you can connect your Fortius to an USB port and select the corresponding option on Add Device Wizard to look for it, but Windows 10 requires a device driver to be previously installed.
