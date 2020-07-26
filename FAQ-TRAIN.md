@@ -93,7 +93,7 @@ __New in v3.6__: Video Player chart options allows to select between several pre
 
 **Note:** Most of these facilities were added or largely improved in v3.6, so the last v3.6 build may be required.
 
-### How can I train with power using a dumb trainer?
+### How can I train with power using a dumb trainer without a Power meter?
 
 GoldenCheetah v3.5 includes the ability to estimate power from speed data using dumb trainers power-speed curves, if your trainer is included in the list of pre-configured ones, you can just select it in the last step of Add Device Wizard to enable virtual power.
 
