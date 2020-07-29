@@ -8,8 +8,7 @@ a given period of time as a single value. This is so you can quantify the intens
 the ride and therefore the training stress of the ride.
 
 In practice, NP and xPower are largely the same, whilst Daniels EqP place much higher
-emphasis on upper intensity work. For more info on xPower see Dr Skiba's paper on BikeScore
-<http://perfprostudio.com/webhelp/studio/scr/BikeScore.htm>
+emphasis on upper intensity work. For more info on xPower see [Dr Skiba's paper on BikeScore](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/user/bikescore.pdf)
 
 
 
