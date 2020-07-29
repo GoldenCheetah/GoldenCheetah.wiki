@@ -39,7 +39,7 @@
 
 `Relative intensity` : This is how your xPower relates to your CP. When xPower = CP, the intensity is 1.
 
-`BikeScore` :  A quantification of the training session that takes into account the duration and intensity of the training (it's based on the power data and CP). Like TSS, it is intended to estimate the training load and physiological stress created by that session. For more info see [Skiba's paper on BikeScore](https://web.archive.org/web/20081230142620/http://www.physfarm.com/Analysis%20of%20Power%20Output%20and%20Training%20Stress%20in%20Cyclists-%20BikeScore.pdf)
+`BikeScore` :  A quantification of the training session that takes into account the duration and intensity of the training (it's based on the power data and CP). Like TSS, it is intended to estimate the training load and physiological stress created by that session. For more info see [Dr Skiba's paper on BikeScore](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/user/bikescore.pdf)
 
 
  `SmO2` : the abbreviation for Muscle Oxygen Saturation, that is, the percentage of hemoglobin that is carrying oxygen within the muscle tissue. Essentially you’re looking at how your body, specifically your muscles, responds to exertion over time. It's measured by some devices like MOxy Muscle Oxygen Monitor and BXSinsight.
