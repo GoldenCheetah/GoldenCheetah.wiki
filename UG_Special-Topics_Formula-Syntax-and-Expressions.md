@@ -1527,7 +1527,7 @@ a <- c(10,12,45);
 
 Computes the smallest integer value not less than ```v```. This is effective for rounding values up to the nearest integer. See also ```floor``` below.
 
-### config(cranklength|cp|ftp|w'|pmax|cv|d'|scv|sd'|height|weight|lthr|maxhr|rhr|units)
+### config(cranklength|cp|ftp|w'|pmax|cv|height|weight|lthr|maxhr|rhr|units)
 
 Returns the configured value for the current athlete and time, in metric units.
 
