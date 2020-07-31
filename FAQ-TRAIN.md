@@ -99,6 +99,12 @@ GoldenCheetah v3.5 includes the ability to estimate power from speed data using 
 
 New in v3.6 is the ability to enter a group of speed/power points to automatically fit a curve and enable virtual power for any dumb trainer, this video explains the setup: https://www.youtube.com/watch?v=wMuf8Zavjvw
 
+### How can I have virtual speed using GoldenCheetah?
+
+v3.5 includes virtual speed estimated from power, slope and weight courtesy of Tom Compton ([analyticcycling.com](analyticcycling.com)), this data field can be used in a similar way to measured speed in real time dials and charts.
+
+v3.6 adds fully parameterized, energy based, virtual bicycle simulation in slope mode. This feature can be enabled and configured in Training Preferences to have a more realistic virtual ride experience.
+
 ### How can I use my Fortius trainer on Windows 10?
 
 On macOS and Linux you can connect your Fortius to an USB port and select the corresponding option on Add Device Wizard to look for it, but Windows 10 requires a device driver to be previously installed.
