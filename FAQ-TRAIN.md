@@ -99,7 +99,7 @@ GoldenCheetah v3.5 includes the ability to estimate power from speed data using 
 
 New in v3.6 is the ability to enter a group of speed/power points to automatically fit a curve and enable virtual power for any dumb trainer, this video explains the setup: https://www.youtube.com/watch?v=wMuf8Zavjvw
 
-### How can I have virtual speed using GoldenCheetah?
+### How can I have virtual speed in simulated slope mode?
 
 v3.5 includes virtual speed estimated from power, slope and weight courtesy of Tom Compton ([analyticcycling.com](analyticcycling.com)), this data field can be used in a similar way to measured speed in real time dials and charts.
 
