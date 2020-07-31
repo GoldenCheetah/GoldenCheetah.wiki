@@ -1,4 +1,4 @@
-Preferences: Appearance (Version 3.2)
+Preferences: Appearance
 ***
 
 _Select:_ `Tools -> Options...` to get to the 'Options' Popup on Windows or Linux, `GoldenCheetah -> Preferences...` on macOS.
