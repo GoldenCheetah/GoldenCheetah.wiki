@@ -103,7 +103,7 @@
 * [Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#why-erg2-workouts-downloaded-from-ergdb-terminate-immediately-in-v35)
 * [How can I have synchronized Video in my training session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-have-synchronized-video-in-my-training-session)
 * [How can I train with power using a dumb trainer without a Power Meter?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-train-with-power-using-a-dumb-trainer-without-a-power-meter)
-* [How can I have virtual speed using GoldenCheetah?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-have-virtual-speed-using-goldencheetah)
+* [How can I have virtual speed in simulated slope mode?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-have-virtual-speed-in-simulated-slope-mode)
 * [How can I use my Fortius trainer on Windows 10?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-use-my-fortius-trainer-on-windows-10)
 
 ## RUNNING & SWIMMING
