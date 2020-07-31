@@ -1,7 +1,7 @@
 Preferences: Appearance (Version 3.2)
 ***
 
-_Select:_ `Menu Bar -> Tools -> Options...` to get to the 'Options' Popup on Windows or Linux, `GoldenCheetah -> Preferences...` on macOS.
+_Select:_ `Tools -> Options...` to get to the 'Options' Popup on Windows or Linux, `GoldenCheetah -> Preferences...` on macOS.
 
 ![Preferences - Appearance - Overview](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAppearance_Overview.jpg)
 
