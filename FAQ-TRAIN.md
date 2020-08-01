@@ -16,7 +16,7 @@ Most are self-explicative but there are a couple with more options:
 
 In GoldenCheetah v3.5 BTLE sensor are supported only on macOS and Linux, while support for Windows 10 is being added in v3.6, but there is no explicit "pairing" step, the Add Device Wizard just informs the user which kind of sensors are supported (Power, Heart Rate and Speed/Cadence) and will be used automatically when the created device is started to begin a training session, these sensor need to be active at that time and the data will start to be displayed.
 
-Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder. See [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting) for additional information.
+Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder on macOS and Linux, while starting GC with —debug command line parameter will display additional information to the launching console. See [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting) for additional information.
 
 ### How can I use multiple sensors in a Train session?
 
