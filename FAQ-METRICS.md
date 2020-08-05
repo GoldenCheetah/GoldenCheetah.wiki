@@ -89,6 +89,7 @@ We NEVER attempt to interpret data anomalies -- if the results are not as you wo
 you will need to correct the data. We do not 'silently' fix the data for you. There is no
 secret sauce in GoldenCheetah, we are open and transparent with your data.
 
+Tools are available to fill missing data by interpolation: Smart Recording checkbox and Threshold in `Options/Preferences` to enable automatic filling on import and download, and `Edit->Fix Gaps...` for afterwards processing.
 
 
 ### How do I set the metrics shown for intervals in the various summaries?
