@@ -75,6 +75,10 @@ The curves are what is actually shown on the charts. The curves can either come 
 
 ![Metric Trends - New Curve - Metric](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit.jpg)
 
+Metrics are computed for each activity and their aggregation method defines how the computed values for each activity are combined when there are more than one activity for the aggregation period.
+
+The value will be zero if no activities are included in the aggregation period (Day/Week/Month/Year).
+
 For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#curve-settings)
 
 #### Curves - Details - Best
