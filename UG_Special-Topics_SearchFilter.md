@@ -144,7 +144,7 @@ The supported `<metric>` are e.g. `TSS`, and the similar ones.
 ### NEW with 3.5
 
 #### SET/UNSET FUNCTIONS
-* set(symbol, value, filter) - set 'symbol' to 'value' for activities that match 'filter', e.g. set(Sport, "Bike", "Data contains 'P'")
+* set(symbol, value, filter) - set 'symbol' to 'value' for activities that match 'filter', e.g. set(Sport, "Bike", Data contains "P")
 * unset(symbol, filter) - clear 'symbol' for activities that match 'filter'
 * isset(symbol) - if 'symbol' is set to nonzero or non-blank returns true
 
