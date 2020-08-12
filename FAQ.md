@@ -47,6 +47,7 @@
 
 ## DATA
 
+* [How can I have a separated data or portable GoldenCheetah install?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Running-gc-off-of-a-usb-drive-so-you-can-take-gc-(and-your-rides)-with-you.)
 * [Where is ride data stored?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Where-is-ride-data-stored)
 * [Where are settings located?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#where-are-settings-located)
 * [How do I restore an athlete's backed up ride data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-do-i-restore-an-athletes-backed-up-ride-data)
