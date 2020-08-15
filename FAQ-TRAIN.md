@@ -48,8 +48,8 @@ If your keyboard has multimedia keys, some of these can be used to control the T
 The controller keys do the following when GC controls the CompuTrainer:
 
 * STOP/Reset = End the workout 
-* F1  = new lap/interval 
-* F2  = change display size *** DEFUNCT ***
+* F1  = new lap/interval (changed to Start in v3.6)
+* F2  = change display size *** DEFUNCT *** (changed to new lap/interval in v3.6)
 * +/- = increase/decrease load by 5w or gradient by 0.1%, in manual mode, +/-5% in a workout
 * F3  = Enter/Exit Calibration Mode 
 
