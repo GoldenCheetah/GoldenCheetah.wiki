@@ -1,4 +1,4 @@
-Menu Bar: Athlete (Version 3.3)
+Menu Bar: Athlete (Version 3.5)
 ***
 
 ![Athlete Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MenuBar_Athlete.jpg)
