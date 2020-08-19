@@ -169,7 +169,7 @@ This is NOT a regular expression, it is the same format of pattern used to match
 ## Additional Information
 
 * Duration fields and values - always have to be provided in "seconds" in a query.
-* Date values can be entered as “yyyy/mm/dd” in comparisons.
+* Date values can be entered as “yyyy/mm/dd” in comparisons and there are builtins for the date of the activity (`Date`) and current date (`Today`).
 * Some technical fields are also not supported - when you enter such a field with the 'Column Chooser' you will get a 'syntax error' e.g. "field not known".
 * Syntax errors - when a query is invalid, the query input field text color changes to "red". By clicking at any part of the query text with your mouse and waiting a short moment, an error text will appear, telling you why GoldenCheetah failed to parse your query. 
 
