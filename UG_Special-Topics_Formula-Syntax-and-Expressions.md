@@ -2196,7 +2196,7 @@ a<- c(1,2,3,c(4,5,6,7),c(8,9,10))[x>5]
 ```
 ### xdata("XDATANAME", "XDATASERIES" | km | secs) - since v3.6
 
-Returns a vector of values for xdata series in an activity or the ```km``` or ```secs`` values. Does not interpolate or resample the values, since the user can perform this with the relevant functions. Like the ```samples()``` function it will only return values for activities that have been opened to avoid accidentally iterating over every ride. See also: ```samples```, ```interpolate``` and ```resample```.
+Returns a vector of values for xdata series in an activity or the ```km``` or ```secs``` values. Does not interpolate or resample the values, since the user can perform this with the relevant functions. Like the ```samples()``` function it will only return values for activities that have been opened to avoid accidentally iterating over every ride. See also: ```samples```, ```interpolate``` and ```resample```.
 
 ### XDATA("XDATANAME", "XDATASERIES", sparse|repeat|interpolate|resample)
 
