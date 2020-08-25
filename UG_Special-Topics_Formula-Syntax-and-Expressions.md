@@ -1377,6 +1377,7 @@ sb
 sts
 tests
 vdottime
+xdata
 XDATA
 XDATA_UNITS
 
@@ -2193,6 +2194,10 @@ a<-which(x>5, 1,2,3,c(4,5,6,7),c(8,9,10))
 # this is equivalent to:
 a<- c(1,2,3,c(4,5,6,7),c(8,9,10))[x>5]
 ```
+### xdata("XDATANAME", "XDATASERIES" | km | secs) - since v3.6
+
+Returns a vector of values for xdata series in an activity or the ```km``` or ```secs`` values. Does not interpolate or resample the values, since the user can perform this with the relevant functions. Like the ```samples()``` function it will only return values for activities that have been opened to avoid accidentally iterating over every ride. See also: ```samples```, ```interpolate``` and ```resample```.
+
 ### XDATA("XDATANAME", "XDATASERIES", sparse|repeat|interpolate|resample)
 
 When iterating over an activity with the ```sample {}``` function it returns XDATA values for the associated XDATANAME and XDATASERIES passed. Since  the XDATA can also have a different recording interval the third parameter controls how data will be interpolated, in other contexts s.t. filters and relevant function it indicates the presence of the XDATA series in activity. See Also: ```XDATA_UNITS()```.
