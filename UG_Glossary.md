@@ -22,7 +22,7 @@
 
 `RR` : Ramp Rate. The rate at which CTL/LTS increases per ATL/STS period, 7 days by default. Large values up and down indicate a risk of injury and aggressive taper respectively.
 
-`TSB/SB` : Training Stress Balance/Stress Balance. It’s the result of subtracting yesterday’s Acute Training Load/Shor Term Stress (“fatigue”) from yesterday’s Chronic Training Load/Long Term Stress (“fitness”). In general terms, if it's negative,  you're fatigued, and if it's positive you're fresh. It is claimed to relate to your form or freshness.
+`TSB/SB` : Training Stress Balance/Stress Balance. It’s the result of subtracting yesterday’s Acute Training Load/Short Term Stress (“fatigue”) from yesterday’s Chronic Training Load/Long Term Stress (“fitness”). In general terms, if it's negative,  you're fatigued, and if it's positive you're fresh. It is claimed to relate to your form or freshness.
 
 `TRIMP`: Training Impulse. A method to quantify training load. It takes into consideration the intensity of exercise as calculated by the heart rate (HR) and the duration of exercise (Strava's Suffer Score is a modified TRIMP score)
 `TRIMP Points`: the original Morton/Banister with Green et al coefficient.
