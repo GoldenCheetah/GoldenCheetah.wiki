@@ -46,3 +46,7 @@ V3.6-DEV Users on Windows 7 and 8 are reporting failures indicating that Qt5Blue
 ### Cycplus ANT+ Stick
 
 According to several users reports Cycplus ANT+ Sticks don’t work with GC Train mode, they are detected but no sensors are found, even when it can work with other applications. There is no workaround this, other than to use another ANT+ Stick, or BTLE for supported sensors.
+
+### macOS Catalina and USB issues in modern macs
+
+There is an alternative v3.5 build intended to solve USB issues in newer macs and with macOS Catalina using libusb1.0.23 (see https://github.com/GoldenCheetah/GoldenCheetah/releases/tag/V3.5), all v3.6 builds (Dev and Snapshots) include that fix.
