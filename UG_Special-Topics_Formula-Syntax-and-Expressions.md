@@ -1389,11 +1389,13 @@ config
 constant
 curve
 exists
+fetch
 filename
 isset
 postprocess
 print
 set
+store
 smooth
 unset
 
@@ -1635,6 +1637,15 @@ The base-e exponential of ```v``` is calculated, this is the same as ```constant
 ### fabs(v)
 
 Will return the absolute value for v; negative and positive numbers will always be positive in value. 
+
+### fetch("name") - since v3.6
+
+Will retrieve a named value previously stored with ```store()``` and returns the value 0 if not found.
+
+```
+store("cp", 260);
+yy <- fetch("cp"); # yy now contains 260
+```
 
 ### filename() - since v3.6
 
@@ -2114,6 +2125,11 @@ Returns the square root of values passed, you can pass multiple vectors or value
 
 Returns the standard deviation for the values passed in the vector. See also: ```variance()```.
 
+### store("name", value) - since v3.6
+
+Store a named value for an athlete so it can be re-used in other data filters. Values stored are retained
+until you restart or update them. They are lost when you restart GoldenCheetah. See also: ```fetch()```.
+ 
 ### sts(expression)
 
 Returns the short term stress (aka ATL) value on the day of the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```. See also: ```lts()```, ```sb()``` and ```rr()```.
