@@ -83,11 +83,13 @@ Combines [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartT
 
 ## Editor
 
+__Note: in v3.6 Editor has been moved to Raw Data tab in Details__
+
 The 'Editor' chart provides all the activity file data in a spreadsheet/list format. The default view contains columns for all data series captured from your head-unit, as well as any data series derived.
 
 As the name states, it does not only display the data, but you can also 'Edit' the data here. The multiple options available in the 'Editor' chart are described here:
 
-![Editor - Complete View]  (https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-View.jpg)
+![Editor - Complete View](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-View.jpg)
 
 ### Icon Functions
 
