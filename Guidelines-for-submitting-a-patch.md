@@ -9,12 +9,12 @@ Apply your patch to an unmodifed current master of the branch you are working on
 Check that there are no whitespaces after each commit: git show --color
 Trailing whitespaces turn up as RED blobs.
 
-2: If you are patching for a bug or in existing code
+2: If you are patching for a bug or adding a feature in existing code
 
-Please do not submit style formatting changes in the original patch.
+Please do not submit style formatting or refactoring changes in the original patch.
 Just submit the changes that fix the bug or tweak the code.
 This is so those who review the code can see what is being done easily.
-If you would like to do formatting changes for code readability, please submit a second patch with these changes.
+If you would like to do refactoring or formatting changes for code readability, please submit a second patch with these changes.
 
 3: Make sure that you attach the patch to the bug or feature
 
