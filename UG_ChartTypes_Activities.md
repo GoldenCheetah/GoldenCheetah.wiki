@@ -30,6 +30,8 @@ Note: if you don't see time in Power/Heart Rate/Pace Zones check the correspondi
 
 ## Details
 
+__Note: in v3.6 Details has been renamed Data and includes Editor as Raw Data tab__
+
 The activity 'Details' allow to view, change and enter activity specific data. Some of the fields are pre-populated based on the activity file data (e.g. 'Start Date' and 'Start Time').
 
 The fields available in 'Details' are mainly determined by the configuration done in [Preferences->Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields#fields)
