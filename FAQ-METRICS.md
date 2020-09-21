@@ -14,7 +14,7 @@ emphasis on upper intensity work. For more info on xPower see [Dr Skiba's paper 
 
 ### What is the difference between CP and FTP?
 
-CP represents the power an athlete can sustain for a very long time, without fatigue, in theory. It is calculated using a model and time to exhaustion tests of 2 and 12 or 20 minutes. Functional Threshold Power (FTP) is an estimate of the power an athlete can sustain for about 60 minutes or a 40km TT. There is no formal model or protocol for establishing it, most people use rules of thumb like FTP is 95% of 20 minute power, or they use the best power from a 40km TT. 
+CP represents the power an athlete can sustain for a very long time, without fatigue, in theory. It is calculated using a model and time to exhaustion tests between 2-3 and 12-15 minutes. Functional Threshold Power (FTP) is an estimate of the power an athlete can sustain for about 60 minutes or a 40km TT. There is no formal model or protocol for establishing it, most people use rules of thumb like FTP is 95% of 20 minute power, or they use the best power from a 40km TT. 
 
 In practice, CP and FTP are usually close to each other. But since it is very difficult for an athlete to maintain the desired intensity FTP 'reality' tends to result in a number that is much lower than CP 'theory'. Often users will consider the two as the same.
 
