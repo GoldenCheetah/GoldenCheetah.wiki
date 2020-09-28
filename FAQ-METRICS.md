@@ -153,6 +153,14 @@ hrTSS is not directly available but there is a HR based metric (TRIMP Zonal Poin
 
 If you want to use a power based stress metric when power data is present, but automatically fallback to HR based stress metric otherwise, you can use TriScore which will use BikeScore when it is greater than zero and TRIMP Zonal Points otherwise.
 
+To use TRIMP Zonal Points as BikeScore/BikeStress approximation, the Trimp k coefficients in Athlete Options > HR Zones > Default can be changed according to [Friel's guidelines](https://www.trainingpeaks.com/blog/estimating-training-stress-score-tss/):
+```
+Z1	0.50
+Z2	0.92
+Z3	1.17
+Z4	1.33
+Z5	2.00
+```
 If you prefer TSS/BikeStress instead of BikeScore, a similar logic can be setup in a total type Custom Metric with this formula:
 ```
 {
