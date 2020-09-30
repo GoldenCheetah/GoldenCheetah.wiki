@@ -104,4 +104,4 @@ manual activity entry it will contain no data.
 
 ### What happened with the chart options (more...) menu in v3.6?
 
-It was replaced with a little down arrow right to the chart title in tabbed mode.
+It was replaced with a little down arrow right to the chart name in tabbed mode, in tiled more it is still present.
