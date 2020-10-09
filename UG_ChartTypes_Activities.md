@@ -330,7 +330,9 @@ The '2d Plot' - also called 'Scatter Plot' - displays the activity data as a col
 * `Frame Intervals` - if checked, and you select one or more intervals in the 'Side Bar', the data points belonging to the interval are highlighted
 
 
-## 3d Plot (deprecated for v3.5)
+## 3d Plot
+
+__This chart was deprecated for v3.5__
 
 The '3d Plot' displays the activity data in a 3d graphics - which you can zoom and rotate.
 
