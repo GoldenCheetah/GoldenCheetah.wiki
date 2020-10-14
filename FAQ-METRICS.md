@@ -168,6 +168,6 @@ If you prefer TSS/BikeStress instead of BikeScore, a similar logic can be setup 
 }
 ```
 
-### Why my Stress metrics (BikeStress/TriScore/TRIMPS/etc.) are zero for some activities?
+### Why my Stress metrics (TSS/TriScore/TRIMPS/etc.) are zero?
 
 Stress metrics depend on some measure of intensity (Power, Pace, HR, etc.) and some intensity reference (CP, CV, LTHR, etc.), they can be zero due to the lack of the data required (this can be verified at the Editor tab) or due to the lack of reference settings for the date of the activity, which typically happens when activities older than the first zone range are added (See https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones).
