@@ -18,6 +18,12 @@ Specifically:
 * **macOS/Linux**: `$HOME/.config/goldencheetah.org/GoldenCheetah.ini`, where $HOME tipically points to /home/UserName
 * **Windows 10**: `%APPDATA%\goldencheetah.org\GoldenCheetah.ini`, where %APPDATA% tipically points to C:\Users\UserName
 
+### How can I have a separated data or portable GoldenCheetah install?
+
+Basically, GC first looks to see if Library/GoldenCheetah exists next to where the executable is. If it finds those series of folders, it loads the data from there. If not, it loads the data based on the OS as explained above.
+
+This scheme can be used to have multiple GoldenCheetah installs in the same computer with separate data and config on a dedicated folder, for example to test a development or snapshot version without messing with the main install, or to have a portable install on a pendrive as explained in: [Running gc off of a usb drive so you can take gc (and your rides) with you.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Running-gc-off-of-a-usb-drive-so-you-can-take-gc-(and-your-rides)-with-you.)
+
 ### How do I restore an athlete's backed up ride data?
 
 The folder/directory where the auto backed up files are found is in "Auto Backup Folder" which is in Menu "Tools -> Options... -> Athlete -> Backup". An example file is GC_3933_John_Smith_2017_09_12_15_57_07.zip, a compressed `.zip` file. To restore you'll unzip/extract this file into an athlete's directory, see [Where is ride data stored](#where-is-ride-data-stored).
