@@ -4,7 +4,7 @@ Python embedding is the most powerful and flexible way to extend GoldenCheetah, 
 
 Simpler alternatives are available, s.t. in decreasing order of complexity and flexibility: R Charts, Metrics Trends Charts and User Data/Custom Metrics with formulas, and configurable standard charts.
 
-___Update:___ GoldenCheetah v3.6 builds include Python with required and recommended packages pre-installed to enable easier access to curated Python charts on CloudDB.
+___Update:___ GoldenCheetah v3.6 builds include Python 3.7 with required and recommended modules pre-installed to enable easier access to curated Python charts on CloudDB.
 
 ![python chart screenshot]( https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/plotlypythongc.PNG )
 
