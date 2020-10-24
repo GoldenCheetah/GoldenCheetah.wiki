@@ -26,7 +26,7 @@ A summary chart has a fixed structure, which displays a summary about the curren
 * Heart Rate Zones - the heart rate zones used are those valid for the date the activity took place - they are configured in 'Preferences' -> 'Athlete' for Cycling and Running
 * Pace Zones - the pace zones used are those valid for the date the activity took place - they are configured in 'Preferences' -> 'Athlete' for Running and Swimming.
 
-Note: if you don't see time in Power/Heart Rate/Pace Zones check the corresponding sport-specific zone ranges and ensure there is one active for the date of the activity.
+___Note:___ if you don't see time in Power/Heart Rate/Pace Zones check the corresponding sport-specific zone ranges and ensure there is one active for the date of the activity.
 
 ## Details
 
