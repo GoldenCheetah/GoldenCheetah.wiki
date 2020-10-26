@@ -92,6 +92,7 @@
 * [I zoomed in but can't zoom out?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#I-zoomed-in-but-cant-zoom-out)
 * [GoldenCheetah is saying there is no data for a chart, but I'm sure there is?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#GoldenCheetah-is-saying-there-is-no-data-for-a-chart-but-Im-sure-there-is)
 * [What happened with the chart options (more...) menu in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-the-chart-options-more-menu-in-v36)
+* [What happened with Details and Editor in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-details-and-editor-in-v36)
 
 ## TRAIN
 
