@@ -83,6 +83,8 @@ Some important fields are:
 
 Combines [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity-summary) and [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) in one chart.
 
+__Note: this chart was deprecated in v3.6 Editor__
+
 ## Editor
 
 __Note: in v3.6 Editor has been moved to Raw Data tab in Details__
