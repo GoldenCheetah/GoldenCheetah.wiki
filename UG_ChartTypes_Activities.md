@@ -21,7 +21,7 @@ The 'Activities' view offers 'Chart Types' which work on a single activity. The 
 A summary chart has a fixed structure, which displays a summary about the current activity you a looking at.
 
 Contents Section are:
-* Totals, Average, Maximums, Metrics, Model information - the 'Metrics' shown are configurable through 'Preferences' -> 'Metrics' -> 'Summary' and Model estimates are computed weekly, based on the last 6 weeks of data, using the CP Extended model.
+* Totals, Average, Maximums, Metrics, Model information - the 'Metrics' shown are configurable through 'Preferences' -> 'Metrics' -> 'Summary' and Model estimates computed weekly, based on the last 6 weeks of data using the CP Extended model, which requires activities with power data longer than 1hr in that period.
 * Power Zones - the power zones used are those valid for the date the activity took place - they are configured in 'Preferences' -> 'Athlete' for Cycling and Running
 * Heart Rate Zones - the heart rate zones used are those valid for the date the activity took place - they are configured in 'Preferences' -> 'Athlete' for Cycling and Running
 * Pace Zones - the pace zones used are those valid for the date the activity took place - they are configured in 'Preferences' -> 'Athlete' for Running and Swimming.
