@@ -105,3 +105,9 @@ manual activity entry it will contain no data.
 ### What happened with the chart options (more...) menu in v3.6?
 
 It was replaced with a little down arrow right to the chart name in tabbed mode, in tiled mode it is still present.
+
+### What happened with Details and Editor in v3.6?
+
+We have now unified the metadata chart and ride editor under 'Data', with the editor now just another tab on the metadata chart called 'raw data'.
+
+This is to simplify the UX and reduce the proliferation of charts. As part of this the summary and details chart has been deprecated.
