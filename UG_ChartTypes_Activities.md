@@ -81,9 +81,9 @@ Some important fields are:
 
 ## Summary and Details
 
-Combines [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity-summary) and [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) in one chart.
-
 __Note: this chart was deprecated in v3.6__
+
+Combines [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity-summary) and [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) in one chart.
 
 ## Editor
 
