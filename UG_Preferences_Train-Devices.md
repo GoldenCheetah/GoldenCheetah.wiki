@@ -50,4 +50,6 @@ _Click:_ `Next` [previous image] to get to next/last step. Here you should add n
 ***
 Here you can find some extra info regarding adding/connecting devices: [https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN)
 
+Here you can find some info if you have problems connecting to ANT+ or Bluetooth devices: [https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
+
 BACK: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
