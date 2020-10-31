@@ -1,20 +1,53 @@
-Preferences: Train Devices (Version 3.2)
+Preferences: Train Devices (Version 3.6)
 ***
 
 _Select:_ `Menu Bar -> Tools -> Options...` to get to the 'Options' Popup.
 
-![Preferences - Train](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesTrain_Overview.jpg)
+![Preferences - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_options_devices.png)
+***
 
-### Adding Devices with FE-C
+_Click:_ `+` button [previous image] to open 'Select device' window. 
 
-FE-C is used to control the resistance of your smart trainer. If your trainer supports this and you have an ANT+ dongle all you need to do is add your device in Train Mode view or from the menu as described above, select ANT+ device as the device type, from the drop down menus select FE-C (the bottom of the list) as the device type and spin your pedals to send some data from your trainer to the ANT+ dongle. Once it has been recognised simply select None for the rest of the devices drop down's and click Next, Next give it a name and you're done.
+![Add device - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_add_device.png)
+***
 
-The FE-C channel will send speed, cadence and power to have the correct information displayed in your Train Mode view.
+### Adding ANT+ and FE-C devices
+_Select:_ `ANT+ and FE-C` [previous image] to open 'Pair devices' window. You will need ANT+ dongle to be able to connect with ANT+ devices.
 
-... still a work in progress - more details to be added ...
+![Pair device - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_pair_device.png)
 
-### Troubleshooting TacX Device FE-C connection
+As you can see on image, if any devices are recognized/paired 'Status' will change to 'Paired' and 'ANT+ Id' will not be 'None' anymore. It will pair Heart rate monitors as well.
 
-If you TacX trainer FE-C is not working as expected trying turning off bluetooth on your phone/ipad/other controller device. i.e. your phone connected to the trainer via bluetooth will stop the trainer from connecting via ANT+ to GC.
+And if you are wearing HR monitor and/or start pedaling, you should see some numbers (HR, Speed, Cadence, etc.).
+
+![Paired device data - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_pair_device_data.png)
+***
+_Click:_ `Next` [previous image] to go to next step, where you should setup Virtual Power in case your Trainer does NOT report Power data. If your Trainer DOES report Power data, you can skip it.
+
+![Virtual Power - Power Curve - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_device_power_curve.png)
+***
+_Click:_ `Next` [previous image] to get to next/last step. Here you should add name for your trainer, especially if you have multiple trainers and/or will be using different protocols to connect to your trainer (Exp.: ANT+ or Bluetooth).
+
+![Name your trainer and done - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_device_name_and_done.png)
+***
+### Adding Bluetooth devices
+_Select:_ `Bluetooth 4.0` [2nd image from top] to pair Bluetooth devices. You need Bluetooth dongle or motherboard with Bluetooth to be able to connect with Bluetooth devices.
+After you select `Bluetooth 4.0` it will open 'Bluetooth 4.0 Search' window. 
+
+![Bluetooth device search - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_device_BT_search.png)
+***
+If your search is successful it will automatically open 'Pair Devices' window. It will not show any data for Heartrate and/or trainer (Speed, Cadence, etc.). As is stated in 'Status', it will auto detect it when you connect to Bluetooth device in Train view.
+
+![Bluetooth pair devices - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_pair_BT.png)
+***
+_Click:_ `Next` [previous image] to go to next step, where you should setup Virtual Power in case your Trainer does NOT report Power data. If your Trainer DOES report Power data, you can skip it.
+
+![Virtual Power - Power Curve - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_device_power_curve.png)
+***
+_Click:_ `Next` [previous image] to get to next/last step. Here you should add name for your trainer, especially if you have multiple trainers and/or will be using different protocols to connect to your trainer (Exp.: ANT+ or Bluetooth).
+
+![Name your trainer and done - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_device_BT_name_and_done.png)
+***
+Here you can find some extra info regarding adding/connecting devices: [https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN)
 
 BACK: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
