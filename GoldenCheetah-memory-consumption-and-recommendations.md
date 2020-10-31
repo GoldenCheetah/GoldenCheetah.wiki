@@ -9,8 +9,8 @@ At present there are quite a few heavy computations:
 4. identify and filter maximal performances across all rides - new in v3.5
 
 On top of this memory is consumed and kept:
-1. activities you have viewed / edited - since forever
-2. chart curves for every chart - since forever
-3. aggregated meanmax curves for every date range - since v3.2
+1. activities you have viewed / edited since starting GC
+2. chart curves for every chart for the ride or date range being plotted
+3. aggregated meanmax curves for every date range defined in Trends view
 
 We would heartily recommend getting a SSD and replacing any old HD, and 8GB ram is pretty much the minimum for anyone these days and will be just fine unless you have > 1000 activities in your history.
