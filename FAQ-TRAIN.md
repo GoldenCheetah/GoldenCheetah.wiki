@@ -63,7 +63,7 @@ There are a couple of hardware devices in this category s.t. the "O-Synce ANT+ r
 
 There is an Android App useful for phones with ANT+ support: https://github.com/dresco/ANTRemote
 
-A more general alternative is to use a remote control application in your phone, some users report good results with the free version of [Unified Remote](https://www.unifiedremote.com/), for example.
+A more general alternative is to use a remote control application in your phone, a user has reported good results with the free version of [Unified Remote](https://www.unifiedremote.com/), for example.
 
 ### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
 
