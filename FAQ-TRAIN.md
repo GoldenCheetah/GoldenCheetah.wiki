@@ -53,7 +53,7 @@ The controller keys do the following when GC controls the CompuTrainer:
 * +/- = increase/decrease load by 5w or gradient by 0.1%, in manual mode, +/-5% in a workout
 * F3  = Enter/Exit Calibration Mode 
 
-### How to use an ANT+ remote to control the Train session?
+### How can I have remote control of the Train session?
 
 It is possible to control the trainer session using an ANT+ Remote Control (just add a Remote Control sensor type in the pairing dialog).
 
@@ -63,7 +63,7 @@ There are a couple of hardware devices in this category s.t. the "O-Synce ANT+ r
 
 There is an Android App useful for phones with ANT+ support: https://github.com/dresco/ANTRemote
 
-Reference: https://groups.google.com/d/msg/golden-cheetah-users/Z_fsdLVzTs0/CLHMUgnrCAAJ
+A more general alternative is to use a remote control application in your phone, some users report good results with the free version of [Unified Remote](https://www.unifiedremote.com/), for example.
 
 ### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
 
