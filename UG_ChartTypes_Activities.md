@@ -22,15 +22,16 @@ A summary chart has a fixed structure, which displays a summary about the curren
 
 Contents Section are:
 * Totals, Average, Maximums, Metrics, Model information - the 'Metrics' shown are configurable through 'Preferences' -> 'Metrics' -> 'Summary' and Model estimates computed weekly, based on the last 6 weeks of data using the CP Extended model, which requires activities with power data longer than 1hr in that period.
+PMC derived metrics are added automatically using a base metric dependent on activity sport:
+  * BikeStress for Bike
+  * GOVSS for Run
+  * SwimScore for Swim
+  * TriScore otherwise
+
+
 * Power Zones - the power zones used are those valid for the date the activity took place - they are configured in 'Preferences' -> 'Athlete' for Cycling and Running
 * Heart Rate Zones - the heart rate zones used are those valid for the date the activity took place - they are configured in 'Preferences' -> 'Athlete' for Cycling and Running
 * Pace Zones - the pace zones used are those valid for the date the activity took place - they are configured in 'Preferences' -> 'Athlete' for Running and Swimming.
-
-PMC derived metrics are added automatically using a base metric dependent on activity sport:
-* BikeStress for Bike
-* GOVSS for Run
-* SwimScore for Swim
-* TriScore otherwise
 
 ___Note:___ if you don't see time in Power/Heart Rate/Pace Zones check the corresponding sport-specific zone ranges and ensure there is one active for the date of the activity.
 
