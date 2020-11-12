@@ -14,6 +14,7 @@
 * [How do I change the colour of the rides on the calendar/list?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#How-do-I-change-the-colour-of-the-rides-on-the-calendarlist)
 * [GoldenCheetah doesn't find my PowerTap/Joule/SRM on Ubuntu Linux.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#GoldenCheetah-doesnt-find-my-PowerTap-on-Ubuntu-Linux)
 * [Why the texts are in mixed languages and how it can be fixed?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#why-the-texts-are-in-mixed-languages-and-how-it-can-be-fixed)
+* [How can I open a predefined athlete or be prompted to select one at startup?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-can-i-open-a-predefined-athlete-or-be-prompted-to-select-one-at-startup)
 
 ## GENERAL
 
