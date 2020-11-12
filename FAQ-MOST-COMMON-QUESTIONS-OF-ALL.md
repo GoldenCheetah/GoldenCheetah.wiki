@@ -179,3 +179,7 @@ Depending on what level of customization you want to preserve there are several 
 - Full reset: create a new athlete and re-import your activities to have all texts in the new language 
 - Charts reset: Use View > Reset View and Reset to Default in Charts on Trends sidebar to recreate them. To preserve customized charts: export them before reset and re-import afterwards.
 - Manual update: Metadata and Zone names can be manually updated in Options/Preferences, Metric Trends charts in chart options.
+
+### How can I open a predefined athlete or be prompted to select one at startup?
+
+Default GoldenCheetah behavior at startup is to open the last closed athlete, if you have created multiple athletes and want to open a specific one at startup you can use the athlete's name as a command line parameter, if you want the choose athlete dialog to open at startup to select an existing athlete, delete or create a new one, just add -- as a command line parameter. If you don't know what a "command line" parameter is and how to use it, please search the documentation for your operating system.
