@@ -65,17 +65,24 @@ There is an Android App useful for phones with ANT+ support: https://github.com/
 
 A more general alternative is to use a remote control application in your phone, a user has reported good results with the free version of [Unified Remote](https://www.unifiedremote.com/), for example.
 
-### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
+### Which workout formats are supported to controls smart trainers?
 
-This is a bug present in v3.5, it is fixed in v3.6 builds.
+GoldenCheetah Train can control smart trainers in 2 modes: ergometer and simulation.
 
-There are a couple of workarounds:
-1) Save As the downloaded workout as .erg format
-2) Download the .erg files from [www.ErgDB.org](www.ErgDB.org) website, there is a Web Chart available on CloudDB which allows to do this from GoldenCheetah and import automatically the downloaded workout.
+In ergometer mode a target power is sent to the trainer while in simulation mode a target gradient is sent to the trainer.
+
+Manual Erg Mode and Manual Slope Mode predefined entries in workout list allows to do this under user control using the training intensity adjustment controls in the bottom bar or remote control.
+
+* Additionally several workout file formats are supported:
+* Computrainer erg/mrc formats for ergometer mode and crs format for simulation mode
+* Zwift zwo format for ergometer mode
+* TACX pgmf format for both modes and tts format for simulation mode only (tts is new to v3.6)
+* ErgDB.org erg2 format for ergometer mode (fixed in v3.6)
+* GPX and GoldenCheetah JSON files for simulation mode (JSON is new in v3.6)
 
 ### How can I have synchronized Video in my training session?
 
-Using Windows or Linux builds you can use `View > Add Chart > Video Player` to have a Video window to reproduce the video selected on the left sidebar while you train, at the most basic level the video will start/pause/stop parallel to your workout and this can be used with both types, power/time or slope/distance, workouts.
+Using Windows or Linux builds you can use `View > Add Chart > Video Player` to have a Video window to reproduce the video selected on the left sidebar while you train, at the most basic level the video will start/pause/stop parallel to your workout and this can be used with both types, power/time or slope/distance, workouts (see above).
 
 If you have a videosync file (currently rlv and tts formats are supported), you can import and select it on the left sidebar so the video is reproduced in synch with your bike speed, which makes the experience much more realistic for slope/distance workouts.
 
@@ -120,3 +127,11 @@ To install you need to run the following from an elevated command prompt
 > certutil -addstore "Root" VR-Interface.cer
 ```
 Then you can install the driver and the Fortius should be recognized when connected and added using Add Device Wizard.
+
+### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
+
+This is a bug present in v3.5, it is fixed in v3.6 builds.
+
+There are a couple of workarounds:
+1) Save As the downloaded workout as .erg format
+2) Download the .erg files from [www.ErgDB.org](www.ErgDB.org) website, there is a Web Chart available on CloudDB which allows to do this from GoldenCheetah and import automatically the downloaded workout.
