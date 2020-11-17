@@ -78,7 +78,9 @@ Manual Erg Mode and Manual Slope Mode predefined entries in workout list allows 
 * Zwift zwo format for ergometer mode
 * TACX pgmf format for both modes and tts format for simulation mode only (tts is new to v3.6)
 * ErgDB.org erg2 format for ergometer mode (fixed in v3.6)
-* GPX and GoldenCheetah JSON files for simulation mode (JSON is new in v3.6)
+* GPX and GoldenCheetah json files for simulation mode (json is new in v3.6)
+
+___Note:___ slope data from some files, especially GPX, can be too jumpy due to artifacts in altitude measurement, in these cases are lesser format like crs or pgmf can be more convenient even though they lack GPX data. An alternative is to import the GPX as an activity, smooth altitude and slope using GoldenCheetah edition facilities, and export the corrected file to be used in Train.
 
 ### How can I have synchronized Video in my training session?
 
