@@ -146,13 +146,15 @@ main menu. Whilst on all other platforms it is found via 'Tools -> Options'.
 
 We do this to match the general guidelines for the operating system.
 
+In v3.6 general options can be accessed using the options icon in the views sidebar and Athlete settings are separated as explained below.
+
 ### Where are Athlete settings in v3.6?
 
 In v3.6 Athlete settings are separated from general settings and can be accessed via the settings icon for the athlete in Athletes View:
 
 ![Athletes View](https://user-images.githubusercontent.com/142876/92300854-35610c80-ef56-11ea-84f7-9c920fe278cf.png)
 
-General options can be accessed as before or using the settings icon in the views sidebar.
+General options can be accessed as before or using the options icon in the views sidebar.
 
 ### How do I change the colour of the rides on the calendar/list?
 
