@@ -9,6 +9,8 @@ _Note: All on this view is stored for the current athlete._
 
 ![Preferences: Athlete - About](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete.jpg)
 
+___Note:___ in v3.6 Athlete preferences are separated from general settings and they are accessible via the settings icon in the new Athletes View.
+
 In the `About` tab you can change some basic settings, and add a picture for the athlete (if you want to). To add a picture, just click on the 'picture' area to open a 'File Selector' dialog box. You can select image files of types (.png, .bmp, .jpg). If your file selector does not show any files, use the operating system dependent search syntax in the 'File Name' field. (e.g. in Windows its "*.*). When selecting a picture it's automatically loaded and copied to your athlete specific data in the 'Athlete Library'.
 
 Fields which you have to maintain on this view are:
