@@ -149,10 +149,8 @@ count { time; }
 
 This should be rewritten to use the ```samples``` data filter function instead:
 ```
-value {
-   sum(samples(power) * recIntSecs);
-}
-count { count(samples(power)) * recIntSecs; }
+value { sum(samples(POWER) * recIntSecs); }
+count { length(samples(POWER)) * recIntSecs; }
 ```
 
 Instead, you can see in the faster version above, the entire power series is multiplied by the recording interval in a single step. This will speed up metric calculations significantly. For more details [see the documentation for working with vectors](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-vectors).
