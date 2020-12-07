@@ -107,6 +107,7 @@ __New in v3.6__: Video Player chart options allows to select between several pre
 GoldenCheetah v3.5 includes the ability to estimate power from speed data using dumb trainers power-speed curves, if your trainer is included in the list of pre-configured ones, you can just select it in the last step of Add Device Wizard to enable virtual power.
 
 New in v3.6 is the ability to enter a group of speed/power points to automatically fit a curve and enable virtual power for any dumb trainer, this video explains the setup: https://www.youtube.com/watch?v=wMuf8Zavjvw
+Do not forget to add a Custom Virtual Power Curve Name and click "Create", otherwise power data won't get calculated.
 
 ### How can I have virtual speed in simulated slope mode?
 
