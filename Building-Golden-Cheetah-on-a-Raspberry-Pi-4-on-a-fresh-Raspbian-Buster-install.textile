@@ -1,6 +1,6 @@
 Below are instructions to create a base install of GC on a clean install of Raspbian Buster using QT5. You can download the latest version of Raspbian from "Download Raspbian":https://www.raspberrypi.org/downloads/raspbian/. This walk-through assumes the user has successfully installed a fresh version of Raspbian Buster ("Installing OS images on Raspberry Pi":https://www.raspberrypi.org/documentation/installation/installing-images/README.md). 
 
-Since this is a rather manual and prone error process, we have created a [Makefile](https://github.com/GoldenCheetah/GoldenCheetah/tree/master/util/rpi)that captures all the steps described here. Use that if you are planning to run GC in your RPI.
+Since this is a rather manual and prone error process, we have created a "Makefile":https://github.com/GoldenCheetah/GoldenCheetah/tree/master/util/rpi that captures all the steps described here. Use that if you are planning to run GC in your RPI.
 
 IMPORTANT NOTE: This only works for the current release version of GoldenCheetah V3.5.0. The newer betas require some modules that have not been added to the repository for the pi. I will update this article when the modules are available and I can get the pi to compile the current code.
 
