@@ -15,16 +15,6 @@ and the library sidebar.
 To resolve this issue in trends view you can reset the layout from the menu item View > Reset Layout and
 the sidebar chart library can be reset to default from the chart sidebar menu > Reset to default.
 
-### How do I override / manually enter TSS for a ride?
-
-The details chart on the analysis view allows you to override metrics on the metrics tab.
-By default the most common metrics are listed, including average HR, distance and so on.
-From v3.1 the default setup will also include TSS as a metric you can override here.
-
-If the metric is not there you will need to configure GoldenCheetah to allow it to be shown.
-This is simple to do and described in 3.9 below. The 3.1 upgrade process should have added it
-to the Metric tab if it was not already there.
-
 ### Speed / Pace are "incorrect" when using Garmin's Smart Recording
 
 Some headunits, notably Garmin, use a smart recording feature that does not record second by 
