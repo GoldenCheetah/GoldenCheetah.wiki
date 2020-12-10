@@ -28,6 +28,8 @@ ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1009", MODE="0666"
 
 When connecting your smart trainer to GC you should only connect the FE-C channel. No need to select Power and Speed as your trainer already sends this data on the FE-C channel for GoldenCheetah to read.
 
+Otherwise, signal interference can also provoke unexpected fluctuations, drop to zero and spikes. To avoid this an extensor cable to put the receiver close to the trainer may be necessary. Check for the presence of nearby transmitting electronic devices which can be interference sources. Your trainer manual should have a detailed list, otherwise this one from Wahoo is generally useful: [SIGNAL INTERFERENCE WITH WAHOO SMART TRAINERS](https://support.wahoofitness.com/hc/en-us/articles/115000506370-Signal-Interference-with-Wahoo-Smart-Trainers)
+
 
 ### BTLE sensors not working on Linux
 
