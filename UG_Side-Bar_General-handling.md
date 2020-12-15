@@ -19,7 +19,7 @@ Here you find the details per view:
 * [Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view)
 * [Diary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view)
 * [Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view)
-* Train ... work in progress ...
+* [Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view)
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI%20Layout%20and%20terminology)
 
