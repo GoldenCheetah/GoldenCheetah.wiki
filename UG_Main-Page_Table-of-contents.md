@@ -33,6 +33,7 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
   * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view)
   * [Side Bar: Diary View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view)
   * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view)
+  * [Side Bar: Train View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view)
 * [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)
 
 ## Chart types and details
