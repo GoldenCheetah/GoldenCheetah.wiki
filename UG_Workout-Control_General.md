@@ -1,0 +1,16 @@
+Intensity Adjustments and Workout Control (v3.5)
+***
+
+![Workout Control](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Workout_Control.png)
+
+The 'Intensity Adjustments and Workout Control' pane replaces the 'Compare pane' when in the 'Train' view.
+
+***
+
+The interface is similar to many media players. From left to right we have the power button that connects to the specified training device, the back skip arrow to jump backward by one unit (e.g. km), the stop button to end the training session, the start button to initiate the training session, or the pause button to pause and restart the training session, and the forward skip button to jump forward by one unit (e.g. km). For example, one may want to jump backward to redo a descent, or jump forward to skip a 15% slope section.
+
+Thereafter, the leap time stop watch is found. It starts a lap timer when pressed. The following button is used to perform calibration of the training device, if the option is supported on that device. Finally, the up and down arrow buttons are used to increase or decrease manually the intensity. In manual mode, the intensity is increased or decreased, in 0.1% slope, or 5 watts, increments. When a workout file is used, the intensity adjustment starts at 100/100 and is increased or decreased by 5 each time. For example, if the workout file specifies a 10% slope, the slope is decreased to 9.5% if the down arrow is pressed once and to 9% if it is pressed twice (10% x (100 -5 -5)/100). After the down arrow, a slider reflects this intensity adjustment, and may be used directly instead of the up and down arrows.
+
+The last element in the Intensity Adjustments and Workout Control pane is the 'Notification' text window. Various messages about connecting to the training device, increasing the intensity or pausing are shown.
+
+BACK: [Side Bar: Train view](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view)
