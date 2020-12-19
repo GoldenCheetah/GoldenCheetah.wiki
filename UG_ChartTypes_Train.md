@@ -1,0 +1,60 @@
+Chart Types: Train view (Version 3.5)
+***
+
+The 'Train' view offers 'Chart Types' that relate to the current training session. These charts present various metrics, the current position on a map, the current workout or a video of the simulated course. The 'Train' view charts are by default tiled from left to right, overflowing on subsequent rows, in the main view. As explained in the [charts bar general handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling), the charts in the main view can be moved and resized, and their settings edited. It is also possible to have each chart in a separate tab. However, except for the Video Player with overlaid meters, you typically want to see several charts at a time.
+
+* [Telemetry](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#telemetry)
+* [Workout](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout)
+* [Realtime](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#realtime)
+* [Pedal Stroke](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#pedal-stroke)
+* [Video Player](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#video-player)
+* [Workout Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout-editor)
+* [Live Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#live-map)
+
+## Telemetry
+
+Each telemetry chart is configurable to present one of several (more than 50) available metrics. Several such charts will typically be used, for instance to present the speed, distance, slope, power and elapsed time.
+
+![Telemetry chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Telemetry.png)
+
+## Workout
+
+The 'Workout' chart displays the content of the currently selected workout. For a simulated course, this will correspond to the ride profile (altitude versus distance). For a power based workout, it will display the target power as a function of time (e.g. 1 minute at 200W, then 1 minute at 400W...).
+
+![Workout chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Workout.png)
+
+## Realtime
+
+A Realtime chart displays a graph over time of the selected metrics, as you ride through your current training session. Each metric is displayed in a different color on the graph. The colors can be defined in the 'Tools->Options->Appearance->Colors' menu.
+
+![Realtime chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Realtime.png)
+
+## Pedal Stroke
+
+The 'Pedal Stroke' chart displays the torque on each pedal as a function of the angle, over the past few rotations. It is available for Computrainer devices and is sometimes called spin scan.
+
+![Pedal Stroke](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Pedal_Stroke.png)
+
+## Video Player
+
+The video player displays the currently selected media file. If a VideoSync file is also selected, the video progression is synchronized with the distance travelled in the training session. It is possible to overlay different meters on top of the video: text or graphical meters for speed, elevation, cadence, heart rate, load or slope, distance, elapsed time, lap time, or trainer status. Graphical overlays are available to display the workout or a live map. The interest of using overlay meters, rather than regular charts, is to reserve the full screen for the video player, while still having key data available as overlay. 
+
+The layout of the overlay meters is defined in file video-layout.xml within the config directory of the athlete library. For instance, it could be /home/Me/.goldencheetah/Me/config/video-layout.xml on a Linux system. There are currently no tools to graphically edit this file. However, editing this XML file is not extremely difficult. By default, four layouts are defined in that file: 'Graphical Meters', 'Graphical Meters with Map', 'Text Meters' and 'No Meters'. The desired layout can be selected in the 'Video Player' chart settings.
+
+
+![Text Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Text_Meters.png)
+![Graphical Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Graphical_Meters.png)
+
+## Workout Editor
+
+The workout editor chart allows the user to interactively define a new workout. The workout can be used for the current training session but can also be saved and reused later.
+
+![Workout Editor](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Workout_Editor.png)
+
+## Live Map
+
+When the currently selected workout is a .gpx file, it contains the full 3D coordinates of the ride, not only the elevation as a function of the distance. The live map chart queries the Open Street Map server for the enclosing road map image. The ride is shown in red, over the map, and the progress along the ride is displayed in real time.
+
+![LiveMap](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Live_Map.png)
+
+BACK: [Chart Types: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
