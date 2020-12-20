@@ -111,6 +111,7 @@
 * [How can I use my Fortius trainer on Windows 10?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-use-my-fortius-trainer-on-windows-10)
 * [Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#why-erg2-workouts-downloaded-from-ergdb-terminate-immediately-in-v35)
 * [How is real-time W’bal is computed in Train mode?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-is-real-time-wbal-is-computed-in-train-mode)
+* [How can I see the erg mode target power in post-ride analysis?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-see-the-erg-mode-target-power-in-post-ride-analysis)
 
 ## RUNNING & SWIMMING
 
