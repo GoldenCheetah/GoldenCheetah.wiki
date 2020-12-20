@@ -51,7 +51,7 @@ V3.6-DEV Users on Windows 7 and 8 are reporting failures indicating that Qt5Blue
 
 ### Cycplus ANT+ Stick
 
-According to several users reports Cycplus ANT+ Sticks don’t work with GC Train mode, they are detected but no sensors are found, even when it can work with other applications. There is no workaround this, other than to use another ANT+ Stick (Garmin, Suunto and Elite ANT+ sticks are known to work, for example), or BTLE for supported sensors.
+According to several users reports Cycplus ANT+ Sticks don’t work with GC Train mode and confirmation from the manufacturer has been relayed to users forum, usually they are detected but no sensors are found or the trainer cannot be controlled, even when it can work with other applications. There is no workaround for this, other than to use another ANT+ Stick (Garmin, Suunto and Elite ANT+ sticks are known to work, for example), or switch to BTLE for supported sensors.
 
 ### macOS Catalina and USB issues in modern macs
 
