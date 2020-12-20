@@ -145,3 +145,7 @@ There are a couple of workarounds:
 ### How is real-time W’bal is computed in Train mode?
 
 Real-time W'bal while training is computed using an optimization of the integral method (See [W’bal optimisation by a mathematician](http://markliversedge.blogspot.com/2014/10/wbal-optimisation-by-mathematician.html)) which depends on W'bal Tau in Athlete > Model preferences and it is independent of differential/integral setting used for offline W'bal computation.
+
+### How can I see the erg mode target power in post-ride analysis?
+
+Activities derived from Train erg mode workouts have an additional XData field with the target power to be used to in post-ride analysis, to compare with effective power. You can find it as TARGET series on TRAIN tab in Editor. It can be used as any other XData series, in particular it can be easily added to Activity chart as User Data curve using the following expression `XDATA("TRAIN", "TARGET", sparse)`
