@@ -203,6 +203,21 @@ This chart type provides all the graphs for your activity data series. In additi
   * `Data Series `- you can check the data series available from your head unit
   * `Metrics` - predefined metrics which use the data series and calculate data along the complete activity
 
+### User Data Curves
+
+User Data series are computed sample by sample using a formula which can use standard sample data, XData, configuration and builtin metrics, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details.
+
+Units are the label of y-axis and it is not shared with standard or other user data curves.
+
+Color is the line color and Zone string can be used to define upper values and associated colors for shading a curve, the format is: 
+
+`lim,colorname;lim,colorname;`
+
+where lim is an upper value and colorname is either a #rgb string or any color name such as red,green, blue etc from the list of SVG color keyword names provided by the World Wide Web Consortium.
+
+e.g:  `200,green;300,yellow;9999,red`
+which will shade points <200 green, <300 will be yellow and then <9999 will be red.
+
 ## Special Features of the 'Performance' chart
 
 * **References line** - for power and power related charts, you can add references lines to your chart
