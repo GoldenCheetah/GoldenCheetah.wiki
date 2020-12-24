@@ -182,4 +182,6 @@ Depending on what level of customization you want to preserve there are several 
 
 ### How can I open a predefined athlete or be prompted to select one at startup?
 
-Default GoldenCheetah behavior at startup is to open the last closed athlete, if you have created multiple athletes and want to open a specific one at startup you can use the athlete's name as a command line parameter, if you want the choose athlete dialog to open at startup to select an existing athlete, delete or create a new one, just add -- as a command line parameter. If you don't know what a "command line" parameter is and how to use it, please search the documentation for your operating system.
+Default GoldenCheetah behavior at startup is to open the last closed athlete, if you have created multiple athletes and want to open a specific one at startup you can use the athlete's name as a command line parameter, if you want the Choose an Athlete dialog to open at startup to select an existing athlete, delete or create a new one, just add -- as a command line parameter. If you don't know what a "command line" parameter is and how to use it, please search the documentation for your operating system.
+
+___New to v3.6:___ when `Start with last opened Athlete` configuration option is cleared the Choose an Athlete dialog will be prompted at startup.
