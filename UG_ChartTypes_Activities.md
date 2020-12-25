@@ -175,7 +175,7 @@ As the name states, it does not only display the data, but you can also 'Edit' t
 
 ## Performance
 
-This chart type provides all the graphs for your activity data series. In addition to data series which are captured by the head-unit directly, GoldenCheetah also delivers some derived series like 'Delta' series.
+This chart type provides all the graphs for your activity data series. In addition to data series which are captured by the head-unit directly, GoldenCheetah also delivers some derived series like 'Delta' series and User Data series, defined via formulas, for customization and access to XData.
 
 ![Performance](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance-Overview.jpg)
 
