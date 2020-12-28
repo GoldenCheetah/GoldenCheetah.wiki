@@ -19,6 +19,8 @@ The calendar allows to select the activity you want to investigate by "clicking 
 
 The activities pane shows all activities which have been uploaded to GoldenCheetah for the specific athlete. It offers multiple functions to sort, group - and also functions which your can also reach through 'Menu Bar' functions.
 
+Each entry is composed of 2 lines: the first with the columns explained below and the second is the the concatenated contents of all dat fields with the `Diary` setting checked in [Data Fields settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields).
+
 ### Activities - main functions
 
 ![Activities - menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities-Activities_Menu.jpg)
@@ -32,6 +34,7 @@ The activities pane shows all activities which have been uploaded to GoldenCheet
 * `Group By -> <List of visible column>` - you can group your activities by each of the fields - depending on the field type different grouping logic is implemented to produce useful groupings results (just try it out). Grouping is supported for one field at a time - when you have grouped, you need to "ungroup" first before choosing a different field. The "ungroup" is at the same menu position like grouping.
 * `Expand All` - if you have collapsed the activities within a single group or by using 'Collapse All' - this function makes them all visible again
 * `Collapse All` - this function hides all activities for the different groups and you will only see the group headers
+* `Reset to default` - this action restores default configuration for the activities pane.
 
 _Note: You can also collapse and expand the activities for a single group, by "mouse double-click" in the group header._
 
