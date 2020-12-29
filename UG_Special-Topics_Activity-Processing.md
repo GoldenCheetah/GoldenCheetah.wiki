@@ -174,6 +174,13 @@ This function will look for those anomalies in SmO2 and tHb data and depending o
 * `Fix tHb` - check to fix anomalies in tHb data
 * `Max. tHb` - any tHb above is considered an outlier
 
+## Edit tool: Fix Speed from Distance
+
+Some devices report sample speed not matching the change of distance, for example when using a footpod for speed and GPS for distance.
+This tool replaces the existing speed channel, or creates a new one if not present, based on travelled distance
+
+It takes a single parameter:
+* `Moving Average Seconds` - allows to set the seconds of the Moving Average filter to smooth speed spikes
 
 ## Edit tool: Set XData.CdA from HR
 
