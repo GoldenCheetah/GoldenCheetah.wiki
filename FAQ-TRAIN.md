@@ -94,7 +94,7 @@ The setting `Training > Preferences > Use Simulated Speed in Slope Mode` enables
 
 A good source of free synchronized videos to start with is: [http://rlv-alucard.de/](http://rlv-alucard.de/)
 
-Video Overlay widgets are enabled by default to display the relevant information for simulated rides:
+Video Overlay widgets are enabled by default on Windows and Linux (not macOS support yet) to display the relevant information for simulated rides:
 
 ![Train Video with Overlay Widgets](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/14e6fd53932eb33aea73504ec5ec7ca7dfb00296/doc/wiki/TrainVideoOverlays.jpg)
 
