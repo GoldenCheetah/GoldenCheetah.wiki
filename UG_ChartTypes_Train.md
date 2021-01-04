@@ -13,7 +13,7 @@ The 'Train' view offers 'Chart Types' that relate to the current training sessio
 
 ## Telemetry
 
-Each telemetry chart is configurable to present one of several (more than 50) available metrics. Several such charts will typically be used, for instance to present the speed, distance, slope, power and elapsed time.
+Each telemetry chart is configurable to present one of several (more than 50) available metrics. Several such charts will typically be used, for instance to present the speed, distance, slope, power and elapsed time. For some series (Power, Cadence and Heart Rate) up to 30 sec smoothing can be applied.
 
 ![Telemetry chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Telemetry.png)
 
