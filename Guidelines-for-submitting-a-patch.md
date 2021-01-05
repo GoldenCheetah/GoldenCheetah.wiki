@@ -14,9 +14,10 @@ Trailing whitespaces turn up as RED blobs.
 Please do not submit style formatting or refactoring changes in the original patch.
 Just submit the changes that fix the bug or tweak the code.
 This is so those who review the code can see what is being done easily.
+Don’t use tabs, replace them by 4 spaces and use K&R indentation style.
 If you would like to do refactoring or formatting changes for code readability, please submit a second patch with these changes.
 
-3: Make sure that you attach the patch to the bug or feature
+3: Create a GitHub Pull Request or attach the patch to the bug or feature
 
 You did raise a bug or feature request didn't you if you initiated this?
 Please make sure that in the message for the patch you put in a line:
