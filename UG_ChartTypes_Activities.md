@@ -205,7 +205,13 @@ This chart type provides all the graphs for your activity data series. In additi
 
 ### User Data Curves
 
-User Data series are computed sample by sample using a formula which can use standard sample data, XData, configuration and builtin metrics, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details.
+User Data allows to chart custom data series defined by the user:
+
+![User Data in Performance Chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/89d99ccecfd62f82adaeae96b0d65a8aad0b1f28/doc/wiki/Performance-UserDataCRUD.png)
+
+User Data series are computed sample by sample using a formula which can use standard sample data, XData, configuration and builtin metrics, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details:
+
+![User Data Series](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/89d99ccecfd62f82adaeae96b0d65a8aad0b1f28/doc/wiki/Performance-UserDataSeries.png)
 
 Units are the label of y-axis and it is not shared with standard or other user data curves.
 
@@ -215,8 +221,10 @@ Color is the line color and Zone string can be used to define upper values and a
 
 where lim is an upper value and colorname is either a #rgb string or any color name such as red,green, blue etc from the list of SVG color keyword names provided by the World Wide Web Consortium.
 
-e.g:  `200,green;300,yellow;9999,red`
-which will shade points <200 green, <300 will be yellow and then <9999 will be red.
+e.g:  `60,green;80,yellow;9999,red`
+which will shade points <60 green, <80 will be yellow and then <9999 will be red:
+
+![User Data Curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/89d99ccecfd62f82adaeae96b0d65a8aad0b1f28/doc/wiki/Performance-UserDataCurve.png)
 
 ## Special Features of the 'Performance' chart
 
