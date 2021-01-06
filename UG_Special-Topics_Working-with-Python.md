@@ -113,6 +113,10 @@ If a search or data filter is active then this will be applied to the results re
 
 Hitting the ```ESC``` key will terminate any long running scripts. This can be useful when processing large volumes of data or an errant script runs into an infinite loop. In general, we would recommend letting long running processes complete, but ```ESC``` will terminate them safely.
 
+**Copy from the console**
+
+Normal selection is disabled in the console output for technical reasons, but you can use Ctrl+A to select and Ctrl-Insert to copy the console contents .
+
 **Keywords to avoid**
 
 There are no limitations on the python modules or language features that you can use. But you should avoid using commands that require an interactive shell (since there isn't one), so ```help```, ```copyright``` etc will hang the interpreter and GoldenCheetah. You should avoid using ```quit()``` (or equivalents) since they will terminate GoldenCheetah immediately and may lead to data loss.
