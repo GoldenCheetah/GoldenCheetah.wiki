@@ -42,6 +42,8 @@ Depending on the type of chart, one or many options available on 'More...". In o
 
 _Note: For some of the chart types, an accelerated access of their most common configuration settings is also revealed by a 'mouse-over' to 'More...' as part of a semi-transparent overlap to the upper border of the 'Main View'. You can change the available settings, without to go to 'All Chart Settings'. The overlay is available as long as the mouse cursor stays in the semi-transparent area._
 
+___Note for v3.6:___ in tabbed view the more menu has been moved to the dropdown menu accessible from the little triangle right of chart title.
+
 ### Reset Layout
 
 Last function associated to charts is the `Reset Layout` option. This function is accessed through the 'Menu Bar' only. So please check [Menu Bar: View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View)
