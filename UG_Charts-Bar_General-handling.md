@@ -54,4 +54,6 @@ When being in the 'Tiled' view it's possible to "drag&drop" the charts into a ne
 
 Changes in the 'Tiled' view are also considered in the 'Charts Bar' view.
 
+___New in v3.6:___ charts in chart bar can be reordered by drag&drop of chart title.
+
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
