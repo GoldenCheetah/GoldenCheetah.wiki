@@ -23,7 +23,7 @@ sys.exec_prefix
 ```
 After you configure Python in GoldenCheetah, restart GoldenCheetah and check Python is recognized in Help > About > Versions.
 
-___Note for GoldenCheetah v3.6 on Windows:___ to use your own Python installation instead of the included one, it is necessary to remove/rename python37._pth file, which is part for the Python embeddable distribution, and blocks access to other Python installations when present. This doesn't apply to Linux or macOS.
+___Note for v3.6 on Windows:___ to use your own Python installation instead of the included one, it is necessary to remove/rename `python37._pth` file parallel to GoldenCheetah.ese, this file is part of Python embeddable distribution and blocks access to other Python installations when present.
 
 
 ## Recommended Modules and use of pip
