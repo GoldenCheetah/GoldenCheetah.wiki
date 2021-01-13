@@ -2,26 +2,30 @@ First. Thank you for taking the time to help enhance and improve Golden Cheetah.
 
 Second, here are some guidelines to help make it easier to get the patch submitted.
 
-1: Please make sure your patch has no trailing whitespaces. GIT hates trailing whitespaces.
+### 1: If you are patching for a bug or adding a feature in existing code
 
-Run two versions of the source code.
-Apply your patch to an unmodifed current master of the branch you are working on.
-Check that there are no whitespaces after each commit: git show --color
-Trailing whitespaces turn up as RED blobs.
-
-2: If you are patching for a bug or adding a feature in existing code
-
-Please do not submit style formatting or refactoring changes in the original patch.
-Just submit the changes that fix the bug or tweak the code.
+Focus on a single bug or feature at a time and please, do not submit style formatting or refactoring changes in the original patch.
+Just submit the changes that fix the bug or tweak the code with a clear and, ideally concise, description.
 This is so those who review the code can see what is being done easily.
-Don’t use tabs, replace them by 4 spaces and use K&R indentation style.
+
 If you would like to do refactoring or formatting changes for code readability, please submit a second patch with these changes.
 
-3: Create a GitHub Pull Request or attach the patch to the bug or feature
+### 2: Format requirements
+
+Don’t use tabs, replace them by 4 spaces, and use K&R indentation style.
+
+Please make sure your patch has no trailing whitespaces. GIT hates trailing whitespaces.
+
+Run two versions of the source code.
+Apply your patch to an unmodified current master of the branch you are working on.
+Check that there are no white spaces after each commit: `git show --color`
+Trailing whitespaces turn up as RED blobs.
+
+### 3: Create a GitHub Pull Request or attach the patch to the bug or feature
 
 You did raise a bug or feature request didn't you if you initiated this?
 Please make sure that in the message for the patch you put in a line:
 
-Fixes: #xxx
+`Fixes: #xxx`
 
-4: Check out [[Sean's original developers guide]]. It is a good read.
+### 4: Check out [[Sean's original developers guide]]. It is a good read.
