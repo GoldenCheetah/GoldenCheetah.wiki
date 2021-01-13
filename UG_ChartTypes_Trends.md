@@ -114,6 +114,14 @@ As parameter you need to choose the metric for which the Stress shall be calcula
 
 For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#curve-settings)
 
+#### Curves - Details - Banister
+
+![Metric Trends - New Curve - Banister](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit_Banister.png)
+
+#### Curves - Details - Performance
+
+![Metric Trends - New Curve - Performance](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit_Performance.png)
+
 #### Curves - Details - Formula
 
 In this case the curve is generated form a formula written in the same language used for filters, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details and beware all metric values are returned in SI units, independently of unit preferences.
@@ -123,6 +131,10 @@ Formulas are computed for each activity and the aggregation method specifies how
 The value will be zero if no activities are included in the aggregation period (Day/Week/Month/Year).
 
 _NB:_ Average aggregation is weighted by Duration, so it correctly averages formulas computing averages over duration, but may give unexpected results otherwise. An alternative is to define an average type user metric using the count function to set the averaging base.
+
+#### Curves - Details - Measure
+
+![Metric Trends - New Curve - Measure](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit_Measure.png)
 
 ### Curve Settings
 
