@@ -6,7 +6,7 @@ Second, here are some guidelines to help make it easier to get the patch submitt
 
 Focus on a single bug or feature at a time and do not submit style formatting or refactoring changes in the original patch, please.
 
-Just submit the changes that fix the bug or tweak the code with a clear and, ideally concise, description. This is so those who review the code can see what is being done easily.
+Just submit the changes that fix the bug or tweak the code with a clear and, ideally concise, description. This is so those who review the code can see what is being done easily, and it allows each change to be reverted if it needs to.
 
 If you would like to do refactoring or formatting changes for code readability, please submit a second patch with these changes.
 
@@ -24,8 +24,6 @@ Trailing whitespaces turn up as RED blobs.
 ### 3: Create a GitHub Pull Request or attach the patch to the bug or feature
 
 You did raise a bug or feature request didn't you if you initiated this?
-Please make sure that in the message for the patch you put in a line:
-
-`Fixes: #xxx`
+Please make sure that in the message for the patch you put in a line: `Fixes #xxx`
 
 ### 4: Check out [[Sean's original developers guide]]. It is a good read.
