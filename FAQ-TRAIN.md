@@ -114,11 +114,11 @@ Do not forget to add a Custom Virtual Power Curve Name and click "Create", other
 
 Rotational Inertia Field: Trainer inertia will be modelled if you provide a value in the Rotational Inertia box. For wheel on trainer this should be the combined inertial moment of bicycle wheel and trainer, which can be computed as: (trainerI * (trainerFlywheelRevolutionsPerWheelRevolution)^2) + bicycleWheelI). A good way to test the power curve and inertial value is to coast down from 30kph and see that predicted power hovers just above 0. If value is consistantly below zero your value for I is too large, if it is consistently above 0 it is too small.
 
-### How can I have virtual speed in simulated slope mode?
+### How can I have virtual or simulated speed and distance?
 
 v3.5 includes instant virtual speed estimated from power, slope and weight courtesy of Tom Compton ([analyticcycling.com](analyticcycling.com)), this data field can be used in a similar way to measured speed in real time dials and charts. This value is the speed at which power and resistance are equal, and is the upper bound on speed in current state, without regard to acceleration.
 
-v3.6 adds fully parameterized, energy based, virtual bicycle simulation in slope mode. This feature can be enabled and configured in Training Preferences to have a more realistic virtual ride experience. Parameters for the simulation model are found at tools/options/training/virtual bicycle specifications.
+v3.6 adds fully parameterized, energy based, virtual bicycle simulation in slope mode and erg mode. This feature can be enabled in `Options > Training > Preferences > Simulate Speed from Power` to have a more realistic speed and distance virtual ride experience. Parameters for the simulation model are found at `Options > Training > Virtual Bicycle specifications`.
 
 ### How can I use my Fortius trainer on Windows 10?
 
