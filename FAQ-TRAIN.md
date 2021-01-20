@@ -136,6 +136,8 @@ To install you need to run the following from an elevated command prompt
 ```
 Then you can install the driver and the Fortius should be recognized when connected and added using Add Device Wizard.
 
+___Note:___ For an updated Windows Fortius driver see https://github.com/switchabl/t19xx_usb
+
 ### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
 
 This is a bug present in v3.5, it is fixed in v3.6 builds.
