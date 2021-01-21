@@ -31,6 +31,16 @@ and often contain latest fixes too.
 
 
 
+### For which operating systems are binary distributions available?
+
+We generate binary distributions for Windows, macOS and Linux on x64/amd64 architectures.
+
+* Latest Windows binaries are generated on and targeted for Windows 10 64bit.
+* Latest macOS binaries are generated on macOS 10.14 and are being used in that version and newer ones up to 10.16.
+* Latest Linux builds are generated on Ubuntu 16.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in mostly modern Linux distributions, and are currently being used on Ubuntu 16.04 to 20.10 derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivative, Gentoo, OpenSUSE and Fedora.
+
+
+
 ### Where can I get the source code?
 
 The GoldenCheetah source code is hosted on github and can be cloned using the following url;
