@@ -1,6 +1,6 @@
-Some Windows 10 users report network connectivity no longer works for services like Strava or Todays Plan withe errors like "Error retrieving access token, Socket operation timed out (4)".
+Some Windows 10 users report network connectivity no longer works for services like Strava or Todays Plan withe errors like `Error retrieving access token, Socket operation timed out (4)`.
 
-Steps has been proved useful to solve this problem include:
+Steps that has been proved useful to solve this problem include:
 
 1. Make sure you are running GoldenCheetah 3.5 release or latest 3.6 dev: [https://github.com/GoldenCheetah/GoldenCheetah/releases](https://github.com/GoldenCheetah/GoldenCheetah/releases)
 1. Make sure you do not have connectivity issues due to Windows 10 update 1809:  [https://github.com/GoldenCheetah/GoldenCheetah/wiki/Windows-10-Connectivity-Issues](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Windows-10-Connectivity-Issues)
