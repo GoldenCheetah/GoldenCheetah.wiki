@@ -21,6 +21,7 @@
 * [What is GoldenCheetah?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#What-is-GoldenCheetah)
 * [What is a good book or resource on training with power?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#What-is-a-good-book-or-resource-on-training-with-power)
 * [Where can I download the installer for GoldenCheetah ?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#Where-can-I-download-the-installer-for-GoldenCheetah-)
+* [For which operating systems are binary distributions available?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#for-which-operating-systems-are-binary-distributions-available)
 * [Where can I get the source code?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#Where-can-I-get-the-source-code)
 * [I am a triathlete is GoldenCheetah appropriate for me?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#I-am-a-triathlete-is-GoldenCheetah-appropriate-for-me)
 * [Is there a mailing list?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#Is-there-a-mailing-list)
