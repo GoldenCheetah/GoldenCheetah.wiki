@@ -49,6 +49,8 @@ The layout of the overlay meters is defined in file video-layout.xml within the 
 
 The workout editor chart allows the user to interactively define a new workout. The workout can be used for the current training session but can also be saved and reused later.
 
+This chart adapts its display according to the space available, for example some characteristics s.t. Power Zone colored limits are available only when there is enough vertical space, so if you don't see a feature like that in your configuration you may need to make the chart taller.
+
 ![Workout Editor](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Workout_Editor.png)
 
 ## Live Map
