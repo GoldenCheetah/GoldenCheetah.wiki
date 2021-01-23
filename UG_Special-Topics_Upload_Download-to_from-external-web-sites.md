@@ -74,9 +74,9 @@ In a similar way, `Share->Sync->Strava` (or any other configured service) will s
 
 ![Strava sync](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudSyncStrava.png)
 
-### Measurements
+### Measures
 
-Download can be performed manually via the menu option `'Share->Get Body Measurements...'`:
+Download can be performed manually via the menu option `'Share->Get Measures...'`:
 
 ![Body Measurements Download](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/BodyMeasurementsDownload.png)
 
