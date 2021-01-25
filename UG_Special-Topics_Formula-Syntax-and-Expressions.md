@@ -2404,7 +2404,7 @@ The following metrics are available, computed for intervals and entire activitie
 * __Best_Half_Marathon__ -	Best Half Marathon
 * __Best_Marathon__ -	Best Marathon
 * __BikeScore&#8482;__ -	Skiba's stress score taking into account both the intensity and the duration of the training session, similar to TSS it can be computed as 100 * hours * (Relative Intensity)^2
-* __Calories_(HR)__ -	Total Calories estimated from Time Moving, Heart Rate, Weight, Sex and Age
+* __Calories\_(HR)__ -	Total Calories estimated from Time Moving, Heart Rate, Weight, Sex and Age
 * __Checksum__ -	A checksum for the activity, can be used to trigger cache refresh in R scripts.
 * __Climb_Rating__ -	According to Dan Conelly: Elevation Gain ^2 / Distance / 1000, 100 is HARD
 * __Critical_Power__ -	Critical Power (CP) configured in Power Zones.
