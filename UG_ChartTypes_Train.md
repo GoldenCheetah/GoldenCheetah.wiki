@@ -19,7 +19,9 @@ Each telemetry chart is configurable to present one of several (more than 50) av
 
 ## Workout
 
-The 'Workout' chart displays the content of the currently selected workout. For a simulated course, this will correspond to the ride profile (altitude versus distance). For a power based workout, it will display the target power as a function of time (e.g. 1 minute at 200W, then 1 minute at 400W...).
+The 'Workout' chart displays the content of the currently selected workout. For a simulated course, this will correspond to the ride profile (altitude versus distance). For a power based workout, it will display the target power as a function of time.
+
+Once the workout is started additional curves are displayed showing Power, W'bal, Cadence, Heart Rate and Speed smoothed using a 5 seconds moving average window.
 
 ![Workout chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Workout.png)
 
@@ -47,9 +49,11 @@ The layout of the overlay meters is defined in file video-layout.xml within the 
 
 ## Workout Editor
 
-The workout editor chart allows the user to interactively define a new workout. The workout can be used for the current training session but can also be saved and reused later.
+The workout editor chart allows the user to interactively define a new workout. The workout can be used for the current training session but can also be saved to a file in one of the supported formats to be reused later.
 
 This chart adapts its display according to the space available, for example some characteristics s.t. Power Zone colored limits are available only when there is enough vertical space, so if you don't see a feature like that in your configuration you may need to make the chart taller.
+
+Once the workout is started additional curves are displayed showing Power, W'bal, Cadence, Heart Rate and Speed smoothed using a 1 second moving average window. Series can be excluded and the moving average window for each series can be changed for the session in chart options.
 
 ![Workout Editor](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Workout_Editor.png)
 
