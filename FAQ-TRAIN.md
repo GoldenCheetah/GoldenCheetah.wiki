@@ -26,6 +26,8 @@ There are 2 scenarios to use multiple sensors s.t. Smart Trainer plus HRM:
 * Sensors use the same protocol (e.g. ANT+ FE/C Smart Trainer plus ANT+ HRM), in this case all sensors need to be added to the same device, if you want to add new sensors to an existing device, that device has to be stopped removed and re-created with all connected sensors.
 * Sensors use different protocols (e.g. ANT+ FE/C Smart Trainer plus BTLE HRM), in this case one device needs to be created for each protocol with its corresponding sensors, and `Allow multiple devices in Train View` enabled in `Options/Preferences > Training > Preferences` so both devices can be simultaneously selected before start.
 
+___Note:___ Currently only one data stream of each kind is supported, please don’t connect multiple sensors generating the same data to avoid problems, for example if your trainer already provide speed via the FE-C channel you shouldn’t pair a separate speed channel. The only exception is power over ANT+ where up to 2 power meters are supported, the second is displayed as alternate power.
+
 ### How can I recover my data after an abnormally terminated session?
 
 During training, data is saved to disk each second using a file with yyyy_MM_dd_hh_mm_ss.csv name in the records folder under the athlete's directory informed in About... On session end this file is the one offered for import.
