@@ -4,16 +4,17 @@ If you TacX trainer FE-C is not working as expected trying turning off bluetooth
 
 NOTE: The trainer may not appear under the list of connected Bluetooth devices on your phone or tablet, but the connection may still be interfering. To ensure there is no conflict, turn bluetooth on your device off entirely when training.
 
-### Accessing the Garmin USB stick on Linux
+### Accessing the Garmin USB2 stick & Tacx USB Ant+ Antenna (T2028) on Linux
+The Garmin USB stick and the Tacx USB Ant+ Antenna (a.k.a T2028) use the same hardware (and thus have the same idVendor and idProduct), so the info below applies for both devices.
 
-When using Garmin USB2 sticks on Linux the udev rules that control access to the USB devices tend to mount the Garmin stick with permissions that restrict access to normal users.
+When using Garmin USB2 stick/Tacx Antenna on Linux the udev rules that control access to the USB devices tend to mount the Garmin stick/Tacx Antenna with permissions that restrict access to normal users.
 
 To change the way permissions are granted you need to configure udev with a rules file.
 
 On UBUNTU and other Debian based distros this is achieved by writing a rules file and placing it in /etc/udev/rules.d.
 
 Create a file containing the text below called 52-garmin-usb.rules and copy it into /etc/udev/rules.d for the
-Garmin stick to be accessable from GoldenCheetah when run as a normal (not root) user.
+Garmin stick/Tacx Antenna to be accessable from GoldenCheetah when run as a normal (not root) user.
 
 ```
 # Garmin ANT+ - USB1
@@ -23,6 +24,7 @@ ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1008", MODE="0666"
 # hLine USB2 ANT2
 ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1009", MODE="0666"
 ```
+For the Tacx USB Ant+ Antenna the file name and it's content can be as described above, there's no need rename Garmin into Tacx, add anything to the file, or remove the Garmin specific wording for the Tacx Antenna to work.
 
 ### Train Mode FE-C speed and power spikes
 
