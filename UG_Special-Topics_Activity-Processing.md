@@ -103,7 +103,9 @@ For more information see [Heart Rate Variability (HRV)](https://github.com/Golde
 Fix or add elevation data. If elevation data is present it will be removed and overwritten.
 The elevation data is required from the MapQuest OpenElevation API: http://open.mapquestapi.com/elevation/
 
-_Note: The web-site does not provide exact information which elevation source data is used. Some texts refer to SRTM data - so it's quite probably that this data is used. Accuracy of the service is not documented._
+__Note 1:__ The Web Site does not provide exact information which elevation source data is used. Some texts refer to SRTM data - so it's quite probably that this data is used. Accuracy of the service is not documented.
+
+__Note 2:__ The Web Service we are using has limited free calls and this is the cause of the error message "Fix Elevation Data Not Possible - Monthly Free Plan Limit Exceeded". An alternative workflow in that case is to remove altitude and slope data, upload the activity to Strava, delete the local version and download the corrected version from Strava.
 
 INTERNET CONNECTION REQUIRED.
 
