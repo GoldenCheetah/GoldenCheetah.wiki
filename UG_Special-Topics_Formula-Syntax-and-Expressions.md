@@ -537,7 +537,7 @@ From a purist, functional programming perspective, that ```multisort``` updates 
 
 ### Binary search with lowerbound
 
-Occasionally you will want to find a value in a vector. The ```lowerbound(list, lower)``` function will search the list (it MUST be sorted ascending) for the first value that is higher than lower. Under the covers this uses a binary search so is very fast.
+Occasionally you will want to find a value in a vector. The ```lowerbound(list, lower)``` function will search the list (it MUST be sorted ascending) for the first value that is `not less` than (i.e. greater or equal to) lower. Under the covers this uses a binary search so is very fast.
 
 One use-case for this might be looking at PD data to find how long you can last at a particular wattage:
 
