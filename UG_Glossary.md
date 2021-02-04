@@ -2,7 +2,7 @@
 ***
 ## General
 
-`Metrics` : numeric features pre-computed for activities and intervals using activity data, they can be [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference) or [user defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics).
+`Metrics` : numeric features pre-computed for activities and intervals using activity data and metadata, they can be [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference) or [user defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics).
 
 `Measures` : are daily measurements organized in groups, there are 2 builtin groups: [Body](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings) and [Hrv](https://github.com/GoldenCheetah/GoldenCheetah/wiki/HRV) with predefined fields, in v3.6 the user can add fields and define additional measures groups s.t. Nutrition, Sleep, etc.
 
