@@ -2,6 +2,8 @@
 ***
 ## General
 
+`Metrics`: numeric features computed from activity data, they are pre-computed for activities and intervals and can be [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference) or [user defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics).
+
 `CP`: Critical Power. A power that theoretically can be maintained for a indefinitely long time without fatigue.
 
 `FTP` : Functional Threshold Power. The highest power that a rider can maintain in a quasi-steady state without fatiguing for approximately one hour.
