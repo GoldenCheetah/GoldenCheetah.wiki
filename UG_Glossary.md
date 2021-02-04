@@ -2,7 +2,7 @@
 ***
 ## General
 
-`Metrics`: numeric features computed from activity data, they are pre-computed for activities and intervals and can be [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference) or [user defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics).
+`Metrics`: numeric features pre-computed for activities and intervals using activity data, they can be [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference) or [user defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics).
 
 `CP`: Critical Power. A power that theoretically can be maintained for a indefinitely long time without fatigue.
 
