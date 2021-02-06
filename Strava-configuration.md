@@ -1,6 +1,6 @@
 ## Strava Configuration
 
-**Note: the following instructions are intended to help when building from source, not to access Strava from binary distributions, if you’re not a developer please see [Binary distributions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#for-which-operating-systems-are-binary-distributions-available)**
+**Note: the following instructions are intended to help when building from source, not to access Strava from binary distributions with all services enabled, if you’re not a developer please see [Binary distributions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#where-can-i-download-the-installer-for-goldencheetah-)**
 
 ### Add golden cheetah app to Strava API
 Go to [https://www.strava.com/settings/api](https://www.strava.com/settings/api)
