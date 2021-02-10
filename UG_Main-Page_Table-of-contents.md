@@ -46,6 +46,7 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
   * [R Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R)
   * [Python Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
   * [Web Chart for Activities and Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
+  * [User Chart for Activities and Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 
 ## Preferences
 
