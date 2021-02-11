@@ -1,15 +1,41 @@
-Chart Types: Trends view (Version 3.2)
+Chart Types: Trends view
 ***
 
 The 'Trends' view offers 'Chart Types' which work on a range of activities. The activities which are considered when opening a chart here selected based on the 'Date Range' selected - as well as the actual 'Search/Filter' settings. 
 
 _Note: Both selection criteria 'Date Range' and 'Search/Filter' can also be configured within a concrete chart of the 'Chart' bar. This means the more general settings of the 'Side Bar' are ignored in such cases._
 
+* [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#Overview)
 * [Metric Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#metric-trends)
 * [Collection Tree Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#collection-tree-map)
 * [Critical Mean Maximal](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal)
 * [Distribution](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#distribution)
 * [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#summary)
+
+## Overview
+
+This is a modern looking fully configurable dashboard introduced in v3.6:
+
+![Overview for Trends](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Trends.png)
+
+Tiles can be removed and changed using the "cog" icon in the upper right:
+
+![Overview for Trends - Tile Options](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Trends_Tile_Settings.png)
+
+New tiles can be added using the chart menu `Add Tile`:
+
+![Overview Chart Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Chart_Menu.png)
+
+which allows to select the type of tile to add:
+
+![Overview for Trends - Add Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Trends_Add_Tile.png)
+
+and to configure its settings, which can be just to select a couple of metrics or metadata files or a more complex formula for the KPI tile:
+
+![Overview - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_KPI.png)
+
+For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
+
 
 ## Metric Trends
 
