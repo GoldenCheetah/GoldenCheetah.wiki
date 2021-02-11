@@ -3,6 +3,7 @@ Chart Types: Activities view (Version 3.5)
 
 The 'Activities' view offers 'Chart Types' which work on a single activity. The activity in focus can be selected in various ways, e.g. through the 'Side Bar' -> 'Activities' pane, but also by selecting a activity on the 'Navigator' or 'Calendar' on the 'Diary' view.
 
+* [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#Overview)
 * [Activity Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity-summary)
 * [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details)
 * [Summary and Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#summary-and-details)
@@ -16,6 +17,30 @@ The 'Activities' view offers 'Chart Types' which work on a single activity. The 
 * [2d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#2d-plot)
 * [3d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#3d-plot)
 * [Aerolab Chung Analysis](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#aerolab-chung-analysis)
+
+## Overview
+
+This is a modern looking dashboard introduced as preview in v3.5, the tiles can be easily rearranged by drag&drop, but the configuration is fixed:
+
+![Overview for Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities.png)
+
+In v3.6 it is fully configurable, tiles can be removed and changed using the "cog" icon in the upper right:
+
+![Overview for Activities - Tile Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_Tile_Settings.png)
+
+New tiles can be added using the chart menu `Add Tile`:
+
+![Overview Chart Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Chart_Menu.png)
+
+which allows to select the type of tile to add:
+
+![Overview for Activities - Add Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_Add_Tile.png)
+
+and its settings, which can be a simple metric or metadata field for some tiles and a formula for the KPI tile:
+
+![Overview for Activities - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_KPI.png)
+
+For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
 ## Activity Summary
 A summary chart has a fixed structure, which displays a summary about the current activity you a looking at.
