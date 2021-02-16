@@ -53,7 +53,7 @@ The workout editor chart allows the user to interactively define a new workout. 
 
 This chart adapts its display according to the space available, for example some characteristics s.t. Power Zone colored limits are available only when there is enough vertical space, so if you don't see a feature like that in your configuration you may need to make the chart taller.
 
-Once the workout is started additional curves are displayed showing Power, W'bal, Cadence, Heart Rate and Speed smoothed using a 1 second moving average window. Series can be excluded and the moving average window for each series can be changed for the session in chart options.
+Once the workout is started additional curves are displayed showing Power, W'bal, Cadence, Heart Rate and Speed smoothed using a 1 second moving average window. Series can be excluded and the moving average window for each series can be changed for the session in chart options, but they are not preserved when GoldenCheetah is closed.
 
 ![Workout Editor](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Workout_Editor.png)
 
