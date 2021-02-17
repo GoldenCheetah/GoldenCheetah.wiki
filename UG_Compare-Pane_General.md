@@ -13,7 +13,7 @@ The selection of data to be compared works in same way for 'Activities', 'Interv
 
 ![Compare Pane: Drag & Drop](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ComparePane_DragDrop.gif)
 
-_Note: You can select items ('Activities', 'Intervals' and 'Date Ranges') not only from the athlete you are currently working with, but also from other athletes - for this you can open the other athlete in a separate window to be able to "drag&drop" items or, if the other athlete is open in another tab, drag the item to compare over the tabbar to be able to drop on the active compare pane_
+_Note: You can select items ('Activities', 'Intervals' and 'Date Ranges') not only from the athlete you are currently working with, but also from other athletes - for this you can open the other athlete in a separate window to be able to "drag&drop" items or, if the other athlete is open in a tab, drag the item to compare over the tabbar to be able to drop on the active compare pane_
 
 ## ON/OFF, sorting and Clear 
 
