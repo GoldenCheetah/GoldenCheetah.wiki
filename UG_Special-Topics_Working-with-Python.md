@@ -1200,6 +1200,12 @@ TODO
 
 GC.setAxis(name, visible, min, max, type, labelcolor, color, log)
 
+type can take one of the followin values:
+* GC.AXIS_CONTINUOUS=0 (default)
+* GC.AXIS_DATE=1
+* GC.AXIS_TIME=2
+* GC.AXIS_CATEGORY=3
+
 TODO
 
 ### GC.annotate(..)
