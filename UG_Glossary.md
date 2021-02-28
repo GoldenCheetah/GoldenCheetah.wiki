@@ -8,7 +8,7 @@
 
 `Measures` : are daily measurements organized in groups, there are 2 builtin groups: [Body](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings) and [Hrv](https://github.com/GoldenCheetah/GoldenCheetah/wiki/HRV) with predefined fields, in v3.6 the user can add fields and define additional measures groups s.t. Nutrition, Sleep, etc.
 
-`CP`: Critical Power. A power that theoretically can be maintained for a long time without fatigue. There are video tutorials on CP models in the [main site](https://www.goldencheetah.org/#section-tutorials) and a companion [CP Explainer](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/user/CP%20Model%20Explainer.pptx).
+`CP`: Critical Power. A power that theoretically can be maintained for a long time without fatigue. There are video tutorials on CP models in the [main site](https://www.goldencheetah.org/#section-tutorials) and a companion [CP Explainer](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/user/CP%20Model%20Explainer.pptx).
 
 `FTP` : Functional Threshold Power. The highest power that a rider can maintain in a quasi-steady state without fatiguing for approximately one hour.
 
