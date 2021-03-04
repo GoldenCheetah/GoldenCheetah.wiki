@@ -10,11 +10,15 @@ After creating your first athlete, GoldenCheetah will by default start with open
 
 You can see all athletes available in your athlete library when choosing `Open Window` or `Open Tab`. Athletes, which are already opened (either in a separate window, or on a tab) are "light grey" and are not selectable any more. There you can also delete an Athlete and his/her data.
 
-You can also create a new athlete in the active athlete library here. The other functions (Close, Quit) are self-explanatory. 
+You can also create a new athlete in the active athlete library using `Athlete > Open... > New Athlete`.
 
 For further details on "Athlete library" read [Setting the athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library)
 
 * `Backup Athlete Data` - open a dialog asking for a directory in which is will create a .ZIP file containing all files from the athlete directory of the selected athlete - the .ZIP get the timestamp of creation as file name. The default directory for the backup is the one configured for automatic backups in athlete settings. This folder can be located on a network drive provided it is mounted on the local computer.
+
+* ___New in v3.6___ is `Athlete > Delete...` to delete a closed athlete, in v3.5 this function is available when starting with Choose Athlete dialog.
+
+* The other functions (Close, Quit) are self-explanatory. 
 
 BACK: [Menu Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
 
