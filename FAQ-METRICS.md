@@ -134,7 +134,9 @@ metrics can be defined too (based upon all ride data).
 
 ### Can I export metrics or access the metric database GC uses?
 
-Yes. From v3.3 we have an API to access almost all data within GC, see the special
+Yes. You can use `Export Metrics as .CSV` to export the available metrics data for all activities as a .CSV file for external processing. 
+
+From v3.3 we also have an API to access almost all data within GC, see the special
 topic on the Restful API. (https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_REST-API-documentation)
 
 ### Why TSS, IF and NP are not available anymore?
