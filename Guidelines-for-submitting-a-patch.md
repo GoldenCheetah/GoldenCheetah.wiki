@@ -24,6 +24,7 @@ Trailing whitespaces turn up as RED blobs.
 ### 3: Create a GitHub Pull Request or attach the patch to the bug or feature
 
 You did raise a bug or feature request didn't you if you initiated this?
-Please make sure that in the message for the patch you put in a line: `Fixes #xxx`
+
+Please make sure that in the commit message for the patch you put in a line: `Fixes #xxx`
 
 ### 4: Check out [[Sean's original developers guide]]. It is a good read.
