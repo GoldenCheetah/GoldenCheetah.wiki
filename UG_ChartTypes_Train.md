@@ -51,7 +51,7 @@ The layout of the overlay meters is defined in file video-layout.xml within the 
 
 The workout editor chart allows the user to interactively define a new workout. The workout can be used for the current training session but can also be saved to a file in one of the supported formats to be reused later.
 
-This chart adapts its display according to the space available, for example some characteristics s.t. Power Zone colored limits are available only when there is enough vertical space, so if you don't see a feature like that in your configuration you may need to make the chart taller.
+This chart adapts its display according to the space available, for example some characteristics s.t. Power Zone colored limits and the ability to select points, are available only when there is enough space. So, if you don't see a feature like that in your configuration, you may need to make the chart bigger.
 
 Once the workout is started additional curves are displayed showing Power, W'bal, Cadence, Heart Rate and Speed smoothed using a 1 second moving average window. Series can be excluded and the moving average window for each series can be changed for the session in chart options, but they are not preserved when GoldenCheetah is closed.
 
