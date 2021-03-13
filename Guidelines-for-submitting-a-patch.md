@@ -1,6 +1,6 @@
 First. Thank you for taking the time to help enhance and improve Golden Cheetah.
 
-Second, here are some guidelines to help make it easier to get the patch submitted.
+Second, here are some guidelines to help make it easier to get the patch reviewed and merged.
 
 ### 1: If you are patching for a bug or adding a feature in existing code
 
