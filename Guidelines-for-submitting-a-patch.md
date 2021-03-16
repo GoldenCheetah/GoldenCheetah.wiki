@@ -4,15 +4,19 @@ Second, here are some guidelines to help make it easier to get the patch reviewe
 
 ### 1: If you are patching for a bug or adding a feature in existing code
 
-Focus on a single bug or feature at a time and do not submit style formatting or refactoring changes in the original patch, please.
+Focus on a single bug or feature at a time, and do not submit style formatting or refactoring changes in the original patch.
 
-Just submit the changes that fix the bug or tweak the code with a clear and, ideally concise, description. This is so those who review the code can see what is being done easily, and it allows each change to be reverted if it needs to.
+Just submit the changes that fix the bug or tweak the code with a clear and concise description.
 
-If you would like to do refactoring or formatting changes for code readability, please submit a second patch with these changes.
+This is so those who review the code can see what is being done easily, and it allows each change to be reverted if it needs to.
+
+If you like to do refactoring or formatting changes for code readability, please submit a second patch with these changes.
 
 ### 2: Format requirements
 
-Don’t use tabs, replace them by 4 spaces, and use K&R indentation style.
+We favor K&R indentation style and CamelCase for class names.
+
+Please don’t use tabs, replace them by 4 spaces.
 
 Please make sure your patch has no trailing whitespaces. GIT hates trailing whitespaces.
 
@@ -28,3 +32,5 @@ You did raise a bug or feature request didn't you if you initiated this?
 Please make sure that in the commit message for the patch you put in a line: `Fixes #xxx`
 
 ### 4: Check out [[Sean's original developers guide]]. It is a good read.
+
+___Caveat:___ Golden Cheetah maintainers are volunteers, we cannot warrant when, and if, your contribution will be reviewed and merged. Failure to adhere to the above guidelines can delay the process.
