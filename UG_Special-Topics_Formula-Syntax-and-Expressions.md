@@ -1458,6 +1458,10 @@ The arcus, inverse tan operation is performed for the value or vector passed. Re
 
 The arcus, inverse hyperbolic tan operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
+### atl
+
+A shorthand for sts(BikeStress)
+
 ### autoprocess(expression)
 
 This will typically be run from the search/filter box in the toolbar. The expression is used to select the activities we want to work with, and those that are selected will have the data processors re-run for them.
@@ -1549,6 +1553,10 @@ The hyperboliccosine operation is performed for the value or vector passed. Retu
 ### count(v ..)
 
 Returns the number of elements in a variable or list of variables, if it is a vector a count of the elements in the vector, if it is a numeric value it will return 1. See also ```length```. 
+
+### ctl
+
+A shorthand for lts(BikeStress)
 
 ### cumsum(v) - since v3.6
 
@@ -2173,6 +2181,11 @@ Converts to upper case.
 ### trim(v) - since v3.6
 
 Trims whitespace from both ends of a string.
+
+### tsb
+
+A shorthand for sb(BikeStress)
+
 ### uniq(list) - since v3.6
 
 Will return the uniq values in list. it is stable and will return in the same order, retaining the first entry it finds. See also: ```arguniq()```, ```multiuniq()```, ```argsort()``` and ```sort```.
