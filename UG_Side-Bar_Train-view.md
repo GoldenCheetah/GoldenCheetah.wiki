@@ -26,6 +26,8 @@ The Workouts pane shows the imported workout files. It allows to select the work
 
 A special entry, 'Manual Erg Mode', is not linked to a file and simply allows to manually enter the target power from the [Intensity Adjustments and Workout Control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General) pane. The second entry, 'Manual Slope Mode', is similar but allows to manually enter the target intensity as a slope.
 
+In slope mode, when a workout file is used, the altitude may be provided in the file (e.g. in GPS files, with the .gpx extension). Otherwise, the 'relative altitude' is computed from the accumulated elevation due to the slope. The altitude affects the air density, and this may be taken into account for computing the training device resistance. If you skip (forward or backward) a section of the workout, the altitude is updated to reflect the new location. If you subsequently use this activity data to compute the elevation gain, from the altitude changes, this will include the jumps due to the skips, which should not count as elevation gain workout. In 'Manual Slope Mode', skipping does not update the altitude.
+
 The menu, at the right of the 'Workouts' title, allows to scan the disk for workout files and add them to the list, add a workout file to the list, create a new workout using a wizard user interface, or obtain a workout from the ErgDB or Today's plan. When a workout file is removed of renamed on the disk, an error will appear when the corresponding entry is selected in the list. The user is then prompted to remove the entry from the workout list, or simply ignore the error.
 
 The supported file types (extensions) for workouts include .erg, .mrc, .crs, .pgmf, .zwo, .gpx, .tts and .json.
