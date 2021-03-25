@@ -59,7 +59,7 @@ Once the workout is started additional curves are displayed showing Power, W'bal
 
 ## Live Map
 
-When the currently selected workout is a .gpx file, it contains the full 3D coordinates of the ride, not only the elevation as a function of the distance. The live map chart queries the Open Street Map server for the enclosing road map image. The ride is shown in red, over the map, and the progress along the ride is displayed in real time.
+New in v3.6, when the currently selected workout contains the full 3D coordinates of the ride, not only the elevation as a function of the distance. The live map chart queries the Open Street Map server for the enclosing road map image. The ride is shown in red, over the map, and the progress along the ride is displayed in real time.
 
 ![LiveMap](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Live_Map.png)
 
