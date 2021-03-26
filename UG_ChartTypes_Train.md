@@ -49,7 +49,7 @@ The layout of the overlay meters is defined in file video-layout.xml within the 
 
 ## Workout Editor
 
-The workout editor chart allows the user to interactively define a new workout. The workout can be used for the current training session but can also be saved to a file in one of the supported formats to be reused later.
+The workout editor chart allows the user to interactively define a new workout or to change an existing one, in graphical mode and using qwkcode. The workout can be scaled and used for the current training session but can also be saved to a file in one of the supported formats to be reused later. There is a video tutorial available in the main site.
 
 This chart adapts its display according to the space available, for example some characteristics s.t. Power Zone colored limits and the ability to select points, are available only when there is enough space. So, if you don't see a feature like that in your configuration, you may need to make the chart bigger.
 
