@@ -97,11 +97,11 @@ The curves are what is actually shown on the charts. The curves can either come 
 
 #### Curves - Details - Metric
 
-'Metric's are pre-defined in GoldenCheetah. Each metric determines the data to be shown in the curve/diagram.
+A large number of commonly used 'Metric's are pre-defined in GoldenCheetah and new ones can added as User Metrics. Each metric determines the data to be shown in the curve/diagram.
 
 ![Metric Trends - New Curve - Metric](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit.jpg)
 
-Metrics are computed for each activity and their aggregation method defines how the computed values for each activity are combined when there are more than one activity for the aggregation period.
+Metrics are computed for each activity and their aggregation method and properties define how the computed values for each activity are combined when there are more than one activity for the aggregation period.
 
 The value will be zero if no activities are included in the aggregation period (Day/Week/Month/Year).
 
