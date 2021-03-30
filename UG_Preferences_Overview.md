@@ -31,7 +31,7 @@ Athlete specific definition of websites and passwords for data upload and downlo
 
 * [Upload and Download from and to external web-sites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites)
 
-_Note: Data of this view is stored separate per athlete_
+_Note: Data of this view is stored separate per athlete and it has been moved under Athlete options for newer versions_
 
 ### Appearance
 
