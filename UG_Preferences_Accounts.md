@@ -1,4 +1,9 @@
-Preferences: Accounts (Version 3.5)
+## Preferences: Accounts (Version 3.6)
+***
+In Version 3.6, the Athlete setting moved out of "Preferences" menu and are accessible via the "gear" or "wheel" icon in the upper right corner of the "Athletes" view.  See [the FAQ on the topic](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#where-are-athlete-settings-in-v36).
+
+
+## Preferences: Accounts (Version 3.5)
 ***
 
 Here you can see the list of external services to which GoldenCheetah can currently connect, add new services (+) and edit/delete (-) existing ones:
