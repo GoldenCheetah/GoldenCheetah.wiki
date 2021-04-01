@@ -189,7 +189,7 @@ altitude=ride["altitude"]
 slope=np.array(movingWindowSlope(list(altitude)))
 powerFiltered=np.array(power)
 maxValue=np.quantile(powerFiltered,.97)
-powerFiltered[(powerFiltered>maxValue) & (slope<0)]=0
+powerFiltered[(powerFiltered>maxValue) & (slope<=0)]=0
 
 for i in range(0,len(power)):
     power[i]=powerFiltered[i]
