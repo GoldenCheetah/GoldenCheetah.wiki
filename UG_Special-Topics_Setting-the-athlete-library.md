@@ -3,7 +3,7 @@ Special Topics: Setting the athlete library
 
 Overall GoldenCheetah configuration is explained here: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
 
-A special setting when starting with GoldenCheetah is setting your 'Athlete Library'. This library is actually a directory in your file system. You can either enter a directory name manually in the entry field next to 'Athlete Library' or you use `Browse` to select one.
+A special setting when starting with GoldenCheetah is setting your 'Athlete Library'. This library is actually a directory in your file system. You can either enter a directory name manually in the entry field next to 'Athlete Library' or you use `Browse` to select one in [Options/Preferences General tab](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General).
 
 When changing your library, the athlete(s) of your current library (in case of an empty entry the GoldenCheetah default library) cannot longer be accessed through 'Menu Bar' function to 'Open' an existing athlete. The 'Athlete Library' which is active/valid when you run GoldenCheetah can be retrieved by 
 
