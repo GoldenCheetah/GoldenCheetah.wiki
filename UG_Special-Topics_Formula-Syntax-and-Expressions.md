@@ -1534,9 +1534,9 @@ a <- c(10,12,45);
 
 Computes the smallest integer value not less than ```v```. This is effective for rounding values up to the nearest integer. See also ```floor``` below.
 
-### config(cranklength|cp|aetp|ftp|w'|pmax|cv|aetp|height|weight|lthr|aethr|maxhr|rhr|units)
+### config(cranklength|cp|aetp|ftp|w'|pmax|cv|aetp|sex|dob|height|weight|lthr|aethr|maxhr|rhr|units)
 
-Returns the configured value for the current athlete and time, in metric units.
+Returns the configured value for the current athlete and time, in metric units for numerical values, while config(sex) returns “Female” or “Male” strings, and config(dob) returns the number of days from 1900/1/1 to date of birth.
 
 ### constant(pi|e)
 
