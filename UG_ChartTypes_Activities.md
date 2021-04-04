@@ -127,6 +127,8 @@ As the name states, it does not only display the data, but you can also 'Edit' t
 
 ![Editor - Complete View](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-View.jpg)
 
+If you are new to GoldenCheetah, there is a tutorial from version 2.0 which may help: [http://www.youtube.com/watch?v=Jw65ynZZ5YI&feature=player_embedded](http://www.youtube.com/watch?v=Jw65ynZZ5YI&feature=player_embedded)
+
 ### Icon Functions
 
 ![Editor - Icons](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Icons.jpg)
