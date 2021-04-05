@@ -1599,7 +1599,7 @@ Returns vectors of the series data in bins (duration) or the actual bins. On act
 
 ### estimate(model, (cp|ftp|w'|pmax|x))
 
-Relevant when iterating over activities, this will retrieve the interna GC estimate for a model parameter for the date of the activity being worked on. As at v3.5 the model can be one of: ```cp2```, ```cp3```, ```WS``` or ```Ext``` for the Critical Power 2 and 3 parameter models, Ward-Smith and the Extended GC model respectively.
+Relevant when iterating over activities, this will retrieve the interna GC estimate for a model parameter for the date of the activity being worked on. As at v3.5 the model can be one of: ```cp2```, ```cp3```, ```WS``` or ```Ext``` for the Critical Power 2 and 3 parameter models, Ward-Smith and the Extended CP model respectively. Extended CP model requires activities longer than 1hr to be fitted.
 
 The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```. 
 
