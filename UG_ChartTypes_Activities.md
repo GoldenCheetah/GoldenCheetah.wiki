@@ -365,7 +365,7 @@ The Power@150 value is estimation of your PWC150 value based on activity data. P
 
 ## Map
 
-If GPS data is available and there is Internet connection, the activity is shown on a Google Map, or an Open Street Map.
+If GPS data is available and there is an Internet connection, the activity is shown on a Google Map or an Open Street Map.
 
 From v3.5 the Map chart defaults to OSM, due to a change in Google Maps licencing you need to register your own API key and configure it in chart options if you want to use them with full resolution.
 
