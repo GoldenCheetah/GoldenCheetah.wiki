@@ -13,7 +13,7 @@ The 'Activities' view offers 'Chart Types' which work on a single activity. The 
 * [Histogram](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#histogram)
 * [Pedal Force vs Velocity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#pedal-force-vs-velocity)
 * [Heartrate vs Power](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#heartrate-vs-power)
-* [Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map-chart)
+* [Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map)
 * [2d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#2d-plot)
 * [3d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#3d-plot)
 * [Aerolab Chung Analysis](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#aerolab-chung-analysis)
@@ -363,18 +363,30 @@ The set of colored points / the colored line in the center of the chart shows th
 
 The Power@150 value is estimation of your PWC150 value based on activity data. PWC150 (Physical Work Capacity at HR 150) is a measure in diagnostics - it follows a tiered test protocol but ends with the HR of its name (here 150). For further details, please use the search engine of your choice with the given key words.
 
-## Map Chart
+## Map
 
-If GPS data is available, the activity is shown on a Google Map, or an Open Street Map. _Note: You need to be connected to the internet._
+If GPS data is available and there is Internet connection, the activity is shown on a Google Map, or an Open Street Map.
 
-In v3.5 the Map chart defaults to OSM, due to a change in Google Maps licencing you need to register your own API key and configure it in chart options if you want to use them with full resolution.
+From v3.5 the Map chart defaults to OSM, due to a change in Google Maps licencing you need to register your own API key and configure it in chart options if you want to use them with full resolution.
 
 The functionality provided on the maps differs on what Google or OSM is offering (e.g. multiple views, zoom, rotate). GoldenCheetah itself adds capabilities to:
 
+* Create new intervals: Mouse-Click (Hold) and Drag over the track creates a new interval on release
 * Show Start/End point of the track - special icons for start/end point of track appears
 * Show Intervals - by marking one or more interval in the 'Side Bar'- 'Intervals' pane, the part of the track belonging to the intervals is 'highlighted'. The start points of all intervals are always marked in a track - and you can also 'Mouse-Click' on the markers to 'highlight' and interval.
-* Color - the color of the track gives an indication about the Power Zone you have been riding a certain track - colors are the same like in the color shading of the power-curves
-* Create new intervals: Mouse-Click (Hold) and Drag over the track creates a new interval on release
+* Color - the color of the track gives an indication about the Power Zone you have been riding a certain track - colors are the same as the color shading of the power curves over a background yellow line.
+* Ignore any Power Shading Zones and always draw the red line (Hide Shaded Zones, new in v3.6)
+* Remove the route background yellow line (Hide Yellow Line, new in v3.6)
+
+**OSM Tile Servers**
+
+Tile servers names and usage policies can change over time, and they can offer different functionality for different regions, so you may need to change this configuration if maps are not working as you expect.
+
+You can select one of the preconfigured OSM Tile Servers of add the ones you prefer, a list can be found in https://wiki.openstreetmap.org/wiki/Tile_servers.
+
+In v3.5 you can configure the URL prefix only, for example: `https://a.tile.openstreetmap.org`
+
+In v3.6 the full URL is also accepted, so you can use Tile servers requiring registration embedding your personal apikey there, see the provider documentation for details. For example to use Thunderforest OpenCycleMap the URL looks like: `https://tile.thunderforest.com/cycle/{z}/{x}/{y}.png?apikey=<your-apikey-here>`
 
 ## 2d Plot
 
