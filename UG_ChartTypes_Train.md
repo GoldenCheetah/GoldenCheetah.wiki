@@ -61,6 +61,14 @@ Once the workout is started additional curves are displayed showing Power, W'bal
 
 New in v3.6, when the currently selected workout contains the full 3D coordinates of the ride, not only the elevation as a function of the distance. The live map chart queries the Open Street Map server for the enclosing road map image. The ride is shown in red, over the map, and the progress along the ride is displayed in real time.
 
+Map provider URLs and usage policies can change over time, and they can offer different functionality for different regions, so you may need to change the chart configuration if maps are not working as you expect.
+
+Default OSM URL is preconfigured in the chart as: `http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png` 
+
+A list can be found in https://wiki.openstreetmap.org/wiki/Tile_servers, please use the format of the example above for registration free tile servers.
+
+It is also possible to use Tile servers requiring registration embedding your personal apikey there, see the provider documentation for details. For example to use Thunderforest OpenCycleMap the URL looks like: `https://tile.thunderforest.com/cycle/{z}/{x}/{y}.png?apikey=<your-apikey-here>`
+
 ![LiveMap](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Live_Map.png)
 
 BACK: [Chart Types: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
