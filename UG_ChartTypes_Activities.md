@@ -13,7 +13,7 @@ The 'Activities' view offers 'Chart Types' which work on a single activity. The 
 * [Histogram](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#histogram)
 * [Pedal Force vs Velocity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#pedal-force-vs-velocity)
 * [Heartrate vs Power](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#heartrate-vs-power)
-* [OSM / Google Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map-chart-osm-or-google-in-v35)
+* [Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map-chart)
 * [2d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#2d-plot)
 * [3d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#3d-plot)
 * [Aerolab Chung Analysis](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#aerolab-chung-analysis)
@@ -363,7 +363,7 @@ The set of colored points / the colored line in the center of the chart shows th
 
 The Power@150 value is estimation of your PWC150 value based on activity data. PWC150 (Physical Work Capacity at HR 150) is a measure in diagnostics - it follows a tiered test protocol but ends with the HR of its name (here 150). For further details, please use the search engine of your choice with the given key words.
 
-## Map Chart (OSM or Google in v3.5)
+## Map Chart
 
 If GPS data is available, the activity is shown on a Google Map, or an Open Street Map. _Note: You need to be connected to the internet._
 
