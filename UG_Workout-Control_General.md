@@ -15,4 +15,4 @@ Thereafter, the leap time stop watch is found. It starts a lap timer when presse
 
 The last element in the Intensity Adjustments and Workout Control pane is the 'Notification' text window. Various messages about connecting to the training device, increasing the intensity or pausing are shown.
 
-BACK: [Side Bar: Train view](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view)
+BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
