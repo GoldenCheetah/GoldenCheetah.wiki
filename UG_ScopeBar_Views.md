@@ -42,10 +42,14 @@ To get more insight about 'Activities' please check:
 
 ## Train
 
+Train view allows to import, edit, export and execute real time Trainer workouts in both ergometer (time/power) and simulation (distance/slope) modes.
+
+To get more insight about 'Train' please check:
+
 1. [Side Bar for Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view)
 2. [Chart Types for Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train)
 3. [Workout Control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General)
 
-For more information on Train view see [GoldenCheetah Video Tutorials](http://www.goldencheetah.org/#section-tutorials) and [FAQs on Train View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#train)
+If you are new to GoldenCheetah Train view, please see [GoldenCheetah Video Tutorials](http://www.goldencheetah.org/#section-tutorials) and [FAQs on Train View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#train)
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
