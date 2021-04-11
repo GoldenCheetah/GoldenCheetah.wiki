@@ -10,9 +10,6 @@ The 'Side Bar' for the 'Train' view offers four different panes - as illustrated
 * [Media](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#media)
 * [VideoSync](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#videosync)
 
-In addition, the 'Intensity Adjustments and Workout Control' pane replaces the 'Compare pane', when in the 'Train' view.
-
-* [Workout control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General)
 
 ***
 
