@@ -35,6 +35,7 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
   * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view)
   * [Side Bar: Train View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view)
 * [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)
+* [Workout Control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General)
 
 ## Chart types and details
 
