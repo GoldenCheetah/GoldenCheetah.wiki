@@ -1,4 +1,4 @@
-General: UI Layout and terminology (Version 3.2)
+General: UI Layout and terminology (Version 3.5)
 ***
 Before you start using GoldenCheetah let's get familiar with the general UI concept / screen layout and the terminology used for the different sections of the screen. This will help you in walking through the further documentation.
 
@@ -51,5 +51,11 @@ More information on the 'Side Bar' in general and the variants per view is provi
 The 'Compare Pane' appears at the lower border of the 'Main View' - if activated. It allows comparison of date ranges or activities and intervals (depending on whether you are on 'Trends' or 'Activities'). In 'Diary' and 'Train' the 'Compare Pane' is not available.
 
 More information on the 'Compare Pane' in general and the variants per view is provided here: [Compare Pane: General handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)
+
+### Workout Control
+
+The 'Intensity Adjustments and Workout Control' pane replaces the 'Compare pane' when in the 'Train' view.
+
+For more information see [Workout Control Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General)
 
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
