@@ -33,4 +33,3 @@ _Note: Comparison views have been implemented for most of the charts - but only 
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
 
-
