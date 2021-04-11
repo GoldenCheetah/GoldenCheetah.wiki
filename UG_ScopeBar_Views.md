@@ -42,7 +42,7 @@ To get more insight about 'Activities' please check:
 
 ## Train
 
-Train view allows to import, edit, export and execute real time Trainer workouts in both ergometer (time/power) and simulation (distance/slope) modes.
+Train view allows to import, edit, export and execute real time Trainer workouts in both ergometer (time/power) and simulation (distance/slope) modes. Trainer control and videosync are supported with live maps added in v3.6
 
 To get more insight about 'Train' please check:
 
