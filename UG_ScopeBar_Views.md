@@ -42,7 +42,9 @@ To get more insight about 'Activities' please check:
 
 ## Train
 
-... work in progress - will be updated after the planned rework is done ...
+1. [Side Bar for Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view)
+2. [Chart Types for Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train)
+3. [Workout Control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General)
 
 For more information on Train view see [GoldenCheetah Video Tutorials](http://www.goldencheetah.org/#section-tutorials) and [FAQs on Train View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#train)
 
