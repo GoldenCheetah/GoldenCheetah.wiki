@@ -1,14 +1,14 @@
 Side Bar: Training view (v3.5)
 ***
 
-![SideBar Training](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Train.png)
-
-The 'Side Bar' for the 'Train' view offers four different panes - as illustrated above.
+The 'Side Bar' for the 'Train' view offers four different panes - as illustrated below.
 
 * [Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#devices)
 * [Workouts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#workouts)
 * [Media](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#media)
 * [VideoSync](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#videosync)
+
+![SideBar Training](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Train.png)
 
 
 ***
