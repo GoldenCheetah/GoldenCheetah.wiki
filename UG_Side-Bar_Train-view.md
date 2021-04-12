@@ -10,6 +10,7 @@ The 'Side Bar' for the 'Train' view offers four different panes - as illustrated
 
 ![SideBar Training](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Train.png)
 
+Each pane can be enabled and disabled independently using the 4 little icons at the bottom.
 
 ***
 
