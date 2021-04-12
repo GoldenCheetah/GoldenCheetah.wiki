@@ -1,4 +1,4 @@
-Side Bar: Training view (v3.5)
+Side Bar: Training View
 ***
 
 The 'Side Bar' for the 'Train' view offers four different panes - as illustrated below.
@@ -28,7 +28,7 @@ In slope mode, when a workout file is used, the altitude may be provided in the 
 
 The menu, at the right of the 'Workouts' title, allows to scan the disk for workout files and add them to the list, add a workout file to the list, create a new workout using a wizard user interface, or obtain a workout from the ErgDB or Today's plan. When a workout file is removed of renamed on the disk, an error will appear when the corresponding entry is selected in the list. The user is then prompted to remove the entry from the workout list, or simply ignore the error.
 
-The supported file types (extensions) for workouts include .erg, .mrc, .crs, .pgmf, .zwo, .gpx, .tts and .json.
+The supported file types (extensions) for workouts include .erg, .mrc, .crs, .pgmf, .zwo, .gpx, .tts and .json. TTS and JSON are new in v3.6.
 
 ## Media
 
@@ -46,6 +46,6 @@ The VideoSync pane shows the imported video synchronization files. It allows to 
 
 The menu, at the right of the VideoSync title, allows to scan the disk for VideoSync files and add them to the list, or add a VideoSync file to the list. When a VideoSync file is removed of renamed on the disk, an error will appear when the corresponding entry is selected in the list. The user is then prompted to remove the entry from the list, or simply ignore the error.
 
-The supported file types (extensions) include .rlv, .tts, .json.
+The supported file types (extensions) include .rlv, .tts and .json. TTS and JSON are new in v3.6.
 
 BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
