@@ -25,7 +25,7 @@ The data fields are structured by 'Screen Tab's which then appear on the 'Activi
 _Important Note: For case (1) - a completely new field, it is recommended to use only "0-9", "a-z" or "A-Z" and "space" in the field name. Only those characters are recognized as part of a 'field name' by the 'Filter' tool in GoldenCheetah. If you use any other character e.g. "-" or a language specific character like "ä", you will not be able to create any 'Filter' queries for this new field._
 
 * `Type` - technical type of a field - in case of existing GoldenCheetah fields, please use the correct field type (to understand the field types, please have a look at the standard examples GoldenCheetah is providing).
-* `Values` - is a way to restrict and simplify the input into fields of type 'Text' and 'Short Text' - by adding a list of values, seperated by "," for a specific field, only those values can be entered into that particular field
+* `Values` - is a way to restrict and simplify the input into fields of type 'Text' and 'Short Text' - by adding a list of values, seperated by "," for a specific field, only those values can be entered into that particular field. A value of * indicates previous values for the same field will be used to autocomplete input.
 * `Diary` - if checked, the concatenated contents of all checked fields is show in the 'Activities' view - 'Side Bar' -> 'Activities Pane' and also in the 'Diary' view - 'Calendar' chart.
 
 _Note: You can use this to enter data for activities, where certain data was not captured at all, or to overwrite/correct certain values_
