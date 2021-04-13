@@ -5,6 +5,16 @@ Scope Bar: Views
 
 The 'Scope Bar' provides access to the 'Main View' variants GoldenCheetah is offering. Each view has a specific purpose and therefore specific capabilities. The general layout and UI for all views follows the same pattern but there are differences, which are important to understand when using GoldenCheetah:
 
+___Note:___ The horizontal Scope Bar was replaced by a vertical left Side Bar in v3.6 with similar functions.
+
+## Athlete
+
+New in v3.6 Athlete View shows all defined athletes including their state and allows to open and close them.
+
+![Athletes View](https://user-images.githubusercontent.com/142876/92300854-35610c80-ef56-11ea-84f7-9c920fe278cf.png)
+
+Athlete settings are separated from general settings and can be accessed via the settings icon for the athlete in this view.
+
 ## Trends
 
 In 'Trends' it's all about long term analysis of athlete data, showing summaries, history data, for sure the PMC (Performance Manager Chart) and aggregated CP curves. You can either use pre-defined 'Date Ranges' for the analysis, or define your own 'Data Ranges' (called 'Seasons') to focus on certain training phases / cycles.
@@ -18,6 +28,8 @@ To get more insight about 'Trends' please check:
 3. [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)
 
 ## Diary
+
+___Note:___ Diary view was deprecated in v3.6
 
 The 'Diary' view is a kind of bridge between 'Trends', where you analyse mid- and long-term aspects of your training, and the analysis of a single activity in 'Activities'. In 'Diary' you find different types of summaries, a configurable Activity/Activity Log and a 'big' calendar. You can use some chart types that are also available in the 'Trends' view.
 
@@ -51,5 +63,13 @@ To get more insight about 'Train' please check:
 3. [Workout Control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General)
 
 If you are new to GoldenCheetah Train view, please see [GoldenCheetah Video Tutorials](http://www.goldencheetah.org/#section-tutorials) and [FAQs on Train View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#train)
+
+## Sync
+
+New in v3.6 allows to start a Sync with all Cloud Services with Sync on Start Up option enabled, see [Cloud Services](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites) for details.
+
+## Options
+
+New in v3.6 allows quick access to application level options/preferences which apply to all athletes. See [Options/Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview) Overview for details.
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
