@@ -57,6 +57,12 @@ Here you can enable and select the active types of automatic interval discovery 
 
 * [Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Intervals)
 
+### Measures
+
+Here you can configure Daily Measures (New in v3.6):
+
+* [Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Measures)
+
 ### Train Devices
 
 Here you maintain your device(s) for the 'Train' view : 
