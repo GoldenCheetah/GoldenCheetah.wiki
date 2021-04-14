@@ -70,6 +70,8 @@ New in v3.6 allows to start a Sync with all Cloud Services with Sync on Start Up
 
 ## Options
 
-New in v3.6 allows quick access to application level options/preferences which apply to all athletes. See [Options/Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview) Overview for details.
+New in v3.6 allows quick access to application level options/preferences for all athletes. See [Options/Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview) Overview for details.
+
+For Athlete specific options/preferences see [Athletes View](#athletes) above.
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
