@@ -7,8 +7,6 @@ _Select:_ `Menu Bar -> Tools -> Options...` to get to the 'Options' Popup.
 
 The athlete specific data allows to change the settings you have done when creating a new athlete and also completes them by setting up the 'Power' and 'Heartrate' zones for the athlete.
 
-_Note: All on this view is stored for the current athlete._
-
 ![Preferences: Athlete - About](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete.jpg)
 
 In the `About` tab you can change some basic settings, and add a picture for the athlete (if you want to). To add a picture, just click on the 'picture' area to open a 'File Selector' dialog box. You can select image files of types (.png, .bmp, .jpg). If your file selector does not show any files, use the operating system dependent search syntax in the 'File Name' field. (e.g. in Windows its "*.*). When selecting a picture it's automatically loaded and copied to your athlete specific data in the 'Athlete Library'.
@@ -19,10 +17,14 @@ Fields which you have to maintain on this view are:
 
 * `Wheelsize` - is the default value for the wheel size in GoldenCheetah used in the 'Train' view (e.g. if not a device specific wheel size is configured) - and the wheel size used in 'Train' view in (some) for which no explicite wheel size can be maintained
 
+## Auto Bakup
+
 * `Auto Backup Folder`- is a folder where GoldenCheetah will store .ZIP files containing the relevant athlete data on closing the Athlete Window. This folder can be located on a network drive provided it is mounted on the local computer. The number of times a athlete needs to be closed before such an .ZIP file is created has to be maintained in field...
 * `Auto Backup execution every` <xxx> times - if this value is set to 1 each time you close the athlete a .ZIP file is created - setting it to 0 de-activates the auto backup
 
 _Note_: The backup file contains you activity data, athlete specific configuration,... - but not any /cache files and non of the configuration files which are valid for all athletes_
+
+## Measures
 
 ![Preferences: Athlete - Measures](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_Measures.jpg)
 
@@ -43,6 +45,8 @@ The next three tabs `Power Zones`, `Heartrate Zones`, and `Pace Zones` allow you
 * [How-to: Configure Training Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 
 ***
+
+## Auto Import
 
 ![Preferences: Athlete - Auto Import](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_Autoimport.jpg)
 
