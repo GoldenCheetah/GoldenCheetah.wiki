@@ -7,9 +7,9 @@ The 'Scope Bar' provides access to the 'Main View' variants GoldenCheetah is off
 
 ___Note:___ The horizontal Scope Bar was replaced by a vertical left Side Bar in v3.6 with similar functions. The gray icons are disabled because those functions are not available yet.
 
-## Athlete
+## Athletes
 
-New in v3.6 Athlete View shows all defined athletes including their state and allows to open and close them.
+New in v3.6 Athletes View shows all defined athletes including their state and allows to open and close them.
 
 ![Athletes View](https://user-images.githubusercontent.com/142876/92300854-35610c80-ef56-11ea-84f7-9c920fe278cf.png)
 
