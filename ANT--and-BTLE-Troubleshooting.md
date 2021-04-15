@@ -36,6 +36,9 @@ To avoid this an extensor cable to put the receiver close to the trainer may be 
 
 Check for the presence of nearby transmitting electronic devices which can be interference sources. Your trainer manual should have a detailed list, otherwise this one from Wahoo is generally useful: [SIGNAL INTERFERENCE WITH WAHOO SMART TRAINERS](https://support.wahoofitness.com/hc/en-us/articles/115000506370-Signal-Interference-with-Wahoo-Smart-Trainers)
 
+WIFI Routers can also be a source of interference for ANT+ connections, see [Solving WiFi Interference](https://support.trainerroad.com/hc/en-us/articles/201375484-Solving-WiFi-Interference) for details.
+
+BTLE tends to be a more robust protocol than ANT+ interference wise, if available it may worth the change.
 
 ### BTLE sensors not working on Linux
 
