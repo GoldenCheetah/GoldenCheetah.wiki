@@ -133,6 +133,7 @@
 
 ## Troubleshooting
 
+* [[Version 3.6 not starting on Windows 10]]
 * [Network connectivity issues on Windows 10 for eg. Strava, Todays Plan](Windows-10-Connectivity-Issues)
 * [Possible Startup crashes due to incompatible versions of R or Python](Disable-R-Or-Python)
 * [3.2 Folder Structure Upgrade reports Errors - what to do now?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide)
