@@ -15,7 +15,12 @@ CSV headers are used to identify the corresponding column when importing measure
 
 Each Group is limited to 16 Fields.
 
-This feature is a generalization of GoldenCheetah v3.5 Body/Hrv measurements, so the mechanisms to import the new measures data from CSV, edit and access them from formulas, charts and APIs are just the same and they are documented in this wiki, a search for Measures may help: https://github.com/GoldenCheetah/GoldenCheetah/search?q=Measures&type=wikis
+This feature is a generalization of GoldenCheetah v3.5 Body/Hrv Measures, so the mechanisms to:
+* import the new measures data from CSV
+* add, delete and change measures data
+* access measures data from formulas charts and APIs
+
+are just the same, and they are documented in this wiki, a search for Measures may help: https://github.com/GoldenCheetah/GoldenCheetah/search?q=Measures&type=wikis
 
 The new User Charts in v3.6 are specially useful to plot custom daily measures, an example available in CloudDB shows macronutrient distribution as % of energy intake and relative to body weight (g/kg) using Nutrition and Body measures groups.
 
