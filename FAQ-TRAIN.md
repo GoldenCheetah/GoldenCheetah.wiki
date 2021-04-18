@@ -26,7 +26,11 @@ There are 2 scenarios to use multiple sensors s.t. Smart Trainer plus HRM:
 * Sensors use the same protocol (e.g. ANT+ FE/C Smart Trainer plus ANT+ HRM), in this case all sensors need to be added to the same device, if you want to add new sensors to an existing device, that device has to be stopped removed and re-created with all connected sensors.
 * Sensors use different protocols (e.g. ANT+ FE/C Smart Trainer plus BTLE HRM), in this case one device needs to be created for each protocol with its corresponding sensors, and `Allow multiple devices in Train View` enabled in `Options/Preferences > Training > Preferences` so both devices can be simultaneously selected before start.
 
-___Note:___ Currently only one data stream of each kind is supported, please don’t connect multiple sensors generating the same data to avoid problems, for example if your trainer already provide speed via the FE-C channel you shouldn’t pair a separate speed channel. Exceptions are: power and cadence over ANT+, where up to 2 power meters are supported, the second is displayed as alternate power and, separate cadence sensors used with priority respect to power meter cadence data.
+___Warning:___ Currently only one data stream of each kind is supported, please don’t connect multiple sensors generating the same data to avoid data problems. For example if your trainer already provide Speed via the FE-C channel you shouldn’t pair separate Speed channels for the same device or an external Speed sensor.
+Exceptions are:
+* Up to 2 power meters on ANT+ are supported, the second is displayed as alternate power.
+* An external Cadence sensor on ANT+ is used with priority respect to Power Meter Cadence data.
+* BTLE Speed&Cadence sensors are automatically disabled when a Power sensor is present.
 
 ### How can I recover my data after an abnormally terminated session?
 
