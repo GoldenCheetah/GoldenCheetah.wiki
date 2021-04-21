@@ -1,7 +1,7 @@
-Preferences: Train Devices (Version 3.6)
+Preferences: Training (Version 3.6)
 ***
 
-_Select:_ `Menu Bar -> Tools -> Options...` to get to the 'Options' Popup.
+## Train Devices
 
 ![Preferences - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_options_devices.png)
 ***
@@ -51,5 +51,12 @@ _Click:_ `Next` [previous image] to get to next/last step. Here you should add n
 Here you can find some extra info regarding adding/connecting devices: [https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN)
 
 Here you can find some info if you have problems connecting to ANT+ or Bluetooth devices: [https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
+
+## Preferences
+
+## Remote Controls
+
+## Virtual Bicycle Specifications
+
 
 BACK: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
