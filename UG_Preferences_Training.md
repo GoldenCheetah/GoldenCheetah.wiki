@@ -6,7 +6,9 @@ Preferences: Training (Version 3.6)
 ![Preferences - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_options_devices.png)
 ***
 
-_Click:_ `+` button [previous image] to open 'Select device' window. 
+_Click:_ `+` button [previous image] to open the 'Add Device Wizard'. 
+
+### Add Device Wizard
 
 ![Add device - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_add_device.png)
 ***
