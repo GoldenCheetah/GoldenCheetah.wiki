@@ -67,7 +67,7 @@ Here you can configure Daily Measures (New in v3.6):
 
 Here you maintain your device(s) and preferences for the 'Train' view : 
 
-* [Train Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)
+* [Train Devices and Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)
 
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
 
