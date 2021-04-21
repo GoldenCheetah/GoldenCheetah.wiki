@@ -21,14 +21,12 @@ Most are self-explicative but there are a couple with more options described bel
 
 ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers. Both Garmin and Suunto ANT+ USB sticks are known to work with GoldenCheetah and USB extender cables are recommended to minimize interferences.
 
-![Pair device - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_pair_device.png)
+When devices are recognized/paired 'Status' will change to 'Paired' and 'ANT+ Id' will not be 'None' anymore. It will pair Heart rate monitors as well. And if you are wearing HR monitor and/or start pedaling, you should see some numbers (HR, Speed, Cadence, etc.).
 
-As you can see on image, if any devices are recognized/paired 'Status' will change to 'Paired' and 'ANT+ Id' will not be 'None' anymore. It will pair Heart rate monitors as well.
-
-And if you are wearing HR monitor and/or start pedaling, you should see some numbers (HR, Speed, Cadence, etc.).
-
-![Paired device data - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_pair_device_data.png)
-***
+Currently only one data stream of each kind is supported, __please don’t pair sensors generating the same information to avoid data problems__. For example if your trainer already provide Speed via the FE-C channel you shouldn’t pair separate Speed channels for the same device or an external Speed sensor.
+Exceptions are:
+* Up to 2 power meters on ANT+ are supported, the second is displayed as alternate power.
+* An external Cadence sensor on ANT+ is used with priority respect to Power Meter Cadence data.
 
 ### Bluetooth devices
 
@@ -36,9 +34,11 @@ Bluetooth 4.0 includes support for BTLE enabled sensors (Power, Heart Rate and S
 
 There is no explicit "pairing" step for BTLE devices, the Add Device Wizard just informs the user which kind of sensors are supported (Power, Heart Rate, Speed/Cadence, Wahoo Kickr, Tacx Trainers using ANT+ over BLE, Kurt Kinetic Inride and SmartControl in v3.6) and will be used automatically when the created device is started to begin a training session, these sensor need to be active at that time, detection will be informed in Train bottom bar notifications panel, and the data will start to be displayed.
 
+Since the Power Channel includes Speed and Cadence data, Speed&Cadence sensors are automatically disabled when a Power sensor is present to avoid data problems.
+
 ![Bluetooth 4.0 Sensors](https://github.com/GoldenCheetah/GoldenCheetah/blob/d881a2b3be87beae91347f02bb70a63ba12cf9ec/doc/wiki/AddDeviceWizardBT40Pair.png)
 
-Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder on macOS and Linux, while starting GC with —debug command line parameter will display additional information to the launching console. See [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting) for additional information.
+Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder, while starting GC with —debug command line parameter will display additional information to the launching console.
 
 **Virtual Power Curve**
 
