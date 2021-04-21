@@ -61,7 +61,7 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 * [Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Metrics)
 * [Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Intervals)
 * [Measures](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Measures)
-* [Train Devices and Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)
+* [Training](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)
 
 ## Special Topics
 
