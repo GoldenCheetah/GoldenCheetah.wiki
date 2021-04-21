@@ -17,6 +17,8 @@ When you use the Add Device Wizard, the first step will show a list of available
 
 Most are self-explicative but there are a couple with more options described below, Robot may not be included in release builds.
 
+If you have problems connecting to ANT+ or Bluetooth devices, please see [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
+
 **ANT+ and FE-C devices**
 
 ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers. Both Garmin and Suunto ANT+ USB sticks are known to work with GoldenCheetah and USB extender cables are recommended to minimize interferences.
@@ -40,7 +42,7 @@ Since the Power Channel includes Speed and Cadence data, Speed&Cadence sensors a
 
 Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder, while starting GC with —debug command line parameter will display additional information to the launching console.
 
-**Virtual Power Curve**
+**Virtual Power Curve (only for dumb trainers used without power meters)**
 
 GoldenCheetah v3.5 includes the ability to estimate power from speed data using dumb trainers power-speed curves, if your trainer is included in the list of pre-configured ones, you can just select it in the last step of Add Device Wizard to enable virtual power.
 
@@ -48,9 +50,7 @@ New in v3.6 is the ability to enter a group of speed/power points to automatical
 
 Note: Do not forget to add a Custom Virtual Power Curve Name and click "Create" and select the newly created curve, otherwise the custom power curve won't be applied to the device.
 
-Rotational Inertia Field: Trainer inertia will be modelled if you provide a value in the Rotational Inertia box. For wheel on trainer this should be the combined inertial moment of bicycle wheel and trainer, which can be computed as: (trainerI * (trainerFlywheelRevolutionsPerWheelRevolution)^2) + bicycleWheelI). A good way to test the power curve and inertial value is to coast down from 30kph and see that predicted power hovers just above 0. If value is consistantly below zero your value for I is too large, if it is consistently above 0 it is too small.
-
-If you have problems connecting to ANT+ or Bluetooth devices, please see [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
+Rotational Inertia Field: Trainer inertia will be modelled if you provide a value in the Rotational Inertia box. For wheel on trainer this should be the combined inertial moment of bicycle wheel and trainer, which can be computed as: (trainerI * (trainerFlywheelRevolutionsPerWheelRevolution)^2) + bicycleWheelI). A good way to test the power curve and inertial value is to coast down from 30kph and see that predicted power hovers just above 0. If value is consistently below zero your value for I is too large, if it is consistently above 0 it is too small.
 
 ## Preferences
 
