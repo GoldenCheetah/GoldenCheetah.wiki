@@ -5,7 +5,8 @@ Preferences: Training (Version 3.6)
 
 ![Preferences - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_options_devices.png)
 
-_Click:_ `-` button to remove the selected device. 
+_Click:_ `-` button to remove the selected device.
+
 _Click:_ `+` button to open the 'Add Device Wizard'. 
 
 
@@ -15,14 +16,13 @@ When you use the Add Device Wizard, the first step will show a list of available
 
 ![Add Device Wizard - Select Device](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/77cf334f8a6282f529e427b2c47381af11220c9c/doc/wiki/AddDeviceWizard-SelectDevice.png)
 
-Most are self-explicative but there are a couple with more options:
+Most are self-explicative but there are a couple with more options described below, Robot may not be included in release builds.
 
-* ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers. Both Garmin and Suunto ANT+ USB sticks are known to work with GoldenCheetah and USB extender cables are recommended to minimize interferences.
-* Bluetooth 4.0 includes support for BTLE enabled sensors (Power, Heart Rate and Speed/Cadence) and it is available on macOS and Linux in v3.5, and Windows in v3.6. There is no support to control smart trainers via BTLE in v3.5, for v3.6 we currently have full capabilities control for the Wahoo Kickr (Core), load and gradient control using ANT+ over BTLE for TACX trainers including the Flow Smart, and Kurt Kinetic Smart Control.
-* Robot may not be included in release builds.
 ***
 
-### Adding ANT+ and FE-C devices
+**ANT+ and FE-C devices**
+
+ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers. Both Garmin and Suunto ANT+ USB sticks are known to work with GoldenCheetah and USB extender cables are recommended to minimize interferences.
 
 ![Pair device - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_pair_device.png)
 
@@ -35,7 +35,9 @@ And if you are wearing HR monitor and/or start pedaling, you should see some num
 
 ### Adding Bluetooth devices
 
-In GoldenCheetah v3.5 BTLE sensor are supported only on macOS and Linux, while support for Windows 10 is being added in v3.6, but there is no explicit "pairing" step, the Add Device Wizard just informs the user which kind of sensors are supported (Power, Heart Rate, Speed/Cadence, Wahoo Kickr, Tacx Trainers using ANT+ over BLE, Kurt Kinetic Inride and SmartControl in v3.6) and will be used automatically when the created device is started to begin a training session, these sensor need to be active at that time, detection will be informed in Train bottom bar notifications panel, and the data will start to be displayed.
+Bluetooth 4.0 includes support for BTLE enabled sensors (Power, Heart Rate and Speed/Cadence) and it is available on macOS and Linux in v3.5, and Windows in v3.6. There is no support to control smart trainers via BTLE in v3.5, for v3.6 we currently have full capabilities control for the Wahoo Kickr (Core), load and gradient control using ANT+ over BTLE for TACX trainers including the Flow Smart, and Kurt Kinetic Smart Control.
+
+There is no explicit "pairing" step for BTLE devices, the Add Device Wizard just informs the user which kind of sensors are supported (Power, Heart Rate, Speed/Cadence, Wahoo Kickr, Tacx Trainers using ANT+ over BLE, Kurt Kinetic Inride and SmartControl in v3.6) and will be used automatically when the created device is started to begin a training session, these sensor need to be active at that time, detection will be informed in Train bottom bar notifications panel, and the data will start to be displayed.
 
 ![Bluetooth 4.0 Sensors](https://github.com/GoldenCheetah/GoldenCheetah/blob/d881a2b3be87beae91347f02bb70a63ba12cf9ec/doc/wiki/AddDeviceWizardBT40Pair.png)
 
