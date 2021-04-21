@@ -28,7 +28,7 @@ Exceptions are:
 * Up to 2 power meters on ANT+ are supported, the second is displayed as alternate power.
 * An external Cadence sensor on ANT+ is used with priority respect to Power Meter Cadence data.
 
-### Bluetooth devices
+**Bluetooth devices**
 
 Bluetooth 4.0 includes support for BTLE enabled sensors (Power, Heart Rate and Speed/Cadence) and it is available on macOS and Linux in v3.5, and Windows in v3.6. There is no support to control smart trainers via BTLE in v3.5, for v3.6 we currently have full capabilities control for the Wahoo Kickr (Core), load and gradient control using ANT+ over BTLE for TACX trainers including the Flow Smart, and Kurt Kinetic Smart Control.
 
@@ -55,6 +55,14 @@ Here you can find some extra info regarding adding/connecting devices: [https://
 Here you can find some info if you have problems connecting to ANT+ or Bluetooth devices: [https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
 
 ## Preferences
+
+Train View preferences include:
+
+`Simulate Speed from Power` enables fully parameterized, energy based, virtual bicycle simulation use to compute speed instead of relying on data from a speed sensor to have a more realistic speed and distance virtual ride experience. Parameters for the simulation model are found in Virtual Bicycle Specifications, see below.
+
+`Simulate Relative Hipoxia` enables realtime altitude power adjustment.
+
+`Allow multiple devices in Train View` is intended to combine sensors using different protocols (e.g. ANT+ FE/C Smart Trainer plus BTLE HRM), in this case one device needs to be created for each protocol with its corresponding sensors, and both devices selected before start.
 
 ## Remote Controls
 
