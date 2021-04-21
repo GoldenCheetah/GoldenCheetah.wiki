@@ -3,11 +3,10 @@ Preferences: Training (Version 3.6)
 
 ## Train Devices
 
-![Preferences - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_options_devices.png)
+List defined Train Devices, available operations are:
 
-_Click:_ `-` button to remove the selected device.
-
-_Click:_ `+` button to open the 'Add Device Wizard'. 
+* `-` button to remove the selected device.
+* `+` button to open the 'Add Device Wizard'. 
 
 
 ### Add Device Wizard
@@ -17,8 +16,6 @@ When you use the Add Device Wizard, the first step will show a list of available
 ![Add Device Wizard - Select Device](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/77cf334f8a6282f529e427b2c47381af11220c9c/doc/wiki/AddDeviceWizard-SelectDevice.png)
 
 Most are self-explicative but there are a couple with more options described below, Robot may not be included in release builds.
-
-***
 
 **ANT+ and FE-C devices**
 
@@ -33,7 +30,7 @@ And if you are wearing HR monitor and/or start pedaling, you should see some num
 ![Paired device data - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_pair_device_data.png)
 ***
 
-### Adding Bluetooth devices
+### Bluetooth devices
 
 Bluetooth 4.0 includes support for BTLE enabled sensors (Power, Heart Rate and Speed/Cadence) and it is available on macOS and Linux in v3.5, and Windows in v3.6. There is no support to control smart trainers via BTLE in v3.5, for v3.6 we currently have full capabilities control for the Wahoo Kickr (Core), load and gradient control using ANT+ over BTLE for TACX trainers including the Flow Smart, and Kurt Kinetic Smart Control.
 
@@ -43,14 +40,15 @@ There is no explicit "pairing" step for BTLE devices, the Add Device Wizard just
 
 Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder on macOS and Linux, while starting GC with —debug command line parameter will display additional information to the launching console. See [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting) for additional information.
 
-_Click:_ `Next` [previous image] to go to next step, where you should setup Virtual Power in case your Trainer does NOT report Power data. If your Trainer DOES report Power data, you can skip it.
+**Virtual Power Curve**
 
-![Virtual Power - Power Curve - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_device_power_curve.png)
-***
-_Click:_ `Next` [previous image] to get to next/last step. Here you should add name for your trainer, especially if you have multiple trainers and/or will be using different protocols to connect to your trainer (Exp.: ANT+ or Bluetooth).
+GoldenCheetah v3.5 includes the ability to estimate power from speed data using dumb trainers power-speed curves, if your trainer is included in the list of pre-configured ones, you can just select it in the last step of Add Device Wizard to enable virtual power.
 
-![Name your trainer and done - Train](https://github.com/kub3r4/GC_images_etc/blob/main/img/GC_device_name_and_done.png)
-***
+New in v3.6 is the ability to enter a group of speed/power points to automatically fit a curve and enable virtual power for any dumb trainer, this video explains the setup: https://www.youtube.com/watch?v=wMuf8Zavjvw
+
+Note: Do not forget to add a Custom Virtual Power Curve Name and click "Create" and select the newly created curve, otherwise the custom power curve won't be applied to the device.
+
+Rotational Inertia Field: Trainer inertia will be modelled if you provide a value in the Rotational Inertia box. For wheel on trainer this should be the combined inertial moment of bicycle wheel and trainer, which can be computed as: (trainerI * (trainerFlywheelRevolutionsPerWheelRevolution)^2) + bicycleWheelI). A good way to test the power curve and inertial value is to coast down from 30kph and see that predicted power hovers just above 0. If value is consistantly below zero your value for I is too large, if it is consistently above 0 it is too small.
 
 Here you can find some extra info regarding adding/connecting devices: [https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN)
 
