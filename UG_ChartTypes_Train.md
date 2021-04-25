@@ -63,7 +63,11 @@ Once the workout is started additional curves are displayed showing Power, W'bal
 
 ## Live Map
 
-New in v3.6, when the currently selected workout contains the full 3D coordinates of the ride, not only the elevation as a function of the distance. The live map chart queries the Open Street Map server for the enclosing road map image. The ride is shown in red, over the map, and the progress along the ride is displayed in real time.
+New in v3.6, when the currently selected workout contains the full 3D coordinates of the ride, not only the elevation as a function of the distance.
+
+“No data available” indicates you have not selected a workout yet, or the selected workout doesn’t include GPS data.
+
+The live map chart queries the Open Street Map server for the enclosing road map image. The ride is shown in red, over the map, and the progress along the ride is displayed in real time.
 
 Map provider URLs and usage policies can change over time, and they can offer different functionality for different regions, so you may need to change the chart configuration if maps are not working as you expect.
 
