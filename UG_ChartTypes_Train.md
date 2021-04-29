@@ -65,7 +65,7 @@ Once the workout is started additional curves are displayed showing Power, W'bal
 
 New in v3.6, when the currently selected workout contains the full 3D coordinates of the ride, not only the elevation as a function of the distance.
 
-“No data available” indicates there is no workout selected, or the selected workout doesn’t include GPS data.
+Currently supported formats including coordinates are GPX, JSON and TTS. “No data available” indicates the selected workout doesn’t include GPS data, there is no workout selected.
 
 The live map chart queries the Open Street Map server for the enclosing road map image. The ride is shown in red, over the map, and the progress along the ride is displayed in real time.
 
