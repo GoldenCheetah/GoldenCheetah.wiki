@@ -19,7 +19,7 @@ After selecting a new 'Athlete Library', which is recommended to be an EMPTY dir
 
 When pressing `Save` on the info popup after changing the 'Athlete Library', GoldenCheetah will restart for the change to take effect. If you changed to an empty 'Athlete Library' the 'Choose an Athlete' dialog box appears, allowing you to create a new athlete. Further information see: [First Steps: Your first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Your-first-athlete)
 
-_Note: The Athlete library you need to configure is the parent directory of you athlete folder, it has not to include the athlete name as displayed in About dialog_
+__Note: The Athlete library you need to configure is the parent directory of you athlete folder, it should not include the athlete name displayed in About dialog.__
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
