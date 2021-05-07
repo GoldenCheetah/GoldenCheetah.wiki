@@ -12,10 +12,7 @@ There are cues in the walk-through where you need to take action to include ANT+
 <pre><code>Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
 Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
 
-Success - Raspberry Pi 3B+ 1 GB, Raspbian Buster, GC 3.5. (make -j1', pg memory), working with Vlc video also. 
-- VLC_INSTALL = /usr/bin
-- VLC_INCLUDE = /usr/include/vlc
-- DEFINES += GC_VIDEO_VLC
+Success - Raspberry Pi 3B+ 1 GB, Raspbian Buster, GC 3.5. (Run in consol-mode, 16 MB GPU-ram and make -j1', pg memory), working with VLC-video also. 
 </code></pre>
 *1. Update the Raspberry Pi's Software*
 <pre><code>     $ sudo apt update  {if you not run yet updated, it may fail saying library date is in future, just run it again}
@@ -66,6 +63,14 @@ Important note: if you want to sync with Strava, you will need to add custom lin
         > change the value Of the LIBUSB_INSTALL (line above this one) to “= /usr/lib” instead of “= /usr/local”
         > uncomment line #LIB_USE_V_1
         > uncomment line #LIBS += -lz
+
+***To enable VLC-video***
+        > uncomment line #VLC_INSTALL
+        > change the value of the VLC_INSTALL = /usr/bin
+        > uncomment line #VLC_INCLUDE
+        > change the value of the VLC_INCLUDE = /usr/include/vlc
+        > uncomment line #DEFINES += GC_VIDEO_VLC
+
 ```
 *5. Compile GC*
 ```
@@ -116,7 +121,5 @@ Before you compile, make sure you update the software/libraries on the Pi. You c
 ----
 
 *Things left to do*
-* See if a Raspberry Pi 3b+ has the power to run the trainer
 * BlueTooth operation not verified (I only use ANT+ with Wahoo Kickr, Candence, HR)
 * To install Strava upload/download/sync you need to create your own API keys. See "Strava Sync for GC":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration.
-* Video functions not installed, configured, or tested
