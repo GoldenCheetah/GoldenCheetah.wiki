@@ -230,6 +230,7 @@ As in most other charts, also here you have several options, and the options par
 _Note: On the 'Activities View' the 'Date Range' parameter are a drop-down list, where you can select 'Date Range' which are then considered in the 'Bests' calculation._
 * `Data series `- here you have multiple sets of data which can be analyzed in the 'MMP' curve style. Important to know is that you also need to check 'Show Bests' to show the curve for any of the 'Data Series' - otherwise you might see only the 'CP Model' curve (for 'Data Series' = 'Power', or an empty chart for any other 'Data Series').
 * `Power Shading `- if checked, shows the power zones, along the curve. Only has effect for 'Data Series' = 'Power'.
+* `Show Power Profile` - show curves representing percentiles from contributing GC users, coloring separates the central (50%), medium (>50% but < 95% or <50% but >5%), and extremes (>=95% or <=5%). Data used is available at [Power Profile](https://github.com/GoldenCheetah/GoldenCheetah/tree/master/src/Resources/data)
 * `Show Grid`- if checked, the plot area get's a grid for easier analysis
 * `Show Bests `- if checked, shows the 'MMP' curve (the best value for point of duration of the X-Axis) for the 'Data Series' selected
 * `Show as percentage` - only for single activities on the 'Activities' view - if checked, it shows not the absolute values, but the percentage of the actual activity value in relation to 'Bests'
