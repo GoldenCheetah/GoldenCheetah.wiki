@@ -314,7 +314,6 @@ _Note: References Lines are not supported for any non-power related chart like e
 * `Log Y` - if checked, shows the time axis (here Y) in log scale
 * `With zeros` - if checked, also zeros are considered in the plot
 * `Shade zones` - if checked, the power and HR zones are shown (available for data series: 'Power', 'Watts per Kilogram' and 'Heartrate')
-* `Show Power Profile` - show curves representing percentiles from contributing GC users, coloring separates the central (50%), medium (>50% but < 95% or <50% but >5%), and extremes (>=95% or <=5%). Data used is available at [Power Profile](https://github.com/GoldenCheetah/GoldenCheetah/tree/master/src/Resources/data)
 * `Show in zones` - if checked shows the data according to your zone settings (available for data series: 'Power', 'Watts per Kilogram' and 'Heartrate')
 * `Use polarized zones` - you need to have 'Show in zones' checked as well - if checked, shows for 'Power' and 'Watts per Kilogram' series the distribution to 3 program defined zones (I = 0 to 85% of CP, II = 85 to 100% of CP and III > 100% of CP), for 'Heartrate' the zones are (I - 0 to 90% of LTHR, II - 90% of LTHR to LTHR, III > 100% of CV) and for 'Speed' the zones depend on sport: Run (I - 0 to 90% of CV, II - 90% of CV to CV, III > 100% of CV) and Swim (I - 0 to 97.5% of CV, II - 97.5% of CV to CV, III > 100% of CV).
 
