@@ -5,5 +5,5 @@
 * [[Guidelines for translators]]
 * [[Dev Howto - Ubuntu 17.10 and QtCreator (debug mode) setup]]
 * [[Building Golden Cheetah for Windows]]
-* [[Building Golden Cheetah on Raspberry Pi 4 3B with Raspbian Buster]]
+* [[Building Golden Cheetah on Raspberry Pi]]
 
