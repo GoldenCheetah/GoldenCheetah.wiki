@@ -63,7 +63,7 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 * [Measures](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Measures)
 * [Training](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)
 
-## Special Topics
+## Analytics and Related Topics
 
 * [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)
 * [Athlete Library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library)
