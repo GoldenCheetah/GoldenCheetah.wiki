@@ -12,6 +12,8 @@ This is so those who review the code can see what is being done easily, and it a
 
 If you like to do refactoring or formatting changes for code readability, please put them in a separate commit or submit a second patch with these changes.
 
+Check for and remove compiler warnings. Even when they are harmless, compiler warnings may hide real issues, so remove them.
+
 ### 2: Format requirements
 
 We favor K&R indentation style and CamelCase for class names.
