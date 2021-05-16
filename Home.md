@@ -13,7 +13,7 @@ To search the Wiki pages use the search bar at the top and navigate to "Wikis" i
   * [UI Layout and functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#ui-layout-and-functions)
   * [Chart types and details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
   * [Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#preferences)
-  * [Special Topics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#special-topics)
+  * [Analytics and Related Topics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#Analytics-and-Related-Topics)
   * [Translation/Localization](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#translationlocalization)
 
 ### [Glossary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Glossary) 
