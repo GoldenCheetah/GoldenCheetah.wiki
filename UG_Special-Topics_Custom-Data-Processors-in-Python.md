@@ -41,7 +41,14 @@ Additionally the objects returned by xdataSeries support append and remove metho
 
 All of them return True or False to indicate success or failure.
 
-Limitations: in v3.5 is not possible to manage metadata in Python data processors, but this can be accomplished  [using filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter#setunset-functions).
+__New in v3.6__ is Metadata handling, similar to set/unset/isset in formulas, but without metric overrides for now.
+* `setTag(name, value[, activity])` to set metadata field `name` to `value` for `activity`, defaults to current activity when not present.
+* `delTag(name[, activity])` to delete metadata field `name` from `activity`, defaults to current activity when not present.
+* `hasTag(name[, activity])` to check if metadata field `name` is set for `activity`, defaults to current activity when not present.
+
+All return a boolean success indicator, setTag and delTag also mark the activity as modified and notify metadata has changed on success.
+
+In v3.5 is not possible to manage metadata in Python data processors, but this can be accomplished  [using filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter#setunset-functions).
 
 ## Examples
 
