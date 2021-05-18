@@ -45,7 +45,7 @@ In v3.5 is not possible to manage metadata or metrics override in Python data pr
 
 __New in v3.6__ is Metadata and Metrics Override handling, similar to set/unset/isset in formulas:
 
-* `GC.setTag(name, value[, activity])` to set metadata field or override metric `name` to `value` for `activity`, defaults to current activity when not present, value must be a string.
+* `GC.setTag(name, value[, activity])` to set metadata field or override metric `name` to `value` for `activity`, defaults to current activity when not present, value must be of type str.
 * `GC.delTag(name[, activity])` to delete metadata field or override metric `name` from `activity`, defaults to current activity when not present.
 * `GC.hasTag(name[, activity])` to check if metadata field or override metric `name` is set for `activity`, defaults to current activity when not present.
 
