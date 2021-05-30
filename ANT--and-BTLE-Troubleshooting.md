@@ -54,9 +54,11 @@ For v3.6-DEV we are building with Qt5.14.2, which supports BTLE on Windows 10, a
 
 V3.6-DEV Users on Windows 7 and 8 are reporting failures indicating that Qt5Bluetooth.dll version only works with win10, likely because it depends on features not present in these OS versions. A workaround is to copy Qt5Bluetooth.dll from version 3.5, that would allow GC to run without BTLE support.
 
-### Cycplus ANT+ Stick
+### Cycplus/Anself ANT+ Stick
 
-According to several users reports Cycplus ANT+ Sticks don’t work with GC Train mode and confirmation from the manufacturer has been relayed to users forum, usually they are detected but no sensors are found or the trainer cannot be controlled, even when it can work with other applications. There is no workaround for this, other than to use another ANT+ Stick (Garmin, Suunto and Elite ANT+ sticks are known to work, for example), or to switch to BTLE for supported sensors.
+According to several users reports Cycplus/Anself ANT+ Sticks don’t work with GC Train mode and confirmation from the manufacturer has been relayed to users forum, usually they are detected but no sensors are found or the trainer cannot be controlled, even when it can work with other applications. There is no workaround for this, other than to use another ANT+ Stick (Garmin, Suunto and Elite ANT+ sticks are known to work, for example), or to switch to BTLE for supported sensors.
+
+__New in v3.6__ is a contributed patch allowing control of TACX trainers using these sticks, if you are on v3.5 it may worth a try.
 
 ### macOS Catalina and USB issues in modern macs
 
