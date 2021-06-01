@@ -126,6 +126,22 @@ v3.5 includes instant virtual speed estimated from power, slope and weight court
 
 v3.6 adds fully parameterized, energy based, virtual bicycle simulation in slope mode and erg mode. This feature can be enabled in `Options > Training > Preferences > Simulate Speed from Power` to have a more realistic speed and distance virtual ride experience. Parameters for the simulation model are found at `Options > Training > Virtual Bicycle specifications`.
 
+### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
+
+This is a bug present in v3.5, it is fixed in v3.6 builds.
+
+There are a couple of workarounds:
+1) Save As the downloaded workout as .erg format
+2) Download the .erg files from [www.ErgDB.org](www.ErgDB.org) website, there is a Web Chart available on CloudDB which allows to do this from GoldenCheetah and import automatically the downloaded workout.
+
+### How is real-time W’bal is computed in Train mode?
+
+Real-time W'bal while training is computed using an optimization of the integral method (See [W’bal optimisation by a mathematician](http://markliversedge.blogspot.com/2014/10/wbal-optimisation-by-mathematician.html)) which depends on W'bal Tau in Athlete > Model preferences and it is independent of differential/integral setting used for offline W'bal computation.
+
+### How can I see the erg mode target power in post-ride analysis?
+
+Activities derived from Train erg mode workouts have an additional XData field with the target power to be used to in post-ride analysis, to compare with effective power. You can find it as TARGET series on TRAIN tab in Editor. It can be used as any other XData series, in particular it can be easily added to Activity chart as User Data curve using the following expression `XDATA("TRAIN", "TARGET", sparse)`
+
 ### How can I use my Fortius trainer on Windows 10?
 
 On macOS and Linux you can connect your Fortius to an USB port and select the corresponding option on Add Device Wizard to look for it, but Windows 10 requires a device driver to be previously installed.
@@ -144,18 +160,12 @@ Then you can install the driver and the Fortius should be recognized when connec
 
 ___Note:___ An updated Fortius driver installer for Windows can be downloaded from https://github.com/switchabl/t19xx_usb
 
-### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
+### How can I configure my Daum Ergo Bike?
 
-This is a bug present in v3.5, it is fixed in v3.6 builds.
+GC v3.6 includes preconfigured support for several cockpits: 8008 TRS, 8008 TRS PRO, 8008 TRS, 8008 and 8080.
 
-There are a couple of workarounds:
-1) Save As the downloaded workout as .erg format
-2) Download the .erg files from [www.ErgDB.org](www.ErgDB.org) website, there is a Web Chart available on CloudDB which allows to do this from GoldenCheetah and import automatically the downloaded workout.
+If the profile string in the last step of device configuration contains a number or the string sound, no automatic cockpit configuration is done, but the information from the profile string is used:
+* if the string sound is present, play the sound when connecting
+* if a number is present, use this number as the delay in milliseconds between commands. A reasonable number to start with is 50 in case of connection problems
 
-### How is real-time W’bal is computed in Train mode?
-
-Real-time W'bal while training is computed using an optimization of the integral method (See [W’bal optimisation by a mathematician](http://markliversedge.blogspot.com/2014/10/wbal-optimisation-by-mathematician.html)) which depends on W'bal Tau in Athlete > Model preferences and it is independent of differential/integral setting used for offline W'bal computation.
-
-### How can I see the erg mode target power in post-ride analysis?
-
-Activities derived from Train erg mode workouts have an additional XData field with the target power to be used to in post-ride analysis, to compare with effective power. You can find it as TARGET series on TRAIN tab in Editor. It can be used as any other XData series, in particular it can be easily added to Activity chart as User Data curve using the following expression `XDATA("TRAIN", "TARGET", sparse)`
+This also solves the problem, if the cockpit id is not known by GoldenCheetah. In this case the profile string can be just set to e.g. 50_sound and the unknown cockpit id is ignored.
