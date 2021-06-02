@@ -162,7 +162,7 @@ ___Note:___ An updated Fortius driver installer for Windows can be downloaded fr
 
 ### How can I configure my Daum Ergo Bike?
 
-GC v3.6 includes preconfigured support for several cockpits: 8008 TRS, 8008 TRS PRO, 8008 TRS, 8008 and 8080.
+GC v3.6 includes preconfigured support for several cockpits: 8008 TRS, 8008 TRS PRO, 8008 and 8080.
 
 If the profile string in the last step of device configuration contains a number or the string sound, no automatic cockpit configuration is done, but the information from the profile string is used:
 * if the string sound is present, play the sound when connecting
