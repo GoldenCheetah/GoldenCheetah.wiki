@@ -154,12 +154,17 @@ When recording from the Moxy in Speed and cadence mode the SmO2 and tHb data is 
 
 ## Edit tool: Fix Power Spikes
 
-Occasionally power meters will erroneously report high values for power. For crank based power meters such as SRM and Quarq this is caused by an erroneous cadence reading as a result of triggering a reed switch whilst pushing off. This function will look for spikes/anomalies in power data and replace the erroneous data by smoothing/interpolating the data from either side of the point in question
+Occasionally power meters will erroneously report high values for power. For crank based power meters such as SRM and Quarq this is caused by an erroneous cadence reading as a result of triggering a reed switch whilst pushing off. This function provides two algorithms that look for spikes/anomalies in power data and replace the erroneous data by:
 
-It takes the following parameters:
+i) Replacing the point in question with smoothed/interpolated data from either side of the point in question, it takes the following parameters:
 
 * `Absolute Max` - this defines an absolute value for watts, and will smooth any values above this absolute value that have been identified as being anomalies (i.e. at odds with the data surrounding it)
-* `Variance (%)` - this will smooth any values which are higher than this percentage of the rolling average wattage for the 30 seconds leading up to the spike.
+* `Variance (Watts)` - This determines the threshold beyond which a data point will be smoothed/interpolated, if the difference between the data point value and the 30 second rolling average wattage prior to the spike exceeds this parameter.
+
+ii) Replacing the point in question with the median value of a window centred upon the erroneous data point. This approach is robust to local outliers, and preserves sharp edges, it takes the following parameters:
+
+* `Window Size` - this defines the number of neighbouring points used to determine a median value; the window size is always odd to ensure we have a central median value.
+* `Variance (Watts)` - Determines the threshold beyond which a data point will be fixed, if the difference between the data point value and the median value exceeds this parameter.
 
 ## Edit tool: Fix Running Cadence
 
