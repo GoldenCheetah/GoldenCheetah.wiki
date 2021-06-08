@@ -1,17 +1,17 @@
 ## Introduction
 No programming skills are needed to translate GoldenCheetah and translation testing can be done using the last development builds, there is no need to build by yourself, but  familiarity with GoldenCheetah as a user is very important.
 
-Currently supported languages (* marks the less updated for v3.4):
+Currently supported languages (* marks the less updated for v3.5):
 
 * French
 * Japanese*
 * Portuguese (Brazil)*
-* Italian*
+* Italian
 * German
 * Russian
-* Czech*
+* Czech
 * Spanish
-* Portugese*
+* Portuguese*
 * Chinese (Simplified)    
 * Chinese (Traditional)
 
