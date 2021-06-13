@@ -105,7 +105,7 @@ The elevation data is required from the MapQuest OpenElevation API: http://open.
 
 __Note 1:__ The Web Site does not provide exact information which elevation source data is used. Some texts refer to SRTM data - so it's quite probably that this data is used. Accuracy of the service is not documented.
 
-__Note 2:__ The Web Service has limited free calls and this is the cause when you receive the error message `Fix Elevation Data Not Possible - Monthly Free Plan Limit Exceeded`. The alternative is to upload/download to/from an external website s.t. Strava to fix altitude.
+__Note 2:__ The Web Service has limited free calls and this is the cause when you receive the error message `Fix Elevation Data Not Possible - Monthly Free Plan Limit Exceeded`. The alternative is to upload/download to/from an external website s.t. Strava or https://www.gpsvisualizer.com/elevation to fix altitude.
 
 INTERNET CONNECTION REQUIRED.
 
