@@ -15,8 +15,8 @@ From v3.3 most of the Settings are not stored system specific any more, but in .
 Only OS/System specific settings - like Fonts, Colors, Window Position, Import Paths are still stored on each PC separately - but they are not stored in PLIST (OSX) or Registry (Windows) any more, but also in an .INI file which is located like described here: <http://doc.qt.io/qt-5.9/qsettings.html#platform-specific-notes>, see section "if the file format is IniFormat, the following files are used on Unix, OS X, and iOS:...", Organization is "goldencheetah.org" and application is "GoldenCheetah".
 
 Specifically:
-* **macOS/Linux**: `$HOME/.config/goldencheetah.org/GoldenCheetah.ini`, where $HOME tipically points to /home/UserName
-* **Windows 10**: `%APPDATA%\goldencheetah.org\GoldenCheetah.ini`, where %APPDATA% tipically points to C:\Users\UserName
+* **macOS/Linux**: `$HOME/.config/goldencheetah.org/GoldenCheetah.ini`, where $HOME typically points to /home/UserName
+* **Windows 10**: `%APPDATA%\goldencheetah.org\GoldenCheetah.ini`, where %APPDATA% typically points to C:\Users\UserName\AppData\Roaming
 
 ### How can I have a separated data or portable GoldenCheetah install?
 
