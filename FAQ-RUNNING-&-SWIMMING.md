@@ -37,7 +37,7 @@ ___Update:___ In v3.6 multisport activities are automatically split in its compo
 
 ### What is TriScore and why is its value zero or so high for some activities?
 
-The TriScore metric is computed base on sport as BikeScore for Cycling, GOVSS for Running and SwimScore for swimming, it depends on CP/CV so you need to have Power/Pace zones defined for the date for the activity: the From data for some of your zones should be anterior to the date of the activity: zero values when there is Power/Speed data are usually due to the lack of Power/Pace zones defined for the data of the activity.  
+TriScore metric is computed based on sport as: BikeScore for Cycling, GOVSS for Running and SwimScore for swimming, with a fallback to TRIMP Zonal Points. It depends on CP/CV so you need to have Power/Pace zones defined for the date for the activity: the From data for some of your zones should be anterior to the date of the activity: zero values when there is Power/Speed data are usually due to the lack of Power/Pace zones defined for the data of the activity.  
 TriScore also depends on the Power/Speed data channel: too high values are normally caused for spikes on Power/Speed data, see above how to fix this.
 
 ### How can I choose pace units for running and swimming?
