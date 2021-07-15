@@ -50,13 +50,11 @@ Map background is provided by Tile Servers, if the one you have in chart config 
 
 One reason for this to happen is because you have a proxy that requires authentication or session details. We do not have sophisticated support for internet proxy servers. We will re-use the operating system settings where they are configured.
 
-For OpenStreeMap the Tile Servers frequently change and you may need to check their documentation for availability: https://wiki.openstreetmap.org/wiki/Tile_servers
-
-In v3.5 you need to use only the base URL s.t.	https://tile.openstreetmap.org/, while v3.6 allows to use the full URL, including the keys for services requiring registration.
+For OpenStreeMap, Tile Servers frequently change and you may need to check their documentation for availability and usage rules. See [Map Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map) and [Live Map Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#live-map) documentation for details.
 
 ### My map shows 'For Development Purpose Only'
 
-Google has changed the licensing of maps. In v3.5 you can change the maps provider to OpenStreetMap (OSM), or add your Google API key if you prefer so, in map chart properties.
+Google has changed the licensing of maps. In v3.5 you can change the maps provider to OpenStreetMap (OSM), or add your Google API key if you prefer so, in map chart properties. See [Map Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map) documentation for details.
 
 ### What is the treemap plot used for?
 
@@ -108,7 +106,7 @@ manual activity entry it will contain no data.
 
 ### What happened with the chart options (more...) menu in v3.6?
 
-It was replaced with a little down arrow right to the chart name in tabbed mode, in tiled mode it is still present.
+It was replaced with a little down arrow right to the chart name in tabbed mode, in tiled mode it is still present, see [Charts Bar: General Handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling)
 
 ### What happened with Details and Editor in v3.6?
 
