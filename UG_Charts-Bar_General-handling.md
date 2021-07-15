@@ -1,4 +1,4 @@
-Charts Bar: General handling (Version 3.5)
+Charts Bar: General handling
 ***
 
 ![Charts Bar](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsBar_Activities.jpg)
@@ -42,7 +42,9 @@ Depending on the type of chart, one or many options available on 'More...". In o
 
 _Note: For some of the chart types, an accelerated access of their most common configuration settings is also revealed by a 'mouse-over' to 'More...' as part of a semi-transparent overlap to the upper border of the 'Main View'. You can change the available settings, without to go to 'All Chart Settings'. The overlay is available as long as the mouse cursor stays in the semi-transparent area._
 
-___Note for v3.6:___ in tabbed view the `More...` menu has been moved to the dropdown menu accessible from the little triangle right of chart title.
+___Note for v3.6:___ in tabbed view the `More...` menu has been moved to the dropdown menu accessible from the little triangle right of chart title:
+
+![Chart Bar Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/1b38e556c35758e31ba3392dc986875b075d753f/doc/wiki/TabBar_Menu.png)
 
 ### Reset Layout
 
