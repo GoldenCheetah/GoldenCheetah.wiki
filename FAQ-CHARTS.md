@@ -46,9 +46,13 @@ repository, you can it up here (click on 'View Raw' to download):
 
 ### My map doesn't show?
 
-This is most likely because you have a proxy that requires authentication or session
-details. We do not have sophisticated support for internet proxy servers. We will
-re-use the operating system settings where they are configured.
+Map background is provided by Tile Servers, if the one you have in chart config is not reachable via Internet coneection the map will not be displayed. The track can be present anyway since it is generated locally based on activity or workout GPS coordinates.
+
+One reason for this to happen is because you have a proxy that requires authentication or session details. We do not have sophisticated support for internet proxy servers. We will re-use the operating system settings where they are configured.
+
+For OpenStreeMap the Tile Servers frequently change and you may need to check their documentation for availability: https://wiki.openstreetmap.org/wiki/Tile_servers
+
+In v3.5 you need to use only the base URL s.t.	https://tile.openstreetmap.org/, while v3.6 allows to use the full URL, including the keys for services requiring registration.
 
 ### My map shows 'For Development Purpose Only'
 
