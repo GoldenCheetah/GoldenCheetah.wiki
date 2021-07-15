@@ -106,7 +106,7 @@ manual activity entry it will contain no data.
 
 ### What happened with the chart options (more...) menu in v3.6?
 
-It was replaced with a little down arrow right to the chart name in tabbed mode, in tiled mode it is still present, see [Charts Bar: General Handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling)
+It was replaced with a little down arrow right to the chart name in tabbed mode, in tiled mode it is still present, see [Charts Bar: General Handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling).
 
 ### What happened with Details and Editor in v3.6?
 
