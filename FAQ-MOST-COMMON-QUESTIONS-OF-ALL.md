@@ -125,7 +125,6 @@ implement planning functionality in v3.1.
 If you have chosen to navigate charts using tabs then the chart settings will be found on the tab bar menu, which can be opened directly from the tab itself:
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/TabBar_Menu.png)
-
 Otherwise chart settings can be found under the drop down menu that appears in the top left hand
 corner of a chart when you mouse over it, titled 'More...'. They will appear as a popup dialog box.
 
