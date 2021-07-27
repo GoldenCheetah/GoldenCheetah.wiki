@@ -21,6 +21,8 @@ The activities pane shows all activities which have been uploaded to GoldenCheet
 
 Each activity is represented by 2 lines: the first one with the columns explained below and the second one formed by the the concatenated contents of all data fields with the `Diary` setting checked in [Data Fields settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields), the second line will not be present if no data field has this property set.
 
+Activities can be reordered clicking on a column header, a subsequent click in the same column header allows to reverse the order.
+
 ### Activities - main functions
 
 ![Activities - menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities-Activities_Menu.jpg)
