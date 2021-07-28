@@ -44,6 +44,8 @@ Expressions can be used in a number of places, from just searching and filtering
 
 * KPIs can be calculated to measure progress to a goal and displayed on an overview dashboard. The program to calculate the KPI is a datafilter. This is useful for tracking training load, performance changes as well as weight.
 
+* Data can be prepared to display as a data table on an overview dashboard. The program to prepare and annotate the data is a set of data filter functions. This is useful for collecting tabular data.
+
 * User Charts are comprised of curves which each have a small program which again has a number of functions that return different aspects such as the x-values, y-values.
 
 ### Why should I learn about this ?
@@ -1342,14 +1344,18 @@ week
 weekdate
 
 ### Strings
+asstring
 isNumber
 isString
+metricstrings
+name
 tolower
 toupper
 split
 join
 trim
 replace
+units
 
 ### Sports Data and Models
 banister
@@ -1449,6 +1455,10 @@ The arcus, inverse sine operation is performed for the value or vector passed. R
 ### asinh(v)
 
 The arcus, inverse hyperbolic sine operation is performed for the value or vector passed. Returning either a value or a vector of values.
+
+### asstring(metricname)
+
+Returns the metric but formatted as a string, this will honour number of decimal places and any special formatting e.g. pace or durations.
 
 ### atan(v)
 
@@ -1891,8 +1901,9 @@ workoutcode <- metadata("Workout Code");
 ```
 
 ### metrics(symbol|date [,start [,stop]]) - since v3.6
+### metricstrings(symbol|date [,start [,stop]]) - since v3.6
 
-Returns a vector of values for the ```symbol``` specified. If no start/stop is supplied it uses the currently selected date range, otherwise start thru today or start till stop. e.g.:
+Returns a vector of values for the ```symbol``` specified. metrics returns a vector of numbers, whilst metricstrings returns a vector of strings (applying formatting rules to the metric). If no start/stop is supplied it uses the currently selected date range, otherwise start thru today or start till stop. e.g.:
 
 ```
 a<- metrics(BikeStress, "2019/01/01", "2020/01/01");
@@ -1954,6 +1965,10 @@ There is no limit to the number of vectors you can pass to ```multisort```, so t
 ### multiuniq(vector1 .. vectorn) - since v3.6
 
 Will modify ```vector1``` by removing all duplicate values, retaining the first element found in sequence (from first to last). The vector does not need to be sorted and the function is stable (it sorts data internally and also uses arguniq). It removes __in-situ__ and can remove the same elements from all other vectors passed. See also: ```arguniq()```, ```multisort()```, ```argsort()```, ```sort``` and ```uniq```.
+
+### name(metric1 ... metricn) - since v3.6
+
+Will return the metric names as strings in the local language. Can be particularly useful when used with the overview data table, to supply column headings for metrics.
 
 ### nonzero(v) - since 3.6
 
@@ -2185,6 +2200,10 @@ Trims whitespace from both ends of a string.
 ### tsb
 
 A shorthand for sb(BikeStress)
+
+### unit(metric1 ... metricn) - since v3.6
+
+Will return a vector of unit descriptions for the metrics using the local language. Particularly useful when preparing data in an overview data table tile.
 
 ### uniq(list) - since v3.6
 
