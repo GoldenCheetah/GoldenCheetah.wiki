@@ -1910,6 +1910,14 @@ a<- metrics(BikeStress, "2019/01/01", "2020/01/01");
 a contains the bikestress values for every ride in 2019
 ```
 
+### metricname(metric1 ... metricn) - since v3.6
+
+Will return the metric names as strings in the local language. Can be particularly useful when used with the overview data table, to supply column headings for metrics.
+
+### metricunit(metric1 ... metricn) - since v3.6
+
+Will return a vector of unit descriptions for the metrics using the local language. Particularly useful when preparing data in an overview data table tile.
+
 ### mid(vector, pos, count) - since v3.6
 
 Returns a vector of elements taken from the passed vector starting at ```pos``` (indexes start from 0) and taking ```count``` number of items.
@@ -1965,10 +1973,6 @@ There is no limit to the number of vectors you can pass to ```multisort```, so t
 ### multiuniq(vector1 .. vectorn) - since v3.6
 
 Will modify ```vector1``` by removing all duplicate values, retaining the first element found in sequence (from first to last). The vector does not need to be sorted and the function is stable (it sorts data internally and also uses arguniq). It removes __in-situ__ and can remove the same elements from all other vectors passed. See also: ```arguniq()```, ```multisort()```, ```argsort()```, ```sort``` and ```uniq```.
-
-### name(metric1 ... metricn) - since v3.6
-
-Will return the metric names as strings in the local language. Can be particularly useful when used with the overview data table, to supply column headings for metrics.
 
 ### nonzero(v) - since 3.6
 
@@ -2200,10 +2204,6 @@ Trims whitespace from both ends of a string.
 ### tsb
 
 A shorthand for sb(BikeStress)
-
-### unit(metric1 ... metricn) - since v3.6
-
-Will return a vector of unit descriptions for the metrics using the local language. Particularly useful when preparing data in an overview data table tile.
 
 ### uniq(list) - since v3.6
 
