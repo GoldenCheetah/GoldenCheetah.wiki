@@ -1348,14 +1348,14 @@ asstring
 isNumber
 isString
 metricstrings
-name
+metricname
 tolower
 toupper
 split
 join
 trim
 replace
-units
+metricunit
 
 ### Sports Data and Models
 banister
@@ -1386,6 +1386,7 @@ vdottime
 xdata
 XDATA
 XDATA_UNITS
+zones
 
 ### Charts and General
 annotate
@@ -2254,6 +2255,56 @@ When iterating over an activity with the ```sample {}``` function it returns XDA
 
 Returns a string of the units in which XDATA values are recorded. See also: ```XDATA()```.
 
+### zones(power|hr|fatigue, power|pace|fatigue, name|description|low|high|units|time|percent) - since v3.6
+
+Returns zone information, the first parameter is the series you want information for, whilst the second parameter is the zone info field you want to retrieve. It will return a vector of strings that are typically used in an overview data table.
+
+The fields and their meanings;
+* name - the short codes for the zone e.g. THR, VO2, SPR
+* description - the long description for the zone, in the local language e.g "Active Recovery", "Threshold"
+* low and high - the lower and upper bound for the zone, based upon the date of the current ride.
+* time - time spent in zone as a time string
+* percent - percent of time spent in zone as a string
+
+Here is an example of using the function to prepare an overview data table:
+```
+{
+
+# column names, if using metrics then best
+# to use name() to get correct name for locale
+# otherwise it won't translate to other languages
+names { 
+    c("Name","Description","Low","High","Time","%");
+}
+
+# column units, if using metrics then best
+# to use unit() function to get correct string
+# for locale and metric/imperial
+units {
+
+    c("",
+      "",
+      zones(power,units),
+      zones(power,units), "", "");
+}
+
+# values to display as doubles or strings
+# if using metrics always best to use asstring()
+# to convert correctly with dp, metric/imperial
+# or specific formats eg. rowing pace xx/500m
+values { 
+
+   c( zones(power,name),
+      zones(power,description),
+      zones(power,low),
+      zones(power,high),
+      zones(power,time),
+      zones(power,percent));
+} 
+
+}
+
+```
 # Activity Data Reference
 
 The following data streams are available when working with activity data:
