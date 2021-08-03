@@ -2270,16 +2270,15 @@ Here is an example of using the function to prepare an overview data table:
 ```
 {
 
-# column names, if using metrics then best
-# to use name() to get correct name for locale
-# otherwise it won't translate to other languages
+# column names for the table, no transation available
 names { 
     c("Name","Description","Low","High","Time","%");
 }
 
-# column units, if using metrics then best
-# to use unit() function to get correct string
-# for locale and metric/imperial
+# column units - for the zone table it really is only
+# the low and high values that need explaining, the rest
+# are obvious from the name (or it doesn't apply) so 
+# we just return a blank string for those.
 units {
 
     c("",
@@ -2288,10 +2287,9 @@ units {
       zones(power,units), "", "");
 }
 
-# values to display as doubles or strings
-# if using metrics always best to use asstring()
-# to convert correctly with dp, metric/imperial
-# or specific formats eg. rowing pace xx/500m
+# values to display - zones will return a vector
+# of values (1 per zone) we call it multiple times
+# to get each field we are interested in displaying
 values { 
 
    c( zones(power,name),
