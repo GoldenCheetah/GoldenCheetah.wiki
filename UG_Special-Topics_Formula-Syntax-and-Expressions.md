@@ -2255,7 +2255,7 @@ When iterating over an activity with the ```sample {}``` function it returns XDA
 
 Returns a string of the units in which XDATA values are recorded. See also: ```XDATA()```.
 
-### zones(power|hr|fatigue, power|pace|fatigue, name|description|low|high|units|time|percent) - since v3.6
+### zones(power|hr|pace|fatigue, name|description|low|high|units|time|percent) - since v3.6
 
 Returns zone information, the first parameter is the series you want information for, whilst the second parameter is the zone info field you want to retrieve. It will return a vector of strings that are typically used in an overview data table.
 
