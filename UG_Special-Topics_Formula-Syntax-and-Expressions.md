@@ -1416,6 +1416,16 @@ The arcus, inverse cosine operation is performed for the value or vector passed.
 
 The arcus, inverse hyperbolic cosine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
+### activities("filter expression", expression) - since v3.6
+
+Runs the ```expression``` for all activities that pass the ```"filter expression"``` (as a string). This provides a closure mechanism in the same way as the daterange() function.
+
+e.g:
+```
+testIF <- activities("tests() > 0", metrics(BikeIntensity));
+testDates <- activities("tests() > 0", metrics(date));
+```
+
 ### aggregate(vector, by, function) - since v3.6
 
 Will aggregate ```vector```, grouping by the vector ```by``` (which will be coerced to strings and repeated if not the same length as ```vector```), the aggregate will be calculated using the passed ```function```, which should be one of:
