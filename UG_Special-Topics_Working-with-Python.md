@@ -576,7 +576,7 @@ dict_keys(['start', 'stop', 'name', 'type', 'color', 'selected',
 The values are arrays with an entry for each interval, for example:
 
 ```
->>> print(GC.activityIntervals()["names"])
+>>> print(GC.activityIntervals()["name"])
 ['Entire Activity', "Alpe d'Huez", 'Galibier', 'Telegraph', 'Glandon', 'L3 85% EFFORT of 33:49  (215 watts)', 'L4 92% EFFORT of 30:19  (232 watts)', 'L4 85% EFFORT of 25:50  (217 watts)', 'L6 MATCH 01:07 (294w 3 kJ)', 'L6 MATCH 36 (356w 4 kJ)']
 
 >>> print(GC.activityIntervals()["type"])
