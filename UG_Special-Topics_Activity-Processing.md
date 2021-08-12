@@ -60,8 +60,6 @@ Use weather broadcasted data in FIT file to derive Headwind.
 
 Derive estimated power data based on speed/elevation/weight etc
 
-___Warning:___ for general outdoor riding, using typical GPS data, the accuracy of power estimation is too low to be of practical use and a power meter is recommended.
-
 `Bike Weight` parameter is added to athlete's weight to compound total mass, it should include apparel, shoes, etc
 
 * `CRR parameter` is the coefficient of rolling resistance, it depends on tires and surface
@@ -73,6 +71,8 @@ ___Warning:___ for general outdoor riding, using typical GPS data, the accuracy 
 Note: when the ride file already contain wind data it will be overridden if wind is entered manually
 
 The activity has to be a Ride with Speed, Altitude and without Power data.
+
+___Warning:___ the accuracy of power estimation can be too low to be of practical use for power analysis of general outdoor rides using typical GPS data. A power meter is recommended.
 
 ## Edit tool: Estimate Running Power
 
