@@ -60,7 +60,7 @@ Use weather broadcasted data in FIT file to derive Headwind.
 
 Derive estimated power data based on speed/elevation/weight etc
 
-___Warning:___ for general outdoor riding, using typical GPS data, the accuracy of power estimation is too low to be of practical use.
+___Warning:___ for general outdoor riding, using typical GPS data, the accuracy of power estimation is too low to be of practical use and a power meter is recommended.
 
 `Bike Weight` parameter is added to athlete's weight to compound total mass, it should include apparel, shoes, etc
 
