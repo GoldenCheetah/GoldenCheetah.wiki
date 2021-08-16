@@ -180,7 +180,7 @@ And to call the new function, assigning 5 to a:
 a <- fname();
 ```
 
-Note the result of a code block is always the numeric value of the last expression evaluated.
+Note the result of a code block is always the numeric value of the last expression evaluated (like lisp).
 
 A function can only be declared at global scope, and cannot be declared within any other code block.
 it is possible to encapsulate functionality as a lambda function (an unnamed function), see ```sapply``` below.
