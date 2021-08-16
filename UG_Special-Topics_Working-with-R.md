@@ -8,7 +8,7 @@ Since R is embedded the runtime must match the versions supported by each releas
 * GC v3.4 supports R < 3.4
 * GC v3.5 supports R >= 3.4
 
-Beware to update your PATH environment variable on Windows after R upgrade if you receive a stats.dll not found error message.
+___Warning:___ Beware to update your PATH environment variable on Windows after an R version upgrade to avoid errors on R charts.
 
 This 10 minute tutorial video introduces the R chart and setup and shows it in use.
 
