@@ -1,6 +1,6 @@
 # Working with Python
 
-___New in v3.6:___ GoldenCheetah v3.6 builds include Python 3.7, with required and recommended modules pre-installed, to allow easier access to curated Python charts on CloudDB for non-technical users. To use it check `Enable Python` and left `Python Home` empty in options, restart GC after Python config change.
+___New in v3.6:___ GoldenCheetah v3.6 builds include Python 3.7, with required and recommended modules pre-installed, to allow easier access to curated Python charts on CloudDB for non-technical users. To use it check `Enable Python` and left `Python Home` empty in options, restart GC after Python config change. For advanced users, willing to install additional packages, a separate Python installation is recommended, as documented below.
 
 Python embedding is the most powerful and flexible way to extend GoldenCheetah, but that flexibility comes with a price; to use it you need to know or be willing to learn about Python. Even to use Python charts developed by others, the minimum is to be able to install Python, configure for embedding in GoldenCheetah and manage Python packages using the standard Python package manager (PIP) at the command line in OS. There are lots of freely available resources to educate yourself on these topics.
 
