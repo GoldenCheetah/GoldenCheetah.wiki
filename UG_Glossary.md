@@ -82,7 +82,7 @@
 
 `IWF` : Intensity Weighting Factor (IWF=LNP/RTP), similar to IF/Relative Intensity.
 
-`GOVSS` : Gravity Ordered Velocity Stress Score, similar to TSS/BikeScore for running.
+`GOVSS` : Gravity Ordered Velocity Stress Score, similar to TSS/BikeScore for running. Defined in [Calculation of Power Output and Quantification of Training Stress in Distance Runners: The Development of the GOVSS Algorithm](https://runscribe.com/wp-content/uploads/power/GOVSS.pdf)
 
 `LNP` : Lactate Normalized Power: similar to NP/xPower for running.
 
