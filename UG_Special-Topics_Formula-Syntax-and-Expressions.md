@@ -1377,6 +1377,7 @@ metadata
 metrics
 lts
 pmc
+powerindex
 rr
 samples
 sb
@@ -2002,6 +2003,10 @@ Returns a vector of values for the current date range using the metric in ```sym
 ### postprocess(processor, expression)
 
 Runs the named processors(see Edit menu for the available list) for activities that match the expression passed. See also: ```autoprocess()```.
+
+### powerindex(power, duration) - since v3.6
+
+Returns a value (or vector) for power and duration expressed as a powerindex. Where power index is the percentage of the power the average athlete would do for the same duration. Over 100 is better than average, less than 100 is worse. The power and duration parameters can be values or vectors.
 
 ### print(expression)
 
