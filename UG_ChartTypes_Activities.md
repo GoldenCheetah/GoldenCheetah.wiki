@@ -384,7 +384,7 @@ Tile servers names and usage policies can change over time, and they can offer d
 
 You can select one of the preconfigured OSM Tile Servers of add the ones you prefer, a list can be found in https://wiki.openstreetmap.org/wiki/Tile_servers.
 
-In v3.5 you can configure the URL prefix only, for example: `https://a.tile.openstreetmap.org`
+In v3.5 you can configure the URL prefix only, for example: `https://a.tile.opentopomap.org`
 
 In v3.6 the full URL is also accepted, so you can use Tile servers requiring registration embedding your personal apikey there, see the provider documentation for details. For example to use Thunderforest OpenCycleMap the URL looks like: `https://tile.thunderforest.com/cycle/{z}/{x}/{y}.png?apikey=<your-apikey-here>`
 
