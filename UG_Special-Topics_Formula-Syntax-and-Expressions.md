@@ -845,6 +845,13 @@ As well as the ```metrics()``` function these symbols will also resolve to the c
     }
 }
 ```
+
+### Aggregating Metrics
+
+When working with metrics we have to take care that we aggregate correctly, depending on the type; peak metrics we keep the maximum, averages need to be aggregated taking into account the duration of the activities being combined and so on.
+
+To make life easer there is a helper function ```aggmetrics``` which has the exact same parameters and usage as the ```metrics``` function, but returns a single aggregated value (applying the correct aggregation method for the metric in question). Note there is also an ```asaggstring``` function to complement the ```asstring``` function for working with metric formatting.
+
 ### Aggregating, Averages and Totals
 
 When working with metrics you will need to take care that you recognise how to aggregate their values. For example ```BikeStress``` is cumulative (it is accumulated over the course of a ride), so it makes sense to aggregate over a season through summation; equally the average ```BikeStress``` per ride might be interesting, and does not need to take into account the duration of the ride so can be calculated as a ```mean```.
@@ -1344,10 +1351,10 @@ week
 weekdate
 
 ### Strings
-asstring
+asstring and asaggstring
 isNumber
 isString
-metricstrings
+metricstrings and aggmetricstrings
 metricname
 tolower
 toupper
@@ -1374,7 +1381,7 @@ meanmax
 measure
 measures
 metadata
-metrics
+metrics and aggmetrics
 lts
 pmc
 powerindex
@@ -1468,9 +1475,9 @@ The arcus, inverse sine operation is performed for the value or vector passed. R
 
 The arcus, inverse hyperbolic sine operation is performed for the value or vector passed. Returning either a value or a vector of values.
 
-### asstring(metricname)
+### asstring(metricname) and asaggstring(metricname)
 
-Returns the metric but formatted as a string, this will honour number of decimal places and any special formatting e.g. pace or durations.
+Returns the metric but formatted as a string, this will honour number of decimal places and any special formatting e.g. pace or durations. The asaggstring will additional aggregate metrics for the currently selected date range.
 
 ### atan(v)
 
@@ -1914,6 +1921,9 @@ workoutcode <- metadata("Workout Code");
 
 ### metrics(symbol|date [,start [,stop]]) - since v3.6
 ### metricstrings(symbol|date [,start [,stop]]) - since v3.6
+### aggmetrics(symbol|date [,start [,stop]]) - since v3.6
+### aggmetricstrings(symbol|date [,start [,stop]]) - since v3.6
+
 
 Returns a vector of values for the ```symbol``` specified. metrics returns a vector of numbers, whilst metricstrings returns a vector of strings (applying formatting rules to the metric). If no start/stop is supplied it uses the currently selected date range, otherwise start thru today or start till stop. e.g.:
 
@@ -1921,6 +1931,8 @@ Returns a vector of values for the ```symbol``` specified. metrics returns a vec
 a<- metrics(BikeStress, "2019/01/01", "2020/01/01");
 a contains the bikestress values for every ride in 2019
 ```
+
+The ```agg``` variants of the functions will return the metrics as an aggregated value rather than a vector of values. The appropriate aggrgation method is applied when doing so (e.g. peaks get max values, averages take into account activity duration and so on).
 
 ### metricname(metric1 ... metricn) - since v3.6
 
