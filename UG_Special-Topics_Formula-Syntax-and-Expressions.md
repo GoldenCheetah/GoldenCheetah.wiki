@@ -1430,7 +1430,7 @@ Runs the ```expression``` for all activities that pass the ```"filter expression
 
 e.g:
 ```
-activities("tests() > 0", { xx <- metrics(BikeIntensity); yy <- metrics(date); } );
+activities("tests() > 0", { yy <- metrics(BikeIntensity); xx <- metrics(date); } );
 ```
 
 ### aggregate(vector, by, function) - since v3.6
