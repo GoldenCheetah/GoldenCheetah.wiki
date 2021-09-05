@@ -43,11 +43,12 @@ The 'Pedal Stroke' chart displays the torque on each pedal as a function of the 
 
 The video player displays the currently selected media file. If a VideoSync file is also selected, the video progression is synchronized with the distance travelled in the training session. It is possible to overlay different meters on top of the video: text or graphical meters for speed, elevation, cadence, heart rate, load or slope, distance, elapsed time, lap time, or trainer status. Graphical overlays are available to display the workout or a live map. The interest of using overlay meters, rather than regular charts, is to reserve the full screen for the video player, while still having key data available as overlay. 
 
-The layout of the overlay meters is defined in file video-layout.xml within the config directory of the athlete library. For instance, it could be /home/Me/.goldencheetah/Me/config/video-layout.xml on a Linux system. There are currently no tools to graphically edit this file. However, editing this XML file is not extremely difficult. By default, four layouts are defined in that file: 'Graphical Meters', 'Graphical Meters with Map', 'Text Meters' and 'No Meters'. The desired layout can be selected in the 'Video Player' chart settings.
-
+By default, four layouts are defined in that file: 'Graphical Meters', 'Graphical Meters with Map', 'Text Meters' and 'No Meters'. The desired layout can be selected in the 'Video Player' chart settings.
 
 ![Text Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Text_Meters.png)
 ![Graphical Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Graphical_Meters.png)
+
+The layout of the overlay meters is defined in file video-layout.xml within the config directory of the athlete folder. There are currently no tools to graphically edit this file. However, editing this XML file is not very difficult. 
 
 ## Workout Editor
 
