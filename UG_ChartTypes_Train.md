@@ -1,4 +1,4 @@
-Chart Types: Train view (Version 3.5)
+Chart Types: Train view
 ***
 
 The 'Train' view offers 'Chart Types' that relate to the current training session. These charts present various metrics, the current position on a map, the current workout or a video of the simulated course. The 'Train' view charts are by default tiled from left to right, overflowing on subsequent rows, in the main view. As explained in the [charts bar general handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling), the charts in the main view can be moved and resized, and their settings edited. It is also possible to have each chart in a separate tab. However, except for the Video Player with overlaid meters, you typically want to see several charts at a time.
