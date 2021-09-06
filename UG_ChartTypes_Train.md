@@ -48,7 +48,7 @@ On Windows and Linux, but not macOS, builds it is possible to overlay different 
 ![Text Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Text_Meters.png)
 ![Graphical Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Graphical_Meters.png)
 
-The layout of the overlay meters is defined in file video-layout.xml within the config directory of the athlete folder. There are currently no tools to graphically edit this file. However, editing this XML file is not very difficult. 
+The layout of the overlay meters is defined in file video-layout.xml within the config directory of the athlete folder. There are currently no tools to graphically edit this file. However, editing this XML file is not too difficult. 
 
 ## Workout Editor
 
