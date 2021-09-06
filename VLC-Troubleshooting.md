@@ -8,3 +8,5 @@ For v3.5 Linux AppImage builds you need to install vlc, current builds use **ver
 export VLC_PLUGIN_PATH=/usr/lib/vlc/plugins/
 
 ```
+
+___Note:___ GC v3.6 AppImage includes vlc 3.0.8 to avoid this issues.
