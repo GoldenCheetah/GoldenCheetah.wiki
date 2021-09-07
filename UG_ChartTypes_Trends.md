@@ -170,7 +170,7 @@ The 'Curve' settings configure how a 'Metric', 'Best', 'Estimate', etc. curve is
 
 * General
   * `Name` - is a user defined name for the curve 
-  * `Axis/Label / Units` - is the description shown on the axis labels. If you change units settings after chart creation, s.t. from metric to imperial, this field will not change automatically, and you may need to edit it for consistency. This is on purpose to preserve translations.
+  * `Axis/Label / Units` - is the description shown on the axis labels. If you change units settings after chart creation, s.t. from metric to imperial, this field will not change automatically, and you may need to edit it for consistency. This is on purpose to preserve customizations and translations.
 
 * Style and Color
   * `Style` - is the plot style (you can have a line, dots, bars,...)
