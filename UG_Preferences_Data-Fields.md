@@ -20,7 +20,7 @@ The 'Data Fields' preferences cover three different areas:
 The data fields are structured by 'Screen Tab's which then appear on the 'Activities' view in the 'Details' and 'Summary and Details' charts. Please do also read the description of the ['Details' Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details).
 
 * `Screen Tab` - groups the fields on different tabs 
-* `Field` - name of the field - there are 2 cases to consider (1) you to add a completely new field: then make sure that it has a name, which is not used elsewhere in GoldenCheetah (2) you want to make an existing field of GoldenCheetah editable, then please use exactly the field name here and make sure that you assign the correct field type
+* `Field` - name of the field - there are 2 cases to consider (1) you to add a completely new field: then make sure that it has a name which is not used elsewhere in GoldenCheetah (2) you want to make an existing field of GoldenCheetah editable, then please use exactly the field name here and make sure that you assign the correct field type. Fields s.t. Workout Code, Route, Equipment, etc. are included in default config for convenience, but they are no interpreted by GoldenCheetah, just stored to be used in filters, user metrics and displayed.
 
 _Important Note: For case (1) - a completely new field, it is recommended to use only "0-9", "a-z" or "A-Z" and "space" in the field name. Only those characters are recognized as part of a 'field name' by the 'Filter' tool in GoldenCheetah. If you use any other character e.g. "-" or a language specific character like "ä", you will not be able to create any 'Filter' queries for this new field._
 
