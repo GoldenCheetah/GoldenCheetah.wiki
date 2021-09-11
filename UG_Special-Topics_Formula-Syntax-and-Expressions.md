@@ -1299,6 +1299,7 @@ median
 min
 mlr
 mode
+normalize
 quantile
 random
 resample
@@ -2006,6 +2007,18 @@ a <- c(1,2,3,0,5,6,0,8,9,10);
 nz <- nonzero(a)
 # nz contains [ 0, 1, 2, 4, 7, 8, 9 ] remember indexes start at 0
 ``` 
+
+### normalize(v, min, max) - since v3.6
+
+Returns a normalized vector for values in v, performing a unity based normalization using the values min and max. The returned values will be between 0 and 1.
+
+```
+tss <- c(75,150,180,240,300,500);
+nz <- normalize(tss, 0,300);
+# nz now contains [ 0.25, 0.5, 0.6, 0.8, 1 ]
+```
+
+Converting values to a fixed range between 0 and 1 is useful in lot of algorithms and for normalising dimensions between different units, but we use it at the moment in the ```heat``` function in an overview data table, where it is used to determine the color for the cell (based upon a heatmap that ranges from 0 to 1).
 
 ### pmc(symbol, stress|lts|sts|sb|rr|date) - since v3.6
 
