@@ -2015,7 +2015,7 @@ Returns a normalized vector for values in v, performing a unity based normalizat
 ```
 tss <- c(75,150,180,240,300,500);
 nz <- normalize(tss, 0,300);
-# nz now contains [ 0.25, 0.5, 0.6, 0.8, 1 ]
+# nz now contains [ 0.25, 0.5, 0.6, 0.8, 1, 1 ]
 ```
 
 Converting values to a fixed range between 0 and 1 is useful in lot of algorithms and for normalising dimensions between different units, but we use it at the moment in the ```heat``` function in an overview data table, where it is used to determine the color for the cell (based upon a heatmap that ranges from 0 to 1).
