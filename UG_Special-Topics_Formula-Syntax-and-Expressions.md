@@ -1919,10 +1919,10 @@ Returns the metadata value for the current ride or date range.
 workoutcode <- metadata("Workout Code");
 ```
 
-### metrics(symbol|date [,start [,stop]]) - since v3.6
-### metricstrings(symbol|date [,start [,stop]]) - since v3.6
-### aggmetrics(symbol|date [,start [,stop]]) - since v3.6
-### aggmetricstrings(symbol|date [,start [,stop]]) - since v3.6
+### metrics(symbol|date|time [,start [,stop]]) - since v3.6
+### metricstrings(symbol|date|time [,start [,stop]]) - since v3.6
+### aggmetrics(symbol|date|time [,start [,stop]]) - since v3.6
+### aggmetricstrings(symbol|date|time [,start [,stop]]) - since v3.6
 
 
 Returns a vector of values for the ```symbol``` specified. metrics returns a vector of numbers, whilst metricstrings returns a vector of strings (applying formatting rules to the metric). If no start/stop is supplied it uses the currently selected date range, otherwise start thru today or start till stop. e.g.:
