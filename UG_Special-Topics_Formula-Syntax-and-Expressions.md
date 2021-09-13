@@ -2020,6 +2020,8 @@ nz <- normalize(tss, 0,300);
 
 Converting values to a fixed range between 0 and 1 is useful in lot of algorithms and for normalising dimensions between different units, but we use it at the moment in the ```heat``` function in an overview data table, where it is used to determine the color for the cell (based upon a heatmap that ranges from 0 to 1).
 
+TIP: if you want to reverse the order ie range from 1 to 0 (in instances where a higher number is good and a lower number is bad) then just use ```1-normalize(v,min,max)```. When used for a heatmap color this will reverse the colors used.
+
 ### pmc(symbol, stress|lts|sts|sb|rr|date) - since v3.6
 
 Returns a vector of values for the current date range using the metric in ```symbol```. As with the other pmc based functions symbol can be a formula expression e.g. ```BikeStress/Duration```.
