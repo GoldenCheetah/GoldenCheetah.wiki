@@ -43,6 +43,9 @@ and its settings, which can be a simple metric or metadata field for some tiles 
 For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
 ## Activity Summary
+
+This chart was deprecated for v3.6
+
 A summary chart has a fixed structure, which displays a summary about the current activity you a looking at.
 
 Contents Section are:
