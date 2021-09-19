@@ -1563,7 +1563,7 @@ a <- c(10,12,45);
 
 ### cdf(v) - since v3.6
 
-Computes the cumulative density function for ```v```. This is the area of the long tail for the probability density function (aka Gaussian or normal distribution).
+Computes the cumulative density function of a normal distribution for ```v```. This is the area of the long tail for the probability density function (aka Gaussian or normal distribution).
 
 ### ceil(v)
 
