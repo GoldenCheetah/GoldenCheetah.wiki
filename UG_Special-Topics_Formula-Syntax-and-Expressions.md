@@ -347,6 +347,14 @@ d <- a[c(1,2,3)];
 e <- c(3,4);
 f <- a[e];
 # f will now contain the values [4,5]
+
+g <- seq(1,10,1);
+# g contains [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+h <- c(22, 23);
+index <- c(4,5,6);
+g[index] <- h;
+# g now contains [ 1, 2, 3, 4, 22, 23, 22, 8, 9, 10 ]
+# remember indexes start at 0, vector assignment will repeat
 ```
 
 ### Selecting and filtering a vector
