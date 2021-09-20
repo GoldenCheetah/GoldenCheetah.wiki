@@ -1280,7 +1280,8 @@ asin
 asinh
 atan
 atanh
-cdf
+cdfbeta
+cdfnormal
 ceil
 cos
 cosh
@@ -1301,7 +1302,8 @@ min
 mlr
 mode
 normalize
-pdf
+pdfbeta
+pdfnormal
 quantile
 random
 resample
@@ -1561,9 +1563,13 @@ a <- c(10,12,45);
 # creates vector a with values [ 10, 12, 45 ]
 ```
 
-### cdf(v) - since v3.6
+### cdfbeta(a,b, v) - since v3.6
 
-Computes the cumulative density function of a normal distribution for ```v```. This is the area of the long tail for the probability density function with a Gaussian or normal distribution.
+Computes the cumulative density function of a beta distribution for ```v```. This is the area of the long tail for the probability density function with a beta distribution with a alpha and b beta.
+
+### cdfnormal(sigma, v) - since v3.6
+
+Computes the cumulative density function of a normal distribution for ```v```. This is the area of the long tail for the probability density function with a Gaussian or normal distribution and a standard deviation of sigma.
 
 ### ceil(v)
 
@@ -2029,9 +2035,13 @@ Converting values to a fixed range between 0 and 1 is useful in lot of algorithm
 TIP: if you want to reverse the order ie range from 1 to 0 (in instances where a higher number is good and a lower number is bad) then just use ```1-normalize(v,min,max)```. When used for a heatmap color this will reverse the colors used.
 
 
-### pdf(v) - since v3.6
+### pdfbeta(a,b, v) - since v3.6
 
-Computes the probability density function for ```v``` for a Gaussian distribution centered on 0.
+Computes the probability density function for ```v``` for a beta distribution using a alpha and b beta.
+
+### pdfnormal(sigma, v) - since v3.6
+
+Computes the probability density function for ```v``` for a Gaussian distribution centered on 0 with standard deviation sigma.
 
 ### pmc(symbol, stress|lts|sts|sb|rr|date) - since v3.6
 
