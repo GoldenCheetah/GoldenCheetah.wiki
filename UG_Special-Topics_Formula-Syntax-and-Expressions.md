@@ -1563,7 +1563,7 @@ a <- c(10,12,45);
 
 ### cdf(v) - since v3.6
 
-Computes the cumulative density function of a normal distribution for ```v```. This is the area of the long tail for the probability density function (aka Gaussian or normal distribution).
+Computes the cumulative density function of a normal distribution for ```v```. This is the area of the long tail for the probability density function with a Gaussian or normal distribution.
 
 ### ceil(v)
 
@@ -2031,7 +2031,7 @@ TIP: if you want to reverse the order ie range from 1 to 0 (in instances where a
 
 ### pdf(v) - since v3.6
 
-Computes the probability density function for ```v```, otherwise known as the Gaussian or normal distribution).
+Computes the probability density function for ```v``` for a Gaussian distribution centered on 0.
 
 ### pmc(symbol, stress|lts|sts|sb|rr|date) - since v3.6
 
