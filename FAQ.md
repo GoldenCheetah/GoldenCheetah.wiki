@@ -45,7 +45,7 @@
 * [Why TSS, IF and NP are not available anymore?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-tss-if-and-np-are-not-available-anymore)
 * [Can I use hrTSS or a similar HR based stress metric when my rides don't have power data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#can-i-use-hrtss-or-a-similar-hr-based-stress-metric-when-my-rides-dont-have-power-data)
 * [Why my Stress metrics (TSS/TriScore/TRIMPS/etc.) are zero?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-my-stress-metrics-tsstriscoretrimpsetc-are-zero)
-* [Why Peak Speed/Pace metrics/intervals don’t match from Average Speed/Pace?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-peak-speedpace-metricsintervals-dont-match-from-average-speedpace)
+* [Why Peak Speed/Pace metrics/intervals don’t match Average Speed/Pace?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-peak-speedpace-metricsintervals-dont-match-average-speedpace)
 
 ## DATA
 
@@ -66,6 +66,7 @@
 * [Why some data series are missing when I synchronize from Strava?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#why-some-data-series-are-missing-when-i-synchronize-from-strava)
 * [How external data can be incorporated as XDATA?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-external-data-can-be-incorporated-as-xdata)
 * [What do the letters mean in the data field?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#what-do-the-letters-mean-in-the-data-field)
+
 ## UPLOADING AND DOWNLOADING
 
 * [How to fix "permission denied" when downloading from a device?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#How-to-fix-permission-denied)
