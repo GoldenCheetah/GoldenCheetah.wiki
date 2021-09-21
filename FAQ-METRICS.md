@@ -174,6 +174,6 @@ If you prefer TSS/BikeStress instead of BikeScore, a similar logic can be setup 
 
 Stress metrics depend on some measure of intensity (Power, Pace, HR, etc.) and some intensity reference (CP, CV, LTHR, etc.), they can be zero due to the lack of the data required (this can be verified at the Editor tab) or due to the lack of reference settings for the date of the activity, which typically happens when activities older than the first zone range are added (See https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones).
 
-### Why Peak Speed/Pace metrics/intervals don’t match from Average Speed/Pace?
+### Why Peak Speed/Pace metrics/intervals don’t match Average Speed/Pace?
 
 Peak Speed/Pace metrics/intervals are computed using Speed data series while Average Speed/Pace are computed from Time and Distance data series, so they can be different if the series imported from your device don’t match. This can be fixed using Edit > Fix Speed from Distance tool to recreate Speed data series from Time and Distance data series.
