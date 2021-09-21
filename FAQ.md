@@ -45,7 +45,7 @@
 * [Why TSS, IF and NP are not available anymore?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-tss-if-and-np-are-not-available-anymore)
 * [Can I use hrTSS or a similar HR based stress metric when my rides don't have power data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#can-i-use-hrtss-or-a-similar-hr-based-stress-metric-when-my-rides-dont-have-power-data)
 * [Why my Stress metrics (TSS/TriScore/TRIMPS/etc.) are zero?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-my-stress-metrics-tsstriscoretrimpsetc-are-zero)
-
+* [Why Peak Speed/Pace metrics/intervals don’t match from Average Speed/Pace?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-peak-speedpace-metricsintervals-dont-match-from-average-speedpace)
 
 ## DATA
 
