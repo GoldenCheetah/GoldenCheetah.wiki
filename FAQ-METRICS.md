@@ -176,4 +176,6 @@ Stress metrics depend on some measure of intensity (Power, Pace, HR, etc.) and s
 
 ### Why Peak Speed/Pace metrics/intervals don’t match Average Speed/Pace?
 
-Peak Speed/Pace metrics/intervals are computed using Speed data series while Average Speed/Pace are computed from Time and Distance data series, so they can be different if the series imported from your device don’t match. This can be fixed using `Fix Speed from Distance` tool to recreate Speed data series from Time and Distance data series, either from Edit menu or automatically on import.
+The most common reason are pauses and gaps in recording, which are skipped to compute Average Speed/Pace to match the common practice in devices and user's expectations, but included in Peak Speed/Pace intervals and metrics.
+
+Additionally Peak Speed/Pace metrics/intervals are computed using Speed data series while Average Speed/Pace are computed from Time and Distance data series, so they can be different if the series imported from your device don’t match. This can be fixed using `Fix Speed from Distance` tool to recreate Speed data series from Time and Distance data series, either from Edit menu or automatically on import.
