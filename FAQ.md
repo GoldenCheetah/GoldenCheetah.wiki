@@ -66,6 +66,7 @@
 * [Why some data series are missing when I synchronize from Strava?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#why-some-data-series-are-missing-when-i-synchronize-from-strava)
 * [How external data can be incorporated as XDATA?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-external-data-can-be-incorporated-as-xdata)
 * [What do the letters mean in the data field?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#what-do-the-letters-mean-in-the-data-field)
+* [How can I set Metadata Fields based on conditions?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-can-i-set-metadata-fields-based-on-conditions)
 
 ## UPLOADING AND DOWNLOADING
 
