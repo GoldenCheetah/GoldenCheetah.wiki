@@ -201,3 +201,11 @@ The metadata field ```Data``` contains a letter to represent each type of data t
 * V - "Vector" aka Left/Right pedal data
 * O - "Moxy" SMO2/Haemoglobin
 * R - Garmin Running Dynamics
+
+### How can I set Metadata Fields based on conditions?
+
+Some metadata fields, s.t. Sport and Device, are set automatically on import and it is possible to define default rules to set other metadata fields based on them. For example adding `Sport Run Equipment Kayano27` to [options/preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#defaults), will set Equipment="Kayano27" for activities with Sport="Run" on import.
+
+It is also possible to set metadata fields in bulk for previously imported activities. Continuing with the example above, if you want to set Equipment="Kayano27" for all activities with Sport="Run" without an Equipment field value, the following filter expression can do the trick: `set(Equipment, "Kayano27", Sport="Run" && !isset(Equipment))`, see [Search and Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) for details.
+
+In v3.6, for even greater flexibility, metadata fields can also be set in [Python Custom Data Processors](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python)
