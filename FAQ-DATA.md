@@ -204,7 +204,7 @@ The metadata field ```Data``` contains a letter to represent each type of data t
 
 ### How can I set Metadata Fields based on conditions?
 
-Some metadata fields, s.t. Sport and Device, are set automatically on import and it is possible to define default rules to set other metadata fields based on them. For example adding `Sport Run Equipment Kayano27` to [options/preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#defaults), will set Equipment="Kayano27" for activities with Sport="Run" on import.
+Some metadata fields, s.t. Sport and Device, are set automatically on import and it is possible to define default rules to set other metadata fields based on them. For example adding `Sport Run Equipment Kayano27` to [Options/Preferences Data Fields Default Rules](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#defaults), will set Equipment="Kayano27" for activities with Sport="Run" on import.
 
 It is also possible to set metadata fields in bulk for previously imported activities. Continuing with the example above, if you want to set Equipment="Kayano27" for all activities with Sport="Run" without an Equipment field value, the following filter expression can do the trick: `set(Equipment, "Kayano27", Sport="Run" && !isset(Equipment))`, see [Search and Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) for details.
 
