@@ -1299,6 +1299,7 @@ floor
 interpolate
 isinf
 isnan
+kmeans
 lm
 log
 log10
@@ -1786,6 +1787,17 @@ Returns non-zero if the metadata field ```meta``` has a value. See also ```unset
 ### join(v, sep) - since v3.6
 
 Joins v (a vector) as a string vector using ```sep``` as the separator.
+
+### kmeans(centers|assignments, k, dim1, dim2 .. dimn) - since v3.6
+
+Returns the centers or assignments for k kmeans clusters across multiple dimensions. Typically you may choose two use two dimensions and plot on a scatter plot. The return values are ordered so they can be used directly in an overview data table.
+
+```
+# example for listing 5 clusters on an overview data table for some popular metrics
+values {
+    kmeans(centers, 5, metrics(TSS), metrics(Elevation_Gain), metrics(IF));
+}
+```
 
 ### length(v) - since v3.6
 
