@@ -881,7 +881,7 @@ finalise {
 
 ### Aggregating
 
-The ```aggregate(v, by, sum|mean|max|min|count)``` function will return an aggregated vector for ```v``` grouped by values in vector ```by```, the values in each group will be aggregated by applying the function supplied as the third parameter (sum, mean, max, min or count). It is not possible to supply your own aggregating function at this point (this may be added later).
+The ```aggregate(v, by, sum|mean|max|min|count)``` function will return an aggregated vector for ```v``` grouped by values in vector ```by```, the values in each group will be aggregated by applying the function supplied as the third parameter (sum, mean, max, min or count). It is not possible to supply your own aggregating function at this point (this may be added later). Vector by needs to be sorted, if that is not the case multisort function is handy to sort it preserving vectors alignment. 
 
 Here is an example:
 ```
