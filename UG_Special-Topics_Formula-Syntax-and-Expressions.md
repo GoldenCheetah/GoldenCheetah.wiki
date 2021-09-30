@@ -1458,12 +1458,11 @@ Will aggregate ```vector```, grouping by the vector ```by``` (which will be coer
 
 ### annotate(type, parms) - since v3.6
 
-Add an annotation to the chart. At present this only supports a type ```label```, where the remaining parameters passed are treated as texts and numbers, which will be concatenated together to make a label. The label is then shown at the top of a chart.
-
-This is only meaningful in a user chart, an example might be:
+Add an annotation to the chart.
 
 ```
-annotate(label, "CP ", config(cp), " watts");
+annotate(label, "CP ", config(cp), " watts"); # add some labels to the top of the chart
+annotate(voronoi, kmeans(centers, 50, xx, yy)); # overlay a voronoi diagram (make sure xx and yy have common dimensions/normalise them)
 ```
 
 ### append(vector, v [,pos]) - since v3.6
