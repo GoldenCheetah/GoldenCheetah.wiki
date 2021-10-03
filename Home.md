@@ -1,9 +1,5 @@
 # ![Logo](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) Welcome to GoldenCheetah
 
-## Search
-
-To search the Wiki pages use the search bar at the top and navigate to "Wikis" in the left column.
-
 ### [Frequently Asked Questions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ)
 
 Most common questions are answered in the FAQ, it is organised by topic.
