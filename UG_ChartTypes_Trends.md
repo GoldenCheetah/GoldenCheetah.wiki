@@ -275,6 +275,8 @@ When choosing 'Activity Metrics' you can select both X-Axis and Y-Axis metrics f
 
 ## Summary
 
+___Note:___ This chart was deprecated for v3.6
+
 A summary chart is chart with fixed structure, which displays a summary about the selected 'Date Range'. 'Search/Filter' settings are considered when creating the charts.
 
 * Contents Section are:
