@@ -44,7 +44,7 @@ For details about how to write formulas see [Formula Syntax and Expressions](htt
 
 ## Activity Summary
 
-This chart was deprecated for v3.6
+___Note:___ This chart was deprecated for v3.6
 
 A summary chart has a fixed structure, which displays a summary about the current activity you a looking at.
 
