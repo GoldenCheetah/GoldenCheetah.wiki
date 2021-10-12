@@ -1462,8 +1462,8 @@ Add an annotation to the chart.
 
 ```
 annotate(label, "CP ", config(cp), " watts"); # add some labels to the top of the chart
-annotate(hline, "Average Cadence", solid, mean(xx)) # add a vertical line for mean xx
-annotate(vline, "Average Power", solid, mean(yy)) # add a vertical line for mean yy
+annotate(vline, "Average Cadence", solid, mean(xx)) # add a vertical line for mean xx
+annotate(hline, "Average Power", solid, mean(yy)) # add a vertical line for mean yy
 annotate(voronoi, kmeans(centers, 50, xx, yy)); # overlay a voronoi diagram (make sure xx and yy have common dimensions/normalise them)
 ```
 
