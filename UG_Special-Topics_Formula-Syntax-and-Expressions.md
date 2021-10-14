@@ -1387,6 +1387,7 @@ Device
 dist
 estimate
 estimates
+intervals
 isRide
 isRun
 isSwim
@@ -1741,6 +1742,81 @@ zxx <- seq(first, last, 0.1); # 10ths of a second
 zyy <- interpolate(cubic, xx, yy, zxx);
 ```
 
+### intervals(metric|name|start|stop|type|test|color|route|selected|date|filename [,start [,stop]]) - since v3.6
+
+Returns a vector of the requested interval info. Below is an example of an overview data table that displays intervals and selected metrics:
+
+```
+{
+
+# column names, if using metrics then best
+# to use metricname() to get correct name for locale
+# otherwise it won't translate to other languages
+names { 
+    metricname(time,name,
+              Average_Power,
+              Distance,
+              Duration,
+              Fatigue_Index,
+              Power_Index,
+              W'_Work,
+              Work);
+}
+
+# column units, if using metrics then best
+# to use metricunit() function to get correct string
+# for locale and metric/imperial
+units { 
+    metricunit(time,name,
+              Average_Power,
+              Distance,
+              Duration,
+              Fatigue_Index,
+              Power_Index,
+              W'_Work,
+              Work);
+}
+
+# values to display as doubles or strings
+# if using metrics always best to use asstring()
+# to convert correctly with dp, metric/imperial
+# or specific formats eg. rowing pace xx/500m
+values { 
+    c(intervalstrings(time),
+      intervalstrings(name),
+      intervalstrings(Average_Power),
+      intervalstrings(Distance),
+      intervalstrings(Duration),
+      intervalstrings(Fatigue_Index),
+      intervalstrings(Power_Index),
+      intervalstrings(W'_Work),
+      intervalstrings(Work));
+}
+
+# heatmap values are from 0-1 so we use the
+# normalize() function to calculate it for the metrics
+# in question. When we use normalize(0,0,metric) we
+# will always get no heat, you can edit the min
+# max values to set the range to set the heat color
+heat { 
+    c(normalize(0, 0, intervals(time)),
+      normalize(0, 0, intervals(name)),
+      normalize(0, config(cp), intervals(Average_Power)),
+      normalize(0, 0, intervals(Distance)),
+      normalize(0, 0, intervals(Duration)),
+      normalize(0, 0, intervals(Fatigue_Index)),
+      1-normalize(0, 150, intervals(Power_Index)),
+      normalize(0, 0, intervals(W'_Work)),
+      normalize(0, 0, intervals(Work)));
+}
+
+i {
+    intervalstrings(name);
+}
+
+}
+
+```
 ### isNumber - since v3.6
 
 Will return 1 if the variable is numeric, 0 if not.
