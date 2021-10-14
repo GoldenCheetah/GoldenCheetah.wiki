@@ -1388,6 +1388,7 @@ dist
 estimate
 estimates
 intervals
+intervalstrings
 isRide
 isRun
 isSwim
@@ -1743,8 +1744,9 @@ zyy <- interpolate(cubic, xx, yy, zxx);
 ```
 
 ### intervals(metric|name|start|stop|type|test|color|route|selected|date|filename [,start [,stop]]) - since v3.6
+### intervalstrings(metric|name|start|stop|type|test|color|route|selected|date|filename [,start [,stop]]) - since v3.6
 
-Returns a vector of the requested interval info. Below is an example of an overview data table that displays intervals and selected metrics:
+Returns a vector of the requested interval info, intervalstrings returns values as strings encoded correctly (for example time or metric values). Below is an example of an overview data table that displays intervals and selected metrics:
 
 ```
 {
