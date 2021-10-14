@@ -113,3 +113,11 @@ It was replaced with a little down arrow right to the chart name in tabbed mode,
 We have now unified the metadata chart and ride editor under 'Data', with the editor now just another tab on the metadata chart called 'raw data'.
 
 This is to simplify the UX and reduce the proliferation of charts. As part of this the summary and details chart has been deprecated.
+
+### What happened with Summary Charts in v3.6?
+
+Fixed format Summary charts were deprecated in v3.6 and replaced by fully configurable, modern looking Overview charts for both Activities and Trends views.
+
+### How can I set fixed limits for y-axis in charts?
+
+User charts, introduced in v3.6, allow to configure the y-axis including format and fixed min/max limits besides the automatic mode which is the only option for legacy charts. See specific information in [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details).
