@@ -118,6 +118,6 @@ This is to simplify the UX and reduce the proliferation of charts. As part of th
 
 Fixed format Summary charts were deprecated in v3.6 and replaced by fully configurable, modern looking Overview charts for both Activities and Trends views.
 
-### How can I set fixed limits for y-axis in charts?
+### How can I set format and limits for y-axis in charts?
 
-User charts, introduced in v3.6, allow to configure the y-axis including format and fixed min/max limits besides the automatic mode which is the only option for legacy charts. See specific information in [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details).
+User charts, introduced in v3.6, allow to configure the y-axis including format and fixed min/max limits, besides the automatic mode which is the only option for legacy charts. See specific information in [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details).
