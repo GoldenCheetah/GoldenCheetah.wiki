@@ -98,7 +98,7 @@
 * [What happened with the chart options (more...) menu in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-the-chart-options-more-menu-in-v36)
 * [What happened with Details and Editor in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-details-and-editor-in-v36)
 * [What happened with Summary Charts in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-summary-charts-in-v36)
-* [How can I set fixed limits for y-axis in charts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#how-can-i-set-fixed-limits-for-y-axis-in-charts)
+* [How can I set format and limits for y-axis in charts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#how-can-i-set-format-and-limits-for-y-axis-in-charts)
 
 ## TRAIN
 
