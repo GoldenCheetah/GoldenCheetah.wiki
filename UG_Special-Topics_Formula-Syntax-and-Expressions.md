@@ -176,7 +176,7 @@ fname {
 }
 ```
 
-And to call the new function, assigning 5 to a:
+And to call the new function, assigning average cadence to c:
 ```
 c <- fname(); # c now contains average cadence
 ```
