@@ -170,14 +170,15 @@ User defined functions can be declared and called, to declare a function:
 
 ```
 fname {
-   # code here
-   5;
+   a <- samples(CADENCE);
+   b <- mean(a);
+   b; # this is the value the function returns, the last expression in the block
 }
 ```
 
 And to call the new function, assigning 5 to a:
 ```
-a <- fname();
+c <- fname(); # c now contains average cadence
 ```
 
 Note the result of a code block is always the numeric value of the last expression evaluated (like lisp).
