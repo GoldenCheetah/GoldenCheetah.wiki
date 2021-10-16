@@ -5,8 +5,8 @@ Menu Bar: Athlete
 
 After creating your first athlete, GoldenCheetah will by default start with opening the last used athlete in a single window. If your are working with multiple athletes - in the same athlete library - you can either
 
-* open the selected athlete in a separate window (or)
-* open the selected athlete as separate "tab" in the same window
+* open the selected athlete in a separate window (deprecated in v3.6)
+* open the selected athlete as separate "tab" in the same window (`Open` in v3.6)
 
 You can see all athletes available in your athlete library when choosing `Open Window` or `Open Tab`. Athletes, which are already opened (either in a separate window, or on a tab) are "light grey" and are not selectable any more. There you can also delete an Athlete and his/her data.
 
