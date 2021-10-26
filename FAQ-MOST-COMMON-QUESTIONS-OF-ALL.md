@@ -63,7 +63,7 @@ When you start GoldenCheetah from the command line you need to pass a parameter 
 $ GoldenCheetah -platform windows:dpiawareness=0
 ```
 
-On Windows 10 some issues remain on Summary chart and  the mini-calendar in Activities view, to solve them, from the context menu on the GoldenCheetah shortcut, select properties and change high DPI settings to Override high DPI scalling / Scaling perfomed by System as shown below:
+On Windows 10 some issues remain on Summary chart, Metric Trends charts in Table Mode and  the mini-calendar in Activities view, to solve them, from the context menu on the GoldenCheetah shortcut, select properties and change high DPI settings to Override high DPI scalling / Scaling perfomed by System as shown below:
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/7e788aa50cef23b5fe16940e19bf3f2515cc4783/doc/wiki/WindowsHighDPISettings.png)
 
