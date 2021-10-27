@@ -36,6 +36,22 @@ and to configure its settings, which can be just to select a couple of metrics o
 
 For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
+## Available Tiles and details:
+
+### Overview: Metric
+
+### Overview: KPI
+
+### Overview: Zones
+
+### Overview: Activities
+
+### Overview: Bests
+
+### Overview: Donut
+
+### Overview: Table
+
 
 ## Metric Trends
 
