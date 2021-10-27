@@ -44,39 +44,39 @@ For details about how to write formulas see [Formula Syntax and Expressions](htt
 
 ### Overview Metric
 
-Metric and Sparkline
+Metric and Sparkline [TODO]
 
 ### Overview Metadata
 
-Metadata and Sparkline
+Metadata and Sparkline [TODO]
 
 ### Overview RPE
 
-RPE Widget
+RPE Widget [TODO]
 
 ### Overview Route
 
-Route Summary
+Route Summary [TODO]
 
 ### Overview KPI
 
-KPI calculation and progress bar
+KPI calculation and progress bar [TODO]
 
 ### Overview Zones
 
-Zone Histogram
+Zone Histogram [TODO]
 
 ### Overview Intervals
 
-Interval Bubble Chart
+Interval Bubble Chart [TODO]
 
 ### Overview PMC
 
-PMC Status Summary
+PMC Status Summary [TODO]
 
 ### Overview Table
 
-Table of data
+Table of data [TODO]
 
 ### Overview User Chart
 
