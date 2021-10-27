@@ -683,8 +683,6 @@ The function ```daterange(start|stop)``` will return the currently selected date
 days <- daterange(stop) - daterange(start);
 ```
 
-__NOTE:__ The season ```All Dates``` is automatically created and ranges from the first to the last activity available.
-
 ### using daterange(...) as a closure
 
 One other use for ```daterange()``` is to set a date range for a specific expression; daterange(start, stop, expression) where ```start``` and ```stop``` are dates.
