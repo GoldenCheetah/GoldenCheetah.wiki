@@ -42,45 +42,43 @@ and its settings, which can be a simple metric or metadata field for some tiles 
 
 For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
-## Available Tiles and details:
-
-### Overview: Metric
+### Overview Metric
 
 Metric and Sparkline
 
-### Overview: Metadata
+### Overview Metadata
 
 Metadata and Sparkline
 
-### Overview: RPE
+### Overview RPE
 
 RPE Widget
 
-### Overview: Route
+### Overview Route
 
 Route Summary
 
-### Overview: KPI
+### Overview KPI
 
 KPI calculation and progress bar
 
-### Overview: Zones
+### Overview Zones
 
 Zone Histogram
 
-### Overview: Intervals
+### Overview Intervals
 
 Interval Bubble Chart
 
-### Overview: PMC
+### Overview PMC
 
 PMC Status Summary
 
-### Overview: Table
+### Overview Table
 
 Table of data
 
-### Overview: User Chart
+### Overview User Chart
 
 User defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 
