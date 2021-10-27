@@ -680,7 +680,7 @@ The function ```daterange(start|stop)``` will return the currently selected date
 
 ```
 # calculate season duration in days
-days <- daterange(stop) - daterange(start);
+days <- daterange(stop) - daterange(start) + 1;
 ```
 
 ### using daterange(...) as a closure
