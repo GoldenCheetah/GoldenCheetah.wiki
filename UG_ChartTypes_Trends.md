@@ -30,12 +30,7 @@ which allows to select the type of tile to add:
 
 ![Overview for Trends - Add Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Trends_Add_Tile.png)
 
-and to configure its settings, which can be just to select a couple of metrics or metadata files or a more complex formula for the KPI tile:
-
-![Overview - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_KPI.png)
-
-For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
-
+and to configure its settings, which can be just to select a couple of metrics or metadata fields or a more complex formula for others s.t. the KPI tile:
 
 ### Overview Metric
 
@@ -43,7 +38,11 @@ Metric and Sparkline [TODO]
 
 ### Overview KPI
 
-KPI calculation and progress bar [TODO]
+KPI calculation and progress bar:
+
+![Overview - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_KPI.png)
+
+For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
 ### Overview Zones
 
