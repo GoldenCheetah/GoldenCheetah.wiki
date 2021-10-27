@@ -39,31 +39,31 @@ For details about how to write formulas see [Formula Syntax and Expressions](htt
 
 ### Overview Metric
 
-Metric and Sparkline
+Metric and Sparkline [TODO]
 
 ### Overview KPI
 
-KPI calculation and progress bar
+KPI calculation and progress bar [TODO]
 
 ### Overview Zones
 
-Zone Histogram
+Zone Histogram [TODO]
 
 ### Overview Activities
 
-Activities Bubble Chart
+Activities Bubble Chart [TODO]
 
 ### Overview Bests
 
-Ranked list of bests
+Ranked list of bests [TODO]
 
 ### Overview Donut
 
-Metric breakdown by category
+Metric breakdown by category [TODO]
 
 ### Overview Table
 
-Table of data
+Table of data [TODO]
 
 ### Overview User Chart
 
