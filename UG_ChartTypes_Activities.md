@@ -62,8 +62,6 @@ For details about how to write formulas see [Formula Syntax and Expressions](htt
 
 ### Overview: Table
 
-### Overview: User Chart
-
 
 ## Activity Summary
 
