@@ -36,37 +36,36 @@ and to configure its settings, which can be just to select a couple of metrics o
 
 For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
-## Available Tiles and details:
 
-### Overview: Metric
+### Overview Metric
 
 Metric and Sparkline
 
-### Overview: KPI
+### Overview KPI
 
 KPI calculation and progress bar
 
-### Overview: Zones
+### Overview Zones
 
 Zone Histogram
 
-### Overview: Activities
+### Overview Activities
 
 Activities Bubble Chart
 
-### Overview: Bests
+### Overview Bests
 
 Ranked list of bests
 
-### Overview: Donut
+### Overview Donut
 
 Metric breakdown by category
 
-### Overview: Table
+### Overview Table
 
 Table of data
 
-### Overview: User Chart
+### Overview User Chart
 
 User defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 
