@@ -40,18 +40,35 @@ For details about how to write formulas see [Formula Syntax and Expressions](htt
 
 ### Overview: Metric
 
+Metric and Sparkline
+
 ### Overview: KPI
+
+KPI calculation and progress bar
 
 ### Overview: Zones
 
+Zone Histogram
+
 ### Overview: Activities
+
+Activities Bubble Chart
 
 ### Overview: Bests
 
+Ranked list of bests
+
 ### Overview: Donut
+
+Metric breakdown by category
 
 ### Overview: Table
 
+Table of data
+
+### Overview: User Chart
+
+User defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 
 ## Metric Trends
 
