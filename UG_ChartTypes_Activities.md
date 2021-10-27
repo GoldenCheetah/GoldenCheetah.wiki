@@ -46,21 +46,43 @@ For details about how to write formulas see [Formula Syntax and Expressions](htt
 
 ### Overview: Metric
 
+Metric and Sparkline
+
 ### Overview: Metadata
+
+Metadata and Sparkline
 
 ### Overview: RPE
 
+RPE Widget
+
 ### Overview: Route
+
+Route Summary
 
 ### Overview: KPI
 
+KPI calculation and progress bar
+
 ### Overview: Zones
+
+Zone Histogram
 
 ### Overview: Intervals
 
+Interval Bubble Chart
+
 ### Overview: PMC
 
+PMC Status Summary
+
 ### Overview: Table
+
+Table of data
+
+### Overview: User Chart
+
+User defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 
 
 ## Activity Summary
