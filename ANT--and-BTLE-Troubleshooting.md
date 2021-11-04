@@ -30,6 +30,8 @@ For the Tacx USB Ant+ Antenna the file name and it's content can be as described
 
 When connecting your smart trainer to GC you should only connect the FE-C channel. No need to select Power and Speed as your trainer already sends this data on the FE-C channel for GoldenCheetah to read.
 
+### Data spikes and dropped connections
+
 In more general terms, signal interference can also provoke unexpected fluctuations, drop to zero and spikes.
 
 To avoid this an extensor cable to put the receiver close to the trainer may be necessary.
