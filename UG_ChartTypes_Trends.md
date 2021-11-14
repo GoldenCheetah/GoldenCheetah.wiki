@@ -271,7 +271,8 @@ _Note: On the 'Activities View' the 'Date Range' parameter are a drop-down list,
 
 ![CP Model](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CriticalMeanMaximal_CP_Model_Extended.jpg)
 
-You can show the theoretical CP curve, based on one of GoldenCheetah's models, by going to the `CP Model` tab in the configuration, selecting one of the available models and either using the default parameters (of the model) or adjusting them to your needs.
+You can show the theoretical CP curve, based on one of GoldenCheetah's models, by going to the `CP Model` tab in the configuration, selecting one of the available models and either using the default parameters (of the model) or adjusting them to your needs.\
+___Note:___ to use the Extended model you need some activities longer than 1hr to fit the model.
 
 ## Distribution
 
