@@ -4,6 +4,10 @@
 
 Most common questions are answered in the FAQ, it is organised by topic.
 
+## [Troubleshooting issues](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#troubleshooting)
+
+Some advice and fixes for troubleshooting issues related to your PC or Network configuration.
+
 ## [User's Guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide) 
   
   * [Site Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map)
