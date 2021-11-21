@@ -4,7 +4,7 @@
 
 Most common questions are answered in the FAQ, it is organised by topic.
 
-## [Troubleshooting issues](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#troubleshooting)
+### [Troubleshooting issues](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#troubleshooting)
 
 Some advice and fixes for troubleshooting issues related to your PC or Network configuration.
 
