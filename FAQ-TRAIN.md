@@ -100,7 +100,7 @@ Using Windows or Linux v3.5 or newer builds, or macOS v3.6 builds, you can use `
 
 If you have a videosync file (currently rlv, tts and JSON formats are supported, tts and JSON are new to v3.6), you can import and select it on the left sidebar so the video is reproduced in sync with your trainer speed making the experience much more realistic, specially for slope/distance workouts.
 
-The setting `Training > Preferences > Use Simulated Speed in Slope Mode` enables a full bike riding simulation to compute speed based on power, terrain, bike and rider characteristics to use instead of the measured speed which may not consider all this factors. The parameters can be seen and modified in `Training > Virtual Bicycle Specifications`.
+The setting `Training > Preferences > Use Simulated Speed` enables a full bike riding simulation to compute speed based on power, terrain, bike and rider characteristics to use instead of the measured speed which may not consider all this factors. The parameters can be seen and modified in `Training > Virtual Bicycle Specifications`.
 
 A good source of free synchronized videos to start with is: [http://rlv-alucard.de/](http://rlv-alucard.de/)
 
@@ -128,7 +128,7 @@ Rotational Inertia Field: Trainer inertia will be modelled if you provide a valu
 
 v3.5 includes instant virtual speed estimated from power, slope and weight courtesy of Tom Compton ([analyticcycling.com](analyticcycling.com)), this data field can be used in a similar way to measured speed in real time dials and charts. This value is the speed at which power and resistance are equal, and is the upper bound on speed in current state, without regard to acceleration.
 
-v3.6 adds fully parameterized, energy based, virtual bicycle simulation in slope mode and erg mode. This feature can be enabled in `Options > Training > Preferences > Simulate Speed from Power` to have a more realistic speed and distance virtual ride experience. Parameters for the simulation model are found at `Options > Training > Virtual Bicycle specifications`.
+v3.6 adds fully parameterized, energy based, virtual bicycle simulation in slope and erg mode. This feature is enabled by default for new users and it can be enabled/disabled in `Options > Training > Preferences > Simulate Speed from Power` to have a more realistic speed and distance virtual ride experience. Parameters for the simulation model are found at `Options > Training > Virtual Bicycle specifications`.
 
 ### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
 
