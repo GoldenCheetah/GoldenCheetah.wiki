@@ -100,7 +100,7 @@ Using Windows or Linux v3.5 or newer builds, or macOS v3.6 builds, you can use `
 
 If you have a videosync file (currently rlv, tts and JSON formats are supported, tts and JSON are new to v3.6), you can import and select it on the left sidebar so the video is reproduced in sync with your trainer speed making the experience much more realistic, specially for slope/distance workouts.
 
-The setting `Training > Preferences > Use Simulated Speed` enables a full bike riding simulation to compute speed based on power, terrain, bike and rider characteristics to use instead of the measured speed which may not consider all this factors. The parameters can be seen and modified in `Training > Virtual Bicycle Specifications`.
+The setting `Training > Preferences > Simulate Speed from Power` enables a full bike riding simulation to compute speed based on power, terrain, bike and rider characteristics instead of the measured speed, which may not consider all this factors. The parameters can be seen and modified in `Training > Virtual Bicycle Specifications`.
 
 A good source of free synchronized videos to start with is: [http://rlv-alucard.de/](http://rlv-alucard.de/)
 
