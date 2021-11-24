@@ -66,6 +66,8 @@ Train View preferences include:
 
 `Play sound before new lap` a sound is played 3 seconds before the end of the current lap/before start of the next one.
 
+`Start Countdown` if grater than 0, the countdown will be displayed in notifications panel after start, and workout will begin when it reaches 0.
+
 ## Remote Controls
 
 This tab allows to define mappings for the remote control supported commands.
