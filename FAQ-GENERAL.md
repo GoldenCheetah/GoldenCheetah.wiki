@@ -68,7 +68,7 @@ We use Github issues to record bugs and feature requests. You will need to creat
 account on github and then post a new request or bug at
 <http://www.github.com/GoldenCheetah/GoldenCheetah/issues>.
 
-We have users forum and developers forum on Google Groups for Technical support and questions. If a feature doesn’t seem to work according to your expectations, or you have problems specific to your system, devices or configuration, please use the corresponding forum, a GitHub issue can be created later, when/if bugs are confirmed.
+We have users forum and developers forum on Google Groups for technical support and questions. If a feature doesn’t seem to work according to your expectations, or you have problems specific to your system, devices or configuration, please use the corresponding forum, a GitHub issue can be created later, when/if bugs are confirmed.
 
 
 ### How can I contribute?
