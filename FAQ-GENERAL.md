@@ -53,6 +53,7 @@ The GoldenCheetah source code is hosted on github and can be cloned using the fo
 
 While the majority of features in GoldenCheetah are cycling-related, since v3.2, the application has support for tracking running and swimming performance: Pace Zones, aerobic decoupling, GOVSS, SwimScore, xPace, etc. See the [FAQ on Running & Swimming](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING)
 
+
 ### Is there a mailing list?
 
 The mailing list for GoldenCheetah users is maintained via Google Groups at
@@ -61,14 +62,13 @@ make is moderated and may take a while to appear. Once your first post is made y
 make future posts without moderation.
 
 
-
 ### How do I report a bug or request a new feature?
 
 We use Github issues to record bugs and feature requests. You will need to create an
 account on github and then post a new request or bug at
 <http://www.github.com/GoldenCheetah/GoldenCheetah/issues>.
 
-We have users forum and developers forum on Google Groups for technical support and questions. If a feature doesn’t seem to work according to your expectations, or you have problems specific to your system, devices or configuration, please use the corresponding forum, a GitHub issue can be created later, when/if bugs are confirmed.
+We have a [users forum](https://groups.google.com/g/golden-cheetah-users) and a [developers forum](https://groups.google.com/g/golden-cheetah-developers) on Google Groups for technical support and questions. If a feature doesn’t seem to work according to your expectations, or you have problems specific to your system, devices or configuration, please use the corresponding forum, a GitHub issue can be created later, when/if bugs are confirmed.
 
 
 ### How can I contribute?
