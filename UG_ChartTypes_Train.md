@@ -62,6 +62,9 @@ Once the workout is started additional curves are displayed showing Power, W'bal
 
 ![Workout Editor](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Workout_Editor.png)
 
+___Note:___ Workout editor is specific for erg mode workouts and it doesn’t support slope mode simulation rides, use  
+ [Workout](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout) instead.
+
 ## Live Map
 
 New in v3.6, when the currently selected workout contains the full 3D coordinates of the ride, not only the elevation as a function of the distance.
