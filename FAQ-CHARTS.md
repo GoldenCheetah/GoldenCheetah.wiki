@@ -116,7 +116,7 @@ This is to simplify the UX and reduce the proliferation of charts. As part of th
 
 ### What happened with Summary Charts in v3.6?
 
-Fixed format Summary charts were deprecated in v3.6 and replaced by fully configurable, modern looking Overview charts for both Activities and Trends views.
+Fixed format Summary charts were deprecated in v3.6 and replaced by fully configurable and modern looking Overview charts, for both Activities and Trends views.
 
 ### How can I set format and limits for y-axis in charts?
 
