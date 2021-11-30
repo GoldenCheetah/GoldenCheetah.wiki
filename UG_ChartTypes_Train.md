@@ -54,7 +54,7 @@ The layout of the overlay meters is defined in file video-layout.xml within the 
 
 The workout editor chart allows the user to interactively define a new ergometer mode workout or to change an existing one, in graphical mode by click and drag, and using text mode qwkcode. To display and edit the text representation click the Properties button, for a detailed description see: [qwkcode syntax](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_qwkcode_syntax).
 
-The workout can be scaled using the mouse wheel, and used for the current training session, but can also be saved to a file in one of the supported formats to be reused later. There is a video tutorial available in the main site.
+The workout can be scaled using the mouse wheel (while holding Ctrl key in v3.6), and used for the current training session, but can also be saved to a file in one of the supported formats to be reused later. There is a video tutorial available in the main site.
 
 This chart adapts its display according to the space available, for example some characteristics s.t. Power Zone colored limits and the ability to select points, are available only when there is enough space. So, if you don't see a feature like that in your configuration, you may need to make the chart bigger.
 
