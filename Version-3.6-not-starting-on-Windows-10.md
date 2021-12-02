@@ -9,7 +9,7 @@ Some users are reporting problems with v3.6 build not starting on Windows 10, to
 For other startup issues it can be useful to run GoldenCheetah from the command line in debug mode:
 
 ```
-> cd "\Program Files\GoldenCheeth"
+> cd "\Program Files\GoldenCheetah"
 > GoldenCheetah --debug
 ```
 
