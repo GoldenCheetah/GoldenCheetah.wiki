@@ -152,3 +152,4 @@
 * [[GoldenCheeetah locked in Full Screen mode and menus don't work]]
 * [[GoldenCheetah crashes on exit or when saving files]]
 * [[Windows font rendering issues]]
+* [[Graphics are slow on my laptop]]
