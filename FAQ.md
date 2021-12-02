@@ -138,18 +138,25 @@
 
 ## Troubleshooting
 
+### Startup or Crashing
 * [[Version 3.6 not starting on Windows 10]]
-* [Network connectivity issues on Windows 10 for eg. Strava, Todays Plan](Windows-10-Connectivity-Issues)
 * [Possible Startup crashes due to incompatible versions of R or Python](Disable-R-Or-Python)
 * [3.2 Folder Structure Upgrade reports Errors - what to do now?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide)
-* [VLC Video Playback Doesn't Work](https://github.com/GoldenCheetah/GoldenCheetah/wiki/VLC-Troubleshooting)
-* [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
-* [Dialog buttons don't react on KDE, due to automatic shortcut injection. Here is a workaround.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Working-around-KDE-shortcut-injection)
-* [Severe Performance Issues](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Severe-Performance-Issues)
-* [Powertap and Joule usb permissions on linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Powertap-and-Joule-usb-permissions-on-linux)
-* [GoldenCheetah memory consumption and recommendations](https://github.com/GoldenCheetah/GoldenCheetah/wiki/GoldenCheetah-memory-consumption-and-recommendations)
-* [[SSL problems in some Linux distributions]]
-* [[GoldenCheeetah locked in Full Screen mode and menus don't work]]
 * [[GoldenCheetah crashes on exit or when saving files]]
+
+### Graphics and Video
+* [VLC Video Playback Doesn't Work](https://github.com/GoldenCheetah/GoldenCheetah/wiki/VLC-Troubleshooting)
+* [Dialog buttons don't react on KDE, due to automatic shortcut injection. Here is a workaround.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Working-around-KDE-shortcut-injection)
+* [[GoldenCheeetah locked in Full Screen mode and menus don't work]]
 * [[Windows font rendering issues]]
 * [[Graphics are slow on my laptop]]
+
+### Performance
+* [Severe Performance Issues](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Severe-Performance-Issues)
+* [GoldenCheetah memory consumption and recommendations](https://github.com/GoldenCheetah/GoldenCheetah/wiki/GoldenCheetah-memory-consumption-and-recommendations)
+
+### Networking and Devices
+* [Network connectivity issues on Windows 10 for eg. Strava, Todays Plan](Windows-10-Connectivity-Issues)
+* [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
+* [Powertap and Joule usb permissions on linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Powertap-and-Joule-usb-permissions-on-linux)
+* [[SSL problems in some Linux distributions]]
