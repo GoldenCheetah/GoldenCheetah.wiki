@@ -14,3 +14,5 @@ On top of this memory is consumed and kept:
 3. aggregated meanmax curves for every date range defined in Trends view
 
 We would heartily recommend getting a SSD and replacing any old HD, and 8GB ram is pretty much the minimum for anyone these days and will be just fine unless you have > 1000 activities in your history.
+
+We also strongly recommend a dedicated GPU such as NVidia or AMD to improve overall graphics rendering and performance, on board or software graphics are generally underpowered for the more complex charts in GoldenCheetah.
