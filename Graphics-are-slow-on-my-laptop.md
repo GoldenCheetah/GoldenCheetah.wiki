@@ -2,7 +2,7 @@ Modern laptops can often have multiple graphics adapters in hardware.
 
 For many desktop applications the onboard INTEL graphics will be adequate and represent an optimal choice between battery life and performance.
 
-However, GoldenCheetah uses more advanced graphics capabilities to support charting and interactive user interfaces and the onboard graphics generally provide a sub-optimal user experience. These advanced hardware features are typically described as ```3D acceleration``` or ```OpenGL``.
+However, GoldenCheetah uses more advanced graphics capabilities to support charting and interactive user interfaces and the onboard graphics generally provide a sub-optimal user experience. These advanced hardware features are typically described as ```3D acceleration``` or ```OpenGL```.
 
 # Windows
 
