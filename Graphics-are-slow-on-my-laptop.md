@@ -18,3 +18,4 @@ In Windows 10 it is now possible to select which adapter to use on a program by 
 
 # MacOS
 
+If you are using a modern Macbook laptop you will have multiple GPUs available to use for GoldenCheetah. Apple have helpfully documented how to check for this and then configure which is used, see [this Apple KnowledgeBase article for more information](https://support.apple.com/en-gb/HT202053)
