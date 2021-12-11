@@ -1,3 +1,45 @@
+# Contents
+
+Below you will find details of each of the GC functions available to use within the Python chart.
+
+__[Basics](#basics)__
+* GC.version() to get a version string
+* GC.build() to get a build number
+* GC.webpage(filename) to set the webpage
+
+__[Athlete](#athlete)__
+* GC.athlete() to get the athlete details
+* GC.athleteZones(date=0, sport="") to get zone config
+
+__[Activity](#activity)__
+* GC.activities(filter="") to get a list of activities (as dates)
+* GC.activity(activity=None) to get the activity data
+* GC.series(type, activity=None) to get an individual series data
+* GC.activityWbal(activity=None) to get wbal series data
+* GC.xdataNames(name="", activity=None) to get activity xdata series names
+* GC.xdataSeries(name, series, activity=None) to get activity xdata series in its own sampling interval
+* GC.xdata(name, series, join="repeat", activity=None) to get interpolated activity xdata series
+* GC.activityMetrics(compare=False) to get the activity metrics and metadata
+* GC.activityMeanmax(compare=False) to get mean maximals for all activity data
+* GC.activityIntervals(type="", activity=None) to get information about activity intervals
+
+__[Trends](#trends)__
+* GC.season(all=False, compare=False) to get season details
+* GC.seasonMetrics(all=False, filter="", compare=False) to get season metrics
+* GC.seasonMeanmax(all=False, filter="", compare=False) to get best mean maximals for a season
+* GC.seasonPeaks(all=False, filter="", compare=False, series, duration) to get activity peaks for a given series and duration 
+* GC.seasonPmc(all=False, metric="TSS") to get PMC data for any given metric
+* GC.seasonIntervals(type="", compare=False) to get metrics for all intervals
+* GC.seasonMeasures(all=False, group="Body") to get Daily measures (Body and Hrv available for v3.5)
+
+__[Charts](#charts)__
+* GC.setChart(...) to setup chart basics
+* GC.addCurve(...) to add a curve to the chart
+* GC.setAxis(...) to control axis settings
+* GC.annotate(...) to add an annotation to the chart
+* An interactive chart example with Code
+
+
 # Working with Python
 
 ___New in v3.6:___ GoldenCheetah v3.6 builds include Python 3.7, with required and recommended modules pre-installed, to allow easier access to curated Python charts on CloudDB for non-technical users. To use it check `Enable Python` and left `Python Home` empty in options, restart GC after Python config change. For advanced users, willing to install additional packages, a separate Python installation is recommended, as documented below.
@@ -125,47 +167,6 @@ There are no limitations on the python modules or language features that you can
 
 In the current release we do not support use of the ```IPython``` package. Importing ```IPython``` and running ```embed()``` in a Python chart console (or script) will hang ```GoldenCheetah```. We will be supporting ```Jupyter Notebooks``` in releases after version 3.5 of ```GoldenCheetah``` and are looking at this actively.
  
-# Contents
-
-Below you will find details of each of the GC functions available to use within the Python chart.
-
-__[Basics](#basics)__
-* GC.version() to get a version string
-* GC.build() to get a build number
-* GC.webpage(filename) to set the webpage
-
-__[Athlete](#athlete)__
-* GC.athlete() to get the athlete details
-* GC.athleteZones(date=0, sport="") to get zone config
-
-__[Activity](#activity)__
-* GC.activities(filter="") to get a list of activities (as dates)
-* GC.activity(activity=None) to get the activity data
-* GC.series(type, activity=None) to get an individual series data
-* GC.activityWbal(activity=None) to get wbal series data
-* GC.xdataNames(name="", activity=None) to get activity xdata series names
-* GC.xdataSeries(name, series, activity=None) to get activity xdata series in its own sampling interval
-* GC.xdata(name, series, join="repeat", activity=None) to get interpolated activity xdata series
-* GC.activityMetrics(compare=False) to get the activity metrics and metadata
-* GC.activityMeanmax(compare=False) to get mean maximals for all activity data
-* GC.activityIntervals(type="", activity=None) to get information about activity intervals
-
-__[Trends](#trends)__
-* GC.season(all=False, compare=False) to get season details
-* GC.seasonMetrics(all=False, filter="", compare=False) to get season metrics
-* GC.seasonMeanmax(all=False, filter="", compare=False) to get best mean maximals for a season
-* GC.seasonPeaks(all=False, filter="", compare=False, series, duration) to get activity peaks for a given series and duration 
-* GC.seasonPmc(all=False, metric="TSS") to get PMC data for any given metric
-* GC.seasonIntervals(type="", compare=False) to get metrics for all intervals
-* GC.seasonMeasures(all=False, group="Body") to get Daily measures (Body and Hrv available for v3.5)
-
-__[Charts](#charts)__
-* GC.setChart(...) to setup chart basics
-* GC.addCurve(...) to add a curve to the chart
-* GC.setAxis(...) to control axis settings
-* GC.annotate(...) to add an annotation to the chart
-* An interactive chart example with Code
-
 # Basics
 
 All methods to access and work with GC objects and data within a Python chart are prefixed with "GC." this is to ensure there is no namespace clash with other packages you may have installed. There are a number of methods available as listed below.
