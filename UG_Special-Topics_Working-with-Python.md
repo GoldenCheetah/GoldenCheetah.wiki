@@ -1214,9 +1214,50 @@ GC.annotate(type, series, strings)
 
 TODO
 
-## Example:
+## Example Python Chart
 
-TODO
+A scatter chart, showing power and heartrate compared to cadence, side by side as an interactive chart.
 
+![Python Chart Example](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Python%20Scatrter%20Chart.png)
+
+The code:
+```
+## Retrieve power and cadence
+xx = GC.series(GC.SERIES_CAD)
+
+
+## using qt charts
+GC.setChart(title="", 
+            type=GC.CHART_SCATTER,
+            orientation=GC_HORIZONTAL,
+            legpos=GC_ALIGN_TOP,
+            stack=True,
+            animate=False);
+
+yy = GC.series(GC.SERIES_WATTS)
+GC.addCurve(name="Power",x=xx,y=yy,
+            size=15, color="orange",
+            line=0, opacity=65, opengl=False,
+            xaxis="Cadence", yaxis="Watts")
+
+
+yy = GC.series(GC.SERIES_HR)
+GC.addCurve(name="Heartrate",x=xx,y=yy,
+            size=15, color="red",
+            line=0,opacity=65, opengl=False,
+            xaxis="Cadence", yaxis="BPM")
+
+#yy = GC.series(GC.SERIES_KPH)
+#GC.addCurve(name="Speed",x=xx,y=yy,
+#            size=15, color="green",
+#            opacity=65, opengl=False,
+#            xaxis="Cadence", yaxis="KPH")
+
+#GC.setAxis("KPH",min=1,max=50)
+GC.setAxis("Watts",min=1,max=800)
+GC.setAxis("Cadence", min=1, max=120)
+GC.setAxis("BPM",min=100,max=200)
+GC.setAxis("Cad", min=1, max=160)
+```
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
