@@ -164,6 +164,7 @@ __[Charts](#charts)__
 * GC.addCurve(...) to add a curve to the chart
 * GC.setAxis(...) to control axis settings
 * GC.annotate(...) to add an annotation to the chart
+* An interactive chart example with Code
 
 # Basics
 
