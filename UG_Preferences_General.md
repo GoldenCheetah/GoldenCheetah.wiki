@@ -1,4 +1,4 @@
-Preferences: General (Version 3.2)
+Preferences: General
 ***
 
 _Select:_ `Menu Bar -> Tools -> Options...` to get to the 'Options' Popup.
@@ -21,7 +21,7 @@ _Note: A recommendation is NOT too use any of such smart-recording features. Con
 
 * `Athlete Library` - see detailed description here: [Setting the athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library)
 
-* `Workout Library` - Directory to store the 'Train' view related files,... 
+* `Workout Library` - Directory to store the 'Train' view related files, moved to `Training > Preferences` in v3.6
 
 BACK: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
 
