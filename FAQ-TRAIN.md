@@ -108,7 +108,7 @@ Video Overlay widgets are enabled by default on Windows and Linux (not macOS sup
 
 ![Train Video with Overlay Widgets](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/14e6fd53932eb33aea73504ec5ec7ca7dfb00296/doc/wiki/TrainVideoOverlays.jpg)
 
-The file `config/video-layout.xml` holds the widget configuration, if you have an old version it can be removed and a new one will be created on the next start. If you don't want these widgets just delete the file contents, the presence of an empty file remove the widgets on the next start.
+The file `config/video-layout.xml` in athlete directory holds the widget configuration, if you have an old version it can be removed and a new one will be created on the next start. If you don't want these widgets just delete the file contents, the presence of an empty file remove the widgets on the next start.
 
 __New in v3.6__: Video Player chart options allows to select between several pre-configured layouts s.t. Graphical Meters, Graphical Meters with Live Map, Text Meters and No Meters. The `Reset Meters layout to default` button allows to replace this config with the latest included with the program.
 
