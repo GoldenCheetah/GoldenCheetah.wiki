@@ -1226,7 +1226,7 @@ Example, fitting the __Morton 3 parameter critical power model__ in a chart:
         if (fit[0] <> 0) { 
             annotate(label, "CP", round(cp));
             annotate(label, "W'", round(W));
-            annotate(label, "CV=", round(fit[2]*100)/100, "%");
+            annotate(label, "CV=", round(fit[2],2), "%");
 
             # generate prediction curve based on estimates
             yy <- sapply(secs, (W / (x - (W/(cp-pmax)))) + cp); 
@@ -1266,7 +1266,7 @@ For example the __Omni-domain power duration model__ fit looks like this, note t
         if (fit[0] <> 0) { 
             annotate(label, "CP", round(cp));
             annotate(label, "W'", round(W));
-            annotate(label, "CV=", round(fit[2]*100)/100, "%");
+            annotate(label, "CV=", round(fit[2],2), "%");
             yy <- sapply(secs, W/x*(1-exp(-x/(W/(pmax-cp)))) + cp - 
                                a*(log(x/1800))*(bool(x>1800))); 
         }
@@ -1901,7 +1901,7 @@ if (fit[0] <> 0) {
 
     annotate(label, "CP", round(cp));
     annotate(label, "W'", round(W));
-    annotate(label, "CV=", round(fit[2]*100)/100, "%");
+    annotate(label, "CV=", round(fit[2],2), "%");
 
     # general model prediction using parameter estimates
     yy <- sapply(secs, (W / (x - (W/(cp-pmax)))) + cp); 
@@ -2237,9 +2237,9 @@ a<- rev(c(1,2,3,4));
 # a now contains [ 4, 3, 2, 1 ]
 ```
 
-### round(v)
+### round(v) or round(v, dp)
 
-Returns v rounded to the nearest integer. See also: ```ceil()``` and ```floor()```. 
+Returns v rounded to the nearest integer, or if decimal places are passed will round to that precision. See also: ```ceil()``` and ```floor()```. 
 
 ### rr(expression)
 
