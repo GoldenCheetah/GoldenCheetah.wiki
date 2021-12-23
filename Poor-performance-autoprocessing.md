@@ -1,0 +1,5 @@
+GoldenCheetah allows you to configure data processing functions to run when a ride file is imported or saved. Many of these autoprocessing functions may take some time to run, especially if they involve calling cloud services (e.g. fix elevation).
+
+If you are experiencing poor performance during file operations or metric refreshes you should check which data processors you have enabled. If you have not run GoldenCheetah in a while you may not remember enabling them.
+
+To check you should go to preferences > data > processing and disable any that are no longer required.
