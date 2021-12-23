@@ -2,6 +2,6 @@ GoldenCheetah allows you to configure data processing functions to run when a ri
 
 If you are experiencing poor performance during file operations or metric refreshes you should check which data processors you have enabled. If you have not run GoldenCheetah in a while you may not remember enabling them.
 
-To check you should go to preferences > data > processing and disable any that are no longer required.
+To check click options in the sidebar > data fields > processing and disable any that are no longer required.
 
 For more information [see the wiki page regarding data processing](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing).
