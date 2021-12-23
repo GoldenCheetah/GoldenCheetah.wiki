@@ -157,6 +157,7 @@ For the most part GoldenCheetah will just work. The majority of users will not e
 * [Severe Performance Issues](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Severe-Performance-Issues)
 * [GoldenCheetah memory consumption and recommendations](https://github.com/GoldenCheetah/GoldenCheetah/wiki/GoldenCheetah-memory-consumption-and-recommendations)
 * [Poor performance after adding custom metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics#poor-performance-using-the-sample-function)
+* [Poor performance autoprocessing](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics#poor-performance-autoprocessing)
 
 ### Networking and Devices
 * [Network connectivity issues on Windows 10 for eg. Strava, Todays Plan](Windows-10-Connectivity-Issues)
