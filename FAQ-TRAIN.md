@@ -20,6 +20,8 @@ There is no explicit "pairing" step for BTLE sensors, the Add Device Wizard just
 
 ![Bluetooth 4.0 Sensors](https://github.com/GoldenCheetah/GoldenCheetah/blob/d881a2b3be87beae91347f02bb70a63ba12cf9ec/doc/wiki/AddDeviceWizardBT40Pair.png)
 
+Only one sensor if each type is supported and there is no way to prioritize sensor pairing, so you must be careful to disable unwanted sensors.
+
 Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder. Starting GC with —debug command line parameter will display additional information to the launching console.
 
 See [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting) for additional information.
