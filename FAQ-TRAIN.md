@@ -57,7 +57,7 @@ If your keyboard has multimedia keys, some of these can be used to control the T
 * Key + = increase load by 5w or gradient by 0.1% in manual mode, +5% in a workout
 * Key - = decrease load by 5w or gradient by 0.1% in manual mode, -5% in a workout
 
-New in v3.6 is the possibility to use Escape to end the training session and Space to pause and continue.
+___New in v3.6___ is the possibility to use `Escape` to end the training session, and `Space` to pause and continue.
 
 ### Can I use the Computrainer controller buttons during a workout?
 
