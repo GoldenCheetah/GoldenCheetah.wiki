@@ -68,6 +68,8 @@ Train View preferences include:
 
 `Start Countdown` if grater than 0, the countdown will be displayed in notifications panel after start, and workout will begin when it reaches 0.
 
+`Auto-hide bottom bar in Train View` automatically hides the training control bar when the session starts to maximize vertical screen space for video and/or charts, and restores it when the session is stopped (Escape key, stop media key or remote control can be used for that purpose).
+
 ## Remote Controls
 
 This tab allows to define mappings for the remote control supported commands.
