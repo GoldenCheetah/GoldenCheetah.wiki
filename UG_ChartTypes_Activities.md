@@ -190,6 +190,7 @@ If you are new to GoldenCheetah, there is a tutorial from version 2.0 which may 
   * 'Out of bounds value' - either latitude or longitude have invalid values 
   * 'Non-zero torque but zero cadence' - like the description says
   * 'Data spike candidate' - uses the 'Fix Power Spikes...' analysis and configuration settings to find power data spikes
+  * 'Speed inconsistent with Distance/Time' - this warning means speed doesn't match the change of distance for the sample and this can provoke inconsistencies in speed/pace metrics, s.t. average speed/pace being different from peak speed/pace for the same interval duration. It can be fixed using Fix Speed from Distance with Moving Average seconds set to recording interval.
 
 'Anomalies' are listed in a 'Dialog box' - "Mouse-Click" on a text line in the dialog box, moves the data view to the specific anomaly in the editor data list.
 
