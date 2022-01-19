@@ -182,7 +182,7 @@ If you are new to GoldenCheetah, there is a tutorial from version 2.0 which may 
 * `Redo` - if active, you have been 'Undo'ing changes before - they can be re-applied be 'Redo'
 * `Find` - opens a 'Search' dialog box - which allows to find specific values or value ranges in the series data - you can define search rules, the values to search and the data series to search in. As a result you get a list of search hits in the dialog box and the values fulfilling the search criteria are marked (with a different background color) in the 'Editor' data list. "Mouse-Click" on a result line in the dialog box, moves the data view to the specific search hit.
 * `Anomalies` - when choosing, GoldenCheetah does a number consistency analysis on the available data points / data series. The analysis performed and their messages are:
-  * 'Invalid recording gap' - there is a gap in recording of more than 1 second (gap)
+  * 'Invalid recording gap' - there are missing samples, dependant on the recording interval. See below.
   * 'Distance goes backwards' - like the description says
   * 'Suspiciously high cadence' - cadence detected is above 150
   * 'Suspiciously high heartrate' - heart rate detected is above 200
@@ -193,6 +193,8 @@ If you are new to GoldenCheetah, there is a tutorial from version 2.0 which may 
   * 'Speed inconsistent with Distance/Time' - this warning means speed doesn't match the change of distance for the sample, and this can provoke inconsistencies in speed/pace metrics, s.t. average speed/pace being different from peak speed/pace for the same interval duration. It can be ignored if you are not interested in the possible anomalies, or fixed using Fix Speed from Distance with Moving Average seconds set to recording interval.
 
 'Anomalies' are listed in a 'Dialog box' - "Mouse-Click" on a text line in the dialog box, moves the data view to the specific anomaly in the editor data list.
+
+Missing samples or gaps in recording will generally lead to metrics that are misleading. We strongly recommend you do not use Garmin Smart Recording on Garmin devices, but if you do please set the Garmin Smart Recording preference to remove these gaps. If they are due to automatic pausing (e.g. at traffic stops) we would suggest you disable this feature or use the tool 'Fix Gaps in Recording' to remove them.
 
 ## First Column - Context Menu
 
