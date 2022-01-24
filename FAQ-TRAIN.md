@@ -81,7 +81,7 @@ There is an Android App useful for phones with ANT+ support: https://github.com/
 
 A more general alternative is to use a remote control application in your phone, a user has reported good results with the free version of [Unified Remote](https://www.unifiedremote.com/), for example.
 
-### Which workout formats are supported to controls smart trainers?
+### Which workout formats are supported to control smart trainers?
 
 GoldenCheetah Train can control smart trainers in 2 modes: ergometer and simulation.
 
