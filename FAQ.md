@@ -109,7 +109,7 @@
 * [Can I use the keyboard to control the Train session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-use-the-keyboard-to-control-the-train-session)
 * [Can I use the Computrainer controller buttons during a workout?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-use-the-computrainer-controller-buttons-during-a-workout)
 * [How can I have remote control of the Train session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-have-remote-control-of-the-train-session)
-* [Which workout formats are supported to controls smart trainers?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#which-workout-formats-are-supported-to-controls-smart-trainers)
+* [Which workout formats are supported to control smart trainers?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#which-workout-formats-are-supported-to-controls-smart-trainers)
 * [How can I have synchronized Video in my training session?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-have-synchronized-video-in-my-training-session)
 * [How can I train with power using a dumb trainer without a Power Meter?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-train-with-power-using-a-dumb-trainer-without-a-power-meter)
 * [How can I have virtual or simulated speed and distance?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-have-virtual-or-simulated-speed-and-distance)
