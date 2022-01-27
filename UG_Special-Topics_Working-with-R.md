@@ -1041,6 +1041,8 @@ e.g. Mean-max for an activity:
 
 Information for the intervals of the requested type (all by default) in activity (current by default) is returned as a data.frame with columns for name, type, start/stop in seconds, color, selected and all the interval metrics.
 
+___New in v3.6___ GC.intervalType(type=1) return the localized interval type description to allow language independent filtering of intervals.
+
 The following example uses this information to plot power/cadence in the current activity, but only for the samples corresponding to the intervals selected in the side bar:
 
 ```
@@ -1497,6 +1499,8 @@ In addition to the metrics each row also contains the interval type and the inte
 * SEGMENTS - a segment found that represents a specific route using GPS
 * CLIMBING - an ascent that was automatically marked
 * EFFORTS - an automatically detected maximal effort
+
+___New in v3.6___ GC.intervalType(type=1) return the localized interval type description to allow language independent filtering of intervals.
 
 ### GC.season.measures(all=FALSE, group="Body")
 
