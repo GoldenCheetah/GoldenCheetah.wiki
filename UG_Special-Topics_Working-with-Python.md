@@ -590,6 +590,8 @@ The values are arrays with an entry for each interval, for example:
 
 The "selected" array indicates which intervals are selected on the side bar, start/stop are the seconds from the start of the activity delimiting the interval which can be used to access sample data corresponding to the intervals.
 
+___New in v3.6___ GC.intervalType(type=1) return the localized interval type description to allow language independent filtering of intervals.
+
 For example the following script will plot power vs cadence -similar to the initial example- but only for the samples corresponding to the selected intervals:
 
 ```
@@ -802,7 +804,6 @@ else:
 # Load the webpage
 GC.webpage(temp_file.name)
 ```
-
 
 # Trends
 
@@ -1030,6 +1031,8 @@ In addition to the metrics each row also contains the interval type and the inte
 * SEGMENTS - a segment found that represents a specific route using GPS
 * CLIMBING - an ascent that was automatically marked
 * EFFORTS - an automatically detected maximal effort
+
+___New in v3.6___ GC.intervalType(type=1) return the localized interval type description to allow language independent filtering of intervals.
 
 ### GC.seasonMeasures(all=False, group="Body")
 
