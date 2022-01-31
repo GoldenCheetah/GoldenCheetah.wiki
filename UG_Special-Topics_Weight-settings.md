@@ -9,9 +9,7 @@ If 'Weight' is not listed then you will need to add this to the 'Workout' tab - 
 
 * You can Manage Weight and other Body Measures in a time dependent way manually, download them from online services s.t. Withings web site and import from CSV files.
 
-To download Body Measurements from online sites the first step is to authorize via `Share->Add Account...->Measurements->Service Name`, there you can also opt for automatic download at startup.
-
-Download can also be performed manually via the menu option `'Share->Get Body Measurements...'`:
+To download Body Measurements from online sites the first step is to authorize via `Share->Add Account...->Measurements->Service Name`, then download can be performed manually via the menu option `'Share->Get Body Measurements...'`:
 
 ![Body Measurements Download](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/BodyMeasurementsDownload.png)
 
