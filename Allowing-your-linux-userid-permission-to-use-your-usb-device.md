@@ -16,6 +16,6 @@ What you need to do is make your login userid part of the group associated with 
 
 For this case, we add the group _dialout_ to our userid _user_ using the _usermod_ command. This command requires root privileges to run.
 
-`[user@machine ~]$ sudo usermod -a -G dialout user`
+`[user@machine ~]$ sudo usermod -a -G dialout $(whoami)`
 
 You will need to log out then log back in and now you should have access to the device.
