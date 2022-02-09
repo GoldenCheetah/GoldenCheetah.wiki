@@ -19,3 +19,5 @@ For this case, we add the group _dialout_ to our userid _user_ using the _usermo
 `[user@machine ~]$ sudo usermod -a -G dialout $(whoami)`
 
 You will need to log out then log back in and now you should have access to the device.
+
+Some devices (i.e. Computrainer) will still need to be added by manually selecting /dev/ttyUSB0 when adding a device in GoldenCheetah since they won't be detected with the automatic search.
