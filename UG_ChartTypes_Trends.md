@@ -136,6 +136,8 @@ Metrics are computed for each activity and their aggregation method and properti
 
 The value will be zero if no activities are included in the aggregation period (Day/Week/Month/Year).
 
+Currently a metric can be used only once in a chart, if you want to plot the same metric using different filters -for example to have separate curves by sport- use a formula containing just the metric name.
+
 For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#curve-settings)
 
 #### Curves - Details - Best
