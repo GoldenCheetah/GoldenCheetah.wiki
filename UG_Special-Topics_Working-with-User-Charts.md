@@ -205,7 +205,7 @@ When the user chart is present on the ```Analysis``` view an additional function
 
 When the user chart is present on the ```Trends``` view, it will call ```activity``` to iterate over each activity in date range selected. 
 
-These iteration functions may be useful for collecting data and computing across the activity. In practice this is less likely, since the ```sapply``` function also allows you to iterate over activities and sample.
+These iteration functions may be useful for collecting data and computing across the activity. In practice this is less likely, since the ```sapply``` function also allows you to iterate over activities and samples.
 
 So for example, these two programs are equivalent (put aside the ```c()``` and ```append()``` functions we will explain them later).
 
@@ -215,7 +215,6 @@ Plotting power above CP as a data series, collecting the series by iterating.
 
 ```
 {
-    # xx is an empty vector using
     init { xx <- c(); yy<- c(); }
 
     sample {
@@ -223,8 +222,8 @@ Plotting power above CP as a data series, collecting the series by iterating.
         append(yy, SECS);
     }
 
-    x { return xx; }
-    y { return yy; }
+    x { xx; }
+    y { yy; }
 ```
 
 __Iterating with samples() and sapply()__
@@ -238,10 +237,31 @@ Plotting power above CP by using ```sapply``` with a vector of all data samples.
         yy <- sapply(samples(POWER), { max(0, x - config(cp)); } );
     }
 
-    x { return xx; }
-    y { return yy; }
+    x { xx; }
+    y { yy; }
 }
 ```
+
+__Iterating with activity()__
+
+Plotting configurated Bike CP as a data series by iterating.
+
+```
+{
+    init { xx <- c(); yy<- c(); }
+
+    activity {
+        if (isRide) {
+            append(xx, Date);
+            append(yy, config(cp));
+        }
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
+
 ### Retrieving curve data
 
 Often you want to avoid recomputing the same data series as you plot, a good example is when plotting models and actuals and wanting to compute the residuals. In this case the ```curve(series, x|y|z|d|t)``` function is really handy. It will fetch the data from another curve to avoid having to calculate again.
