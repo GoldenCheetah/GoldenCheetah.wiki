@@ -203,7 +203,7 @@ __IMPORTANT__: The variables ```x``` and ```i``` have special meaning (which wil
 
 When the user chart is present on the ```Analysis``` view an additional function ```sample``` is called once for each sample in the activity in sequence. i.e. to iterate over activity data points.
 
-When the user chart is present on the ```Trends``` view, it will call ```activity``` to iterate over each activity in date range selected. 
+When the user chart is present on the ```Trends``` view, it will call ```activity``` to iterate over each activity in date range selected, in its body the iterated activity becomes the current activity for all functions which use it. 
 
 These iteration functions may be useful for collecting data and computing across the activity. In practice this is less likely, since the ```sapply``` function also allows you to iterate over activities and samples.
 
