@@ -244,7 +244,7 @@ Plotting power above CP by using ```sapply``` with a vector of all data samples.
 
 __Iterating with activity()__
 
-Plotting configurated Bike CP as a data series by iterating.
+Plotting configured Bike CP as a data series by iterating.
 
 ```
 {
