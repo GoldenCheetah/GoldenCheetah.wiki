@@ -1658,17 +1658,18 @@ Relevant when iterating over activities, this will retrieve the interna GC estim
 
 The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```. 
 
-### estimates(model, cp|ftp|w'|pmax|date|x) - since v3.6
+### estimates(model, cp|ftp|w'|pmax|date|isrun|x) - since v3.6
 
-As per estimate above, will retrieve the PD model estimates for a date range. For example, to plot a history of CP estimates using the Morton 3 parameter model for the currently selected date range in a user chart:
+As per estimate above, will retrieve the PD model estimates for a date range. For example, to plot a history of Bike CP estimates using the Morton 3 parameter model for the currently selected date range in a user chart:
 
 ```
 {
 
     finalise {
-        # Morton 3P model estimates for date range
-        xx <- estimates(cp3, date);
-        yy <- estimates(cp3, cp);
+        # Morton 3P Bike model estimates for date range
+        idxBike <- nonzero(estimates(cp3, isrun)-1); # select Bike model estimate
+        xx <- estimates(cp3, date)[idxBike];
+        yy <- estimates(cp3, cp)[idxBike];
     }
 
     x { xx; }
