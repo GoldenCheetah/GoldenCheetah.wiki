@@ -141,6 +141,14 @@ If you prefix variable names with $$ then they will get a prefix added to them i
 
 We recommend you always prefix variables with $$ to ensure there is not conflict across charts.
 
+Python globals() function is useful to check if a variable was previously set, for example in the following fragment:
+```
+if not $$d in globals():
+    $$d = some_slow_computation()
+print($$d)
+```
+the function some_slow_computation() runs only on the fist chart refresh.
+
 
 **Compare Mode**
 
