@@ -180,9 +180,16 @@ This also solves the problem, if the cockpit id is not known by GoldenCheetah. I
 
 ### How can I fast forward or backward to specific positions in a workout?
 
-Fast forward and rewind buttons in bottom bar can be used to move the current position in a workout by a fixed offset. New in v3.6 are next and previous lap buttons which can be used for lap markers created during the workout using the lap button, and for lap markers automatically created when the workout is imported from file.
+Fast forward and rewind buttons in bottom bar can be used to move the current position in a workout by a fixed offset. New in v3.6 are next and previous lap buttons which can be used for lap markers created during the workout using the lap button, and for lap markers automatically created when the workout is imported from file, both for positioning and autolap, .
 
-For Erg mode workouts lap markers can be added at creation time in Workout Wizard and in Workout Editor appending L at the end of the line in QWKCODE, see the Workout editor for details, or editing the .erg/.mrc/.zwo files since they are text files.
+For Erg mode workouts lap markers, can be added at creation time in Workout Wizard and in Workout Editor appending L at the end of the line in QWKCODE, see the Workout editor for details, or editing the .erg/.mrc/.zwo files since they are text files.
 
 For Slope mode workouts lap markers can be added at creation time in Workout Wizard or editing the .crs text file, when importing .tts files as workouts segments are automatically mapped to lap markers, and for .json workouts the start and end distances of each interval is added as a lap marker.
-If you are using GPX files as workouts and you want to add lap markers the workflow is: import the GPX as an activity, add the intervals you want using Activity chart, save and export in .json format, and import the .json file as workout in Train.
+
+If you are using GPX files as workouts, and you want to add lap markers the workflow is:
+1. import the GPX as an activity
+1. add the intervals you want using Activity chart
+1. save and export in .json format
+1. import the .json file as workout in Train
+
+lap markers will be automatically available when the workout starts.
