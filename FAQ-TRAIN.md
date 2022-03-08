@@ -177,3 +177,12 @@ If the profile string in the last step of device configuration contains a number
 * if a number is present, use this number as the delay in milliseconds between commands. A reasonable number to start with is 50 in case of connection problems
 
 This also solves the problem, if the cockpit id is not known by GoldenCheetah. In this case the profile string can be just set to e.g. 50_sound and the unknown cockpit id is ignored.
+
+### How can I fast forward or backward to specific positions in a workout?
+
+Fast forward and rewind buttons in bottom bar can be used to move the current position in a workout by a fixed offset. New in v3.6 are next and previous lap buttons which can be used for lap markers created during the workout using the lap button, and for lap markers automatically created when the workout is imported from file.
+
+For Erg mode workouts lap markers can be added at creation time in Workout Wizard and in Workout Editor appending L at the end of the line in QWKCODE, see the Workout editor for details, or editing the .erg/.mrc/.zwo files since they are text files.
+
+For Slope mode workouts lap markers can be added at creation time in Workout Wizard or editing the .crs text file, when importing .tts files as workouts segments are automatically mapped to lap markers, and for .json workouts the start and end distances of each interval is added as a lap marker.
+If you are using GPX files as workouts and you want to add lap markers the workflow is: import the GPX as an activity, add the intervals you want using Activity chart, save and export in .json format, and import the .json file as workout in Train.
