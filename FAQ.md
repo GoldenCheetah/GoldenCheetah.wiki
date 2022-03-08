@@ -118,6 +118,7 @@
 * [How can I see the erg mode target power in post-ride analysis?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-see-the-erg-mode-target-power-in-post-ride-analysis)
 * [How can I use my Fortius trainer on Windows 10?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-use-my-fortius-trainer-on-windows-10)
 * [How can I configure my Daum Ergo Bike?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-configure-my-daum-ergo-bike)
+* [How can I fast forward or backward to specific positions in a workout?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-fast-forward-or-backward-to-specific-positions-in-a-workout)
 
 ## RUNNING & SWIMMING
 
