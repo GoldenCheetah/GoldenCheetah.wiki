@@ -188,7 +188,7 @@ For Slope mode workouts lap markers can be added at creation time in Workout Wiz
 
 If you are using GPX files as workouts, and you want to add lap markers the workflow is:
 1. import the GPX as an activity
-1. add the intervals you want using Activity chart
+1. add the intervals you want using Activity chart with distance as x-axis
 1. save and export in .json format
 1. import the .json file as workout in Train
 
