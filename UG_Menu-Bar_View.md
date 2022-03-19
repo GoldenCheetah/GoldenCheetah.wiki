@@ -15,7 +15,7 @@ The View menu provides a menu access to the
 ***
 
 * `Add Chart` - opens a sub-menu to select a chart to add to the charts bar of the specific view you are on (Trends / Diary / Activities / Train). Dependent on the main view a different selection of chart types is offered here. After selection a chart type, a dialog box appears, allowing you to adjust the chart settings as you want, before the chart is added to the current view. To get an overview of the different chart types please check: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
-* `Reset Layout` - will reset the current view layout to the application default. To avoid any accidental loss of your settings an additional dialog box asks to confirm this step. _This function resets the chart layout for the respective view to the application defaults - which means that any of your changes, charts you have created,... are overwritten with the defaults._
+* `Reset Layout` - will reset the current view layout to the application default. To avoid any accidental loss of your settings an additional dialog box asks to confirm this step. _This function resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults._
 
 * `Tabbed not Tiled` - toggles tabbed or tiled mode for the current view.
 
