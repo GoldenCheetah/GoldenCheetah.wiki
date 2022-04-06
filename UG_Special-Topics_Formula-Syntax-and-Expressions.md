@@ -1560,7 +1560,7 @@ Returns a vector of the ```data``` binned into ```bins```, any data less than th
 
 ```
 data <- samples(POWER);
-b <- bins(data, quantiles(data, c(0,0.25,5,0.75,1))) * RECINTSECS;
+b <- bin(data, quantile(data, c(0,0.25,5,0.75,1))) * RECINTSECS;
 ```
 
 ### bool(expr) - since v3.6
