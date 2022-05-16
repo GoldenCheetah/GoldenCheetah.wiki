@@ -149,7 +149,7 @@ The supported `<metric>` are e.g. `TSS`, and the similar ones.
 * isset(symbol) - if 'symbol' is set to nonzero or non-blank returns true
 
 #### DATA PROCESSOR FUNCTIONS
-* autoprocess(filter) - run filters configured as automatic/import on activities selected by the filter parameter.
+* autoprocess(filter) - run processors configured as automatic/import on activities selected by the filter parameter.
 * postprocess(processor, filter) - run the specified processor on activities selected by the filter parameter,  the processor parameter is the data processor name in English as an string constant.
 
 #### PERFORMANCE TESTS
