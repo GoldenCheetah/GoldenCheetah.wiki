@@ -5,7 +5,7 @@ GoldenCheetah provides a number of tools to fix/adjust/correct activity data. Th
 
 The configuration of the available tools is done in ['Preferences' -> 'Data Fields'](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#processing)
 
-* If you set a tool to 'Manual' in the preferences, you have to run it manually per activity through `Tools-><name of the tool>`. The values set in preferences then are taken as defaults, which you can still overactivity in a dialog box, when running the tool.
+* If you set a tool to 'Manual' in the preferences, you have to run it manually per activity through `Tools-><name of the tool>`. The values set in preferences then are taken as defaults, which you can still override in the tool dialog box, before running the tool.
 
 * If you set a tool to 'Auto' in the preferences, the tool is executed with the parameter settings from 'Preferences' for each activity import you are doing. You can still run the tool manually with different parameters after the import is done.
 
@@ -13,7 +13,7 @@ _Note: The fixes/changes are only done to the activity file stored in GoldenChee
 
 ## General: Undo/Redo
 
-Any changes to the activity data done by the tools explained below, are not immediately stored. There are basically three ways to 'Undo' then changes of processing tools:
+Any changes to the activity data done by the tools explained below, are not immediately stored. There are basically three ways to 'Undo' the changes made by the processing tools:
 
 * 'Leave without Saving' - you can always end GoldenCheetah without saving your activity data - (depending on your settings GoldenCheetah will ask / or not, if you have done any changes). When going this way ALL changes done since last saving of the activity file is lost.
 
