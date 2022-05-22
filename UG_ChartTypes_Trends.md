@@ -189,7 +189,7 @@ Formulas are computed for each activity and the aggregation method specifies how
 
 The value will be zero if no activities are included in the aggregation period (Day/Week/Month/Year).
 
-_NB:_ Average aggregation is weighted by Duration, so it correctly averages formulas computing averages over duration, but may give unexpected results otherwise. An alternative is to define an average type user metric using the count function to set the averaging base.
+_NB:_ Average aggregation is weighted by Duration, so it correctly averages formulas computing averages over duration, but may give unexpected results otherwise. An alternative is to define an average type user metric using the [count function](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics#count-function) to set the averaging base.
 
 #### Curves - Details - Measure
 
