@@ -62,6 +62,10 @@ According to several users reports Cycplus/Anself ANT+ Sticks don’t work with 
 
 __New in v3.6__ is a contributed patch allowing control of TACX trainers using these sticks, if you are on v3.5 it may worth a try.
 
+### Intel Dual Band Wireless AC8260
+
+Users have reported Bluetooth connection issues using this adapter on Windows 10, switching to alternative adapters fixes the problem.
+ 
 ### macOS Catalina and USB issues in modern macs
 
 There is an alternative v3.5 build intended to solve USB issues in newer macs and with macOS Catalina using libusb1.0.23 (see https://github.com/GoldenCheetah/GoldenCheetah/releases/tag/V3.5), all v3.6 builds (Dev and Snapshots) include that fix.
