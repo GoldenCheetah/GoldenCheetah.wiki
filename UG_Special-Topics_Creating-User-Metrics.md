@@ -8,7 +8,7 @@ __NOTE: From version 3.6 the language has been improved to allow you to work wit
 
 # How metrics work
 
-When an activity is imported or changed the metrics associated with the activity are recomputed. This is automatically triggered within GC and is performed in parallel in background threads, whilst the user cam continue working within GC uninterrupted.
+When an activity is imported or changed the metrics associated with the activity are recomputed. This is automatically triggered within GC and is performed in parallel in background threads, whilst the user can continue working within GC uninterrupted.
 
 As a special case, if metadata fields are edited then metrics are also recomputed - this is in case metrics make special reference to metadata fields like ```RPE```, ```ROF```, ```CP``` or ```W'``` that can be edited on the details chart in analysis view.
 
@@ -91,7 +91,7 @@ Note that the function does not have a return statement. The last statement in a
 
 ## init function
 
-The ```init``` function can set initial values and do housekeeping. Strictly speaking initialising variables to zero is not neccessary, since the very first time they are referenced they will be created and set to zero. 
+The ```init``` function can set initial values and do housekeeping. Strictly speaking initialising variables to zero is not necessary, since the very first time they are referenced they will be created and set to zero. 
 
 It is good practice, especially if you are using ``R`` or ```python``` scripts to initialise variables before you start, or if you are going to reference and use ```XDATA``` values stored in the activity.
 
@@ -113,7 +113,7 @@ Note that the ```sample``` function will only iterate over the main data, if you
 
 ## before, after function
 
-When computing a metric for an entire workout these functions are not called. But when computing for an interval they are called for the samples before or after the interval in question. This means you can build user metrics that quantify state at the start of an interval (e.g. cummulative stress or work before an intervals starts) or the post interval performance (e.g. average power).
+When computing a metric for an entire workout these functions are not called. But when computing for an interval they are called for the samples before or after the interval in question. This means you can build user metrics that quantify state at the start of an interval (e.g. cumulative stress or work before an intervals starts) or the post interval performance (e.g. average power).
 
 ## value function
 
