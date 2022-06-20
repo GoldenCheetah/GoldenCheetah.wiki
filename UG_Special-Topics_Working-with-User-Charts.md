@@ -300,3 +300,25 @@ annotate(label, "CV=", round(fit[2]*100)/100, "%");
 ```
 
 The first parameter, ```label``` is just a symbol to say what kind of annotation we are adding. At this point in time we only support labels, but will undoubtedly add other kinds of annotations such as text boxes, arrows, lines and rectangles.
+
+### Example using XData
+
+For running activities containing Running Dynamics data, STEPLENGTH is available as an EXTRA XData field, this example plots the sample by sample data with an average annotation:
+ 
+```
+{
+    relevant {
+        Data contains "R";
+    }
+
+    finalise {
+        # we just fetch samples at end
+        xx <- xdata("EXTRA", secs);
+        yy <- xdata("EXTRA", "STEPLENGTH");
+        annotate(label, "AVG", round(mean(yy)));
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
