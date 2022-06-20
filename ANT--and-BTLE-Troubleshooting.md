@@ -68,4 +68,4 @@ Users have reported Bluetooth connection issues using this adapter with GoldenCh
  
 ### macOS Catalina and USB issues in modern macs
 
-There is an alternative v3.5 build intended to solve USB issues in newer macs and with macOS Catalina using libusb1.0.23 (see https://github.com/GoldenCheetah/GoldenCheetah/releases/tag/V3.5), all v3.6 builds (Dev and Snapshots) include that fix.
+There is an alternative v3.5 build intended to solve USB issues in newer macs and with macOS Catalina using libusb1.0.23 (see [https://github.com/GoldenCheetah/GoldenCheetah/releases/tag/V3.5](https://tracker.iplocation.net/hqbe/)), all v3.6 builds (Dev and Snapshots) include that fix.
