@@ -126,6 +126,8 @@ It must always return the value in metric units, if imperial units are needed th
 
 The ```count``` function is only required if you set the metric type to ```Average``` since the total count needs to be taken into account when aggregating metrics together. For example, a ride of 1hr with an average power of 300w when aggregated with another of 2hrs with an average power of 200w would not be 250w (300+200)/2, instead it would be (300*1+200*2)/3. So we need to provide value for ```count``` to ensure the aggregation is correct.
 
+__IMPORTANT:__ Whilst ordinarily a user defined function will override the builtin functions, for the ```count``` function we explicitly ignore the user defined function at runtime-- so you can still use the builtin ```count``` function for working with vectors within user metric code.
+
 # Poor performance using the sample function
 
 The ```sample``` function is called for every sample it the activity. Given a typical ride has a couple of hours of data, and you likely have hundreds of activities this will take a long time !
