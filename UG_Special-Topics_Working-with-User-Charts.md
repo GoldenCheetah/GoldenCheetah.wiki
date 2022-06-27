@@ -55,6 +55,8 @@ Separate plots are created for each X-axis, so if you use the same x-axis for al
 
 Note that each series can also be placed in a ```group``` to control this in a more detailed way (series being grouped together with a common ```group```, this is not supported yet but will be developed to support more flexible faceting in the future.
 
+___Note:___ animate setting has been reported to provoke crashes is some setups, if you are experiencing them, please disable animation.
+
 ## Series Settings
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartserieslist.png)
 
