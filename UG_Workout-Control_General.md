@@ -19,4 +19,6 @@ Finally, the up and down arrow buttons are used to increase or decrease manually
 
 The last element in the Intensity Adjustments and Workout Control pane is the 'Notification' text window. Various messages about connecting to the training device, increasing the intensity or pausing are shown.
 
+A note for Macbook users. When the Power button is on (green) the Macbook may be prevented from turning the display off or locking when idle. If Golden Cheetah switches automatically to the Activity view after training remember to change back to Train view and turn the Power button off (red) or exit Golden Cheetah to ensure turning the display turn off or locking when idle is not inhibited.
+
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
