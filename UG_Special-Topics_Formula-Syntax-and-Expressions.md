@@ -1654,13 +1654,13 @@ Returns vectors of the series data in bins (duration) or the actual bins. On act
 
 ### estimate(model, (cp|ftp|w'|pmax|x))
 
-Relevant when iterating over activities, this will retrieve the interna GC estimate for a model parameter for the date of the activity being worked on. As at v3.5 the model can be one of: ```cp2```, ```cp3```, ```WS``` or ```Ext``` for the Critical Power 2 and 3 parameter models, Ward-Smith and the Extended CP model respectively. Extended CP model requires activities longer than 1hr to be fitted.
+Relevant when iterating over activities, this will retrieve the interna GC estimate for a model parameter for the date of the activity being worked on. As at v3.5 the model can be one of: ```cp2```, ```cp3```, ```WS``` or ```Ext``` for the Critical Power 2 and 3 parameter models, Ward-Smith and the Extended CP model respectively. Extended CP model requires activities longer than 1hr to be fitted. In v3.6 model can be one of: ```cp2```, ```cp3``` or ```ext```.
 
 The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```. 
 
 ### estimates(model, cp|ftp|w'|pmax|date|isrun|x) - since v3.6
 
-As per estimate above, will retrieve the PD model estimates for a date range. For example, to plot a history of Bike CP estimates using the Morton 3 parameter model for the currently selected date range in a user chart:
+As per estimate above, will retrieve the PD model estimates for a date range, model can be one of: ```cp2```, ```cp3``` or ```ext```. For example, to plot a history of Bike CP estimates using the Morton 3 parameter model for the currently selected date range in a user chart:
 
 ```
 {
