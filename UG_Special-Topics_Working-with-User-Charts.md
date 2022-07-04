@@ -228,22 +228,6 @@ Plotting power above CP as a data series, collecting the series by iterating.
     y { yy; }
 ```
 
-__Iterating with samples() and sapply()__
-
-Plotting power above CP by using ```sapply``` with a vector of all data samples. When using ```sapply``` the 2nd parameter is an expression to evaluate for each element in the vector. Variables ```x``` refer to the value being evaluated and ```i``` refer to the index in the vector.
-
-```
-{
-    finalise {
-        xx <- samples(SECS);
-        yy <- sapply(samples(POWER), { max(0, x - config(cp)); } );
-    }
-
-    x { xx; }
-    y { yy; }
-}
-```
-
 __Iterating with activity()__
 
 Plotting configured Bike CP as a data series by iterating.
@@ -263,6 +247,24 @@ Plotting configured Bike CP as a data series by iterating.
     y { yy; }
 }
 ```
+
+__Iterating with sapply()__
+
+Plotting power above CP by using ```sapply``` with a vector of all data samples. When using ```sapply``` the 2nd parameter is an expression to evaluate for each element in the vector. Variables ```x``` refer to the value being evaluated and ```i``` refer to the index in the vector.
+
+```
+{
+    finalise {
+        xx <- samples(SECS);
+        yy <- sapply(samples(POWER), { max(0, x - config(cp)); } );
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
+
+This method works for any vector, so it can be used to process metrics(), measures() and intervals() results.
 
 ### Retrieving curve data
 
