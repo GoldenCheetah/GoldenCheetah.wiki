@@ -26,7 +26,7 @@ Activate/Deactivate the left sidebar, specific for each view.
 Activate/Deactivate the compare pane in Activities and Trends views, or the Intensity Adjustments and Workout Control pane in Train view.
 
 ### Tab/Tile
-'
+
 Changes the current view layout between Tabbed and Tiled presentations.
 
 ### Search/Filter
