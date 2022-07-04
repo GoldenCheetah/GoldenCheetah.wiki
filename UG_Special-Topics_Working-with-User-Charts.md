@@ -264,7 +264,7 @@ Plotting power above CP by using ```sapply``` with a vector of all data samples.
 }
 ```
 
-This method works for any vector, so it can be used to process metrics(), measures() and intervals() results.
+This method is the most efficient, and it works for any vector, so it can be used to process metrics(), measures(), intervals(), bests(), etc. results.
 
 ### Retrieving curve data
 
