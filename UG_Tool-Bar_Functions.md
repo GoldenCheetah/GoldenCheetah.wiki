@@ -15,7 +15,9 @@ Allows to go forward to the next view in the navigation stack.
 
 ### Perspective Selector
 
-Allows to select the active perspective for the current view, create new perspectives, and manage existing ones.
+Allows to select the active perspective for the current view, create new perspectives, and manage existing ones:
+
+![Perspective Selector](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/6d4921ba09f71cb564b1b188e2a7d8daee332437/doc/wiki/ToolBar_PerspectiveSelector.jpg)
 
 ### Side Bar
 
