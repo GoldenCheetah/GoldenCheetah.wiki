@@ -5,11 +5,11 @@ Tool Bar: Functions
 
 The 'Tool Bar' provides direct access to commonly used functions in GoldenCheetah, from left to right:
 
-### Navigate Backward
+### Back
 
 Allows to go back to the previous view in the navigation stack.
 
-### Navigate Forward
+### Forward
 
 Allows to go forward to the next view in the navigation stack.
 
@@ -17,24 +17,25 @@ Allows to go forward to the next view in the navigation stack.
 
 Allows to select the active perspective for the current view, create new perspectives, and manage existing ones.
 
-### Toggle Side Bar
+### Side Bar
 
 Activate/Deactivate the left sidebar, specific for each view.
 
-### Toggle Bottom Bar
+### Bottom Bar
 
 Activate/Deactivate the compare pane in Activities and Trends views, or the Intensity Adjustments and Workout Control pane in Train view.
 
-### Toggle Tab/Tile
+### Tab/Tile
 '
 Changes the current view layout between Tabbed and Tiled presentations.
 
-### Search/Filter Box
+### Search/Filter
 
-A very powerful tool of GoldenCheetah is the 'Search/Filter' box, which applies to Activities and Trends views.
-This functionality is used in multiple parts of GoldenCheetah and is therefore described just once here: [Special Topics: Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
+The 'Search/Filter' box applies to Activities and Trends views, since this powerful functionality is used in multiple parts of GoldenCheetah, it is therefore described just once in: [Special Topics: Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
 
 
 ### What's This?
+
+Context sensitive help, once this button is clicked the cursor changes to a question mark and, in that state, clicking any element of the user interface will popup a short description of its function plus a link the wiki entry with the full documentation.
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
