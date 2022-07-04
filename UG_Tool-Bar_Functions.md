@@ -23,7 +23,7 @@ Activate/Deactivate the left sidebar, specific for each view.
 
 ### Bottom Bar
 
-Activate/Deactivate the compare pane in Activities and Trends views, or the Intensity Adjustments and Workout Control pane in Train view.
+Activate/Deactivate the [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General) in Activities and Trends views, or the [Intensity Adjustments and Workout Control Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology#workout-control) in Train view.
 
 ### Tab/Tile
 
