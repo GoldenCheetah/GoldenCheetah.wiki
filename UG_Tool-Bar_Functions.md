@@ -15,17 +15,45 @@ Allows to go forward to the next view in the navigation stack.
 
 ### Perspective Selector
 
-Allows to select the active perspective for the current view, create new perspectives, and manage existing ones:
+Allows to select the active perspective for the current view, create new perspectives, and manage existing ones. To change the active perspective for the current View you can select an existing one from the drop down list s.t General or Map in this example:
 
-![Perspective Selector](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveSelector.jpg)
+<img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveSelector.jpg" width="200">
 
-![Add Perspective to Activities View](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddActivities.jpg)
+Additionally automatic change based on conditions is available for Activities and Train view as explained below. Perspectives are collections of charts for a View, together with some settings s.t. tiled/tabed and a filter.
 
-![Add Perspective to Trends View](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddTrends.jpg)
+Perspectives are created empty and then charts can be added, removed and configured when it is the active perspective for the view, the same applies to the Tiled/Tabbed setting which is remembered as a property of the Perspective.
 
-![Add Perspective to Train View](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddTrain.jpg)
+#### Add New Perspective on Activities
 
-![Manage Perspectives](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveManage.jpg)
+When creating a new Perspective, or editing an existing one, on Activities view you need to provide a Name and an optional switch filter:
+
+<img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddActivities.jpg" width="400">
+
+The switch filter allows the automatic change to that perspective when the newly selected activity fulfills the filter conditions. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` for rides with power data.
+
+#### Add New Perspective on Trends
+
+When creating a new Perspective, or editing an existing one, on Activities view you need to provide a Name and an optional activities filter:
+
+<img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddTrends.jpg" width="400">
+
+The activities filter allows the automatic filtering of activities in the selected date range when the perspective is active. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` to select only rides with power data.
+
+#### Add New Perspective on Train
+
+When creating a new Perspective, or editing an existing one, on Train view you need to provide a Name and an optional switch option: Don't Switch, Erg Workout, Slope Workout and Video:
+
+<img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddTrain.jpg" width="400">
+
+The switch option is used on Train connect to select the proper Perspective according to the selected workout.
+
+### Manage Perspectives
+
+Allows to create, delete, reorder, import and export Perspectives using the upper pane:
+
+<img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveManage.jpg" width="600">
+
+and to move charts from one perspective to another by drag and drop from the lower pane.
 
 ### Side Bar
 
