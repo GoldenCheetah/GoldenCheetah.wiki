@@ -1,4 +1,4 @@
-Tool Bar: Functions
+Tool Bar: Functions (v3.6)
 ***
 
 ![Tool Bar](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ToolBar.jpg)
