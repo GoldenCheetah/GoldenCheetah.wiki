@@ -15,8 +15,17 @@ Allows to go forward to the next view in the navigation stack.
 
 ### Perspective Selector
 
-Allows to select the active perspective for the current view, create new perspectives, and manage existing ones: ![Perspective Selector](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveSelector.jpg)
+Allows to select the active perspective for the current view, create new perspectives, and manage existing ones:
 
+![Perspective Selector](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveSelector.jpg)
+
+![Add Perspective to Activities View](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddActivities.jpg)
+
+![Add Perspective to Trends View](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddTrends.jpg)
+
+![Add Perspective to Train View](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddTrain.jpg)
+
+![Manage Perspectives](https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveManage.jpg)
 
 ### Side Bar
 
