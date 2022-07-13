@@ -175,6 +175,8 @@ For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/
 
 #### Curves - Details - Banister
 
+For Banister curves you have to select the curve type, the metric used to quantify training load (BikeStress in this example, but others can be selected s.t. BikeScore, TRIMPS, GOVSS, SwimScore, etc.) and the metric used to quantify performance (Power Index in this example, but it can be any Peak type metric):
+
 ![Metric Trends - New Curve - Banister](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit_Banister.png)
 
 #### Curves - Details - Performance
