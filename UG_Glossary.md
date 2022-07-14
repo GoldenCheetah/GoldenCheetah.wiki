@@ -52,7 +52,7 @@
 
 `tHb` : total hemoglobin. It's part of your SmO2% measurement, and in simple terms it represents the existing volume of blood, where measured.
 
-`Aerobic Decoupling` : When power output and heart rate are no longer parallel in a workout where one variable remains steady while the other drifts, the relationship is said to have "decoupled" (e.g. when power remains constant but heart rate goes up, or when heart rate remains constant and power drops). Excessive decoupling (much higher than 5%) would indicate a lack of aerobic endurance fitness.
+`Aerobic Decoupling` : When power output and heart rate are no longer parallel in a workout where one variable remains steady while the other drifts, the relationship is said to have "decoupled" (e.g. when power/pace remains constant but heart rate goes up, or when heart rate remains constant and power/pace drops). Excessive decoupling (much higher than 5%) could indicate a lack of aerobic endurance fitness, but it is also affected by heat and dehydration. In GoldenCheetah average power is used for cycling, and average pace for running.
 
 
 `Response Index` : The ratio between xPower and Average HR, similar to Efficiency Factor.
