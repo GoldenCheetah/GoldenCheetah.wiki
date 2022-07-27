@@ -301,7 +301,15 @@ annotate(label, "W'", round(W));
 annotate(label, "CV=", round(fit[2]*100)/100, "%");
 ```
 
-The first parameter, ```label``` is just a symbol to say what kind of annotation we are adding. At this point in time we only support labels, but will undoubtedly add other kinds of annotations such as text boxes, arrows, lines and rectangles.
+The first parameter, ```label``` is just a symbol to say what kind of annotation we are adding. At this point in time we support the following annotation types, others will follow.
+
+```
+annotate(label, "CP ", config(cp), " watts"); # add some labels to the top of the chart
+annotate(lr, solid, "red"); # add a linear regression for the current series with style solid and color red
+annotate(vline, "Average Cadence", solid, mean(xx)) # add a vertical line for mean xx
+annotate(hline, "Average Power", solid, mean(yy)) # add a horizontal line for mean yy
+annotate(voronoi, kmeans(centers, 50, xx, yy)); # overlay a voronoi diagram (make sure xx and yy have common dimensions/normalise them)
+```
 
 ### Example using XData
 
