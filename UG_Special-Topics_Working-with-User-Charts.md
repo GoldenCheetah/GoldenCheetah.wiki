@@ -321,6 +321,10 @@ sapply(intervalstrings(name),
            }
        });
 ```
+and this one a vertical line for each event in the current season in a Trends chart with a Date x-axis:
+```
+sapply(events(date), { annotate(vline, events(name)[i], solid, x); });
+```
 
 ### Example using XData
 
