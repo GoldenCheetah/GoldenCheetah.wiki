@@ -1386,6 +1386,7 @@ Device
 dist
 estimate
 estimates
+events
 intervals
 intervalstrings
 isRide
@@ -1648,6 +1649,10 @@ dist <- daterange(Today-30, Today, dist(POWER, data));
 bins <- daterange(Today-30, Today, dist(POWER, bins));
 ```
 
+### Device
+
+Returns a string describing the device the activity was recorded with. This is typically the bike computer or sports watch device rather than sensor details (such as power meter or foot-pod).
+
 ### dist(SERIES, data|bins) - since v3.6
 
 Returns vectors of the series data in bins (duration) or the actual bins. On activity view it will return the distribution for the currently selected activity, on the trends view it will return for the currently selected season.
@@ -1677,9 +1682,9 @@ As per estimate above, will retrieve the PD model estimates for a date range, mo
 }
 ``` 
 
-### Device
+### events(date|name|priority|description) - since v3.6
 
-Returns a string describing the device the activity was recorded with. This is typically the bike computer or sports watch device rather than sensor details (such as power meter or foot-pod).
+Will return a vector of dates, or the required string field, for each Event in the current Trends season / date range.
 
 ### exists("symbol") - since v3.6
 
