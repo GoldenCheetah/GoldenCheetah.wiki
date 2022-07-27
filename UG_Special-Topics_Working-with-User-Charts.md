@@ -313,11 +313,13 @@ annotate(voronoi, kmeans(centers, 50, xx, yy)); # overlay a voronoi diagram (mak
 
 For example, the following code will add vertical line markers for start and stop of selected intervals in an Activities chart with Time x-axis:
 ```
-sapply(intervalstrings(name), { if (intervals(selected)[i]) {
-                                   annotate(vline, x, dot, intervals(start)[i]);
-                                   annotate(vline, x, dash, intervals(stop)[i]);
-                                }
-                              });
+sapply(intervalstrings(name),
+       {
+           if (intervals(selected)[i]) {
+               annotate(vline, x, dot, intervals(start)[i]);
+               annotate(vline, x, dash, intervals(stop)[i]);
+           }
+       });
 ```
 
 ### Example using XData
