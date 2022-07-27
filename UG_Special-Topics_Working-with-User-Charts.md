@@ -311,6 +311,15 @@ annotate(hline, "Average Power", solid, mean(yy)) # add a horizontal line for me
 annotate(voronoi, kmeans(centers, 50, xx, yy)); # overlay a voronoi diagram (make sure xx and yy have common dimensions/normalise them)
 ```
 
+For example, the following code will add vertical line markers for start and stop of selected intervals in an Activities chart with Time x-axis:
+```
+sapply(intervalstrings(name), { if (intervals(selected)[i]) {
+                                   annotate(vline, x, dot, intervals(start)[i]);
+                                   annotate(vline, x, dash, intervals(stop)[i]);
+                                }
+                              });
+```
+
 ### Example using XData
 
 For running activities containing Running Dynamics data, STEPLENGTH is available as an EXTRA XData field, this example plots the sample by sample data with an average annotation:
