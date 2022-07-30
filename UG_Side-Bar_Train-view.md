@@ -30,7 +30,7 @@ The menu, at the right of the 'Workouts' title, allows to scan the disk for work
 
 The supported file types (extensions) for workouts include .erg, .mrc, .crs, .pgmf, .zwo, .gpx, .tts and .json. TTS and JSON are new in v3.6.
 
-___New in v3.6___ When a workout is selected in Workout list, both Media and VideoSync lists are searched for matching names and automatically selected if found for convenience. That selections can be changed afterwards as described below.
+___New in v3.6___ When a Workout is selected in Workouts list both Media and VideoSync lists are searched for matching names, and automatically selected for convenience if found. That selections can be changed afterwards as described below.
 
 ## Media
 
