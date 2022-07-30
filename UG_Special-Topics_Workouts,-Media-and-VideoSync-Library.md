@@ -9,7 +9,7 @@ The Library is composed of 2 parts:
 * The collection of Workout, Media and Video Sync files
 * The TrainDB database referencing the files above
 
-## Setting up your Workout, Media and VideoSync Library
+## Setting up your Workout, Media and VideoSync Library (WIP)
 
 https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training#preferences
 
