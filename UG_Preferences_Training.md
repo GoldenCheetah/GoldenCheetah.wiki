@@ -56,6 +56,8 @@ Rotational Inertia Field: Trainer inertia will be modelled if you provide a valu
 
 Train View preferences include:
 
+`Workout and VideoSync Library` the folder where imported Workouts and VideoSyncs are stored.
+
 `Simulate Speed from Power` enables fully parameterized, energy based, virtual bicycle simulation used to compute speed, instead of relying on data from a speed sensor, to have a more realistic speed and distance virtual ride experience. Parameters for the simulation model are found in Virtual Bicycle Specifications, see below.
 
 `Simulate Relative Hipoxia` enables realtime altitude power adjustment.
