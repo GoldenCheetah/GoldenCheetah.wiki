@@ -1,9 +1,7 @@
 Special Topics: Workouts, Media and VideoSync Library
 ***
 
-Workouts, Video and VideoSync Library contents determine what you see in Workouts, Media and VideoSync panes of [Train View Sidebar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view).
-
-In this document we describe how to setup the library and some recommendations for easy of use.
+Workouts, Video and VideoSync Library contents determine what you see in Workouts, Media and VideoSync panes of [Train View Sidebar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view). In this document we describe how to setup the library and some recommendations for easy of use.
 
 The Library is composed of 2 parts:
 * The collection of Workout, Media and VideoSync files
