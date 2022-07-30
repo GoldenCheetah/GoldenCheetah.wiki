@@ -50,4 +50,8 @@ The menu, at the right of the VideoSync title, allows to scan the disk for Video
 
 The supported file types (extensions) include .rlv, .tts and .json. TTS and JSON are new in v3.6.
 
+***
+
+Related documents: [Workouts, Media and VideoSync Library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Workouts,-Media-and-VideoSync-Library)
+
 BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
