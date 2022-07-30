@@ -6,8 +6,10 @@ Workouts, Video and VideoSync Library contents determine what you see in Workout
 In this document we describe how to setup the library and some recommendations for easy of use.
 
 The Library is composed of 2 parts:
-* The collection of Workout, Media and Video Sync files
+* The collection of Workout, Media and VideoSync files
 * The TrainDB database referencing the files above
+
+Workout and VideoSync files can be copied to the Workout and VideoSync Library or referenced from its original ubication, while Media files are always referenced from their original location due to disk space considerations. TrainDB maps Workout, Media and VideoSync names to their location in the filesystem.
 
 ## Setting up your Workout, Media and VideoSync Library (WIP)
 
