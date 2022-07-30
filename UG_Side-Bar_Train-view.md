@@ -30,6 +30,8 @@ The menu, at the right of the 'Workouts' title, allows to scan the disk for work
 
 The supported file types (extensions) for workouts include .erg, .mrc, .crs, .pgmf, .zwo, .gpx, .tts and .json. TTS and JSON are new in v3.6.
 
+___New in v3.6___ When a workout is selected in Workout list, both Media and VideoSync lists are searched for matching names and automatically selected if found for convenience. That selections can be changed afterwards as described below.
+
 ## Media
 
 The Media pane shows the imported media files. It allows to select the media file to use for the training session. A media file (video) is shown in a Video Player chart, while the training session is under way.
