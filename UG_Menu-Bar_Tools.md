@@ -18,8 +18,8 @@ The tools menu contains functions which either manipulate activities or relate t
 ***
 * `Create a new workout...` - opens a workout wizard to create a new "Train" view workout. 
 * `Download workouts from ErgDB...` - opens a dialog to select and download "Train" view workouts from the internet ErgDB web-site.
-* `Import workouts or videos ...` - opens a file dialog to select and import a workout or a video into your "Train" workout library.
-* `Scan disk for videos and workouts...` opens a file dialog to scan directories for workouts and videos and import them into your "Train" workout library.
+* `Import Workouts, Videos or VideoSyncs ...` - opens a file dialog to select and import Workouts, Videos or VideoSyncs into your "Train" workout library. Videos are not copied, just referenced.
+* `Scan disk for Workouts, Videos and VideoSyncs...` opens a file dialog to scan directories for Workouts, Videos and VideoSyncs, and reference them into your "Train" workout library.
 
 ***
 
