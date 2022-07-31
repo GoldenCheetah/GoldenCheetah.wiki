@@ -30,9 +30,9 @@ Scan never copies Workouts and VideoSync files to the Workout and VideoSync Libr
 
 ### Naming
 
-GoldenCheetah Workouts, Media and VideoSync Library doesn't have searching or grouping facilities and the files are ordered alphabetically in the Train SideBar lists, so it is important to use a consistent naming scheme when you have a large number of them.
+GoldenCheetah Workouts, Media and VideoSync Library entries are ordered alphabetically in the Train SideBar lists, it is important to use a consistent naming scheme when you have a large number of them for grouping and faster navigation. Typing the first character is a faster way to navigate longer lists.
 
-Simulation workouts needs all 3 kinds of files, usage is much simpler if you name corresponding files using the same basename, not only from a management point of view, but also because from v3.6 when you select the workout, matching video and videosync files will be selected automatically
+Simulation workouts needs all 3 kinds of files, usage is much simpler if you name corresponding files using the same basename, not only from a management point of view, but also because from v3.6 when you select the Workout, matching Video and VideoSync files will be selected automatically
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
