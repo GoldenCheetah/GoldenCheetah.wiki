@@ -20,7 +20,19 @@ There are 6 methods to populate the Library:
 1. Download Workouts from ErgDB - This allows to select between the hundreds of workouts available from [ErgDB.org](ErgDB.org) website, downloaded files files are automatically imported to the library.
 1. Download Workouts from Today's Plan - This allows to select from the workouts available for your Today's Plan user suscription, downloaded files files are automatically imported to the library.
 1. Import Workout, Video and VideoSync files - This allows to import files to the library, any combination of files of supported formats is allowed, Workout and VideoSync files, but not Video files, are copied to the Library folder provided they are not already there, and all of them are referenced in the Library database. 
-1. Scan Workout, Video and VideoSync files - This allows to setup a list of folders to be scanned for Workout, Video and VideoSync files, initially this list includes the Library folder and you can add other ones, after save all matching files are referenced in the Library, but they are not copied to the Library folder like Import does.
+1. Scan Workout, Video and VideoSync files - This allows to setup a list of folders to be scanned for Workout, Video and VideoSync files, initially this list includes the Library folder and you can add others; after save all matching files are referenced in the Library, but they are not copied to the Library folder like Import does.
+
+### Import vs Scan
+
+All methods described above, except the last one, copy Workout and VideoSync files to the Workout and VideoSync Library folder when the original files is in a different folder, so you end up with 2 copies of each file in this case: the original which remains untouched, and the copy in the Workout and VideoSync Library folder which is actually used, eventually modified and deleted if you remove it from the library using Train SideBar.
+
+Scan never copies Workouts and VideoSync files to the Workout and VideoSync Library folder, so beware they are always used, eventually modified and deleted from their original location. Additionally Scan rebuilds the TrainDB database, so it is an effective way to re-sync it when you add, move or delete files to the scanned folders without using the GoldenCheetah interfase.
+
+### Naming
+
+GoldenCheetah Workouts, Media and VideoSync Library doesn't have searching or grouping facilities and the files are ordered alphabetically in the Train SideBar lists, so it is important to use a consistent naming scheme when you have a large number of them.
+
+Simulation workouts needs all 3 kinds of files, usage is much simpler if you name corresponding files using the same basename, not only from a management point of view, but also because from v3.6 when you select the workout, matching video and videosync files will be selected automatically
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
