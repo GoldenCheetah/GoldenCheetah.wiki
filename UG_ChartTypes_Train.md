@@ -64,9 +64,11 @@ This chart adapts its display according to the space available, for example some
 
 Once the workout is started additional curves are displayed showing Power, W'bal, Cadence, Heart Rate and Speed smoothed using a 1 second moving average window. Series can be excluded and the moving average window for each series can be changed for the session in chart options, but they are not preserved when GoldenCheetah is closed.
 
-![Workout Editor](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Workout_Editor.png)
+For a walkthrough see the main site tutorial section: http://www.goldencheetah.org/#section-tutorials
 
 ___Note:___ Workout editor is specific for erg mode workouts and it doesn’t support slope mode simulation rides, use [Workout](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout) instead.
+
+![Workout Editor](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Workout_Editor.png)
 
 ## Live Map
 
