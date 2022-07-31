@@ -15,7 +15,7 @@ Workout and VideoSync Library folder location can be configured in [options > Tr
 
 There are 6 methods to populate the Library:
 
-1. Create a new Workout using Workout Editor
+1. Create a new Workout using Workout Editor - This method allows to create ERG mode workouts in graphical and textual modes, using the Save/Save As button a file is generated in the selected format and automatically imported to the library. See [Workout Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout-editor) and main site tutorials for details.
 1. Create a new Workout using Workout Wizard
 1. Download Workouts from ErgDB
 1. Download Workouts from Today's Plan
