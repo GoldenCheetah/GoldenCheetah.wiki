@@ -41,11 +41,11 @@ The activities filter allows the automatic filtering of activities in the select
 
 #### Add New Perspective on Train
 
-When creating a new Perspective, or editing an existing one, on Train view you need to provide a Name and an optional switch option: Don't Switch, Erg Workout, Slope Workout and Video:
+When creating a new Perspective, or editing an existing one, on Train view you need to provide a Name and an optional switch option: Don't Switch, Erg Workout, Slope Workout, Video and Map (intended for slope workouts with GPS data and no video):
 
 <img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddTrain.jpg" width="400">
 
-The switch option is used on Train connect to select the proper Perspective according to the selected workout.
+The switch option is used on Workout selection to choose the proper Perspective according to the selected workout type, provided the current perspective allows switching.
 
 ### Manage Perspectives
 
