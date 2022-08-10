@@ -2698,6 +2698,7 @@ The following metrics are available, computed for intervals and entire activitie
 * __HrNp_Ratio__ -	Normalized Power to Average Heart Rate ratio in watts/bpm
 * __HrPw_Ratio__ -	Power to Heart Rate Ratio in watts/bpm
 * __IF__ -	Intensity Factor is the ratio between NP and the Functional Threshold Power (FTP) configured in Power Zones.
+* __IsoPower__ -	Normalized Power (aka NP) is an estimate of the power that you could have maintained for the same physiological 'cost' if your power output had been perfectly constant.
 * __IWF__ -	Intensity Weigthting Factor, part of GOVSS calculation, defined as LNP/RTP
 * __L1_Percent_in_Zone__ -	Percent of Time in Power Zone 1.
 * __L1_Sustained_Time__ -	Sustained Time in Power Zone 1, based on (sustained) EFFORT intervals.
@@ -2750,7 +2751,6 @@ The following metrics are available, computed for intervals and entire activitie
 * __Minimum_W'\_bal__ -	Minimum W' bal, W' bal tracks the level of W' according to CP model during intermitent exercise.
 * __MMP_Percentage__ -	Average Power as Percent of Mean Maximal Power for Duration.
 * __Nonzero_Average_Power__ -	Average Power without zero values, it gives inflated values when frecuent coasting is present
-* __NP__ -	Normalized Power is an estimate of the power that you could have maintained for the same physiological 'cost' if your power output had been perfectly constant.
 * __P1_Percent_in_Pace_Zone__ -	Percent of Time in Pace Zone 1.
 * __P1_Time_in_Pace_Zone__ -	Time in Pace Zone 1.
 * __P10_Percent_in_Pace_Zone__ -	Percent of Time in Pace Zone 10.
