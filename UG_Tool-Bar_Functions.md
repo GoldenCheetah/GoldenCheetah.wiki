@@ -29,7 +29,7 @@ When creating a new Perspective, or editing an existing one, on Activities view 
 
 <img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddActivities.jpg" width="400">
 
-The switch filter allows the automatic change to that perspective when the newly selected activity fulfills the filter conditions. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` for rides with power data.
+The switch filter allows the automatic change to that perspective when the newly selected activity fulfills the filter conditions. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` for rides with power data. After an activity is selected you can change the current perspective using the selector.
 
 #### Add New Perspective on Trends
 
@@ -45,7 +45,7 @@ When creating a new Perspective, or editing an existing one, on Train view you n
 
 <img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddTrain.jpg" width="400">
 
-The switch option is used on Workout selection to choose the proper Perspective according to the selected workout type, provided the current perspective allows switching.
+The switch option is used on Workout selection to choose the proper Perspective according to the selected workout type, provided the current perspective allows switching. After a workout is selected you can change the current perspective using the selector.
 
 ### Manage Perspectives
 
