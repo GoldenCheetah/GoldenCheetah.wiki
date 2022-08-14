@@ -68,7 +68,7 @@ Train View preferences include:
 
 `Play sound before new lap` a sound is played 3 seconds before the end of the current lap/before start of the next one.
 
-`Start Countdown` if grater than 0, the countdown will be displayed in notifications panel after start, and workout will begin when it reaches 0.
+`Start Countdown` if greater than 0 seconds, the countdown will be displayed in notifications panel after start, and workout will begin when it reaches 0.
 
 `Auto-hide bottom bar in Train View` automatically hides the training control bar when the session starts to maximize vertical screen space for video and/or charts, and restores it when the session is stopped (Escape key, stop media key or remote control can be used for that purpose).
 
