@@ -25,7 +25,7 @@ More information on the 'Tool Bar' and the available functions is provided here:
 ### Scope Bar
 The 'Scope Bar' is used to select the GoldenCheetah view. Each view offers different functionality, as their names suggest. 
 
-_Note: The 'Scope Bar' layout and content is the same for all views and not configurable._
+_Note: In v3.6 the 'Scope Bar' was changed to a left sidebar._
 
 More information on the 'Scope Bar' and the available view is provided here: [Scope Bar: Views](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ScopeBar_Views)
 
