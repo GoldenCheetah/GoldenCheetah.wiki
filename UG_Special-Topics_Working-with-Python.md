@@ -418,7 +418,7 @@ In the activity view you will work primarily with activities. The functions list
 
 ### GC.activities(filter="")
 
-Will return an array of dates representing the start time for each activity. As the API matures it is expected that you will be able to reference a specific athletes activity via its start time.
+Will return an array of dates representing the start daytime for each activity, these can be used as the activity parameter for remaining Activity functions to get more information about them.
 
 The filter parameter will be applied as a datafilter to limit the results, enabling you to select specific types of rides. You can pass multiple filters as a string vector.
 
