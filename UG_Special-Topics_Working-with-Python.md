@@ -424,7 +424,7 @@ The filter parameter will be applied as a datafilter to limit the results, enabl
 
 Here we get a list of activities where the ride intensity was impossible:
 ```
->>> bust=GC.activities(filter="IF>1.0")
+>>> bust=GC.activities(filter="IF>1.0 and Time_Recording > 3600")
 >>> print(bust)
 [datetime.datetime(2007, 4, 13, 0, 0), 
 datetime.datetime(2007, 4, 13, 11, 0), 
