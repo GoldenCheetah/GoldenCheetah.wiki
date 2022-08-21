@@ -75,9 +75,13 @@ Note that ```fast graphics``` means opengl will be used for rendering. This is v
 
 Axes are generated from the series settings; the names you use there will be remembered and listed in the axis list. Each axis will automatically be set to continuous and max/min values will adjust to reflect the data you are plotting. You can ovverride these and maintain them directly.
 
-![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxissettings.png)
+![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxisdate.png)
 
-The axis type can be ```continuous``` for normal y data such as power, cadence etc. The ```date``` axis will format in dates, and is useful for the trends view. Lastly, the ```time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45.
+The axis type can be ```continuous``` for normal y data such as power, cadence etc. The ```date``` axis will format in dates, and is useful for the trends view.
+
+![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxistime.png)
+
+Lastly, the ```time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45.
 
 You can use a ```log scale``` and also define the max and minimum values to use for the scale, if you would like to override the automatically generated settings.
 
