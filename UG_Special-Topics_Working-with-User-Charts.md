@@ -75,17 +75,17 @@ Note that ```fast graphics``` means opengl will be used for rendering. This is v
 ## Axis Settings
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxislist.png)
 
-Axes are generated from the series settings; the names you use there will be remembered and listed in the axis list. Each axis will automatically be set to continuous and max/min values will adjust to reflect the data you are plotting. You can ovverride these and maintain them directly.
+Axes are generated from the series settings; the names you use there will be remembered and listed in the axis list. Each axis will automatically be set to continuous and max/min values will adjust to reflect the data you are plotting. You can override these and maintain them directly.
+
+The axis type can be ```continuous``` for normal y data such as power, cadence etc. with an option for a ```log scale```.
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxisdate.png)
 
-The axis type can be ```continuous``` for normal y data such as power, cadence etc. The ```date``` axis will format in dates, and is useful for the trends view.
+The ```date``` axis will format in dates, and is useful for the trends view, with an option to group by days, with an option to group by Days, Weeks, Months or Years.
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxistime.png)
 
-Lastly, the ```time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45.
-
-You can use a ```log scale``` and also define the max and minimum values to use for the scale, if you would like to override the automatically generated settings.
+Lastly, the ```time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45, with an optional smoothing to reduce the points in the plot.
 
 __NOTE__:
 * At this point it is not possible to customise major and minor ticks, but this may be added in the future.
