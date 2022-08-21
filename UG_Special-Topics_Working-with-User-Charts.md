@@ -55,6 +55,8 @@ Separate plots are created for each X-axis, so if you use the same x-axis for al
 
 Refresh for intervals option forces the execution of the chart program each time the selected intervals change in Analysis sidebar, it is useful for charts showing data or markers for selected intervals, but otherwise better left disabled for performance reasons.
 
+Font scaling and Background allows to refine these settings for this particular chart, the color can be fixed but also can be one of the standard colors defined in preferences for a better match with the color theme, the same applies to series colors.
+
 Note that each series can also be placed in a ```group``` to control this in a more detailed way (series being grouped together with a common ```group```, this is not supported yet but will be developed to support more flexible faceting in the future.
 
 ___Note:___ animate setting has been reported to provoke crashes is some setups, if you are experiencing them, please disable animation.
@@ -88,7 +90,7 @@ The ```date``` axis will format in dates, and is useful for the trends view, wit
 Lastly, the ```time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45, with an optional smoothing to reduce the points in the plot.
 
 __NOTE__:
-* At this point it is not possible to customise major and minor ticks, but this may be added in the future.
+* At this point it is not possible to customize major and minor ticks, but this may be added in the future.
 * Mixing log scale and date/time axes is not possible at present due to a qt bug.
 
 # The Series Program
