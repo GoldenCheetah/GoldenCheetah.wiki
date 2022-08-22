@@ -85,7 +85,7 @@ The axis type can be ```continuous``` for normal y data such as power, cadence e
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxisdate.png)
 
-The ```date``` axis will format in dates, and is useful for the trends view, with an option to group by days, with an option to group by Days, Weeks, Months or Years.
+The ```date``` axis will format in dates, and is useful for the trends view, with an option to group by Days, Weeks, Months or Years.
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxistime.png)
 
