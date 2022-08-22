@@ -92,6 +92,7 @@ Lastly, the ```time``` view will expect data to be recorded in seconds and will 
 __NOTE__:
 * At this point it is not possible to customize major and minor ticks, but this may be added in the future.
 * Mixing log scale and date/time axes is not possible at present due to a qt bug.
+* A Date and Time axis only works as x-axis in v3.6
 
 # The Series Program
 ```
