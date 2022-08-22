@@ -1187,7 +1187,7 @@ print(pd.DataFrame(hrv))
 
 # Charts
 
-From version 3.6 onwards you can now plot into an interactive chart withing goldencheetah. This allows the user to interact with data points and axes as well as annotate. The overall user experience reflects the rest of goldencheetah and provides a more natural way for users to work. We strongly recommend that you develop new charts using this and avoid plotting using the web page.
+From version 3.6 onwards you can now plot into an interactive chart withing GoldenCheetah. This allows the user to interact with data points and axes as well as annotate. The overall user experience reflects the rest of GoldenCheetah and provides a more natural way for users to work. We strongly recommend that you develop new charts using this and avoid plotting using the web page.
 
 In general terms, the API for working with charts should be called in sequence;
 * ```GC.setChart(..)``` to define the kind of chart and basic settings first
@@ -1197,11 +1197,38 @@ In general terms, the API for working with charts should be called in sequence;
 
 __NOTE:__ Most crucially, you must call setAxis(..) AFTER adding all the curves.
 
-### GC.setChart(..)
+For more information see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts) since this API mostly allows to access the same functions.
 
-GC.setChart(title, type, animate, legpos, stack, orientation)
+### GC.setChart(title, type, animate, legpos, stack, orientation)
 
-TODO
+`title `defaults to 1 and it will be displayed at the top of the chart otherwise.
+
+`type `defaults to 1 and it can be one of:
+* GC.CHART_LINE=1
+* GC.CHART_SCATTER=2
+* GC.CHART_BAR=3
+* GC.CHART_PIE=4
+* GC.CHART_STACK=5
+* GC.CHART_PERCENT=6
+
+`animate `setting defaults to false and it has been reported to provoke crashes is some setups, if you are experiencing them, please disable animation.
+
+`legpos `defaults to 2 and it can be one of:
+* GC_ALIGN_BOTTOM=0
+* GC_ALIGN_LEFT=1
+* GC_ALIGN_TOP=2
+* GC_ALIGN_RIGHT=3
+* GC_ALIGN_NONE=4
+
+so legend which can be placed at the top, bottom, left or right of the chart. It can also be set to 'none' which hides the legend from view.
+
+`stack `defaults to False
+
+`orientation `defaults to 1 and it can be one of:
+* GC_HORIZONTAL=1
+* GC_VERTICAL=2
+
+The layout direction controls whether separate charts are laid out left to right horizontally or top to bottom vertically. Multiple charts are created when different x-axes are used or series are put into 'groups'.
 
 ### GC.addCurve(..)
 
