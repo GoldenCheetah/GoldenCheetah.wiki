@@ -1230,18 +1230,60 @@ so legend which can be placed at the top, bottom, left or right of the chart. It
 
 The layout direction controls whether separate charts are laid out left to right horizontally or top to bottom vertically. Multiple charts are created when different x-axes are used or series are put into 'groups'.
 
-### GC.addCurve(..)
+### GC.addCurve(name, x, y, f, xaxis, yaxis, labels, colors, line, symbol, size, color, opacity, opengl, legend, datalabels, fill)
 
-GC.addCurve (name, xseries, yseries, xname, yname, min, max, labels, colors, line, symbol, size, color, opacity, opengl, legend, datalabels)
+`name` is mandatory
 
-GCsetCurve(name="",x=list(),y=list(),f=list(),xaxis="x",yaxis="y", labels=list(), colors=list(),line=1,symbol=1,size=15,color="cyan",opacity=0,opengl=True,legend=True,datalabels=False,fill=False):
+`x` and `y` are the lists of x and y values, it should have the same dimension
 
+`f` is a list of filenames for click-thru on a trends chart, it should have the same dimension as x and y
+
+`xaxis` is the x-axis name, it defaults to "x"
+
+`yaxis` is the y-axis name, it defaults to "y"
+
+`labels` is an optional list of labels
+
+`colors` is an optional list of colors
+
+`line` style defaults to 1, and it can take the following values:
+* GC_LINE_NONE=0
+* GC_LINE_SOLID=1
+* GC_LINE_DASH=2
+* GC_LINE_DOT=3
+* GC_LINE_DASHDOT=4
+
+`symbol` type defaults to 1, and it can take the following values:
+* GC_SYMBOL_NONE=0
+* GC_SYMBOL_CIRCLE=1
+* GC_SYMBOL_RECTANGLE=2
+
+`size` is the size/width
+
+`color` defaults to "cyan"
+
+`opacity` defaults to 0
+
+`opengl` defaults to True, it means opengl will be used for rendering. This is very fast and highly recommended for plotting sample by sample data. One of the drawbacks of this is the opengl functions used tend to ignore most of the aesthetic options like transparency and datalabels.
+
+`legend` defaults to True, and it means this series will be displayed on legend
+
+`datalabels` defaults to False, and it means data labels will not be displayed
+
+`fill` defaults to False, and it means the curve will not be filled
 
 ### GC.setAxis(name, visible, min, max, type, labelcolor, color, log)
 
 `name `is mandatory and it should match one of the previously added curves axes names.
 
 `visible` defaults to True
+
+`align` can be one of:
+* GC_ALIGN_BOTTOM=0
+* GC_ALIGN_LEFT=1
+* GC_ALIGN_TOP=2
+* GC_ALIGN_RIGHT=3
+* GC_ALIGN_NONE=4
 
 `min` and `max `default to -1 meaning automatic
 
@@ -1253,11 +1295,13 @@ GCsetCurve(name="",x=list(),y=list(),f=list(),xaxis="x",yaxis="y", labels=list()
 
 `labelcolor` and `color` are optional
 
-`categories` is an optional list of labels for GC.AXIS_CATEGORY
+`log` defaults to False, when True a log scale is used, valid only for GC.AXIS_CONTINUOUS type
+
+`categories` is an optional list of labels for GC.AXIS_CATEGORY type
 
 ### GC.annotate(type, series, label, value)
 
-For future version, unimplemented in v3.6
+For future versions, unimplemented in v3.6
 
 ## Example Python Chart
 
@@ -1292,13 +1336,6 @@ GC.addCurve(name="Heartrate",x=xx,y=yy,
             line=0,opacity=65, opengl=False,
             xaxis="Cadence", yaxis="BPM")
 
-#yy = GC.series(GC.SERIES_KPH)
-#GC.addCurve(name="Speed",x=xx,y=yy,
-#            size=15, color="green",
-#            opacity=65, opengl=False,
-#            xaxis="Cadence", yaxis="KPH")
-
-#GC.setAxis("KPH",min=1,max=50)
 GC.setAxis("Watts",min=1,max=800)
 GC.setAxis("Cadence", min=1, max=120)
 GC.setAxis("BPM",min=100,max=200)
