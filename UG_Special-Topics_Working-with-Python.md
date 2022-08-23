@@ -1255,11 +1255,9 @@ GCsetCurve(name="",x=list(),y=list(),f=list(),xaxis="x",yaxis="y", labels=list()
 
 `categories` is an optional list of labels for GC.AXIS_CATEGORY
 
-### GC.annotate(..)
+### GC.annotate(type, series, label, value)
 
-GC.annotate(type, series, strings)
-
-TODO
+For future version, unimplemented in v3.6
 
 ## Example Python Chart
 
