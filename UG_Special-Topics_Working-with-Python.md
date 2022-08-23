@@ -1234,19 +1234,26 @@ The layout direction controls whether separate charts are laid out left to right
 
 GC.addCurve (name, xseries, yseries, xname, yname, min, max, labels, colors, line, symbol, size, color, opacity, opengl, legend, datalabels)
 
-TODO
+GCsetCurve(name="",x=list(),y=list(),f=list(),xaxis="x",yaxis="y", labels=list(), colors=list(),line=1,symbol=1,size=15,color="cyan",opacity=0,opengl=True,legend=True,datalabels=False,fill=False):
 
-### GC.setAxis(..)
 
-GC.setAxis(name, visible, min, max, type, labelcolor, color, log)
+### GC.setAxis(name, visible, min, max, type, labelcolor, color, log)
 
-type can take one of the followin values:
+`name `is mandatory and it should match one of the previously added curves axes names.
+
+`visible` defaults to True
+
+`min` and `max `default to -1 meaning automatic
+
+`type `can take one of the following values:
 * GC.AXIS_CONTINUOUS=0 (default)
-* GC.AXIS_DATE=1
-* GC.AXIS_TIME=2
-* GC.AXIS_CATEGORY=3
+* GC.AXIS_DATE=1 for x-axes on Trends charts
+* GC.AXIS_TIME=2 for x-aces on Activity charts
+* GC.AXIS_CATEGORY=3 for bar and pie charts
 
-TODO
+`labelcolor` and `color` are optional
+
+`categories` is an optional list of labels for GC.AXIS_CATEGORY
 
 ### GC.annotate(..)
 
