@@ -241,20 +241,22 @@ And here we get the CP value for the currently selected activity, along the way 
 > 
 ```
 
-__Note: introduced for sport "bike" and "run" in v3.5 of GoldenCheetah__
+__Note: introduced in v3.5 of GoldenCheetah zoneslow and zonescolor, in v3.6 hrzoneslow and pacezoneslow__
 
-GC.athlete.zones(date=date, sport="bike")$**zoneslow**
+GC.athlete.zones(date=date, sport="Bike")$**zoneslow**
 
-GC.athlete.zones(date=date, sport="bike")$**zonescolor**
+GC.athlete.zones(date=date, sport="Bike")$**zonescolor**
 
 These two properties return lists; zoneslow contains the lower ends of the powerzones and zonescolor the appropriate color hex value.
+
+
 They can be used to draw charts like this, which shows power in zones over time:
 ```
 $$activity <- GC.activity()
 $$metrics <- GC.metrics()
 $$date <- $$metrics$date
 
-$$zone <- GC.athlete.zones(date=$$date, sport="bike")
+$$zone <- GC.athlete.zones(date=$$date, sport="Bike")
 $$lows <- $$zone$zoneslow
 $$colors <- $$zone$zonescolor
 
