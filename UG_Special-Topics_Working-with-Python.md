@@ -206,6 +206,8 @@ Will return a dict of the zone configuration by sport in chronological order. Th
 
 You can specify a date you want to get configuration for, or limit to zone config for a specific sport.
 
+__Introduced in v3.6: hrzoneslow and pacezoneslow, similar to zoneslow but for HR and Pace, respectively.__
+
 e.g.
 ```
 >>> print(GC.athleteZones().keys())
