@@ -1661,7 +1661,9 @@ Returns vectors of the series data in bins (duration) or the actual bins. On act
 
 Relevant when iterating over activities, this will retrieve the interna GC estimate for a model parameter for the date of the activity being worked on. As at v3.5 the model can be one of: ```cp2```, ```cp3```, ```WS``` or ```Ext``` for the Critical Power 2 and 3 parameter models, Ward-Smith and the Extended CP model respectively. Extended CP model requires activities longer than 1hr to be fitted. In v3.6 model can be one of: ```cp2```, ```cp3``` or ```ext```.
 
-The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```. 
+The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```.
+
+Estimates are computed weekly based on the last 6 weeks of data. Extended CP model requires activities longer than 1hr.
 
 ### estimates(model, cp|ftp|w'|pmax|date|isrun|x) - since v3.6
 
@@ -1681,6 +1683,8 @@ As per estimate above, will retrieve the PD model estimates for a date range, mo
     y { yy; }
 }
 ``` 
+
+Estimates are computed weekly based on the last 6 weeks of data. Extended CP model requires activities longer than 1hr.
 
 ### events(date|name|priority|description) - since v3.6
 
