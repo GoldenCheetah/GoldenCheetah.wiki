@@ -1663,7 +1663,7 @@ Relevant when iterating over activities, this will retrieve the interna GC estim
 
 The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```.
 
-Estimates are computed weekly based on the last 6 weeks of data at startup. Extended CP model requires activities longer than 1hr.
+Estimates are computed weekly based on the last 6 weeks of data at startup and when new activities are imported. Maximal efforts in the 2-20’ are required for a good fit and extended CP model requires activities longer than 1hr.
 
 ### estimates(model, cp|ftp|w'|pmax|date|isrun|x) - since v3.6
 
@@ -1684,7 +1684,7 @@ As per estimate above, will retrieve the PD model estimates for a date range, mo
 }
 ``` 
 
-Estimates are computed weekly based on the last 6 weeks of data at startup. Extended CP model requires activities longer than 1hr.
+Estimates are computed weekly based on the last 6 weeks of data at startup and when new activities are imported. Maximal efforts in the 2-20’ are required for a good fit and extended CP model requires activities longer than 1hr.
 
 ### events(date|name|priority|description) - since v3.6
 
