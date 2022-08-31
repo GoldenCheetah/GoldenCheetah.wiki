@@ -1,8 +1,4 @@
-Derived from: https://groups.google.com/forum/m/#!msg/golden-cheetah-users/eGVuPJPhICE/71FGrHNKBwAJ
-
-Some info in the above thread is not what was implemented. As of GC 3.5, this works:
-
-Please add to or correct this as you feel is useful.
+Using the Properties button of [Workout Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout-editor) you can display and edit a textual representation of the workout using the following conventions:
 
 ## Key:
 - `N` - repeat N times
@@ -12,6 +8,7 @@ Please add to or correct this as you feel is useful.
 - `rttt` - recovery for ttt
 - `@rrr` - recovery intensity
 - `@rrr-sss` - from rrr to sss intensity
+- `L` - add a Lap Marker
 
 ### Basic
 `ttt[m or s]@iii`
@@ -31,10 +28,14 @@ e.g.
 20m@60-140  - 20 minutes going from 60 watts to 140 watts  
 3x5m@200-300r5@300-200 - 3 times 5 minutes ramp from 200 to 300 watts and back.  
 
+### Lap Markers
+
+Just add an `L` to the end of the line to add a lap marker to the end of the section, or after each interval for repeats.
+
 A complete workout example;  
-3m@65  
-1@100r3@65  
-5x5m@105r3@65  
+3m@65L  
+1@100r3@65L  
+5x5m@105r3@65L  
 10@65  
 
 Which decodes as a "classic" 5x5 vo2max workout:
@@ -42,6 +43,8 @@ Which decodes as a "classic" 5x5 vo2max workout:
 2) 1minute at 100 watts followed by 3 mins recovery at 65 watts
 3) 5 sets of 5 minutes at 105 watts with 3 minutes recovery at 65 watts
 4) 10minutes at 65 watts to cool down
+
+with automatic lap markers after the warm up and each interval.
 
 ### Notes
 - Minutes is the default if you leave it off.
