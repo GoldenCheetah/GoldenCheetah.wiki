@@ -1,5 +1,22 @@
 ## MOST COMMON QUESTIONS OF ALL
 
+### How to search the wiki and source code?
+
+Simple search on the GoldenCheetah GitHub repository is as easy as: write the search terms in the top left search box, hit Enter and select the section you are interested in:
+
+![GitHub Repository Search](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/300960f2349cb321ad27746a56c5acf8d9f3331c/doc/wiki/GitHubRepositorySearch.png)
+
+* Wikis (selected above) is useful when you are looking for documentation
+* Issues is useful when you think you found an unreported issue
+* Code is useful if you like to search the source code
+* Commits is more technical and refers to changes in code
+* Discussions are threads like this forum but in GitHub
+* Packages are not being used in GC.
+
+If you want to use advanced search facilities you can check the GitHub documentation ([https://docs.github.com/en/search-github](https://docs.github.com/en/search-github)).
+
+Last but not least: please do a little search before asking in the forums, discussions, issues, etc.
+
 ### Why are my charts blank or data is missing?
 
 The layouts and chart configuration is constantly evolving as we add new features and functions
