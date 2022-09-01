@@ -2,7 +2,7 @@
 
 ### How to search the wiki and source code?
 
-Simple search on the GoldenCheetah GitHub repository is as easy as: write the search terms in the top left search box, hit Enter and select the section you are interested in:
+Simple search on the GoldenCheetah GitHub repository is as easy as: write the search terms in the top left search box, hit Enter and select the section you are interested in. The view below is when logged in with your Github account, without being logged in the search box is to the right, next to Sign in/Sign up:
 
 ![GitHub Repository Search](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/300960f2349cb321ad27746a56c5acf8d9f3331c/doc/wiki/GitHubRepositorySearch.png)
 
