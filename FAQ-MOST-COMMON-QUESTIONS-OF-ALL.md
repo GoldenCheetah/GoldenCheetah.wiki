@@ -10,7 +10,7 @@ Simple search on the GoldenCheetah GitHub repository is as easy as: write the se
 * Issues is useful when you think you found an unreported issue
 * Code is useful if you like to search the source code
 * Commits is more technical and refers to changes in code
-* Discussions are threads like this forum but in GitHub
+* Discussions are threads like Users forum, but in GitHub
 * Packages are not being used in GC.
 
 If you want to use advanced search facilities you can check the GitHub documentation ([https://docs.github.com/en/search-github](https://docs.github.com/en/search-github)).
