@@ -100,11 +100,11 @@ Further information on filtering can be found under: [Filtering/Searching](https
 
 ## Charts
 
-The 'Charts' section is new with 3.1. It provides a different way to access the charts which are shown in the 'Main View' without having the need to add every single chart to the 'Charts Bar'.
+The 'Charts' section is new with 3.1. It provides a different way to access Metrics Trends charts which are shown in the 'Main View' without having the need to add every single chart to the 'Charts Bar'.
 
 ![SideBar - Charts](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar-Charts.jpg)
 
-The 'Side Bar - Charts' only take effect if you use a special chart (Default - "Library") on the main view. If you display any other chart on the 'Main View', selection of a chart in the 'Side Bar - Charts' has no effect.
+The 'Side Bar - Charts' functionality needs a special chart (Default - "Library") on the main view. If you display any other chart on the 'Main View', selection of a chart in the 'Side Bar - Charts' has no effect.
 
 Here the configuration of the 'Library' Chart:
 
