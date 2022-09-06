@@ -10,6 +10,7 @@ The 'Side Bar' for the 'Trends' view offers five different panes - as illustrate
 * [Filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#filters)
 * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
 
+___Note: Summary pane was deprecated in v3.5___
 ***
 
 ## Date Ranges
