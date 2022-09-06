@@ -105,7 +105,7 @@ The 'Presets' view of the dialog box is multi-functional, so besides using a 'Pr
   * `Move Up` - moves the selected preset 'up' in the list
   * `Move Down` - moves the selected preset 'down' in the list
 
-_Note: Since the presets available here are also used in the 'Library' chart, these functions can be helpful to setup your personal list of presets / charts for this view. (see [Side Bar - Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts))_
+___Note: most preset administrative functions, except for `Apply` and `Add Current`, were moved to the hamburger menu in Trends Sidebar Charts pane. See [Side Bar - Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)___
 
 * Get more presets
   * `Import...` - imports an XML File with presets - the imported presets are ADDED to the current preset - the import does not check of duplicates,... (_Note: since the file format of the XML is specific to GoldenCheetah and also contains "serialized" for certain configuration settings, manual creation of a valid XML file is not recommended (and will most likely not work)_)
