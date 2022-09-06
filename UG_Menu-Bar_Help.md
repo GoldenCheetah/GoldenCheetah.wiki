@@ -1,11 +1,15 @@
-Menu Bar: Help (Version 3.2)
+Menu Bar: Help
 ***
 
 ![Help Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MenuBar_Help.jpg)
 
+* `What's This?`
+
+Context sensitive help, once this button is clicked the cursor changes to a pointer with a question mark and, in that state, clicking any element of the user interface will popup a short description of its function plus a link to the wiki entry with the full documentation. This function is also available using the question mark icon on the toolbar, and on dialog titles for Windows builds.
+
 * `Help Overview` - directs you to the different Help Options available
 
-![Help Overview](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Help_Overview.PNG)
+<img src="https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Help_Overview.PNG" width="600">
 
 ***
 
