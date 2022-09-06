@@ -110,4 +110,6 @@ Here the configuration of the 'Library' Chart:
 
 ![SideBar - Library](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Sidebar-Chart-Library.jpg)
 
+___Note: In v3.5 a hamburger menu was added to the Charts pane to allow in place creation, edition and deletion of Metrics Trends charts, export to and export from xml files, and reset to default charts library from GoldenCheetah web site.___
+
 BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
