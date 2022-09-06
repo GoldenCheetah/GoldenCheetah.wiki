@@ -9,7 +9,6 @@ The 'Side Bar' for the 'Trends' view offers five different panes - as illustrate
 * [Events](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#events)
 * [Filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#filters)
 * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
-* [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#summary)
 
 ***
 
@@ -109,10 +108,5 @@ The 'Side Bar - Charts' functionality needs a special chart (Default - "Library"
 Here the configuration of the 'Library' Chart:
 
 ![SideBar - Library](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Sidebar-Chart-Library.jpg)
-
-
-## Summary
-
-This pane is a simple display pane, providing a summary view of the activities selected. The data shown honors both filters and date ranges. The sections 'Totals', 'Averages' and 'Maximums' have fixed content. The section 'Metrics' is configurable and defined in the GoldenCheetah preferences. See also `Menu Bar -> Tools -> Options...` [Metrics->Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Metrics)
 
 BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
