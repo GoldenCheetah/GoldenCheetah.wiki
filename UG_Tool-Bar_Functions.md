@@ -74,6 +74,6 @@ The 'Search/Filter' box applies to Activities and Trends views, since this power
 
 ### What's This?
 
-Context sensitive help, once this button is clicked the cursor changes to a question mark and, in that state, clicking any element of the user interface will popup a short description of its function plus a link the wiki entry with the full documentation.
+Context sensitive help, once this button is clicked the cursor changes to a pointer with a question mark and, in that state, clicking any element of the user interface will popup a short description of its function plus a link to the wiki entry with the full documentation. This function is also available using the question mark icon on dialog titles for Windows builds.
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
