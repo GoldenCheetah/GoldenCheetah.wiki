@@ -22,10 +22,12 @@ _Note: The 'Tool Bar' layout and content is the same for all views and not confi
 
 More information on the 'Tool Bar' and the available functions is provided here: [Tool Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool-Bar_Functions)
 
-### Scope Bar
-The 'Scope Bar' is used to select the GoldenCheetah view. Each view offers different functionality, as their names suggest. 
+### Athlete Tabs
 
-_Note: In v3.6 the 'Scope Bar' was changed to a left sidebar._
+These are present only when you have more than one athlete open simultaneously and they are used to switch between them and to drag and drop activities, intervals or date ranges when comparing across athletes.
+
+### Scope Bar
+The 'Scope Bar' is used to select the GoldenCheetah view. Each view offers different functionality, as their names suggest, in v3.6 the 'Scope Bar' was changed to a left sidebar.
 
 More information on the 'Scope Bar' and the available view is provided here: [Scope Bar: Views](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ScopeBar_Views)
 
