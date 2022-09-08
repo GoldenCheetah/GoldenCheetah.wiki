@@ -26,6 +26,10 @@ This options are parallel to Add Chart and they allow to create a new chart impo
 
 ### Configure Chart / Close Chart
 
+___Note for v3.6:___ in tabbed view the `More...` menu has been moved to the dropdown menu accessible from the little triangle right of chart title:
+
+![Chart Bar Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/1b38e556c35758e31ba3392dc986875b075d753f/doc/wiki/TabBar_Menu.png)
+
 Configuration and closing (= removing from 'Chart Bar') of a chart is done using the `More...` function reached through mouse-over in the left/top corner of the 'Main View'.
 
 ![ChartBar More 1](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsBar_Activities_More.GIF)
@@ -41,10 +45,6 @@ Depending on the type of chart, one or many options available on 'More...". In o
 ![Chart Bar More 2](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsBar_Activities_More.jpg)
 
 _Note: For some of the chart types, an accelerated access of their most common configuration settings is also revealed by a 'mouse-over' to 'More...' as part of a semi-transparent overlap to the upper border of the 'Main View'. You can change the available settings, without to go to 'All Chart Settings'. The overlay is available as long as the mouse cursor stays in the semi-transparent area._
-
-___Note for v3.6:___ in tabbed view the `More...` menu has been moved to the dropdown menu accessible from the little triangle right of chart title:
-
-![Chart Bar Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/1b38e556c35758e31ba3392dc986875b075d753f/doc/wiki/TabBar_Menu.png)
 
 ### Reset Layout
 
