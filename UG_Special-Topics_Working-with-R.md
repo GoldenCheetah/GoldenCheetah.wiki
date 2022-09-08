@@ -1538,35 +1538,109 @@ In general terms, the API for working with charts should be called in sequence;
 
 __NOTE:__ Most crucially, you must call setAxis(..) AFTER adding all the curves.
 
-### GC.setChart(..)
+### GC.setChart(title, type, animate, legpos, stack, orientation)
 
-GC.setChart(title, type, animate, legpos, stack, orientation)
+`title `defaults to 1 and it will be displayed at the top of the chart otherwise.
 
-TODO
+`type `defaults to 1 and it can be one of:
+* GC.CHART.LINE=1
+* GC.CHART.SCATTER=2
+* GC.CHART.BAR=3
+* GC.CHART.PIE=4
+* GC.CHART.STACK=5
+* GC.CHART.PERCENT=6
 
-### GC.addCurve(..)
+`animate `setting defaults to false and it has been reported to provoke crashes is some setups, if you are experiencing them, please disable animation.
 
-GC.addCurve (name, xseries, yseries, xname, yname, min, max, labels, colors, line, symbol, size, color, opacity, opengl, legend, datalabels)
+`legpos `defaults to 2 and it can be one of:
+* GC.ALIGN.BOTTOM=0
+* GC.ALIGN.LEFT=1
+* GC.ALIGN.TOP=2
+* GC.ALIGN.RIGHT=3
+* GC.ALIGN.NONE=4
 
-TODO
+so legend which can be placed at the top, bottom, left or right of the chart. It can also be set to 'none' which hides the legend from view.
 
-### GC.setAxis(..)
+`stack `defaults to False
 
-GC.setAxis(name, visible, min, max, type, labelcolor, color, log)
+`orientation `defaults to 1 and it can be one of:
+* GC.HORIZONTAL=1
+* GC.VERTICAL=2
 
-type can take one of the following values:
+The layout direction controls whether separate charts are laid out left to right horizontally or top to bottom vertically. Multiple charts are created when different x-axes are used or series are put into 'groups'.
+
+### GC.addCurve(name, x, y, f, xaxis, yaxis, labels, colors, line, symbol, size, color, opacity, opengl, legend, datalabels, fill)
+
+`name` is mandatory
+
+`x` and `y` are the lists of x and y values, it should have the same dimension
+
+`f` is a list of filenames for click-thru on a trends chart, it should have the same dimension as x and y
+
+`xaxis` is the x-axis name, it defaults to "x"
+
+`yaxis` is the y-axis name, it defaults to "y"
+
+`labels` is an optional list of labels
+
+`colors` is an optional list of colors
+
+`line` style defaults to 1, and it can take the following values:
+* GC.LINE.NONE=0
+* GC.LINE.SOLID=1
+* GC.LINE.DASH=2
+* GC.LINE.DOT=3
+* GC.LINE.DASHDOT=4
+
+`symbol` type defaults to 1, and it can take the following values:
+* GC.SYMBOL.NONE=0
+* GC.SYMBOL.CIRCLE=1
+* GC.SYMBOL.RECTANGLE=2
+
+`size` is the size/width
+
+`color` defaults to "cyan"
+
+`opacity` defaults to 0
+
+`opengl` defaults to True, it means opengl will be used for rendering. This is very fast and highly recommended for plotting sample by sample data. One of the drawbacks of this is the opengl functions used tend to ignore most of the aesthetic options like transparency and datalabels.
+
+`legend` defaults to True, and it means this series will be displayed on legend
+
+`datalabels` defaults to False, and it means data labels will not be displayed
+
+`fill` defaults to False, and it means the curve will not be filled
+
+### GC.setAxis(name, visible, min, max, type, labelcolor, color, log)
+
+`name `is mandatory and it should match one of the previously added curves axes names.
+
+`visible` defaults to True
+
+`align` can be one of:
+* GC.ALIGN.BOTTOM=0
+* GC.ALIGN.LEFT=1
+* GC.ALIGN.TOP=2
+* GC.ALIGN.RIGHT=3
+* GC.ALIGN.NONE=4
+
+`min` and `max `default to -1 meaning automatic
+
+`type `can take one of the following values:
 * GC.AXIS.CONTINUOUS=0 (default)
-* GC.AXIS.DATE=1
-* GC.AXIS.TIME=2
-* GC.AXIS.CATEGORY=3
+* GC.AXIS.DATE=1 for x-axes on Trends charts
+* GC.AXIS.TIME=2 for x-aces on Activity charts
+* GC.AXIS.CATEGORY=3 for bar and pie charts
 
-TODO
+`labelcolor` and `color` are optional
 
-### GC.annotate(..)
+`log` defaults to False, when True a log scale is used, valid only for GC.AXIS_CONTINUOUS type
 
-GC.annotate(type, series, strings)
+`categories` is an optional list of labels for GC.AXIS_CATEGORY type
 
-TODO
+### GC.annotate(type, series, label, value)
+
+For future versions, unimplemented in v3.6
 
 ## Example: Omni-domain power duration model 
 
