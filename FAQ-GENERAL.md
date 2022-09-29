@@ -29,7 +29,7 @@ code build is available from <https://github.com/GoldenCheetah/GoldenCheetah/rel
 brave, since they may contain bugs. In reality the development builds are a changing feast
 and often contain latest fixes too.
 
-___Note for Linux users:___ you may find GoldenCheetah in the application center of you Linux distribution, even when it may be convenient to install those versions please beware they may be outdated or lack some features s.t. the ability to connect to online services like Strava or Withings. If you want to use a feature complete updated GoldenCheetah on x64/amd64 machines, please download one of our official builds from the sites above. See below for supported distributions.
+___Note for Linux users:___ you may find GoldenCheetah in the application center of your Linux distribution, even when it may be convenient to install those versions please beware they may be outdated or lack some features s.t. the ability to connect to online services like Strava or Withings. If you want to use a feature complete updated GoldenCheetah on x64/amd64 machines, please download one of our official builds from the sites above. See below for supported distributions.
 
 
 ### For which operating systems are binary distributions available?
