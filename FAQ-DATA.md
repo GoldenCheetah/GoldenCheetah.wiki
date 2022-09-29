@@ -216,4 +216,8 @@ In v3.6, for even greater flexibility, metadata fields can also be set in [Pytho
 
 ### Where is Metadata configuration stored?
 
-Up to GoldenCheetah v3.5 Metadata configurations was stored in config/metadata.xml file under each athlete folder, when this file was not present a new default one was created. From v3.6 Metadata configuration is global for all athletes and metadata.xml is stored in GoldenCheetah library, parallel to athletes folders, if this file is not present a new one will be generated combining config/metadata.xml files from all existing athletes for compatibility with previous versions plus default configuration. 
+Up to GoldenCheetah v3.5 Metadata configurations was stored in config/metadata.xml file under each athlete folder, when this file was not present a new default one was created.
+
+From v3.6 Metadata configuration is global for all athletes and metadata.xml is stored in GoldenCheetah library, parallel to athletes folders, if this file is not present, a new one will be generated combining config/metadata.xml files from all existing athletes for compatibility with previous versions, plus default configuration.
+
+Current default configuration can be found in https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Resources/xml/metadata.xml
