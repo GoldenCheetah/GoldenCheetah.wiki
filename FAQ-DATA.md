@@ -213,3 +213,7 @@ Some metadata fields, s.t. Sport and Device, are set automatically on import and
 It is also possible to set metadata fields in bulk for previously imported activities. Continuing with the example above, if you want to set Equipment="Kayano27" for all activities with Sport="Run" without an Equipment field value, the following filter expression can do the trick: `set(Equipment, "Kayano27", Sport="Run" && !isset(Equipment))`, see [Search and Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) for details.
 
 In v3.6, for even greater flexibility, metadata fields can also be set in [Python Custom Data Processors](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python)
+
+### Where is Metadata configuration stored?
+
+Up to GoldenCheetah v3.5 Metadata configurations was stored in config/metadata.xml file under each athlete folder, when this file was not present a new default one was created. From v3.6 Metadata configuration is global for all athletes and metadata.xml is stored in GoldenCheetah library, parallel to athletes folders, if this file is not present a new one will be generated combining config/metadata.xml files from all existing athletes for compatibility with previous versions plus default configuration. 
