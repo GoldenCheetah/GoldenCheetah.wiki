@@ -38,7 +38,7 @@ We generate binary distributions for Windows, macOS and Linux on x64/amd64 archi
 
 * Latest Windows binaries are generated on and targeted for Windows 10 64bit.
 * Latest macOS binaries are generated on macOS 10.14 and are being used in that version and newer ones.
-* Latest Linux builds are generated on Ubuntu 18.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in mostly modern Linux distributions, and are currently being used on Ubuntu 18.04 or newer and derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivative, Gentoo, OpenSUSE and Fedora.
+* Latest Linux builds are generated on Ubuntu 18.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in most modern Linux distributions, and are currently being used on Ubuntu 18.04 or newer and derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivative, Gentoo, OpenSUSE and Fedora.
 
 
 
