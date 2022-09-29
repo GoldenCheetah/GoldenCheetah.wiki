@@ -216,6 +216,8 @@ In v3.6, for even greater flexibility, metadata fields can also be set in [Pytho
 
 ### Where is Metadata configuration stored?
 
+Metadata configuration can be fully maintained using [Config > Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields), but if you are interested in the inner structure, wants to reset it to default values or to incorporate fields introduced in newer versions, the following details may help.
+
 Up to GoldenCheetah v3.5 metadata configurations was stored in config/metadata.xml file under each athlete folder, when this file was not present a new default one was created.
 
 From v3.6 metadata configuration is global for all athletes and metadata.xml is stored in GoldenCheetah library, parallel to athletes folders, if this file is not present, a new one will be generated combining config/metadata.xml files from all existing athletes for compatibility with previous versions, plus default configuration.
