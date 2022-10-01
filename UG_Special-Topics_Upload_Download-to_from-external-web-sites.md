@@ -66,11 +66,11 @@ Most of the execution (Upload or Download) functions are self-explanatory.
 
 ### Activities 
 
-Activities sync can happen automatically on GoldenCheetah startup and/or on file import if configured in Add Account, additionally this manual options are available to have more control about the process:
+Activities sync can happen automatically on GoldenCheetah startup and on file import if configured in Add Account, manually using Share > Sync menu or the Sync button on the sidebar and, to have more control about the process, using:
 
-To upload the activity currently selected in Activities View you can use `Share->Upload—>Strava`, one entry will be added to this menu for each service configured.
+* `Share->Upload—>Strava`, to upload the current activity (one entry will be added to this menu for each service configured).
 
-In a similar way, `Share->Sync->Strava` (or any other configured service) will show a dialogue to guide the sync process:
+* `Share->Sync->Strava` (or any other configured service) will show a dialogue to guide the sync process with several options:
 
 ![Strava sync](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudSyncStrava.png)
 
