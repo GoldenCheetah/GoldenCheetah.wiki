@@ -750,6 +750,10 @@ b<- replace(a, "this", "that");
 # b now contains "that is a string"
 ```
 
+### Converting date and time numbers to strings
+
+datestring(date) and timestring(time) can do the conversion for a single number or a vector elementwise.
+
 All built-in functions work with both strings and numbers, or vectors of strings and vectors of numbers. Where the function clearly applies only to numeric values (e.g. ```sum()```) any string or string array will be converted to numbers (coerced). Some functions only work with strings, in which case the numbers are coerced to strings, these include: tolower, toupper, replace, join, split, trim, replace.
 
 # Working with sports data and models
@@ -1649,6 +1653,10 @@ dist <- daterange(Today-30, Today, dist(POWER, data));
 bins <- daterange(Today-30, Today, dist(POWER, bins));
 ```
 
+### datestring(date) - since v3.6
+
+Converts the date parameter, number or vector elementwise, from days since 1900/01/01 to string date format.
+
 ### Device
 
 Returns a string describing the device the activity was recorded with. This is typically the bike computer or sports watch device rather than sensor details (such as power meter or foot-pod).
@@ -2358,6 +2366,10 @@ Returns the number of performance tests that have been marked in the activity. U
 ### tests(user|bests, power|duration) - since v3.6
 
 Returns a vector of power or duration values for the user marked performance tests, or the discovered bests within training data. Used to fit pd models. See also: ```meanmax()```.
+
+### timestring(time) - since v3.6
+
+Converts the time parameter, number or vector elementwise, from secs since midnight to a time string.
 
 ### Today
 
