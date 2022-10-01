@@ -29,7 +29,7 @@ All functions related to sharing of activities with cloud services, ...:
 * `Synchronize with TrainingPeaks ...` - Opens a dialog box to synchronize data with TrainingPeaks
 
 
-For further details and v3.5 updates, please check [Special Topics: Upload_Download to_from external web-sites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special%20Topics_Upload_Download%20to_from%20external%20web-sites)
+For further details and v3.6 updates, please check [Special Topics: Upload_Download to_from external web-sites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special%20Topics_Upload_Download%20to_from%20external%20web-sites)
 
 
 BACK: [Menu Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
