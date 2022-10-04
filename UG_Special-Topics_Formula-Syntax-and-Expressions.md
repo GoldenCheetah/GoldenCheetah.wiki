@@ -2602,6 +2602,7 @@ The following metrics are available, computed for intervals and entire activitie
 * __95%\_Heartrate__ -	Heart Rate for which 95% of activity samples has lower HR values
 * __aBikeScore__ -	Skiba's altitude adjusted stress score taking into account both the intensity and the duration of the training session plus the altitude effect, similar to aTSS it can be computed as 100 * hours * (aPower Relative Intensity)^2
 * __Activities__ -	Activity Count
+* __Activity Date__ -	Activity Start Date
 * __Aerobic_Decoupling__ -	Aerobic decoupling is a measure of how much heart rate rises or how much power/pace falls off during the course of a long ride/run.
 * __Aerobic_TISS__ -	Aerobic Training Impact Scoring System. It's a metric to quantify the training strain or response on the aerobic system
 * __aIF__ -	Altitude Adjusted Intensity Factor is the ratio between aNP and the Critical Power (CP) configured in Power Zones.
