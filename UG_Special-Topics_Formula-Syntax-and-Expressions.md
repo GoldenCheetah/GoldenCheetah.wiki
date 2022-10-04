@@ -712,8 +712,6 @@ d<-monthdate(b);
 
 datestring(date) and timestring(time) can do the conversion for a single number or a vector elementwise.
 
-All built-in functions work with both strings and numbers, or vectors of strings and vectors of numbers. Where the function clearly applies only to numeric values (e.g. ```sum()```) any string or string array will be converted to numbers (coerced). Some functions only work with strings, in which case the numbers are coerced to strings, these include: tolower, toupper, replace, join, split, trim, replace.
-
 # Working with strings
 
 It is possible to create and manipulate strings and vectors of strings. There are a number of operators that only apply to strings, such as ```contains```, ```matches```, ```beginsWith``` and ```endsWith```. Additionally there are some functions for manipulating strings.
@@ -755,6 +753,8 @@ a<- "this is a string"
 b<- replace(a, "this", "that");
 # b now contains "that is a string"
 ```
+
+All built-in functions work with both strings and numbers, or vectors of strings and vectors of numbers. Where the function clearly applies only to numeric values (e.g. ```sum()```) any string or string array will be converted to numbers (coerced). Some functions only work with strings, in which case the numbers are coerced to strings, these include: tolower, toupper, replace, join, split, trim, replace.
 
 # Working with sports data and models
 
