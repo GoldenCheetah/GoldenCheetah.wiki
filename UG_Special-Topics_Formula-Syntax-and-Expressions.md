@@ -708,7 +708,7 @@ d<-monthdate(b);
 # d now contains 43920, which is "2020/04/01" as days since 1900/01/01
 ```
 
-### Converting date and time numbers to strings
+### Converting date and time values to strings
 
 datestring(date) and timestring(time) can do the conversion for a single number or a vector elementwise.
 
