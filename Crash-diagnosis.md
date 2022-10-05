@@ -11,3 +11,5 @@ The way you can obtain a crash log depends on your Operating System:
 * Linux: most Linux distributions include gdb, a debugger which allows to generate a crash log, for that purpose you need to run GoldenCheetah using gdb, and use the backtrace gdb command (bt) after the crash.
 
 Looking at the crash log it is usually possible to understand if the crash is happening in a device driver pointing to a bug there or a faulty hardware device, or in GoldenCheetah code hopefully hinting about the conditions which triggered a bug.
+
+If you report a crash to the users forum looking for help, please attach the corresponding crash log. 
