@@ -12,4 +12,4 @@ The way you can obtain a crash log depends on your Operating System:
 
 Looking at the crash log it is usually possible to understand if the crash is happening in a device driver pointing to a bug there or a faulty hardware device, or in GoldenCheetah code hopefully hinting about the conditions which triggered a bug.
 
-If you report a crash to the users forum looking for help, please attach the corresponding crash log. 
+If you need help, please post in the [users forum](https://groups.google.com/g/golden-cheetah-users) attaching the corresponding crash log. 
