@@ -772,6 +772,7 @@ wcode <- metadata("Workout Code");
 The ```samples()``` function will return a vector of the channel or data series from all of the activity data points (except when computing metrics when it will be for the activity or the interval being worked with). It has a single parameter, the data series name. There are a wide range of data series that can be present in each sample, these are:
 
 __General Data Series__
+* ```INDEX``` - positional index of data point in ride
 * ```SECS``` - time of data point in ride
 * ```CADENCE``` - in rpm 
 * ```HEARTRATE``` - in bpm 
