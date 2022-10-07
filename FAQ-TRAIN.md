@@ -148,7 +148,7 @@ Real-time W'bal while training is computed using an optimization of the integral
 
 ### How can I see the erg mode target power in post-ride analysis?
 
-Activities derived from Train erg mode workouts have an additional XData field with the target power to be used to in post-ride analysis, to compare with effective power. You can find it as TARGET series on TRAIN tab in Editor. It can be used as any other XData series, in particular it can be easily added to Activity chart as User Data curve using the following expression `XDATA("TRAIN", "TARGET", sparse)`
+Activities derived from Train erg mode workouts have an additional XData field with the target power to be used to in post-ride analysis, to compare with effective power. You can find it as TARGET series on TRAIN tab in Editor. It can be used as any other XData series, in particular it can be easily added to Activity chart as User Data curve using the following expression: `XDATA("TRAIN", "TARGET", sparse)`. In v3.6 target power can also be [plotted in User charts via xdata function](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#example-using-xdata).
 
 ### How can I use my Fortius trainer on Windows 10?
 
