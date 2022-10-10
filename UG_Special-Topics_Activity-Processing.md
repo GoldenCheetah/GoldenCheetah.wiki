@@ -1,7 +1,7 @@
 Special Topics: Activity Processing (Version 3.5)
 ***
 
-GoldenCheetah provides a number of tools to fix/adjust/correct activity data. The adjustments can either be executing manually for a specific activity, or automatically during import of activities.
+GoldenCheetah provides a number of tools (Data Processors) to fix/adjust/correct activity data. The adjustments can either be executing manually for a specific activity, or automatically during import of activities.
 
 The configuration of the available tools is done in ['Preferences' -> 'Data Fields'](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#processing)
 
