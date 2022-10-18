@@ -82,7 +82,7 @@
 
 `IWF` : Intensity Weighting Factor (IWF=LNP/RTP), similar to IF/Relative Intensity.
 
-`GOVSS` : Gravity Ordered Velocity Stress Score, similar to TSS/BikeScore for running. Defined in [Calculation of Power Output and Quantification of Training Stress in Distance Runners: The Development of the GOVSS Algorithm](https://runscribe.com/wp-content/uploads/power/GOVSS.pdf)
+`GOVSS` : Gravity Ordered Velocity Stress Score, similar to TSS/BikeScore for running. Defined in [Calculation of Power Output and Quantification of Training Stress in Distance Runners: The Development of the GOVSS Algorithm](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/user/govss.pdf)
 
 `LNP` : Lactate Normalized Power: similar to NP/xPower for running.
 
@@ -90,7 +90,7 @@
 
 `TriScore` : combined stress score based on Dr. Skiba stress metrics, defined as BikeScore for cycling, GOVSS for running and SwimScore for swimming. On zero fallback to TRIMP Zonal Points for HR based score.
 
-`SwimScore`: Based on speed data channel, athletes weight and CV setting from Swim Pace Zones (both weight and CV can be overriden on activity basis). Calculated according to http://www.physfarm.com/swimscore.pdf
+`SwimScore`: Based on speed data channel, athletes weight and CV setting from Swim Pace Zones (both weight and CV can be overriden on activity basis). Calculated according to [Dr Skiba's paper on SwimScore](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/user/swimscore.pdf)
 
 `Vmax` :  the equivalent Pmax when modelling speed-vs-duration instead of power-vs-duration
 
