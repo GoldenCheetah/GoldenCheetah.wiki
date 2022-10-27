@@ -112,7 +112,7 @@ Additional steps to perform on Raspbian Bullseye:
         > uncomment the line #PYTHONLIBS = -L/usr/lib/python3.6/config-3.6_x86_64 -lpython3.6m
         > change the value of PYTHONLIBS to "-L/usr/lib/python3.9/config-3.9-aarch64-linux-gnu -lpython3.9"
         > run this command:
-sip -c src/Python/SIP src/Python/SIP/goldencheetah.sip
+sip -c Python/SIP Python/SIP/goldencheetah.sip
 ```
 
 *5. Compile GC*
@@ -121,6 +121,15 @@ sip -c src/Python/SIP src/Python/SIP/goldencheetah.sip
      $ cd ~/projects/GoldenCheetah
      $ qmake -recursive  {if you see translation language and missing file errors, ignore them}
      $ make
+```
+
+On Raspbian Bullseye the build will fail reporting that it cannot find DataFilter.tab.h. To fix run the following commands:
+
+```
+cp src/DataFilter_yacc.h src/DataFilter.tab.h
+cp src/JsonRideFile_yacc.h src/JsonRideFile.tab.h
+cp src/RideDB_yacc.h src/RideDB.tab.h
+make
 ```
 
 Now just sit back and wait. Should take about 1.5 hours with a good heat sink on a 2 gig Rpi4
