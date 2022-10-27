@@ -109,10 +109,60 @@ Additional steps to perform on Raspbian Bullseye:
         > uncomment line #DEFINES += GC_WANT_PYTHON
         > uncomment line #PYTHONINCLUDES += -I/usr/include/python3.6
         > change the value of PYTHONINCLUDES to "-I/usr/include/python3.9"
-        > uncomment the line #PYTHONLIBS = -L/usr/lib/python3.6/config-3.6_x86_64 -lpython3.6m
+        > uncomment the line #PYTHONLIBS = -L/usr/lib/python3.6/config-3.6m_x86_64-linux-gnu -lpython3.6m
         > change the value of PYTHONLIBS to "-L/usr/lib/python3.9/config-3.9-aarch64-linux-gnu -lpython3.9"
         > run this command:
 sip -c Python/SIP Python/SIP/goldencheetah.sip
+```
+
+Note comparing gcconfig.pri.in and gcconfig.pri using diff outputs the following:
+
+```
+$ diff gcconfig.pri.in gcconfig.pri
+9c9
+< #CONFIG += release
+---
+> CONFIG += release
+15,16c15,16
+< #GSL_INCLUDES = /usr/include
+< #GSL_LIBS = -lgsl -lgslcblas -lm
+---
+> GSL_INCLUDES = /usr/include
+> GSL_LIBS = -lgsl -lgslcblas -lm
+35,37c35,38
+< #DEFINES += GC_WANT_PYTHON
+< #PYTHONINCLUDES = -I/usr/include/python3.6
+< #PYTHONLIBS = -L/usr/lib/python3.6/config-3.6m-x86_64-linux-gnu -lpython3.6m
+---
+> DEFINES += GC_WANT_PYTHON
+> PYTHONINCLUDES = -I/usr/include/python3.9
+> #PYTHONLIBS = -L/usr/lib/python3.9/config-3.9m-x86_64-linux-gnu -lpython3.9m
+> PYTHONLIBS = -L/usr/lib/python3.9/config-3.9-aarch64-linux-gnu -lpython3.9
+67c68
+< #QMAKE_LRELEASE = /usr/bin/lrelease
+---
+> QMAKE_LRELEASE = /usr/bin/lrelease
+74c75
+< #QMAKE_CXXFLAGS += -O3
+---
+> QMAKE_CXXFLAGS += -O3
+140c141,142
+< # ICAL_INSTALL = /usr/local/libical
+---
+> #ICAL_INSTALL = /usr/local/libical
+> ICAL_INSTALL = /usr/lib
+170a173
+> LIBUSB_INSTALL = /usr/lib
+173c176
+< #LIBUSB_USE_V_1 = true # don't use on Windows
+---
+> LIBUSB_USE_V_1 = true # don't use on Windows
+221,222c224,225
+< #LIBZ_INCLUDE =
+< #LIBZ_LIBS    = -lz
+---
+> LIBZ_INCLUDE = /usr/include
+> LIBZ_LIBS    = -lz
 ```
 
 *5. Compile GC*
