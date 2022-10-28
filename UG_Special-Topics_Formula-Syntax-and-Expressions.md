@@ -393,7 +393,7 @@ Although it's relatively simple to filter out zero values using ```sapply``` the
 ```
 a <- c(1,2,3,0,5,6,0,8,9,10);
 nz <- nonzero(a)
-# nz contains [ 0, 1, 2, 4, 7, 8, 9 ] remember indexes start at 0
+# nz contains [ 0, 1, 2, 4, 5, 7, 8, 9 ] remember indexes start at 0
 ``` 
 
 ### Matching vectors with match()
@@ -518,8 +518,8 @@ One other use case might be for getting the top n values, and sorting the x,y pa
 
 ```
 a<-c(5,7,2,-2,100,0);
-b<-argsort(ascending, a);
-# b now contains [3,5,0,1,4] 
+b<-argsort(ascend, a);
+# b now contains [3,5,2,0,1,4] 
 ```
 
 So position 0 in b refers to position 3 in a, position 1 in b refers to position 5 in a and so on. We could dereference using this index to get a sorted list:
@@ -572,7 +572,7 @@ a<-c(1,3,5,3,6,7,4,5,7);
 b<-arguniq(a);
 # b now contains [0,1,2,4,5,6]
 multiuniq(a);
-# a now contains [1,3,5,6,7,4,5]
+# a now contains [1,3,5,6,7,4]
 a<-c(3,4,3,6,7,6,2);
 b<-c(1,2,3,4,5,6,7);
 multiuniq(a,b);
@@ -1483,9 +1483,9 @@ Appends value ```v``` into the ```vector```, by default the value is placed at t
 
 It returns the number of items appended and updates the vector passed -- for this reason the vector passed must be a user symbol (you cannot pass it as an expression e.g. c(1,2,3)).
 
-### argsort(ascending|descending, vector) - since v3.6
+### argsort(ascend|descend, vector) - since v3.6
 
-Returns an index into the vector supplied sorted either ```ascending``` or ```descending```. The first element in the returned vector is an index to the first item in the sorted vector and the last element in the returned vector being an index to the last item in the sorted vector. This is modelled after numpy.argsort().
+Returns an index into the vector supplied sorted either ```ascend```(ing) or ```descend```(ing). The first element in the returned vector is an index to the first item in the sorted vector and the last element in the returned vector being an index to the last item in the sorted vector. This is modelled after numpy.argsort().
 
 ### arguniq(vector) - since v3.6
 
