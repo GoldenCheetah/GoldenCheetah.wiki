@@ -169,7 +169,7 @@ The athlete can now control exactly what data the coach has access to and revoke
 
 ### Why some data series are missing when I synchronize from Strava?
 
-The Strava Synchronization feature introduced in GoldenCheetah v3.5 uses [Strava API](https://developers.strava.com/docs/reference/#api-models-StreamSet) to download activities, the data streams available currently are limited and they don't include L/R Power, Running Power, Swimming Lengths, etc.
+The Strava Synchronization feature introduced in GoldenCheetah v3.5 uses [Strava API](https://developers.strava.com/docs/reference/#api-models-StreamSet) to download activities, the data streams available currently are limited and they don't include L/R Power, Running Power, Swimming Lengths, etc. Strava Sync is convenient and depending on your needs and devices it may be enough, but to fully exploit data produced by some devices, s.t. Garmin Cycling and Running Dynamics or length-by-length pool swimming data, you need to import the original FIT file.
 
 ### How external data can be incorporated as XDATA?
 
