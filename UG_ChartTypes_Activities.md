@@ -44,7 +44,7 @@ Metric and Sparkline [TODO]
 
 ### Overview Metadata
 
-Metadata and Sparkline [TODO]
+Metadata field value and Sparkline when numeric, for text values rendering depends on [field type in Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) with Textbox types, like Notes, using smaller font and wrap around.
 
 ### Overview RPE
 
