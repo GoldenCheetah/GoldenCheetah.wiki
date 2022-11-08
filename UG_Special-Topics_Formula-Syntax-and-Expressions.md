@@ -2169,7 +2169,7 @@ Returns a vector of values for the current date range using the metric in ```sym
 
 ### postprocess(processor, expression)
 
-Runs the named processors(see Edit menu for the available list) for activities that match the expression passed. See also: ```autoprocess()```.
+Runs the named builtin processor (see Edit menu for the available list) for activities that match the expression passed. See also: ```autoprocess()```.
 
 ### powerindex(power, duration) - since v3.6
 
