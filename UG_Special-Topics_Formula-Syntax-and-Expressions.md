@@ -1676,7 +1676,7 @@ Estimates are computed weekly based on the last 6 weeks of data at startup and w
 
 ### estimates(model, cp|ftp|w'|pmax|date|isrun|x) - since v3.6
 
-As per estimate above, will retrieve the PD model estimates for a date range, model can be one of: ```cp2```, ```cp3``` or ```ext```. For example, to plot a history of Bike CP estimates using the Morton 3 parameter model for the currently selected date range in a user chart:
+As per estimate above, will retrieve the PD model estimates for a date range without filters, model can be one of: ```cp2```, ```cp3``` or ```ext```. For example, to plot a history of Bike CP estimates using the Morton 3 parameter model for the currently selected date range in a user chart:
 
 ```
 {
