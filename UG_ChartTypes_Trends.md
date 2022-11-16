@@ -179,6 +179,8 @@ For Banister curves you have to select the curve type, the metric used to quanti
 
 ![Metric Trends - New Curve - Banister](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit_Banister.png)
 
+Banister fitting uses all athlete’s activities without filters.
+
 #### Curves - Details - Performance
 
 ![Metric Trends - New Curve - Performance](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit_Performance.png)
