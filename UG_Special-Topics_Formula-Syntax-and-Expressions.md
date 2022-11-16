@@ -1107,7 +1107,7 @@ tsb <- pmc((Work^2)/Relative_Intensity, tsb);
 
 ### Working with the Banister model
 
-You can generate Banister curves using any impulse metric and any performance metric. Traditionally the impulse metric might be ```TRIMP``` and the performance metric might be ```8_min_Peak_Power``` but recently we have also added ```Power_Index``` as a performance metric, which works well.
+You can generate Banister curves using any impulse metric and any performance metric. Traditionally the impulse metric might be ```TRIMP``` and the performance metric might be ```8_min_Peak_Power``` but recently we have also added ```Power_Index``` as a performance metric, which works well. Banister fitting uses all athlete’s activities without filters.
 
 The ```banister()``` function takes 3 parameters, the __impulse__ metric, __performance__ metric and curve that you want generated and returned, one of:
 * ```nte``` - negative training effect
@@ -1525,7 +1525,7 @@ Since this function needs to open the ride and process it, the overall process w
 
 ### banister(stressmetric, performancemetric, nte|pte|perf|cp|date) - since v3.6
 
-Returns a vector of values for the curve selected; one of ```nte```, ```pte``` for negative and positive effect, ```perf``` or ```cp``` for the performance curve or related cp estimate or just the ```date``` for each data point.
+Returns a vector of values for the curve selected; one of ```nte```, ```pte``` for negative and positive effect, ```perf``` or ```cp``` for the performance curve or related cp estimate or just the ```date``` for each data point. Banister fitting uses all athlete’s activities without filters.
 
 Typically, the performance metric will be ```TRIMPS``` or ```BikeStress``` and the performance metric will be ```PowerIndex``` or ```5_min_Peak_Power``` or similar. The CP estimate is only meaningful if the performance metric used is ```PowerIndex```.
 
