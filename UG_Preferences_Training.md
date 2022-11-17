@@ -64,7 +64,7 @@ Train View preferences include:
 
 `Allow multiple devices in Train View` is intended to combine sensors using different protocols (e.g. ANT+ FE/C Smart Trainer plus BTLE HRM), in this case one device needs to be created for each protocol with its corresponding sensors, and both devices selected before start.
 
-`Auto-connect devices in Train View` allows to automatically connect a selected device.
+`Auto-connect devices in Train View` allows to automatically connect a selected device, beware to use this option only if you are sure the required hardware will be connected each time you switch to Train View, otherwise let it disabled and connect the device using the bottom bar when the hardware is ready to avoid errors.
 
 `Play sound before new lap` a sound is played 3 seconds before the end of the current lap/before start of the next one.
 
