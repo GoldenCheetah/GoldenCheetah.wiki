@@ -365,7 +365,7 @@ It is also possible to use the ```[``` and ```]``` operators with a logical expr
 ```
 a<-c(1,2,3,4,5,6,7,8,9,10);
 b<-a[x<5];
-# b now contains [0,1,2,3,4]
+# b now contains [1,2,3,4]
 
 c<-a[i>4]
 # c now contains [6,7,8,9,10] remember index starts at 0
