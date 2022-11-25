@@ -1097,6 +1097,8 @@ The curves supported are:
 ```rr``` - ramp rate
 ```date``` - date of the data point.
 
+Result is a vector with daily values of the requested curve for the selected date range in Trends sidebar.
+
 Some examples:
 ```
 ctl <- pmc(BikeStress, lts);
