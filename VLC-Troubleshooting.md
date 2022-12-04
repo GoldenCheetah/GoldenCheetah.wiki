@@ -9,4 +9,4 @@ export VLC_PLUGIN_PATH=/usr/lib/vlc/plugins/
 
 ```
 
-___Note:___ GC v3.6 AppImage includes vlc 3.0.8 for user's convenience, but if you are having issues in your system or you want to use other vlc version, it is possible to extract the AppImage to a local filesystem running it with --appimage-extract command line option and remove or replace vlc.
+___Note:___ GC v3.6 AppImage includes vlc 3.0.8 for user's convenience, but if you are having issues in your system (see goldencheetah.log for error messages) or you want to use other vlc version, it is possible to extract the AppImage to a local filesystem running it with --appimage-extract command line option and remove or replace vlc.
