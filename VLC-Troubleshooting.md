@@ -14,5 +14,5 @@ sudo apt install vlc
 ./GoldenCheetah_v3.6*.AppImage --appimage-extract
 cd squashfs-root
 rm -r vlc libvlc*
-./GoldenCheetah
+./AppRun
 ```
