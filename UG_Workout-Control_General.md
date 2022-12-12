@@ -11,7 +11,7 @@ The interface is similar to many media players. From left to right we have the p
 
 Note that when skipping backward or forward in slope mode, except in 'Manual Slope Mode', the altitude is updated to reflect the new location. If you compute your workout elevation gain from the altitude changes, this may insert artificial gains.
 
-Thereafter, the lap controls are found. The time stop watch starts a lap timer when pressed while the previous and next lap allows to jump to the previous or next lap marker, much like the backward and forward buttons.
+Thereafter, the lap controls are found. The time stop watch starts a lap timer when pressed, while the previous and next lap allows to jump to the previous or next lap marker, much like the backward and forward buttons. This functions are available when using workout files, not in manual modes.
 
 The following button is used to perform calibration of the training device, if the option is supported on that device.
 
