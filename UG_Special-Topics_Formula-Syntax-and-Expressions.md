@@ -1103,7 +1103,7 @@ Some examples:
 ```
 ctl <- pmc(BikeStress, lts);
 # classic pmc little blue line
-tsb <- pmc((Work^2)/Relative_Intensity, tsb);
+tsb <- pmc((Work^2)/Relative_Intensity, sb);
 # homebrew stress metric based on work and intensity
 ```
 
