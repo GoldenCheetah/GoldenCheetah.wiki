@@ -109,7 +109,7 @@ It can reference the sample values directly, these are always expressed in upper
 * RIGHTPPPB RIGHTPPPE RIGHTSMOOTHNESS RUNCADENCE RUNCONTACT RUNVERT
 * SECS SLOPE SMO2 SPEED SPEEDD TEMPERATURE THB TORQUE TORQUED
 
-Note that the ```sample``` function will only iterate over the main data, if you want to use ```XDATA``` in the computation then you should fetch and work with that separately using the DataFilter expression ``` XDATA("WEATHER","HUMIDITY", repeat|sparse|interpolate|resample)```, where the third parameter specifies the treatment of missing data: repeat just repeat the previous value, sparse returns zero and interpolate will generate a value based on the previous and posterior values while resample is a synonymous for sparse currently.
+Note that the ```sample``` function will only iterate over the main data, if you want to use ```XData``` in the computation then you should fetch and work with that separately using the DataFilter expression ```XDATA("EXTRA","STEPLENGTH", repeat|sparse|interpolate|resample)```, where the third parameter specifies the treatment of missing data: repeat just repeat the previous value, sparse returns zero and interpolate will generate a value based on the previous and posterior values while resample is a synonymous for sparse currently.
 
 ## before, after function
 
@@ -156,7 +156,21 @@ value { sum(samples(POWER) * recIntSecs); }
 count { length(samples(POWER)) * recIntSecs; }
 ```
 
-Instead, you can see in the faster version above, the entire power series is multiplied by the recording interval in a single step. This will speed up metric calculations significantly. For more details [see the documentation for working with vectors](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-vectors).
+Instead, you can see in the faster version above, the entire power series is multiplied by the recording interval in a single step. This will speed up metric calculations significantly. 
+
+The vectorized version when using XData instead of regular sample data looks like:  
+```
+{
+    # only calculate for activities with EXTRA/STEPLENGTH XData
+    relevant { XDATA("EXTRA","STEPLENGTH",sparse); }
+
+    # calculate metric value at end
+    value { mean(xdata("EXTRA", "STEPLENGTH")); }
+    count { length(xdata("EXTRA", "STEPLENGTH")); }
+}
+```
+
+For more details [see the documentation for working with vectors](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-vectors).
 
 # Scripting with Python
 
