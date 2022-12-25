@@ -77,7 +77,7 @@ GoldenCheetah Integration (required)
 
 Data processing
 * numpy
-* pandas
+* pandas (__recommended version 1.2.3__, e.g. `pip install pandas==1.2.3`)
 
 Data analysis, modelling and learning
 * scipy
@@ -173,7 +173,11 @@ There are no limitations on the python modules or language features that you can
 
 **IPython and Jupyter**
 
-In the current release we do not support use of the ```IPython``` package. Importing ```IPython``` and running ```embed()``` in a Python chart console (or script) will hang ```GoldenCheetah```. We will be supporting ```Jupyter Notebooks``` in releases after version 3.5 of ```GoldenCheetah``` and are looking at this actively.
+In the current release we do not support use of the ```IPython``` package. Importing ```IPython``` and running ```embed()``` in a Python chart console (or script) will hang ```GoldenCheetah```. We will be supporting ```Jupyter Notebooks``` in releases after version 3.6 of ```GoldenCheetah``` and are looking at this actively.
+
+**Using IDE for Python chart development**
+
+IDEs are not supported inside GC, but there is an independent development enabling creation and debugging of GC Python chart using Python IDEs, see https://github.com/rb83421/GoldenCheetah_Python_Chart_Wrapper
  
 # Basics
 
