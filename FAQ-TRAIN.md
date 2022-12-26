@@ -196,3 +196,7 @@ If you are using GPX files as workouts, and you want to add lap markers the work
 1. import the .json file as workout in Train
 
 lap markers will be automatically available when the workout starts.
+
+### Can I use a Power Meter to control my Smart Trainer?
+
+[Not yet](https://github.com/GoldenCheetah/GoldenCheetah/issues/1789)
