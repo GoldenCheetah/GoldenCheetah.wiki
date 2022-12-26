@@ -121,6 +121,7 @@
 * [How can I use my Fortius trainer on Windows 10?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-use-my-fortius-trainer-on-windows-10)
 * [How can I configure my Daum Ergo Bike?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-configure-my-daum-ergo-bike)
 * [How can I fast forward or backward to specific positions in a workout?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-fast-forward-or-backward-to-specific-positions-in-a-workout)
+* [Can I use a Power Meter to control my Smart Trainer?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-use-a-power-meter-to-control-my-smart-trainer)
 
 ## RUNNING & SWIMMING
 
