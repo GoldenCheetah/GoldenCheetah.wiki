@@ -22,9 +22,9 @@
 
 `BikeStress/TSS` : Training Stress Score®. A quantification of the training session that takes into account the duration and intensity of the training based on the power data. It's intended to estimate the training load and physiological stress created by that session (it's conceptually modeled after the heart rate-based training load, TRIMP).
 
-`ATL/STS` : Acute Training Load/Short Term Stress. The dose of training that you accumulated over a short period of time, computed as an exponentially weighted moving average of the selected Training Load metric from 3 to 10 days in general, 7 by default. It is claimed to relate to your fatigue.
+`ATL/STS` : Acute Training Load/Short Term Stress. The dose of training that you accumulated over a short period of time, computed as an exponentially weighted moving average of the selected Training Load metric typically with 3 to 10 days time constant, 7 by default. It is claimed to relate to your fatigue.
 
-`CTL/LTS` : Chronic Training Load/Long Term Stress. The the dose of training you accumulated over a longer period of time, computed as an exponentially weighted moving average of the selected Training Load metric typically from 4-8 weeks, 42 days by default. It is claimed to relate to your fitness.
+`CTL/LTS` : Chronic Training Load/Long Term Stress. The the dose of training you accumulated over a longer period of time, computed as an exponentially weighted moving average of the selected Training Load metric typically with 28 to 56 days time constant, 42 days by default. It is claimed to relate to your fitness.
 
 `RR` : Ramp Rate. The rate at which CTL/LTS increases per ATL/STS period, 7 days by default. Large values up and down indicate a risk of injury and aggressive taper respectively.
 
