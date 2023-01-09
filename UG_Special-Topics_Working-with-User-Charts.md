@@ -70,7 +70,7 @@ The series tab lists all the series available, they can be created, edited and r
 
 When editing a series you write a small program that fetches and formats the data to plot. This program is described below.
 
-Additionally need to specify the units for the x and y axes along with the main aesthetic options, most of which should be self explanatory and related to the chart type. In v3.6 the Show Data Labels option is implemented only for Line and Scatter charts.
+Additionally need to specify the units for the x and y axes along with the main aesthetic options, most of which should be self explanatory and related to the chart type. The `Show Data Labels` option applies only to Line and Scatter type charts.
 
 Note that ```fast graphics``` means opengl will be used for rendering. This is very fast and highly recommended for plotting sample by sample data. One of the drawbacks of this is the opengl functions used tend to ignore most of the aesthetic options like transparency and datalabels. 
 
