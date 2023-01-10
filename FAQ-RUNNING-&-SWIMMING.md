@@ -29,6 +29,22 @@ For lap swimming files the Editor SWIM tab allows to review and correct your len
 Yes, you can import Running Power from a device generating any of the supported formats, alternatively you can generate power data for your runs from altitude and speed data plus your weight and height using the Edit > Estimate Running Power tool.  
 All the tools available for cycling power are also available for running power, including automatic model estimates in v3.5, except for cycling specific metrics s.t. BikeStress or BikeScore.
 
+### How can I use GC with Stryd?
+
+Stryd data can be found by selecting an Activity and navigating to Data > Raw Data > Developer. You will see columns such as Leg Spring Stiffness, Form Power, Air Power, and so on. 
+
+For Garmin watch users, at the time of writing (January 2023), Stryd Power data has to be copied and pasted into the main Power column, which will either be empty or contain Garmin's native power data, depending on your watch settings. 
+
+To copy Stryd Power data, go to Data > Raw Data > Developer, click on the POWER-2 column heading to select all the Stryd Power data, right-click and Copy. Then, go to Data > Raw Data > Basic Data, click on the Power column heading, right-click, Clear Contents, and Paste the Stryd data. Finally, click the save icon. Now, GC is using Stryd Power data.
+
+Run Cadence, Vertical Oscillation and Ground Contact Time (GCT) in Data > Raw Data > Basic Data will come from Stryd. 
+
+GC has built in run metrics which will calculate the relevant running data (e.g. Average Running Cadence, Average Ground Contact Time, Average Vertical Oscillation). However, Average Step Length, Average Stance Time Percent and Average Vertical Ratio calculations are not currently available from Stryd data. 
+
+To make full use of the Stryd data in the Developer section of the data, you need to download User Metrics. Go to Options > Metrics > Download and search in the Curated collection of metrics for 'Stryd'. Download the metrics you want to make use of. 
+
+To display the data in the Activity 'Performance' chart, select an Activity, click on the + icon top-right of the screen, select Download Chart and search All charts for 'Stryd'. Download charts and decide which is best for your needs. 
+
 ### How to deal with multisport activities?
 
 Once imported you need to split multisport activities for analysis, for that purpose you can create intervals for each component and then use the Activity > Split Activity tool selecting the corresponding intervals so new activities are created for each component. The Sport tag will need to be manually set for each activity and, in some cases, the Running Cadence needs to be cut and pasted to Cadence in the editor when converting from Running to Cycling for the activity to be recognized as a ride, non-relevant columns for each activity can be eliminated using remove column at the Editor.
