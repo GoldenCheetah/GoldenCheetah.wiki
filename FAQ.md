@@ -131,6 +131,7 @@
 * [What do the fields on SWIM tab at the Editor mean and how they can be used?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#what-do-the-fields-on-swim-tab-at-the-editor-mean-and-how-they-can-be-used)
 * [How to fix runs and swims?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-fix-runs-and-swims)
 * [Is there support for Running Power?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#is-there-support-for-running-power)
+* [How can I use GC with Stryd?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-can-i-use-gc-with-stryd)
 * [How to deal with multisport activities?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-to-deal-with-multisport-activities)
 * [What is TriScore and why is its value zero or so high for some activities?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#what-is-triscore-and-why-is-its-value-zero-or-so-high-for-some-activities)
 * [How can I choose pace units for running and swimming?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-can-i-choose-pace-units-for-running-and-swimming)
