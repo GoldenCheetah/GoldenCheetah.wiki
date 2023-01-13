@@ -6,7 +6,7 @@ In Version 3.6, the Athlete setting moved out of "Preferences" menu and are acce
 ## Preferences: Accounts (Version 3.5)
 ***
 
-Here you can see the list of external services to which GoldenCheetah can currently connect, add new services (+) and edit/delete (-) existing ones:
+Here you can see the list of external services to which GoldenCheetah can currently connect, add new services (+), delete (-) or edit existing ones:
 
 ![Preferences Accounts](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAccounts.png)
 
