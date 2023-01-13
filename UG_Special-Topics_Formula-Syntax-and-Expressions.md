@@ -1674,20 +1674,19 @@ Relevant when iterating over activities, this will retrieve the interna GC estim
 
 The model parameter to retrieve can be one of ```cp```, ```ftp```, ```pmax``` or ```w```.
 
-Estimates for Bike and Run are pre-computed weekly based on the last 6 weeks of data at startup and when new activities are imported. Maximal efforts in the 2-20’ are required for a good fit and extended CP model requires activities longer than 1hr.
+Estimates for sports with Power data are pre-computed weekly based on the last 6 weeks of data at startup and when new activities are imported. Maximal efforts in the 2-20’ are required for a good fit and extended CP model requires activities longer than 1hr.
 
-### estimates(model, cp|ftp|w'|pmax|date|isrun|x) - since v3.6
+### estimates(model, cp|ftp|w'|pmax|date|x) - since v3.6
 
-As per estimate above, will retrieve the PD model estimates for a date range without filters, model can be one of: ```cp2```, ```cp3``` or ```ext```. For example, to plot a history of Bike CP estimates using the Morton 3 parameter model for the currently selected date range in a user chart:
+As per estimate above, will retrieve the PD model estimates for a date range without filters, model can be one of: ```cp2```, ```cp3``` or ```ext```. For example, to plot a history of Bike CP estimates using the Morton 3 parameter model for the currently selected date range in a user chart, you can use the following program:
 
 ```
 {
 
     finalise {
         # Morton 3P Bike model estimates for date range
-        idxBike <- nonzero(estimates(cp3, isrun)-1); # select Bike model estimate
-        xx <- estimates(cp3, date)[idxBike];
-        yy <- estimates(cp3, cp)[idxBike];
+        xx <- estimates(cp3, date);
+        yy <- estimates(cp3, cp);
     }
 
     x { xx; }
@@ -1695,7 +1694,9 @@ As per estimate above, will retrieve the PD model estimates for a date range wit
 }
 ``` 
 
-Estimates for Bike and Run are computed weekly based on the last 6 weeks of data at startup and when new activities are imported. Maximal efforts in the 2-20’ are required for a good fit and extended CP model requires activities longer than 1hr.
+If you filter by other sport, s.t. Run, the estimates corresponding to that sport will be selected.
+
+Estimates for sports with power data are computed weekly based on the last 6 weeks of data at startup and when new activities are imported. Maximal efforts in the 2-20’ are required for a good fit and extended CP model requires activities longer than 1hr.
 
 ### events(date|name|priority|description) - since v3.6
 
