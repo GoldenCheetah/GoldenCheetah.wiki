@@ -31,13 +31,9 @@ All the tools available for cycling power are also available for running power, 
 
 ### How can I use GC with Stryd?
 
-Stryd data can be found by selecting an Activity and navigating to Data > Raw Data > Developer. You will see columns such as Leg Spring Stiffness, Form Power, Air Power, and so on. 
+When you import a FIT file with Stryd data GoldenCheetah store Stryd specific series as XData, they can be found by selecting an Activity and navigating to Data > Raw Data > Developer, you will see columns such as Leg Spring Stiffness, Form Power, Air Power, and so on. Series matching one of the standard Garmin series will be automatically mapped to these, provided the standard series are not present in the FIT file, this mapping gets registered in Data > Extra > Data Info field.
 
-For Garmin watch users, at the time of writing (January 2023), Stryd Power data has to be copied and pasted into the main Power column, which will either be empty or contain Garmin's native power data, depending on your watch settings. 
-
-To copy Stryd Power data, go to Data > Raw Data > Developer, click on the POWER-2 column heading to select all the Stryd Power data, right-click and Copy. Then, go to Data > Raw Data > Basic Data, click on the Power column heading, right-click, Clear Contents, and Paste the Stryd data. Finally, click the save icon. Now, GC is using Stryd Power data.
-
-Run Cadence, Vertical Oscillation and Ground Contact Time (GCT) in Data > Raw Data > Basic Data will come from Stryd. 
+For Garmin watch users with native power, Stryd Power data can be copied and pasted into the main Power column, which will either be empty or contain Garmin's native power data, depending on your watch settings. To copy Stryd Power data, go to Data > Raw Data > Developer, click on the POWER-2 column heading to select all the Stryd Power data, right-click and Copy. Then, go to Data > Raw Data > Basic Data, click on the Power column heading, right-click, Clear Contents, and Paste the Stryd data. Finally, click the save icon. Now, GC is using Stryd Power data. Run Cadence, Vertical Oscillation and Ground Contact Time (GCT) in Data > Raw Data > Basic Data will come from Stryd, unless you use a Garmin Running Dynamics sensor.
 
 GC has built in run metrics which will calculate the relevant running data (e.g. Average Running Cadence, Average Ground Contact Time, Average Vertical Oscillation). However, Average Step Length, Average Stance Time Percent and Average Vertical Ratio calculations are not currently available from Stryd data. 
 
