@@ -693,6 +693,12 @@ For example, the ```measures``` function doesn't support providing a date range 
 # override the date range selection
 weight <- daterange("2020/01/01", "2020/05/01", measures("Body", "WeightKg"));
 ```
+
+In a similar way, using the pmc function you can get TSB for today:
+```
+daterange(Today, Today, pmc(BikeStress, sb))
+```
+
 ### Days since, Weeks since, Months since
 
 Dates are stored internally as days since 1900/01/01. We can use ```week(date)``` to convert a date from days since 1900/01/01 to weeks since 1900/01/01. This is useful for grouping by weeks. To convert back to a date we can use ```weekdate(week)``` to get the date for the start of that week.
