@@ -157,7 +157,7 @@ Activities derived from Train erg mode workouts have an additional XData field w
 
 On macOS and Linux you can connect your Fortius to an USB port and select the corresponding option on Add Device Wizard to look for it, but Windows 10 requires a device driver to be previously installed.
 
-___Note:___ An updated and easier to setup Fortius driver installer for Windows can be downloaded from https://github.com/switchabl/t19xx_usb
+___Note: An updated and easier to setup Fortius driver installer for Windows can be downloaded from https://github.com/switchabl/t19xx_usb___
 
 This [Fortius Driver](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/contrib/GC_Fortius-VR_libusb-0.1_drivers.zip) has been tested with newer Fortius models and can be installed disabling driver signing or adding the digital certificate so the signature can be validated using the following procedure:
 1) Right click on VR-Interface.cat and select properties
