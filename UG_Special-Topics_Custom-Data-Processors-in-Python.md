@@ -53,7 +53,11 @@ All return a boolean success indicator, setTag and delTag also mark the activity
 
 ## Examples
 
-The following examples were motivated by users requests, the first is a simple one: Garmin 800 devices are slow to start to report temperature so at the start there are several samples without the data which messes some charts, this script search for the first valid temperature data and uses it to fill the missing values from the start:
+The following examples were motivated by users requests:
+
+### Fix Temp Example
+
+The first is a simple one: Garmin 800 devices are slow to start to report temperature so at the start there are several samples without the data which messes some charts, this script search for the first valid temperature data and uses it to fill the missing values from the start:
 
 ```
 # pad temperature (assuming -255 == unset)
@@ -72,6 +76,8 @@ if 'temperature' in activity.keys():
 		temp[i] = firstTemp[1]
 ```
 
+### Fix Garmin-Stryd Power and Cadence
+
 This example is intended to override Power and Run Cadence standard fields recorded by a Garmin device with native power (s.t. 255 or 955) with the corresponding field from a paired Stryd sensor:
 
 ```
@@ -86,6 +92,8 @@ if ('rcad' in activity.keys()):
 	for i,c in enumerate(GC.xdataSeries("DEVELOPER", "CADENCE-2")):
 		rcad[i] = c
 ```
+
+### Add Weather Data
 
 This one is slightly more complex, it creates a WEATHER XData series with TEMPERATURE, HUMIDITY, WINDSPEED and WINDHEADING and it adds a Weather record at 1h intervals, it uses the Meteostat api so you need to get your own API key from [https://api.meteostat.net/](https://api.meteostat.net/) and insert in the code.
 
