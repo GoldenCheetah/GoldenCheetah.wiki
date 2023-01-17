@@ -58,7 +58,7 @@ The following examples were motivated by users requests, the first is a simple o
 ```
 # pad temperature (assuming -255 == unset)
 activity = GC.activity()
-if ('temperature' in activity.keys()):
+if 'temperature' in activity.keys():
 	temp = activity['temperature']
 
 	# find first Temp
@@ -70,6 +70,21 @@ if ('temperature' in activity.keys()):
 	# pad missing vals
 	for i in range(0, firstTemp[0]):
 		temp[i] = firstTemp[1]
+```
+
+This example is intended to override Power and Run Cadence standard fields recorded by a Garmin device with native power (s.t. 255 or 955) with the corresponding field from a paired Stryd sensor:
+
+```
+activity = GC.activity()
+series = activity.keys()
+if 'power' in series and 'DEVELOPER_POWER-2' in series:
+	power = activity['power']
+	for i,p in enumerate(GC.xdataSeries("DEVELOPER", "POWER-2")):
+		power[i] = p
+if ('rcad' in activity.keys()):
+	rcad = activity['rcad']
+	for i,c in enumerate(GC.xdataSeries("DEVELOPER", "CADENCE-2")):
+		rcad[i] = c
 ```
 
 This one is slightly more complex, it creates a WEATHER XData series with TEMPERATURE, HUMIDITY, WINDSPEED and WINDHEADING and it adds a Weather record at 1h intervals, it uses the Meteostat api so you need to get your own API key from [https://api.meteostat.net/](https://api.meteostat.net/) and insert in the code.
