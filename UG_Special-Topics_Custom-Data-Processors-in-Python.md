@@ -87,7 +87,7 @@ if 'power' in series and 'DEVELOPER_POWER-2' in series:
 	power = activity['power']
 	for i,p in enumerate(GC.xdataSeries("DEVELOPER", "POWER-2")):
 		power[i] = p
-if ('rcad' in activity.keys()):
+if 'rcad' in activity.keys():
 	rcad = activity['rcad']
 	for i,c in enumerate(GC.xdataSeries("DEVELOPER", "CADENCE-2")):
 		rcad[i] = c
