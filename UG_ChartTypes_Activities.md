@@ -283,7 +283,9 @@ User Data allows to chart custom data series defined by the user:
 
 ![User Data in Performance Chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/89d99ccecfd62f82adaeae96b0d65a8aad0b1f28/doc/wiki/Performance-UserDataCRUD.png)
 
-User Data series are computed sample by sample using a formula which can use standard sample data, XData, configuration and builtin metrics, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details:
+User Data series are computed sample by sample using a formula which can use standard sample data, XData, configuration and builtin metrics, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details.
+
+The following example plots HR as a percentage of HR reserve (HR max-HR rest) with zone coloring:
 
 ![User Data Series](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/89d99ccecfd62f82adaeae96b0d65a8aad0b1f28/doc/wiki/Performance-UserDataSeries.png)
 
