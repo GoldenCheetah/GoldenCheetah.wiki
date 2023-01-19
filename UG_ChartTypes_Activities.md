@@ -132,7 +132,7 @@ To enter or overwrite a 'Metric' value, please check the check-box next to the m
 
 ## 'Extra' Tab
 
-The 'Extra' Tab is a set of built in 'Read Only' fields plus metadata fields present in the selected activity and not defined in Data Fields configuration. You do not find the 'Extra' Tab in the list of 'Tabs' in 'Preferences->Data Fields', but you find fields like 'Calendar Text' or 'Data' in the list (without an specific 'Tab' assigned).
+The 'Extra' Tab is a set of built in 'Read Only' fields plus metadata fields present in the selected activity and not defined in Data Fields configuration, or defined with an empty Screen Tab. You do not find the 'Extra' Tab in the list of 'Tabs' in 'Preferences->Data Fields', but you find fields like 'Calendar Text' or 'Data' in the list (without an specific 'Tab' assigned).
 
 ![Activity Details - Extra](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Extra.jpg)
  
