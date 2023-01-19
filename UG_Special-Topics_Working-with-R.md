@@ -856,7 +856,7 @@ for (compare in d) {
 
 ### GC.activity.metrics(compare=FALSE)
 
-Will retrieve a data.frame of the metric and metadata fields for the current activity. This also includes the ride color according to the current config. If compare is true it will return a list.
+Will retrieve a data.frame of the metric and metadata fields for the current activity, provided they are defined in Data Field config with a non blank Screen Tab. This also includes the ride color according to the current config. If compare is true it will return a list.
 
 **NOTE** there is a metric called ```Checksum``` which is a CRC generated for the activity. It is based upon the activity raw data, metadata and start date and time. It will change when the activity data changes and is therefore a useful value to use with the ```R.cache``` and ```memoise``` R packages for caching previously computed values.
 
@@ -1159,7 +1159,7 @@ Will fetch the metrics for rides in the currently selected date range, or all da
 
 As for GC.season.metrics() you can pass a datafilter to get results for activities that pass a specific rule e.g. 'Data contains "P"' to get results only for rides with power.
 
-Of note here are the metadata fields are also returned in the data.frame, a date field as well as a datetime field and the ride color as applied using the GC coloring rules. Color is a text string in "#rrggbb" format.
+Of note here are the metadata fields are also returned in the data.frame, provided they are defined in Data Field config with a non blank Screen Tab, a date field as well as a datetime field and the ride color as applied using the GC coloring rules. Color is a text string in "#rrggbb" format.
 
 It is common to use the color column to control coloring on the plots.
 
