@@ -85,11 +85,11 @@ activity = GC.activity()
 series = activity.keys()
 if 'power' in series and 'DEVELOPER_POWER-2' in series:
 	power = activity['power']
-	for i,p in enumerate(GC.xdataSeries("DEVELOPER", "POWER-2")):
+	for i,p in enumerate(activity['DEVELOPER_POWER-2']):
 		power[i] = p
-if 'rcad' in activity.keys():
+if 'rcad' in activity.keys() and 'DEVELOPER_CADENCE-2' in series:
 	rcad = activity['rcad']
-	for i,c in enumerate(GC.xdataSeries("DEVELOPER", "CADENCE-2")):
+	for i,c in enumerate(activity['DEVELOPER_CADENCE-2']):
 		rcad[i] = c
 ```
 
