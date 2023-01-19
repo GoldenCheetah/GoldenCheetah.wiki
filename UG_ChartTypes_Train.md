@@ -52,7 +52,7 @@ By default, four layouts are defined: 'Graphical Meters', 'Graphical Meters with
 ![Text Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Text_Meters.png)
 ![Graphical Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Graphical_Meters.png)
 
-The layout of the overlay meters is defined in file video-layout.xml within the config directory of the athlete folder. There are currently no tools to graphically edit this file. However, editing this XML file is not too difficult. 
+The layout of the overlay meters is defined in file video-layout.xml within the config directory of the athlete folder. There are currently no tools to graphically edit this file. The format is mostly self-documented and editing this XML file is not too difficult, but if you need to ask, it is not likely for you. 
 
 ## Workout Editor
 
