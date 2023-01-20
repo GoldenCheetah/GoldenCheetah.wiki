@@ -1,6 +1,6 @@
 ## MOST COMMON QUESTIONS OF ALL
 
-### How can I get help on using GoldenCheeta?
+### How can I get help about GoldenCheetah usage?
 
 Available Help resources are explained in [Help Menu](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Help)
 
