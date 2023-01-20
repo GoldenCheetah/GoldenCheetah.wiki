@@ -1,5 +1,9 @@
 ## MOST COMMON QUESTIONS OF ALL
 
+### How can I get help on using GoldenCheeta?
+
+Available Help resources are explained in [Help Menu](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Help)
+
 ### How to search the wiki and source code?
 
 Simple search on the GoldenCheetah GitHub repository is as easy as: write the search terms in search box at the top, hit Enter and select the section you are interested in:
