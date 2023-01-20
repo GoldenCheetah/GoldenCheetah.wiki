@@ -1,5 +1,6 @@
 ## MOST COMMON QUESTIONS OF ALL
 
+* [How can I get help about GoldenCheetah usage?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-can-i-get-help-about-goldencheetah-usage)
 * [How to search the wiki and source code?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-to-search-the-wiki-and-source-code)
 * [Why are my charts blank or data is missing?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Why-are-my-charts-blank-or-data-is-missing)
 * [Google/Bing Maps crash on Mac OSX?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Google-Bing-Maps-crash-on-Mac-OSX)
