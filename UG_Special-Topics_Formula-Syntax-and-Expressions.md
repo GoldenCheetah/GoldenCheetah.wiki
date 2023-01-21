@@ -665,9 +665,9 @@ b<- a-365;
 # b now contains 43465
 ```
 
-### Today, Date and Current
+### Today, Date, Time and Current
 
-When working with an activity or perhaps when writing a user metric, its useful to know about the date of the activity or what today's date is. The two built-in variables ```Today``` and ```Date``` provide this. ```Today``` unsurprisingly gives today's date, whilst ```Date``` is the date of the activity. So in activity view and when writing a user metric ```Date``` is available to you. If you are on trends view then you will instead be working with a date range (see below). As an edge case you may occasionally want to know the date of the currently selected activity, this is available in the ```Current``` built-in variable.
+When working with an activity or perhaps when writing a user metric, its useful to know about the date of the activity or what today's date is. The two built-in variables ```Today``` and ```Date``` provide this. ```Today``` unsurprisingly gives today's date, whilst ```Date``` is the date and ```Time``` is the start time of the activity. So in activity view and when writing a user metric ```Date``` and ```Time``` are available to you. If you are on trends view then you will instead be working with a date range (see below). As an edge case you may occasionally want to know the date of the currently selected activity, this is available in the ```Current``` built-in variable.
 
 ```
 # when working with user metrics, get last 90 days values
@@ -772,6 +772,8 @@ The ```metadata()``` function will return the string value for a ride or a list 
 wcode <- metadata("Workout Code");
 # will return a single string on analysis view, or vector of values on trends view
 ```
+
+Just using the metadata field name, with spaces replaced by underscores (like `Workout_Code`), allows to access the field for the current activity, provided the field is defined in Preferences > Data Fields with a non blank Screen Tab. Some technical fields are not available this way.
 
 ### Accessing Activity samples
 
@@ -1372,7 +1374,8 @@ Date
 daterange
 month
 monthdate
-today
+Time
+Today
 week
 weekdate
 
@@ -2380,6 +2383,10 @@ Returns a vector of power or duration values for the user marked performance tes
 ### timestring(time) - since v3.6
 
 Converts the time parameter, number or vector elementwise, from secs since midnight to a time string.
+
+### Time
+
+Returns the start time of the current activity.
 
 ### Today
 
