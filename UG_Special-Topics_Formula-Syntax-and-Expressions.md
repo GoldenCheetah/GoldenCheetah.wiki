@@ -773,7 +773,7 @@ wcode <- metadata("Workout Code");
 # will return a single string on analysis view, or vector of values on trends view
 ```
 
-Just using the metadata field name, with spaces replaced by underscores (like `Workout_Code`), allows to access the field for the current activity, provided the field is defined in Preferences > Data Fields with a non blank Screen Tab. Some technical fields are not available this way.
+Just using the metadata field name, with spaces replaced by underscores (like `Workout_Code`), allows to access the field for the current activity, provided the field is defined in Preferences > Data Fields with a non blank Screen Tab. Some technical fields, s.t. Start Date and Start Time, are not available this way and can be accessed via builtin functions s.t. Date and Time instead.
 
 ### Accessing Activity samples
 
