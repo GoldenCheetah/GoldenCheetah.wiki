@@ -39,15 +39,14 @@ For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenC
 
 ## Chart types and details
 
-* Chart Types
-  * [Chart Types for Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends)
-  * [Chart Types for Diary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Diary)
-  * [Chart Types for Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities)
-  * [Chart Types for Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train)
-  * [R Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R)
-  * [Python Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
-  * [User Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
-  * [Web Chart for Activities and Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
+* [Chart Types for Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends)
+* [Chart Types for Diary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Diary)
+* [Chart Types for Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities)
+* [Chart Types for Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train)
+* [R Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R)
+* [Python Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
+* [User Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
+* [Web Chart for Activities and Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
 
 ## Preferences
 
