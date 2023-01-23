@@ -15,8 +15,7 @@ And here is a link to the 'Table of Contents' of this user guide:
 
 * [Table of Contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
 
-Still can't find it? Try the [Site Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map
-) 
+Still can't find it? Try [github search](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-to-search-the-wiki-and-source-code) 
 
 **Even now you can't find it?** Then it's most probably not documented yet. Since the functionality of GoldenCheetah is growing fast - and many features have been added in version 3.6 - the Wiki documentation may be partly behind. So anyone finding a missing section is invited to help out and enhance the Wiki accordingly. Thanks.
 
@@ -31,7 +30,7 @@ For first time users of GoldenCheetah we recommended to at least flip through th
 
 _Note: Most screenshots are taken on a Windows 10 installation of GoldenCheetah. Installations on other operating systems supported by GoldenCheetah will have a slightly different look&feel._
 
-_Disclaimer: The Wiki is written to help users to explore the capabilities of GoldenCheetah and to learn its functionality. As any documentation, it will have errors and is always incomplete. Also there will be typos and you will easily notice that this new User's guide is not written by an English native speaker. As the Wiki is open to any GitHub user, improvements and enhancements are welcome. Please try to follow the structure provided initially (best seen in the Table of Contents). In case you do not want to edit, but like to provide direct feedback, ideas for improvement,.. please send a mail to "joern.rm at gmail.com". - Thanks_ 
+_Disclaimer: The Wiki is written to help users to explore the capabilities of GoldenCheetah and to learn its functionality. As any documentation, it will have errors and is always incomplete. Also there will be typos and you will easily notice that this new User's guide is not written by an English native speaker. As the Wiki is open to any GitHub user, improvements and enhancements are welcome. Please try to follow the structure provided initially (best seen in the Table of Contents). In case you do not want to edit, but like to provide direct feedback, ideas for improvement,.. please post at the users forum". - Thanks_ 
 
 
 
