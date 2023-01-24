@@ -44,7 +44,7 @@ Metric and Sparkline [TODO]
 
 ### Overview Metadata
 
-Metadata field value and Sparkline when numeric, for text values rendering depends on [field type in Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) with Textbox types, like Notes, using smaller font and wrap around.
+Metadata field value and Sparkline when numeric, for text values rendering depends on [field type in Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) with Textbox types, like Notes, using smaller font and wrap around. Some technical fields (s.t. Start_Date and Start_Time) are not supported but there are built in functions to obtain the same data (s.t. Date and Time) which can be used in KPI tiles formulas.
 
 ### Overview RPE
 
