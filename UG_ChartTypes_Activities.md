@@ -40,7 +40,7 @@ and its settings, which can be a simple metric or metadata field for some tiles,
 
 ### Overview Metric
 
-The Metric tile allows to display a builtin or user defined metric computed for the current activity, with some context consisting of a sparkline with values from previous activities with min/avg/max values and up/down arrows comparing to average, provided the tile is high enough, plus eventually a gold/silver/bronze medal if current value is one of the 3 best for the week/month/year/ever. The metric to be used can be changed in tile configuration with the help of a completer, for the full list and description of available builtin metrics see [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference).
+The Metric tile allows to display a builtin or user defined metric computed for the current activity, with some context consisting of a sparkline with values from previous 6 weeks activities of the same sport with min/avg/max values and up/down arrows comparing to average, provided the tile is high enough, plus eventually a gold/silver/bronze medal if the current value is one of the 3 best for the last 30/90/etc. days. The metric can be changed in tile configuration with the help of a completer, for the full list and description of available builtin metrics see [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference).
 
 ### Overview Metadata
 
