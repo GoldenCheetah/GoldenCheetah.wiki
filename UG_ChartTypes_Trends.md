@@ -346,4 +346,4 @@ A summary chart is chart with fixed structure, which displays a summary about th
 * `Last 'x' (days, weeks, months or years)` - goes backward the given time frame
 * T`his (week, month, year) prior 'x'` - subtracts a number of (weeks, months, years) from the actual (week, month, year) to define the new date range (e.g. "This 'month' prior '3'" - means the time range 3 month back - so if it is 'July', date range will be 'April'). 
 
-BACK: [Chart Types: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
+BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
