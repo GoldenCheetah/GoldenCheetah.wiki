@@ -34,7 +34,7 @@ and to configure its settings, which can be just to select a couple of metrics o
 
 ### Overview Metric
 
-The Metric tile allows to display a builtin or user defined metric aggregated for the current date range according to metric type, with some context consisting of a sparkline with cumulative sum for total type metrics or previous values for other types. The metric to be used can be changed in tile configuration with the help of a completer, for the full list and description of available builtin metrics see [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference).
+The Metric tile allows to display a builtin or user defined metric aggregated for the current date range according to metric type, with some context consisting of a sparkline with cumulative sum for total type metrics or previous values for other metric types, corresponding to activities in the date range. The metric to be used can be changed in tile configuration with the help of a completer, for the full list and description of available builtin metrics see [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference).
 
 ### Overview KPI
 
