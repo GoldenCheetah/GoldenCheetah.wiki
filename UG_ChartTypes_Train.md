@@ -88,4 +88,4 @@ It is also possible to use Tile servers requiring registration embedding your pe
 
 ![LiveMap](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Live_Map.png)
 
-BACK: [Chart Types: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
+BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
