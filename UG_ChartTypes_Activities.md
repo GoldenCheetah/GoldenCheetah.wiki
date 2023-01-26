@@ -487,4 +487,4 @@ The 'Aerolab' chart provides a tool to use the Robert Chung's Virtual Elevation 
 For the theory on this, sample test protocols for the power/activity file you need for an analysis see [Dr Chung's document describing the theory and practice of 'Virtual Elevation'](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/contrib/ChungVE.pdf?raw=true).
 
 
-BACK: [Chart Types: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
+BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
