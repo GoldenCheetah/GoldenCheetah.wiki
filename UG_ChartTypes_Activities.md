@@ -64,7 +64,13 @@ For details about how to write formulas see [Formula Syntax and Expressions](htt
 
 ### Overview Zones
 
-Zone Histogram [TODO]
+Zone Histogram plotted as a bar chart using default color for the series or a selected one, series can be one of: 
+* POWER
+* HEARTRATE
+* SPEED (Pace)
+* WBAL
+
+Standard Zones for the sport are used, unless the Polarized checkbox is set to use the 3 zones model.
 
 ### Overview Intervals
 
