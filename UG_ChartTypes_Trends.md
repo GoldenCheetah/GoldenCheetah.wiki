@@ -30,7 +30,9 @@ which allows to select the type of tile to add:
 
 ![Overview for Trends - Add Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Trends_Add_Tile.png)
 
-and to configure its settings, which can be just to select a couple of metrics or metadata fields or a more complex formula for others s.t. the KPI tile:
+and to configure its settings, which can be just to select a couple of metrics or metadata fields or a more complex formula for others s.t. the KPI tile.
+
+All tiles in Trends Overview allows to set a filter formula to select the activities from the current date range, for example to have tiles specific for one sport.
 
 ### Overview Metric
 
@@ -46,7 +48,14 @@ For details about how to write formulas see [Formula Syntax and Expressions](htt
 
 ### Overview Zones
 
-Zone Histogram [TODO]
+Zone Histogram plotted as a bar chart using default color for the series or a selected one, series can be one of: 
+* POWER
+* HEARTRATE
+* SPEED (Pace)
+* WBAL
+
+Standard Zones for the sport are used, unless the Polarized checkbox is set to use the 3 zones model.
+
 
 ### Overview Activities
 
