@@ -121,3 +121,7 @@ Fixed format Summary charts were deprecated in v3.6 and replaced by fully config
 ### How can I set format and limits for y-axis in charts?
 
 User charts, introduced in v3.6, allow to configure the y-axis including format and fixed min/max limits, besides the automatic mode which is the only option for legacy charts. See specific information in [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details).
+
+### What happened with Reveal Controls in v3.6?
+
+In v3.5 some charts had duplicated chart settings which revealed themselves when hovering the cursor at the top center, while practical for fast access to some functions they interfered with other chart functions so they were disabled in v3.6 and newer charts (Overview/User) don't include them. There is no loss of functionality since the same options are available as normal chart settings.
