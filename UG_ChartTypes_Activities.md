@@ -38,6 +38,10 @@ which allows to select the type of tile to add:
 
 and its settings, which can be a simple metric or metadata field for some tiles, and a more complex formula for others s.t. the KPI or Table tiles:
 
+### Overview User Chart
+
+Embedded user defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
+
 ### Overview Metric
 
 The Metric tile allows to display a builtin or user defined metric computed for the current activity, with some context consisting of a sparkline with values from previous 6 weeks activities of the same sport with min/avg/max values and up/down arrows comparing to average, provided the tile is high enough, plus eventually a gold/silver/bronze medal if the current value is one of the 3 best for the last 30/90/etc. days. The metric can be changed in tile configuration with the help of a completer, for the full list and description of available builtin metrics see [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference). Currently this tile is cannot be used to override the metric value, use [Data Tabs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) for that purpose.
@@ -93,12 +97,102 @@ For the date of the selected activity.
 
 ### Overview Table
 
-Table of data [TODO]
+This tile allows to display information in tabular format using the formula language with 2 alternatives:
+* Simple: first column is a name with optional units in brackets, second column the corresponding values
+* Multi: first row is names, second row units and next rows have the values. First column typically identify an entity s.t. an interval or power zone. The values can be colored according to a scale.
 
-### Overview User Chart
+Included `legacy` programs are intended to replace the tables in deprecated Summary chart:
+* Totals, Averages, Maximums and Metrics are simple tables to display a list of metrics
+* Zones and Intervals are multi tables to display time in zone distributions and intervals metrics
 
-User defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
+When you select one of these the program text box is filled accordingly so you can customize it to your taste, an additional User Defined option shows a template program to get you started with a simple table:
 
+```
+{
+
+# column names, if using metrics then best
+# to use metricname() to get correct name for locale
+# otherwise it won't translate to other languages
+names { 
+    metricname(Duration,
+         Time_Moving,
+         Distance,
+         Work,
+         W'_Work,
+         Elevation_Gain);
+}
+
+# column units, if using metrics then best
+# to use metricunit() function to get correct string
+# for locale and metric/imperial
+units { 
+    metricunit(Duration,
+         Time_Moving,
+         Distance,
+         Work,
+         W'_Work,
+         Elevation_Gain);
+}
+
+# values to display as doubles or strings
+# if using metrics always best to use asstring()
+# to convert correctly with dp, metric/imperial
+# or specific formats eg. rowing pace xx/500m
+values { 
+    asstring(Duration,
+             Time_Moving,
+             Distance,
+             Work,
+             W'_Work,
+             Elevation_Gain); 
+} 
+
+}
+```
+
+`names, units and values` are the functions you need to define to return same length vectors of names, units and values respectively using functions in formula language s.t. metricname, metricunit and asstring in this case, which are documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions).
+
+Multi tables are similar but the values vector is the concatenation of the values vectors for each name/unit, for example the legacy Power Zones table:
+
+```
+{
+
+# column names, if using metrics then best
+# to use metricname() to get correct name for locale
+# otherwise it won't translate to other languages
+names { 
+    c("Name","Description","Low","High","Time","%");
+}
+
+# column units, if using metrics then best
+# to use metricunit() function to get correct string
+# for locale and metric/imperial
+units {
+
+    c("",
+      "",
+      zones(power,units),
+      zones(power,units), "", "");
+}
+
+# values to display as doubles or strings
+# if using metrics always best to use asstring()
+# to convert correctly with dp, metric/imperial
+# or specific formats eg. rowing pace xx/500m
+values { 
+
+   c( zones(power,name),
+      zones(power,description),
+      zones(power,low),
+      zones(power,high),
+      zones(power,time),
+      zones(power,percent));
+} 
+
+}
+```
+
+The Activities legacy program, customized to your current preferred metrics, is also a complete example, but you could display completely different data provided you understand the basics explained here and the formula language documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions). 
 
 ## Activity Summary
 
