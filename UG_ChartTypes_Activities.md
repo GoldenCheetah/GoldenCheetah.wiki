@@ -74,11 +74,22 @@ Standard Zones for the sport are used, unless the Polarized checkbox is set to u
 
 ### Overview Intervals
 
-Interval Bubble Chart [TODO]
+The Intervals Bubble Chart allows to configure 3 metrics ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)):
+1. for the x-axis value
+1. for the y-axis value
+1. for the bubble size
+
+Each bubble corresponds to one interval and a click selects the interval in the Analysis sidebar to see more details.
 
 ### Overview PMC
 
-PMC Status Summary [TODO]
+A PMC status summary tile which allows to configure the base metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) and displays:
+* Form (TSB/SB)
+* Fitness (CTL/LTS)
+* Fatigue (ATL/STS)
+* Risk (RR)
+
+For the date of the selected activity.
 
 ### Overview Table
 
