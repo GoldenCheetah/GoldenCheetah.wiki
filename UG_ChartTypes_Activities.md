@@ -99,7 +99,9 @@ For the date of the selected activity.
 
 This tile allows to display information in tabular format using the formula language with 2 alternatives:
 * Simple: first column is a name with optional units in brackets, second column the corresponding values
-* Multi: first row is names, second row units and next rows have the values. First column typically identify an entity s.t. an interval or power zone. The values can be colored according to a scale.
+* Multi: first row is names, second row units and next rows have the values. First column typically identify an entity s.t. an interval or power zone. Data can be reordered interactively clicking on the column headers, the values can be colored according to a scale, and a click on a row can select an interval in Activities sidebar.
+
+Data can be exported to a CSV file using the tile config dialog.
 
 Included `legacy` programs are intended to replace the tables in deprecated Summary chart:
 * Totals, Averages, Maximums and Metrics are simple tables to display a list of metrics
@@ -192,7 +194,7 @@ values {
 }
 ```
 
-The Activities legacy program, customized to your current preferred metrics, is also a complete example, but you could display completely different data provided you understand the basics explained here and the formula language documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions). 
+The Activities legacy program, customized to your current preferred metrics, is a more complete example since it also includes interval selection using the `i` function and coloring using the `heat` function.
 
 ## Activity Summary
 
