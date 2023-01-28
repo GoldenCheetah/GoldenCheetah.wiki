@@ -67,7 +67,7 @@ Ranked list of bests [TODO]
 
 ### Overview Donut
 
-Metric breakdown by category [TODO]
+A Donut chart where you can specify a [metadata field](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) for the category breakdown and a metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) for the percentages calculation.
 
 ### Overview Table
 
