@@ -152,7 +152,7 @@ values {
 }
 ```
 
-`names, units and values` are the functions you need to define to return same length vectors of names, units and values respectively using functions in formula language s.t. metricname, metricunit and asstring in this case, which are documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions).
+`names, units and values` are the functions you need to define to return same length vectors of names, units and values respectively.
 
 Multi tables are similar but the values vector is the concatenation of the values vectors for each name/unit, for example the legacy Power Zones table:
 
@@ -195,6 +195,11 @@ values {
 ```
 
 The Activities legacy program, customized to your current preferred metrics, is a more complete example since it also includes interval selection using the `i` function and coloring using the `heat` function.
+
+TODO: intervals example
+
+The language used for the programs above is documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions).
+
 
 ## Activity Summary
 
