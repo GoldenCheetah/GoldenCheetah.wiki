@@ -44,7 +44,7 @@ KPI calculation and progress bar:
 
 ![Overview - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_KPI.png)
 
-For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
+If you don’t want a progress bar set both limits to 0. For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
 ### Overview Zones
 
