@@ -34,6 +34,10 @@ and to configure its settings, which can be just to select a couple of metrics o
 
 All tiles in Trends Overview allows to set a filter formula to select the activities from the current date range, for example to have tiles specific for one sport.
 
+### Overview User Chart
+
+Embedded user defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
+
 ### Overview Metric
 
 The Metric tile allows to display a builtin or user defined metric aggregated for the current date range according to metric type, with some context consisting of a sparkline with cumulative sum for total type metrics or previous values for other metric types, corresponding to activities in the date range. The metric to be used can be changed in tile configuration with the help of a completer, for the full list and description of available builtin metrics see [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference).
@@ -76,11 +80,172 @@ A Donut chart where you can specify a [metadata field](https://github.com/Golden
 
 ### Overview Table
 
-Table of data [TODO]
+This tile allows to display information in tabular format using the formula language with 2 alternatives:
+* Simple: first column is a name with optional units in brackets, second column the corresponding values
+* Multi: first row is names, second row units and next rows have the values. First column typically identify an entity s.t. an interval or power zone. Data can be reordered interactively clicking on the column headers, the values can be colored according to a scale, and a click on a row can select an activity in Activities View to drilldown for more details.
 
-### Overview User Chart
+Data can be exported to a CSV file using the tile config dialog.
 
-User defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
+Included `legacy` programs are intended to replace the tables in deprecated Summary chart:
+* Totals, Averages, Maximums and Metrics are simple tables to display a list of metrics
+* Zones and Activities are multi tables to display time in zone distributions and activity metrics
+
+When you select one of these the program text box is filled accordingly so you can customize it to your taste, an additional User Defined option shows a template program to get you started with a simple table:
+
+```
+{
+
+# column names, if using metrics then best
+# to use metricname() to get correct name for locale
+# otherwise it won't translate to other languages
+names { 
+    metricname(Duration,
+         Time_Moving,
+         Distance,
+         Work,
+         W'_Work,
+         Elevation_Gain);
+}
+
+# column units, if using metrics then best
+# to use metricunit() function to get correct string
+# for locale and metric/imperial
+units { 
+    metricunit(Duration,
+         Time_Moving,
+         Distance,
+         Work,
+         W'_Work,
+         Elevation_Gain);
+}
+
+# values to display as doubles or strings
+# if using metrics always best to use asaggstring()
+# to convert correctly with dp, metric/imperial
+# or specific formats eg. rowing pace xx/500m
+values { 
+    asaggstring(Duration,
+             Time_Moving,
+             Distance,
+             Work,
+             W'_Work,
+             Elevation_Gain); 
+} 
+
+}
+
+```
+
+`names, units and values` are the functions you need to define to return same length vectors of names, units and values respectively.
+
+Multi tables are similar but the values vector is the concatenation of the values vectors for each name/unit, for example the legacy Power Zones table:
+
+```
+{
+
+# column names, if using metrics then best
+# to use metricname() to get correct name for locale
+# otherwise it won't translate to other languages
+names { 
+    c("Name","Description","Low","High","Time","%");
+}
+
+# column units, if using metrics then best
+# to use metricunit() function to get correct string
+# for locale and metric/imperial
+units {
+
+    c("",
+      "",
+      zones(power,units),
+      zones(power,units), "", "");
+}
+
+# values to display as doubles or strings
+# if using metrics always best to use asstring()
+# to convert correctly with dp, metric/imperial
+# or specific formats eg. rowing pace xx/500m
+values { 
+
+   c( zones(power,name),
+      zones(power,description),
+      zones(power,low),
+      zones(power,high),
+      zones(power,time),
+      zones(power,percent));
+} 
+
+}
+```
+
+The Activities legacy program, customized to your current preferred metrics, is a more complete example since it also includes activity drilldown on click using the `f` function and coloring using the `heat` function:
+
+```
+{
+
+# column names, if using metrics then best
+# to use metricname() to get correct name for locale
+# otherwise it won't translate to other languages
+names {
+    metricname(date,
+         Duration,
+         Time_Moving,
+         Distance,
+         Work,
+         W'_Work,
+         30_min_Peak_Power);
+}
+
+# column units, if using metrics then best
+# to use metricunit() function to get correct string
+# for locale and metric/imperial
+units {
+    metricunit(date,
+         Duration,
+         Time_Moving,
+         Distance,
+         Work,
+         W'_Work,
+         30_min_Peak_Power);
+}
+
+# values to display as doubles or strings
+# if using metrics always best to use metricstrings()
+# to convert correctly with dp, metric/imperial
+# or specific formats eg. rowing pace xx/500m
+values { 
+    c(metricstrings(date),
+      metricstrings(Duration),
+      metricstrings(Time_Moving),
+      metricstrings(Distance),
+      metricstrings(Work),
+      metricstrings(W'_Work),
+      metricstrings(30_min_Peak_Power)); 
+} 
+
+# heat values for coloring the cell
+# must be between 0 and 1 where the
+heat { 
+    c(normalize(0,0,metrics(date)),
+      normalize(0,0,metrics(Duration)),
+      normalize(0,0,metrics(Time_Moving)),
+      normalize(0,0,metrics(Distance)),
+      normalize(0,0,metrics(Work)),
+      normalize(0,0,metrics(W'_Work)),
+      normalize(0,300,metrics(30_min_Peak_Power))); 
+} 
+
+# Click thru for the row, we can set the file
+# this row represents. In the same way as a user chart.
+f { 
+    filename();
+}
+
+}
+```
+
+The language used for the programs above is documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions).
+
 
 ## Metric Trends
 
