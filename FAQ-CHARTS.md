@@ -124,4 +124,4 @@ User charts, introduced in v3.6, allow to configure the y-axis including format 
 
 ### What happened with Reveal Controls in v3.6?
 
-In v3.5 some charts had duplicated chart settings which revealed themselves when hovering the cursor at the top center, while practical for fast access to some options they interfered with other chart functions so they were disabled in v3.6 and newer charts (Overview/User) don't include them. There is no loss of functionality since the same options are available as normal chart settings.
+In v3.5 some charts had duplicated chart settings which revealed themselves when hovering the cursor at the top center, while practical for fast access to some options they interfered with other chart functions, so they were disabled in v3.6 and newer charts (Overview/User) don't include them. There is no loss of functionality since the same options are available as normal chart settings.
