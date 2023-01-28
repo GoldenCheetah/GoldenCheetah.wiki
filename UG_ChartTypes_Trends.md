@@ -59,15 +59,20 @@ Standard Zones for the sport are used, unless the Polarized checkbox is set to u
 
 ### Overview Activities
 
-Activities Bubble Chart [TODO]
+The activities Bubble Chart allows to configure 3 metrics ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)):
+1. for the x-axis value
+1. for the y-axis value
+1. for the bubble size
+
+Each bubble corresponds to one activity and a click changes to Activities view to see more details, the left arrow in the toolbar can be used to navigate back.
 
 ### Overview Bests
 
-Ranked list of bests [TODO]
+Ranked list of bests based in a configurable metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) which determines the ordering criteria. A click on one activity changes to Activities view to see more details, and the left arrow in the toolbar can be used to navigate back.
 
 ### Overview Donut
 
-A Donut chart where you can specify a [metadata field](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) for the category breakdown and a metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) for the percentages calculation.
+A Donut chart where you can specify a [metadata field](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) for the category breakdown, and a metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) for the percentages calculation.
 
 ### Overview Table
 
