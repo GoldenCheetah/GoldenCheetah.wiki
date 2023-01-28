@@ -196,7 +196,74 @@ values {
 
 The Activities legacy program, customized to your current preferred metrics, is a more complete example since it also includes interval selection using the `i` function and coloring using the `heat` function.
 
-TODO: intervals example
+```
+{
+
+# column names, if using metrics then best
+# to use metricname() to get correct name for locale
+# otherwise it won't translate to other languages
+names { 
+    metricname(type, name,
+              Duration,
+              Average_Power,
+              Fatigue_Index,
+              Power_Index,
+              W'_Work,
+              Work);
+}
+
+# column units, if using metrics then best
+# to use metricunit() function to get correct string
+# for locale and metric/imperial
+units { 
+    metricunit(type, name,
+              Duration,
+              Average_Power,
+              Fatigue_Index,
+              Power_Index,
+              W'_Work,
+              Work);
+}
+
+# values to display as doubles or strings
+# if using metrics always best to use asstring()
+# to convert correctly with dp, metric/imperial
+# or specific formats eg. rowing pace xx/500m
+values { 
+    c(intervalstrings(type),
+      intervalstrings(name),
+      intervalstrings(Duration),
+      intervalstrings(Average_Power),
+      intervalstrings(Fatigue_Index),
+      intervalstrings(Power_Index),
+      intervalstrings(W'_Work),
+      intervalstrings(Work));
+}
+
+# interval names indicate which interval
+# the row represents so we can select
+# and hover over them
+i {
+    intervalstrings(name);
+}
+
+# heatmap values are from 0-1 so we use the
+# normalize() function to calculate it for the metrics
+# in question. When we use normalize(0,0,metric) we
+# will always get no heat, you can edit the min
+# max values to set the range to set the heat color
+heat { 
+    c(normalize(0, 0, intervals(type)),
+      normalize(0, 0, intervals(name)),
+      normalize(0, 0, intervals(Duration)),
+      normalize(0, 500, intervals(Average_Power)),
+      normalize(0, 100, intervals(Fatigue_Index)),
+      normalize(0, 100, intervals(Power_Index)),
+      normalize(0, 0, intervals(W'_Work)),
+      normalize(0, 0, intervals(Work)));
+}
+}
+```
 
 The language used for the programs above is documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions).
 
