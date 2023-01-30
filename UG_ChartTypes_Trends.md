@@ -16,19 +16,19 @@ _Note: Both selection criteria 'Date Range' and 'Search/Filter' can also be conf
 
 This is a modern looking fully configurable dashboard introduced in v3.6:
 
-![Overview for Trends](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Trends.png)
+![Overview for Trends](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends.png)
 
 Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Tiles can be removed and configured using the "cog" icon in the upper right:
 
-![Overview for Trends - Tile Options](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Trends_Tile_Settings.png)
+![Overview for Trends - Tile Options](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Tile_Settings.png)
 
 New tiles can be added using the chart menu `Add Tile`:
 
-![Overview Chart Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Chart_Menu.png)
+![Overview Chart Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Chart_Menu.png)
 
 which allows to select the type of tile to add:
 
-![Overview for Trends - Add Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Trends_Add_Tile.png)
+![Overview for Trends - Add Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Add_Tile.png)
 
 and to configure its settings, which can be just to select a couple of metrics or metadata fields or a more complex formula for others s.t. the KPI tile.
 
@@ -38,19 +38,23 @@ All tiles in Trends Overview allows to set a filter formula to select the activi
 
 Embedded user defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 
-### Overview Metric
+### Overview Metric Tile
+
+![Overview for Trends - Metric Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Metric.png)
 
 The Metric tile allows to display a builtin or user defined metric aggregated for the current date range according to metric type, with some context consisting of a sparkline with cumulative sum for total type metrics or previous values for other metric types, corresponding to activities in the date range. The metric to be used can be changed in tile configuration with the help of a completer, for the full list and description of available builtin metrics see [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference).
 
 ### Overview KPI
 
-KPI calculation and progress bar:
+Key Performance Indicator calculation and progress bar:
 
-![Overview - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_KPI.png)
+![Overview - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_KPI.png)
 
 If you don’t want a progress bar set both limits to 0. For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
-### Overview Zones
+### Overview Zones Tile
+
+![Overview for Trends - Zones Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Zones.png)
 
 Zone Histogram plotted as a bar chart using default color for the series or a selected one, series can be one of: 
 * POWER
@@ -61,7 +65,9 @@ Zone Histogram plotted as a bar chart using default color for the series or a se
 Standard Zones for the sport are used, unless the Polarized checkbox is set to use the 3 zones model.
 
 
-### Overview Activities
+### Overview Activities Tile
+
+![Overview for Trends - Activities Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Activities.png)
 
 The activities Bubble Chart allows to configure 3 metrics ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)):
 1. for the x-axis value
@@ -70,15 +76,19 @@ The activities Bubble Chart allows to configure 3 metrics ([User defined](https:
 
 Each bubble corresponds to one activity and a click changes to Activities view to see more details, the left arrow in the toolbar can be used to navigate back.
 
-### Overview Bests
+### Overview Bests Tile
+
+![Overview for Trends - Bests Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Bests.png)
 
 Ranked list of bests based in a configurable metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) which determines the ordering criteria. A click on one activity changes to Activities view to see more details, and the left arrow in the toolbar can be used to navigate back.
 
-### Overview Donut
+### Overview Donut Tile
+
+![Overview for Trends - Donut Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Donut.png)
 
 A Donut chart where you can specify a [metadata field](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) for the category breakdown, and a metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) for the percentages calculation.
 
-### Overview Table
+### Overview Table Tile
 
 This tile allows to display information in tabular format using the formula language with 2 alternatives:
 * Simple: first column is a name with optional units in brackets, second column the corresponding values
@@ -91,6 +101,8 @@ Included `legacy` programs are intended to replace the tables in deprecated Summ
 * Zones and Activities are multi tables to display time in zone distributions and activity metrics
 
 When you select one of these the program text box is filled accordingly so you can customize it to your taste, an additional User Defined option shows a template program to get you started with a simple table:
+
+![Overview for Trends - Table User Defined](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Table_User_defined.png)
 
 ```
 {
@@ -140,6 +152,8 @@ values {
 
 Multi tables are similar but the values vector is the concatenation of the values vectors for each name/unit, for example the legacy Power Zones table:
 
+![Overview for Trends - Table Zones](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Table_Zones.png)
+
 ```
 {
 
@@ -179,6 +193,8 @@ values {
 ```
 
 The Activities legacy program, customized to your current preferred metrics, is a more complete example since it also includes activity drilldown on click using the `f` function and coloring using the `heat` function:
+
+![Overview for Trends - Table Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Table_Activities.png)
 
 ```
 {
