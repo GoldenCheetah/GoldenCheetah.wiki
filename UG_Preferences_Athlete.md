@@ -1,6 +1,6 @@
 Preferences: Athlete
 
-___Note:___ in v3.6 Athlete preferences are separated from general settings and they are accessible via the settings ("gear") icon in the new Athletes View. See [the FAQ on the topic](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#where-are-athlete-settings-in-v36)
+___Note:___ in v3.6 Athlete preferences are separated from general settings and they are accessible via the settings ("gear") icon in the new Athletes View and `Athlete > Settings` menu. See [the FAQ on the topic](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#where-are-athlete-settings-in-v36)
 ***
 
 _Select:_ `Menu Bar -> Tools -> Options...` to get to the 'Options' Popup.
@@ -13,8 +13,11 @@ In the `About` tab you can change some basic settings, and add a picture for the
 
 Fields which you have to maintain on this view are:
 
+* `Date of Birth` - used to compute your age in metrics s.t. estimated calories expenditure.
+* `Sex` - used in metrics s.t. estimated calories expenditure.
+* `Height` - used to compute BMI and to estimate aerodynamic frontal area.
+* `Weight` - default weight, it can be overridden by daily measures or activity metadata, see [Weight settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings)
 * `Crank Length` - is an important parameter for some of the metrics calculated in GoldenCheetah. So maintain correctly. Known use is to calculate AEPF and CPV both in Scatter Plot and PfPv Plot. In PfPv Plot you can overwrite the value used to plot as required, in the Scatter Plot the preference is used.
-
 * `Wheelsize` - is the default value for the wheel size in GoldenCheetah used in the 'Train' view (e.g. if not a device specific wheel size is configured) - and the wheel size used in 'Train' view in (some) for which no explicite wheel size can be maintained
 
 ## Backup
@@ -28,12 +31,11 @@ _Note_: The backup file contains you activity data, athlete specific configurati
 
 ![Preferences: Athlete - Measures](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_Measures.jpg)
 
-In the `Measures`tab you maintain athlete specific measures:
+`Measures` allows to maintain athlete specific daily measures:
 
-* `Weight` - set the default weight, which is used in metrics calculation and display
-* `Height` - no GC specific use
-
-For 'Weight' please also check: [Special Topics: Weight settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings) 
+* `Body` - Weight and related body measures see [Weight settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings)
+* `HRV` - Hear Rate Variability related measures see [HRV metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/HRV)
+* `Nutrition` and additional measures defined in [Measures Configuration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Measures) 
 
 ## Model
 
