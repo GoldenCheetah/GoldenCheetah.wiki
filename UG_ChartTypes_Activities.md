@@ -22,19 +22,19 @@ The 'Activities' view offers 'Chart Types' which work on a single activity. The 
 
 This is a modern looking dashboard introduced as preview in v3.5, the tiles can be easily rearranged by drag&drop, but the configuration is fixed:
 
-![Overview for Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities.png)
+![Overview for Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities.png)
 
 In v3.6 it is fully configurable: Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Tiles can be removed and configured using the "cog" icon in the upper right:
 
-![Overview for Activities - Tile Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_Tile_Settings.png)
+![Overview for Activities - Tile Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Tile_Settings.png)
 
 New tiles can be added using the chart menu `Add Tile`:
 
-![Overview Chart Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Chart_Menu.png)
+![Overview Chart Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Chart_Menu.png)
 
 which allows to select the type of tile to add:
 
-![Overview for Activities - Add Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_Add_Tile.png)
+![Overview for Activities - Add Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Add_Tile.png)
 
 and its settings, which can be a simple metric or metadata field for some tiles, and a more complex formula for others s.t. the KPI or Table tiles:
 
@@ -42,31 +42,41 @@ and its settings, which can be a simple metric or metadata field for some tiles,
 
 Embedded user defined interactive chart, see [Working with User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 
-### Overview Metric
+### Overview Metric Tile
+
+![Overview for Activities - Metric Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Metric.png)
 
 The Metric tile allows to display a builtin or user defined metric computed for the current activity, with some context consisting of a sparkline with values from previous 6 weeks activities of the same sport with min/avg/max values and up/down arrows comparing to average, provided the tile is high enough, plus eventually a gold/silver/bronze medal if the current value is one of the 3 best for the last 30/90/etc. days. The metric can be changed in tile configuration with the help of a completer, for the full list and description of available builtin metrics see [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference). Currently this tile is cannot be used to override the metric value, use [Data Tabs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) for that purpose.
 
-### Overview Metadata
+### Overview Metadata Tile
+
+![Overview for Activities - Metadata Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Metadata.png)
 
 Metadata field value and Sparkline when numeric, for text values rendering depends on [field type in Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) with Textbox types, like Notes, using smaller font and wrap around. Some technical fields (s.t. Start_Date and Start_Time) are not supported but there are built in functions to obtain the same data (s.t. Date and Time) which can be used in KPI tiles formulas. Currently this tile is cannot be used to change the metadata field value, use [Data Tabs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) for that purpose.
 
-### Overview RPE
+### Overview RPE Tile
+
+![Overview for Activities - RPE Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_RPE.png)
 
 This is an interactive widget to display and change the RPE data field for the current activity using mouse clicks, if you prefer the keyboard use [Data Tabs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details).
 
-### Overview Route
+### Overview Route Tile
+
+![Overview for Activities - Route Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Route.png)
 
 This tile shows a route summary, for more details see the [Map chart.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map)
 
-### Overview KPI
+### Overview KPI Tile
 
-KPI calculation and progress bar:
+Key Performance Indicator calculation and progress bar:
 
-![Overview for Activities - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/cdb117486af4ae4bc9762dda31e53589156c3df9/doc/wiki/Overview_Activities_KPI.png)
+![Overview for Activities - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_KPI.png)
 
 If you don’t want a progress bar set both limits to 0. For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
 
-### Overview Zones
+### Overview Zones Tile
+
+![Overview for Activities - Zones Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Zones.png)
 
 Zone Histogram plotted as a bar chart using default color for the series or a selected one, series can be one of: 
 * POWER
@@ -76,7 +86,9 @@ Zone Histogram plotted as a bar chart using default color for the series or a se
 
 Standard Zones for the sport are used, unless the Polarized checkbox is set to use the 3 zones model.
 
-### Overview Intervals
+### Overview Intervals Tile
+
+![Overview for Activities - Interval Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Intervals.png)
 
 The Intervals Bubble Chart allows to configure 3 metrics ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)):
 1. for the x-axis value
@@ -85,7 +97,9 @@ The Intervals Bubble Chart allows to configure 3 metrics ([User defined](https:/
 
 Each bubble corresponds to one interval and a click selects the interval in the Analysis sidebar to see more details.
 
-### Overview PMC
+### Overview PMC Tile
+
+![Overview for Activities - PMC Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_PMC.png)
 
 A PMC status summary tile which allows to configure the base metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) and displays:
 * Form (TSB/SB)
@@ -108,6 +122,8 @@ Included `legacy` programs are intended to replace the tables in deprecated Summ
 * Zones and Intervals are multi tables to display time in zone distributions and intervals metrics
 
 When you select one of these the program text box is filled accordingly so you can customize it to your taste, an additional User Defined option shows a template program to get you started with a simple table:
+
+![Overview for Activities - Table User Defined](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Table_user_defined.png)
 
 ```
 {
@@ -156,6 +172,8 @@ values {
 
 Multi tables are similar but the values vector is the concatenation of the values vectors for each name/unit, for example the legacy Power Zones table:
 
+![Overview for Activities - Table Zones](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Table_zones.png)
+
 ```
 {
 
@@ -195,6 +213,8 @@ values {
 ```
 
 The Activities legacy program, customized to your current preferred metrics, is a more complete example since it also includes interval selection using the `i` function and coloring using the `heat` function.
+
+![Overview for Activities - Table Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Table_activities.png)
 
 ```
 {
@@ -466,13 +486,13 @@ This chart type provides all the graphs for your activity data series. In additi
 
 User Data allows to chart custom data series defined by the user:
 
-![User Data in Performance Chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/89d99ccecfd62f82adaeae96b0d65a8aad0b1f28/doc/wiki/Performance-UserDataCRUD.png)
+![User Data in Performance Chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance-UserDataCRUD.png)
 
 User Data series are computed sample by sample using a formula which can use standard sample data -s.t. `POWER`-, XData -s.t `XDATA("EXTRA", "RESPIRATIONRATE", sparse)`-, configuration -s.t. `config(cp)`- and builtin metrics -s.t. `Average_Power`-, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details.
 
 The following example plots HR as a percentage of HR reserve (HR max-HR rest) with zone coloring:
 
-![User Data Series](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/89d99ccecfd62f82adaeae96b0d65a8aad0b1f28/doc/wiki/Performance-UserDataSeries.png)
+![User Data Series](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance-UserDataSeries.png)
 
 Units are the label of y-axis and it is not shared with standard or other user data curves.
 
@@ -485,7 +505,7 @@ where lim is an upper value and colorname is either a #rgb string or any color n
 e.g:  `60,green;80,yellow;9999,red`
 which will shade points <60 green, <80 will be yellow and then <9999 will be red:
 
-![User Data Curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/89d99ccecfd62f82adaeae96b0d65a8aad0b1f28/doc/wiki/Performance-UserDataCurve.png)
+![User Data Curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance-UserDataCurve.png)
 
 ## Special Features of the 'Performance' chart
 
