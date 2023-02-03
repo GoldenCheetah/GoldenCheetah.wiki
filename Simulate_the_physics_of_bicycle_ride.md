@@ -14,7 +14,7 @@ Finally, while pretty much all smart trainers offer a target power mode, the rem
 
 ## Modeling the resistance
 
-The numerical modeling of riding a bicycle is nicely explained in betterbicycles.org <a id="a1" href="#f1">[1]</a> but a more thorough reference is the book Bicycling Science <span id="a2">[[2]](#f2)</span> . The force exerted by the cyclist on the pedals f\_p has mostly to overcome the resistance in the mechanical losses, the air resistance f\_a, the slope f\_s (gravity), the rolling resistance f\_r and the average bump resistance f\_b. The difference between the force exerted by the cyclist and the resistance, f\_acc, will cause acceleration a and increase (decrease) the speed of the rider. The mass m of the rider and bicycle accelerates by a, but additional inertia is caused by the wheels (and cranks) accelerated rotation. To account for the total inertia, the rider equivalent mass, m\_e, takes into account the wheels moment of inertia. We assume here a reasonably smooth road and neglect the bump resistance, f\_b. Similarly, we assume that the force and power is measured at the rear wheel and we do not account for mechanical losses in the chain.
+The numerical modeling of riding a bicycle is nicely explained in betterbicycles.org <a id="a1" href="#f1">[1]</a> but a more thorough reference is the book Bicycling Science <a id="a2" href="#f2">[2]</a>. The force exerted by the cyclist on the pedals f\_p has mostly to overcome the resistance in the mechanical losses, the air resistance f\_a, the slope f\_s (gravity), the rolling resistance f\_r and the average bump resistance f\_b. The difference between the force exerted by the cyclist and the resistance, f\_acc, will cause acceleration a and increase (decrease) the speed of the rider. The mass m of the rider and bicycle accelerates by a, but additional inertia is caused by the wheels (and cranks) accelerated rotation. To account for the total inertia, the rider equivalent mass, m\_e, takes into account the wheels moment of inertia. We assume here a reasonably smooth road and neglect the bump resistance, f\_b. Similarly, we assume that the force and power is measured at the rear wheel and we do not account for mechanical losses in the chain.
 
 ```
 f_p - (f_a + f_s + f_r) = f_acc = m_e * a
@@ -30,7 +30,7 @@ f_a = Fa(v, cd_a_rho, w) = 1/2 cd_a_rho (v + W) * abs(v + W)
 cd_a_rho = cd * A * rho
 ```
 
-The air density itself varies with the altitude <span id="a3">[[3]](#f3)</span>. With pb the pressure at sea level (101325 Pa), tb the temperature at sea level (288.15 K), lb the temperature lapse rate (0.0065 K/m), h the altitude, g0 the sea level gravitatinal acceleration (9.80665 m/s²), m\_air the molar mass of air (0.0289654 kg/mol), and r\_star the universal gas constant (8.31447 J/(mol·K)), the density can be computed as a function of the altitude, to account for a lower air pressure when a rider climbs a mountain.
+The air density itself varies with the altitude <a id="a3" href="#f3">[3]</a>. With pb the pressure at sea level (101325 Pa), tb the temperature at sea level (288.15 K), lb the temperature lapse rate (0.0065 K/m), h the altitude, g0 the sea level gravitatinal acceleration (9.80665 m/s²), m\_air the molar mass of air (0.0289654 kg/mol), and r\_star the universal gas constant (8.31447 J/(mol·K)), the density can be computed as a function of the altitude, to account for a lower air pressure when a rider climbs a mountain.
 
 ```
 rho = pb * m_air / (r_star * tb) * pow((1 - lb * h / tb), (g0 * m_air) / (r_star * lb))
@@ -70,7 +70,7 @@ f_brake = f_p - m_f * a
 
 ### Trainer and drive train inertia
 
-On a trainer with the rear wheel in contact with a small roller, like the Fortius, the inertia is quite negligible. However, this trainer does model the inertia internally. Indeed, in TotalReverse <span id="a4">[[4]](#f4)</span>, the authors document that one field in the Fortius T1941 brake motor control command specifies the "weight of rider+bike in kg for realistic simulation of riders mass; this simulates kinetic mass and not gravitational mass". While the rider inertia (kinetic mass), m\_e \* a, can be included in the braking force to apply, it is advantageous to simulate it directly in the trainer. Indeed, the force due to the inertia varies very quickly (derivative of the speed) and is thus better simulated internally to the trainer, with a tight low-latency feedback loop. Tests on the Fortius with 0 gradient, no rolling resistance and no drag resistance, comparing the acceleration time when specifying a 10kg rider and a 110kg rider, show a clear difference. The latter is much slower, because of the inertia simulated by the trainer.
+On a trainer with the rear wheel in contact with a small roller, like the Fortius, the inertia is quite negligible. However, this trainer does model the inertia internally. Indeed, in TotalReverse <a id="a4" href="#f4">[4]</a>, the authors document that one field in the Fortius T1941 brake motor control command specifies the "weight of rider+bike in kg for realistic simulation of riders mass; this simulates kinetic mass and not gravitational mass". While the rider inertia (kinetic mass), m\_e \* a, can be included in the braking force to apply, it is advantageous to simulate it directly in the trainer. Indeed, the force due to the inertia varies very quickly (derivative of the speed) and is thus better simulated internally to the trainer, with a tight low-latency feedback loop. Tests on the Fortius with 0 gradient, no rolling resistance and no drag resistance, comparing the acceleration time when specifying a 10kg rider and a 110kg rider, show a clear difference. The latter is much slower, because of the inertia simulated by the trainer.
 
 Many newer trainers use a direct drive. The rear wheel is removed and the chain rotates a cassette installed on the trainer flywheel. This avoids any tire slippage, and also reduces the noise and vibrations due to the contact with the roller. Different models advertise heavy flywheels as a strong point. For example, the Wahoo Kickr Core has a 5.4kg flywheel. The moment of inertia is denoted i\_fly, for a flywheel where the mass m\_fly is concentrated in a thin ring of radius r\_fly. The associated kinetic energy, for a flywheel running at an angular velocity of w\_fly, is e\_fly.
 
@@ -79,7 +79,7 @@ i_fly = m_fly * r_fly²
 e_fly = 1/2 * i_fly * w_fly²
 ```
 
-To compute the equivalent mass of the flywheel me\_fly, we need to compare the kinetic energy of a rotating flywheel e\_fly, with e\_me that of an equivalent linearly moving mass me\_fly at speed v on a wheel of radius r\_wheel <span id="a6">[[6]](#f6)</span>. Often, the flywheel runs much faster than the cassette (and simulated rear wheel), by a ratio of g\_fly, being driven by a pulley.
+To compute the equivalent mass of the flywheel me\_fly, we need to compare the kinetic energy of a rotating flywheel e\_fly, with e\_me that of an equivalent linearly moving mass me\_fly at speed v on a wheel of radius r\_wheel <a id="a6" href="#f6">[6]</a>. Often, the flywheel runs much faster than the cassette (and simulated rear wheel), by a ratio of g\_fly, being driven by a pulley.
 
 ```
 e_me = 1/2 me_fly * v²
@@ -144,7 +144,7 @@ However, it is easier to simply specify a target power. Target power is somethin
 
 The capabilities of the different smart trainers were discussed, along with the related physics modeling equations, to compute the resistance and power, from the different input parameters. There are cases, however, where deviations between the resistance requested, and that exerted by the trainer, are unavoidable or desirable. 
 
-The smart trainers have a maximum resistance f\_t\_max that they can exert as a function of the speed. This can also be expressed as a maximum power (force \* speed) as a function of the speed. The force is indeed often limited at slow speed, because of the physics of electric motors and magnetic brakes. There is also an absolute maximum power, independent of the speed, because of the high current and heat losses generated. As the speed increases, the corresponding maximum force diminishes, for the same maximum power value. This is illustrated in [Figure 1](#figure1) by the red line, computed for the Fortius, by taking the minimum of the limit force at low speed f\_t\_low\_speed and of the limit force caused by the maximum power f\_t\_max\_power.
+The smart trainers have a maximum resistance f\_t\_max that they can exert as a function of the speed. This can also be expressed as a maximum power (force \* speed) as a function of the speed. The force is indeed often limited at slow speed, because of the physics of electric motors and magnetic brakes. There is also an absolute maximum power, independent of the speed, because of the high current and heat losses generated. As the speed increases, the corresponding maximum force diminishes, for the same maximum power value. This is illustrated in <a href="#figure1">Figure 1</a> by the red line, computed for the Fortius, by taking the minimum of the limit force at low speed f\_t\_low\_speed and of the limit force caused by the maximum power f\_t\_max\_power.
 
 ```
 f_t_low_speed = 8 * v²
@@ -158,7 +158,7 @@ In that case, when a certain resistance is required to simulate a slope, but thi
 
 ![Trainer resistance and rider force](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/TrainerPower.png)
 
-<span id="figure1">Figure 1</span>: Trainer maximum resistance and rider maximum force
+<a id="figure1">Figure 1</a>: Trainer maximum resistance and rider maximum force
 
 ### Virtual gears
 
@@ -178,26 +178,26 @@ On a trainer that accepts a force as input, like the Fortius, this formula provi
 
 ### Stalling or stuttering
 
-There are two special cases to consider, because they can cause problems when riding on a trainer. Several curves are shown in [Figure 1](#figure1) to illustrate these two cases. The vertical axis is the force in Newtons, for most curves, and the power in Watts for the green curve. The horizontal axis is the speed in km/h, and the corresponding cadence in rpm, assuming a 39 teeth chainring, 25 teeth cog and 700x25 wheel and tire. The red curve represents the maximum resistance that the trainer can produce. The dark blue curve illustrates the maximum force that the rider can apply on 175mm cranks, for some typical rider <span id="a7">[[7]](#f7)</span>. The green curve is the corresponding maximum power that this typical rider can produce. Finally, the pale blue curve shows the force needed to produce a target power of 200W at different speeds.
+There are two special cases to consider, because they can cause problems when riding on a trainer. Several curves are shown in <a href="#figure1">Figure 1</a> to illustrate these two cases. The vertical axis is the force in Newtons, for most curves, and the power in Watts for the green curve. The horizontal axis is the speed in km/h, and the corresponding cadence in rpm, assuming a 39 teeth chainring, 25 teeth cog and 700x25 wheel and tire. The red curve represents the maximum resistance that the trainer can produce. The dark blue curve illustrates the maximum force that the rider can apply on 175mm cranks, for some typical rider <a id="a7" href="#f7">[7]</a>. The green curve is the corresponding maximum power that this typical rider can produce. Finally, the pale blue curve shows the force needed to produce a target power of 200W at different speeds.
 
-The first case to consider is the force required, in target power mode, at slow speed. Indeed, the force tends to infinity as the speed approaches zero. In [Figure 1](#figure1), we can see that the force required to produce 200W (pale blue curve) is larger than the maximum force that the rider can produce for that gear ratio (dark blue curve) until the speed reaches a little less than 5km/h. For this reason, in target power mode, a maximum resistance is imposed, below a certain speed, to avoid stalling the rider. Note that in this case, the trainer is not capable of opposing a strong resistance at low speed anyway.
+The first case to consider is the force required, in target power mode, at slow speed. Indeed, the force tends to infinity as the speed approaches zero. In <a href="#figure1">Figure 1</a>, we can see that the force required to produce 200W (pale blue curve) is larger than the maximum force that the rider can produce for that gear ratio (dark blue curve) until the speed reaches a little less than 5km/h. For this reason, in target power mode, a maximum resistance is imposed, below a certain speed, to avoid stalling the rider. Note that in this case, the trainer is not capable of opposing a strong resistance at low speed anyway.
 
 The second case may arise when the rider is starting, or riding at low speed, and encounters a very large slope. Below a certain speed, the maximum resistance opposed by the trainer is limited (red curve) and thus lower than the maximum force that the rider can push (dark blue curve). Assuming that the slope is very steep and that the trainer is at its limit resistance, the speed should stabilize at around 14 km/h in that example, where the two curves meet. At that point, the maximum user force is equal to the trainer resistance. However, such systems with a control loop may oscillate around the equilibrium value, causing stuttering.
 
-In many cases, at these high resistance values, stuttering will be caused by tire slippage. The rider must ensure that the tire and roller are clean, free from oil, and that the pressure of the roller on the tire is sufficient. If stuttering is still present, this can be explained by the delay in the feedback loop, and the amplitude of the correction (correction gain). Below 14 km/h, the rider can still accelerate and may reach 16 or 17 km/h before the trainer force is corrected and increased. At that point, the force will be too high and the rider will slow down, possibly as low as 12 km/h before the trainer resistance is lowered, and this can continue in a painful oscillation. Of course, when riding in real life, this does not happen, because there is no feedback loop delay, and because the rider inertia prevents quick changes in speed. One solution to prevent this is to limit the rate at which the brake resistance is increased. This is the equivalent of a low gain value in a PID control loop <span id="a8">[[8]](#f8)</span>. In that case, it takes more time to reach the correct value but oscillations, associated with a high gain, are avoided.
+In many cases, at these high resistance values, stuttering will be caused by tire slippage. The rider must ensure that the tire and roller are clean, free from oil, and that the pressure of the roller on the tire is sufficient. If stuttering is still present, this can be explained by the delay in the feedback loop, and the amplitude of the correction (correction gain). Below 14 km/h, the rider can still accelerate and may reach 16 or 17 km/h before the trainer force is corrected and increased. At that point, the force will be too high and the rider will slow down, possibly as low as 12 km/h before the trainer resistance is lowered, and this can continue in a painful oscillation. Of course, when riding in real life, this does not happen, because there is no feedback loop delay, and because the rider inertia prevents quick changes in speed. One solution to prevent this is to limit the rate at which the brake resistance is increased. This is the equivalent of a low gain value in a PID control loop <a id="a8" href="#f8">[8]</a>. In that case, it takes more time to reach the correct value but oscillations, associated with a high gain, are avoided.
 
 <a id="f1" href="#a1">[1]</a> https://betterbicycles.org/bicycle-power-calculations/
 
-<span id="f2">[[2]](#a2)</span> David Gordon Wilson, Bicycling Science, third edition, The MIT Press, March 19 2004, ISBN-13 : 978-0262731546.
+<a id="f2" href="#a2">[2]</a> David Gordon Wilson, Bicycling Science, third edition, The MIT Press, March 19 2004, ISBN-13 : 978-0262731546.
 
-<span id="f3">[[3]](#a3)</span> https://en.wikipedia.org/wiki/Density_of_air
+<a id="f3" href="#a3">[3]</a> https://en.wikipedia.org/wiki/Density_of_air
 
-<span id="f4">[[4]](#a4)</span> https://github.com/totalreverse/ttyT1941/wiki
+<a id="f4" href="#a4">[4]</a> https://github.com/totalreverse/ttyT1941/wiki
 
-<span id="f5">[[5]](#a5)</span>  https://en.wikipedia.org/wiki/Moment_of_inertia
+<a id="f5" href="#a5">[5]</a>  https://en.wikipedia.org/wiki/Moment_of_inertia
 
-<span id="f6">[[6]](#a6)</span> http://www.uucmotorwerks.com/flywheel/flywheel_mass_calcs.pdf
+<a id="f6" href="#a6">[6]</a> http://www.uucmotorwerks.com/flywheel/flywheel_mass_calcs.pdf
 
-<span id="f7">[[7]](#a7)</span> https://www.researchgate.net/figure/Relationship-between-peak-crank-torque-crank-velocity-ie-cadence-and-power-output_fig1_49284193
+<a id="f7" href="#a7">[7]</a> https://www.researchgate.net/figure/Relationship-between-peak-crank-torque-crank-velocity-ie-cadence-and-power-output_fig1_49284193
 
-<span id="f8">[[8]](#a8)</span> https://en.wikipedia.org/wiki/PID_controller
+<a id="f8" href="#a8">[8]</a> https://en.wikipedia.org/wiki/PID_controller
