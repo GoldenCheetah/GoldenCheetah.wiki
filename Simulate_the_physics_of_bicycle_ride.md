@@ -157,6 +157,7 @@ Recent smart trainers often use a direct drive mechanism. However, many other tr
 In that case, when a certain resistance is required to simulate a slope, but this exceeds the allowed resistance, set by the trainer or the user, an incorrect result is obtained. The rider will climb faster than in reality. The power will be measured correctly, though, in most trainers. This incorrectly high speed can be compensated by virtual gearing. The ride is easier, because the resistance is lower, and the speed (device speed or v\_d) is larger than it should. However, GoldenCheetah can treat this as virtual gears, and compute accordingly a slower simulated speed, v\_s. The ratio between the device speed and the simulated speed is proportional to the ratio between the requested resistance and the applied resistance.
 
 <a id="figure1"/>
+
 ![Trainer resistance and rider force](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/TrainerPower.png)
 
 Figure 1: Trainer maximum resistance and rider maximum force
