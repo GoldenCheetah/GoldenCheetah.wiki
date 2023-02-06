@@ -105,7 +105,7 @@ ___Note:___ slope data from some files, especially GPX, can be too jumpy due to 
 
 Using Windows or Linux v3.5 or newer builds, or macOS v3.6 builds, you can use `View > Add Chart > Video Player` to have a Video window to reproduce the video selected on the left sidebar while you train. At the most basic level the video will start/pause/stop parallel to your workout, but video speed will be independent of trainer speed.
 
-If you have a videosync file (currently rlv, tts and JSON formats are supported, tts and JSON are new to v3.6), you can import and select it on the left sidebar so the video is reproduced in sync with your trainer speed making the experience much more realistic, specially for slope/distance workouts.
+If you have a videosync file (currently rlv, tts, gpx and json formats are supported, tts, gpx and json are new to v3.6), you can import and select it on the left sidebar so the video is reproduced in sync with your trainer speed making the experience much more realistic, specially for slope/distance workouts.
 
 The setting `Training > Preferences > Simulate Speed from Power` enables a full bike riding simulation to compute speed based on power, terrain, bike and rider characteristics instead of the measured speed, which may not consider all this factors. The parameters can be seen and modified in `Training > Virtual Bicycle Specifications`.
 
