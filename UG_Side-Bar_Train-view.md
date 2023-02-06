@@ -48,7 +48,7 @@ The VideoSync pane shows the imported video synchronization files. It allows to 
 
 The menu, at the right of the VideoSync title, allows to scan the disk for VideoSync files and add them to the list, or add a VideoSync file to the list. When a VideoSync file is removed of renamed on the disk, an error will appear when the corresponding entry is selected in the list. The user is then prompted to remove the entry from the list, or simply ignore the error.
 
-The supported file types (extensions) include .rlv, .tts and .json. TTS and JSON are new in v3.6.
+The supported file types (extensions) include .rlv, .tts, .gpx and .json. TTS, GPX and JSON are new in v3.6.
 
 ***
 
