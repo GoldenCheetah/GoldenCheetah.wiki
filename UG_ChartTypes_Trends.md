@@ -469,6 +469,7 @@ _Note: On the 'Activities View' the 'Date Range' parameter are a drop-down list,
 * `Show curve heat` - shows the number of activities, whose maximal power duration is within 10% of the best
 * `Show curve heat by date` - ...
 * `Shade Intervals` - only for single activities on the 'Activities' view - shows separate curves for an interval, if you select it on the 'Side Bar' - multiple selection of intervals is possible
+* `Delta compare` and `as percentage` - Only for compare mode - shows differences with respect to the first item as absolute values or percentages. 
 
 ![CP Model](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CriticalMeanMaximal_CP_Model_Extended.jpg)
 
