@@ -27,7 +27,8 @@ For lap swimming files the Editor SWIM tab allows to review and correct your len
 ### Is there support for Running Power?
 
 Yes, you can import Running Power from a device generating any of the supported formats, alternatively you can generate power data for your runs from altitude and speed data plus your weight and height using the Edit > Estimate Running Power tool.  
-All the tools available for cycling power are also available for running power, including automatic model estimates in v3.5, except for cycling specific metrics s.t. BikeStress or BikeScore.
+
+All the tools available for cycling power are also available for running power, including automatic model estimates, except for cycling specific metrics s.t. BikeStress or BikeScore. In v3.6 you can define separate Power Zones for Running with their own CP/W'/AeTP/etc.
 
 ### How can I use GC with Stryd?
 
