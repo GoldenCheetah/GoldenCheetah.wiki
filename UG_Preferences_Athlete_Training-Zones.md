@@ -1,4 +1,4 @@
-Preferences: Athlete: Training Zones (Version 3.2)
+Preferences: Athlete: Training Zones
 ***
 
 _Select:_ `Menu Bar -> Tools -> Options...` to get to the 'Preferences' window.
@@ -8,6 +8,8 @@ Setting up the training zones for 'Power', 'Heartrate' and 'Pace" is done a a ve
 _Note: To make sure that all data is correctly assigned to a specific Zone, start your Zones always with "Zero/0". Otherwise any data record who does not "find" a Zone will be added to the highest available Zone - giving wrong results. The start value is included in each zone, which extends up to, but does not include, the start of the next zone._
 
 _Note2: Please make sure that you have valid Zone definition available for any point in time (activity date) for which you have uploaded activities into GoldenCheetah. Recommendation is to start you first Zone definition (Power, Heartrate, Pace) with your oldest training activity - or even go some further date back in case you want to add more activities in the past. Why? The Zone definitions are master data for GoldenCheetah - the definitions are not transferred into the activity files - giving you the freedom to adjust in the past - with direct effect on the respective activities in the affected period._
+
+The drop-down list at the center top allows to select the sport to which the zones apply, in v3.6 the sport list for Power and Heart rate zones is obtained from the values of Sport data field and can be edited in `Preferences > Data Fields`, if you don’t define zones for a sport `Bike` zones are used by default. For Pace zones Bike and run are the only options.
 
 ![Athlete - Power - Overview](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_Power_Overview.jpg)
 
