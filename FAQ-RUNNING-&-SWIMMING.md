@@ -4,7 +4,9 @@ GoldenCheetah started as a cycling centered application but, in recent versions,
 
 ### How are runs and swims identified?
 
-By default activities are considered rides, the value of the Sport metadata tag set to "Run", "Swim" or the translated equivalents is used to identify runs and swims and it is set automatically on import, but it can be changed in the Activities > Details tab. The presence of running specific data s.t. Run Cadence, Vertical Oscillation or Ground Contact Time also is used to identify an activity as a run when Sport tag is not set; in a similar way the presence of SWIM XDATA is used to identify swims in v3.5
+By default activities are considered rides, the value of the Sport metadata tag set to "Run", "Swim" or the translated equivalents is used to identify runs and swims and it is set automatically on import, but it can be changed in the Activities > Details tab. The presence of running specific data s.t. Run Cadence, Vertical Oscillation or Ground Contact Time also is used to identify an activity as a run when Sport tag is not set; in a similar way the presence of SWIM XDATA is used to identify swims.
+
+Sport specific training zones for Heart Rate, Pace and Power can be defined as explained in [Athlete’s Training Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 
 ### How to add manual runs and swims with time and distance data?
 
@@ -28,7 +30,7 @@ For lap swimming files the Editor SWIM tab allows to review and correct your len
 
 Yes, you can import Running Power from a device generating any of the supported formats, alternatively you can generate power data for your runs from altitude and speed data plus your weight and height using the Edit > Estimate Running Power tool.  
 
-All the tools available for cycling power are also available for running power, including automatic model estimates, except for cycling specific metrics s.t. BikeStress or BikeScore. In v3.6 you can define separate Power Zones for Running with their own CP/W'/AeTP/etc.
+All the tools available for cycling power are also available for running power, including automatic model estimates, except for cycling specific metrics s.t. BikeStress or BikeScore. You can define separate Power Zones for Running with their own CP/W'/AeTP/etc. as explained in [Athlete’s Training Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 
 ### How can I use GC with Stryd?
 
