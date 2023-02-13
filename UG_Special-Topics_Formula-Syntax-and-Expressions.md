@@ -760,7 +760,7 @@ b<- replace(a, "this", "that");
 # b now contains "that is a string"
 ```
 
-All built-in functions work with both strings and numbers, or vectors of strings and vectors of numbers. Where the function clearly applies only to numeric values (e.g. ```sum()```) any string or string array will be converted to numbers (coerced). Some functions only work with strings, in which case the numbers are coerced to strings, these include: tolower, toupper, replace, join, split, trim, replace.
+All built-in functions work with both strings and numbers, or vectors of strings and vectors of numbers. Where the function clearly applies only to numeric values (e.g. ```sum()```) any string or string array will be converted to numbers (coerced), otherwise you can use `double()` for explicit conversion. Some functions only work with strings, in which case the numbers are coerced to strings, these include: tolower, toupper, replace, join, split, trim, replace; otherwise you can use `string()` for explicit conversion.
 
 # Working with sports data and models
 
@@ -1380,18 +1380,22 @@ week
 weekdate
 
 ### Strings
-asstring and asaggstring
+aggmetricstrings
+asaggstring
+asstring
+double
 isNumber
 isString
-metricstrings and aggmetricstrings
+join
 metricname
+metricstrings
+metricunit
+replace
+split
+string
 tolower
 toupper
-split
-join
 trim
-replace
-metricunit
 
 ### Sports Data and Models
 banister
@@ -1676,6 +1680,10 @@ Returns a string describing the device the activity was recorded with. This is t
 ### dist(SERIES, data|bins) - since v3.6
 
 Returns vectors of the series data in bins (duration) or the actual bins. On activity view it will return the distribution for the currently selected activity, on the trends view it will return for the currently selected season.
+
+### double(string)
+
+Convert a string or a vector of strings to a number or vector of numbers.
 
 ### estimate(model, (cp|ftp|w'|pmax|x))
 
@@ -2352,6 +2360,10 @@ Returns the standard deviation for the values passed in the vector. See also: ``
 Store a named value for an athlete so it can be re-used in other data filters. Values stored are retained
 until you restart or update them. They are lost when you restart GoldenCheetah. See also: ```fetch()```.
  
+### string(number)
+
+Convert a number or a vector of numbers to a string or vector of strings.
+
 ### sts(expression)
 
 Returns the short term stress (aka ATL) value on the day of the current activity. The input metric is passed in ```expression```. It is typically just a metric, such as ```BikeStress``` (our name for TSS) but can be a formula to apply e.g. ```BikeStress/Duration```. See also: ```lts()```, ```sb()``` and ```rr()```.
