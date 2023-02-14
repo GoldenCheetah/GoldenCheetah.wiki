@@ -207,4 +207,4 @@ No, but you can add guidelines as text cues.
 
 ### How can I set text cues for workouts?
 
-V3.6 supports text cues from erg, mrc and crs formats (See [TrainerRoad documentation](https://support.trainerroad.com/hc/en-us/articles/201944204-Creating-a-Workout-from-an-ERG-or-MRC-File)) and Zwo workouts. They will be displayed in the notification pane of [Train Bottom Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General) at the corresponding time or distance during the specified seconds or until a new notification overrides it.
+V3.6 supports text cues from erg, mrc and crs formats (See description in [TrainerRoad documentation](https://support.trainerroad.com/hc/en-us/articles/201944204-Creating-a-Workout-from-an-ERG-or-MRC-File)) and Zwift workouts. They will be displayed in the notification pane of [Train Bottom Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General) at the corresponding time or distance during the specified seconds or until a new notification overrides it.
