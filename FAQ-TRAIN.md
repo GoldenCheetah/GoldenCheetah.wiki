@@ -200,3 +200,11 @@ lap markers will be automatically available when the workout starts.
 ### Can I use a Power Meter to control my Smart Trainer?
 
 [Not yet](https://github.com/GoldenCheetah/GoldenCheetah/issues/1789)
+
+### Can I set cadence or heart rate targets for workouts?
+
+No, but you can add guidelines as text cues.
+
+### How can I set text cues for workouts?
+
+V3.6 supports text cues from erg, mrc and crs formats (See [TrainerRoad documentation](https://support.trainerroad.com/hc/en-us/articles/201944204-Creating-a-Workout-from-an-ERG-or-MRC-File)) and Zwo workouts. They will be displayed in the notification pane of [Train Bottom Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General) at the corresponding time or distance during the specified seconds or until a new notification overrides it.
