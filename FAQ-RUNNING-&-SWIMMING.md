@@ -8,6 +8,8 @@ By default activities are considered rides, the value of the Sport metadata tag 
 
 Sport specific training zones for Heart Rate, Pace and Power can be defined as explained in [Athlete’s Training Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 
+Charts in Activities View involving several activities are automatically filtered for the selected activity sports while in Trends View you have to use a Sport filter.
+
 ### How to add manual runs and swims with time and distance data?
 
 Using the menu Activity > Manual Activity you can set the sport to Run or Swim and this action will enable the Lap Editor button, click on that button and you will be able to enter repetitions, times and distances for your intervals, this will generate automatically the corresponding laps with second by second speed data so all speed dependent metrics are computed.
