@@ -18,7 +18,7 @@ Adding a new chart to the 'Charts Bar' of a view can be done in 2 ways:
 * `Menu Bar->View->Add Chart` brings up exactly the same list like the variant before.
 
 The different 'Chart Types', their availability for the different 'Scope Bar' views, and their configuration settings are explained here: 
-[Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
+[Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
 
 ### Import and Download Chart
 
@@ -28,19 +28,28 @@ This options are parallel to Add Chart and they allow to create a new chart impo
 
 ___Note for v3.6:___ in tabbed view the `More...` menu has been moved to the dropdown menu accessible from the little triangle right of chart title:
 
-![Chart Bar Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/1b38e556c35758e31ba3392dc986875b075d753f/doc/wiki/TabBar_Menu.png)
+Move the mouse to the selected chart name and the little triangle will appear.
 
-Configuration and closing (= removing from 'Chart Bar') of a chart is done using the `More...` function reached through mouse-over in the left/top corner of the 'Main View'.
+![Chart Bar Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/TabBar_Menu.png)
 
-![ChartBar More 1](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsBar_Activities_More.GIF)
+Click on the little triangle and dropdown menu appears.
 
-Depending on the type of chart, one or many options available on 'More...". In our example you have:
+Depending on the type of chart, one or many options available. In our example you have:
 
-* `Close / Remove Chart` - this is available for ANY chart: 'Close' removes the chart from the 'Charts Bar' after asking if you really want to do this. You can remove any of the charts, but beware if you remove the “Library” chart you will loose the Chart Library functionality.
+* `Chart Settings...` - for charts having specific settings, 'Chart Settings...' opens the chart type specific 'Chart Settings' dialog box. These dialog boxes have the same parameter like those when adding a chart. (See [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)  )
+* `Settings...` - only available for overview charts. The minimum number of columms can be specified here.
+
+****
 * `Export Chart...` - it allows to export the chart definition to a .gchart file, which can be imported using `Import Chart`, parallel to `Add Chart`, or by drag and drop the file over GoldenCheetah chart bar.
 * `Export Chart Image...` - for charts which have graphics/plots: 'Export Chart Image...' opens a dialog to export the graphic/plot as a graphics file, in .png or .svg (for high resolution printing) formats. The export basically creates an internal screenshot of the VISIBLE area of the 'Main View'. If your chart is bigger than the visible area, only the visible part will be exported.
 * `Upload Chart...` - it allows to upload the chart definition to the CloudDB shared chart repository. Charts can be downloaded from CloudDB using `Download Chart`, parallel to Add Chart.
-* `All Chart Settings` - for charts having specific settings, 'All Chart Settings' opens the chart type specific 'Chart Settings' dialog box. These dialog boxes have the same parameter like those when adding a chart. (See [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)  )
+[Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)  )
+* `Remove Chart` - this is available for ANY chart: 'Close' removes the chart from the 'Charts Bar' after asking if you really want to do this. You can remove any of the charts, but beware if you remove the “Library” chart you will loose the Chart Library functionality.
+
+**Available until 3.5**. Configuration and closing (= removing from 'Chart Bar') of a chart is done using the `More...` function reached through mouse-over in the left/top corner of the 'Main View'.
+
+![ChartBar More 1](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsBar_Activities_More.GIF)
+
 
 ![Chart Bar More 2](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsBar_Activities_More.jpg)
 
