@@ -11,7 +11,7 @@ ___Note:___ The gray icons are disabled because those functions are not availabl
 
 New in v3.6 Athletes View shows all defined athletes including their state and allows to open and close them.
 
-Athlete settings are separated from general settings and can be accessed via the settings icon for the athlete in this view.
+[Athlete settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete) are separated from general settings and can be accessed via the settings icon for the athlete in this view.
 
 ## Trends
 
