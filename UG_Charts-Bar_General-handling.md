@@ -34,6 +34,8 @@ Move the mouse to the selected chart name and the little triangle will appear.
 
 Click on the little triangle and dropdown menu appears.
 
+![Chart Bar Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/TabBar_Chart_Menu.png)
+
 Depending on the type of chart, one or many options available. In our example you have:
 
 * `Chart Settings...` - for charts having specific settings, 'Chart Settings...' opens the chart type specific 'Chart Settings' dialog box. These dialog boxes have the same parameter like those when adding a chart. (See [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)  )
