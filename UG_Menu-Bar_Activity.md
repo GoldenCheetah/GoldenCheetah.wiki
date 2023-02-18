@@ -21,6 +21,10 @@ Function related to activities:
 * `Split activity...` - opens the split activity wizard, which searches for breaks in an activity and then allows to split the activity into separate activities. (Useful when forgetting to stop recording.)
 * `Combine activities...` - opens the combine activities wizard, which allows to merge two different files from the same activity into a single file. (Useful when having 2 different recordings - e.g from 2 devices and you want to merge the data into one activity).
 
+***
+
+* `Find intervals...` [explained here](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#intervals---find-intervals)
+
 
 
 BACK: [Menu Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
