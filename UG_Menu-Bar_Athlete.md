@@ -18,7 +18,7 @@ For further details on "Athlete library" read [Setting the athlete library](http
 
 * `Athlete > Delete...` to delete a closed athlete, in v3.5 this function is available when starting with Choose Athlete dialog.  ___New in v3.6___
 
-* `Athlete > Settings...` to open [Athlete Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library) dialog for the active athlete, in v3.5 Athlete Settings are included in Config/Preferences.  ___New in v3.6___
+* `Athlete > Settings...` to open [Athlete Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete) dialog for the active athlete, in v3.5 Athlete Settings are included in Config/Preferences.  ___New in v3.6___
 
 * The other functions (Save, Close, Quit) are self-explanatory. 
 
