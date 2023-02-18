@@ -1,4 +1,4 @@
-Menu Bar: Activity (Version 3.2)
+Menu Bar: Activity (Version 3.6)
 ***
 
 ![Activity Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MenuBar_Activity.jpg)
@@ -23,7 +23,7 @@ Function related to activities:
 
 ***
 
-* `Find intervals...` [explained here](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#intervals---find-intervals)
+* `Find intervals...` opens a dialog to find intervals in the current activity. The same functionality is also available from the [Side Bar: Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#intervals---find-intervals) view.
 
 
 
