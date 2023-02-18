@@ -13,7 +13,7 @@ The 'Side Bar' for the 'Activities' view offers three different panes - as illus
 
 ## Calendar
 
-The calendar allows to select the activity you want to investigate by "clicking on it", as well as monthly "scrolling" through your data. Days for which activities exist, are colored following the preferences `Options->Data Fields->Notes Keywords` color rules. 
+The calendar allows to select the activity you want to investigate by "clicking on it", as well as monthly "scrolling" through your data. Days for which activities exist, are colored following the preferences `Options->Data Fields->Notes Keywords` color rules. Option for [Notes Keywords here](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#notes-keywords)
 
 ## Activities
 
@@ -30,7 +30,7 @@ Activities can be reordered clicking on a column header, a subsequent click in t
 * `Delete Activity` - same like `Menu Bar->Activity->Delete Activity...`
 * `Split Activity` -  same like `Menu Bar->Activity->Split Activity...`
 * `Upload Activity to Calendar` - same like 'Menu Bar->Tools->Upload Activity to Calendar'
-* `Find Intervals...` - opens a dialog box with criteria to find intervals for a activity (details see 'Intervals' section on this Wiki page)
+* `Find Intervals...` - opens a dialog box with criteria to find intervals for a activity (details below [Intervals - find intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#intervals---find-intervals) )
 ***
 * `Show Column Chooser` - opens a screen which contains all available fields for a activity. You can "drag&drop" the fields to the column header of the 'Activities' pane to add additional columns here (details see 'Activities - column header' section of this Wiki page)
 * `Group By -> <List of visible column>` - you can group your activities by each of the fields - depending on the field type different grouping logic is implemented to produce useful groupings results (just try it out). Grouping is supported for one field at a time - when you have grouped, you need to "ungroup" first before choosing a different field. The "ungroup" is at the same menu position like grouping.
@@ -62,7 +62,7 @@ Depending which source data format you are using, you might or might not have in
 
 ![Intervals - Overview](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities-Intervals_Overview.jpg)
 
-The interval pane has two areas - the list of intervals and the interval data. The fields shown in the data section are defined in your preferences `Options->Metrics->Intervals`.
+The interval pane has two areas - the list of intervals and the interval data. The fields shown in the data section are defined in your preferences `Options -> Metrics -> Favourites`. see [Preferences Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Metrics)
 
 ![Intervals - Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities-Intervals_Menu.jpg)
 
