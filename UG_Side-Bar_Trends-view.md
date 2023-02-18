@@ -3,7 +3,7 @@ Side Bar: Trends view
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Trends.jpg)
 
-The 'Side Bar' for the 'Trends' view offers five different panes - as illustrated above.
+The 'Side Bar' for the 'Trends' view offers four different panes - as illustrated above.
 
 * [Date Ranges](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#date-ranges)
 * [Events](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#events)
@@ -73,7 +73,8 @@ In all cases, `Add Event` opens a popup to define your new event:
 
 * `Name` - your event name
 * `Date` - the date of the event
-
+* `Priority` - Priority of the event
+* `Description` - Description for the event 
 
 ## Filters
 
