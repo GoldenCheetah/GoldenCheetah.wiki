@@ -612,6 +612,11 @@ For example the following script will plot power vs cadence -similar to the init
 import numpy as np
 import plotly
 from plotly.graph_objs import Scatter, Layout
+import tempfile
+import pathlib
+
+# Define temporary file
+temp_file = tempfile.NamedTemporaryFile(mode="w+t", prefix="GC_", suffix=".html", delete=False)
 
 laps = GC.activityIntervals()
 
@@ -629,10 +634,10 @@ for i in range(len(laps["selected"])):
 f =plotly.offline.plot({
     "data": [Scatter(x=watts[cond], y=cad[cond], mode = 'markers')],
     "layout": Layout(title="Power / Cadence for Selected Intervals")
-}, auto_open = False)
+}, auto_open = False, filename=temp_file.name)
 
 ## Load Plot
-GC.webpage(f)
+GC.webpage(pathlib.Path(temp_file.name).as_uri())
 ```
 
 ### Example
@@ -645,6 +650,7 @@ import plotly
 import plotly.graph_objs as go
 import numpy as np
 import tempfile
+import pathlib
 
 # Get activity (used to get the date)
 activity = GC.activityMetrics()
@@ -657,7 +663,7 @@ intervals = GC.activityIntervals(type="USER")
 type_title = "USER"
 
 # Define tempory file
-temp_file = tempfile.TemporaryFile(mode="w+t", prefix="GC_", suffix=".html", delete=False)
+temp_file = tempfile.NamedTemporaryFile(mode="w+t", prefix="GC_", suffix=".html", delete=False)
 
 # Define GC background color
 gc_bg_color = 'rgb(52,52,52)'
@@ -816,7 +822,7 @@ else:
   f.close()
 
 # Load the webpage
-GC.webpage(temp_file.name)
+GC.webpage(pathlib.Path(temp_file.name).as_uri())
 ```
 
 # Trends
@@ -841,6 +847,11 @@ For example to plot an all-time power-duration curve of bike activities:
 ```
 import plotly
 from plotly.graph_objs import Scatter, Layout
+import tempfile
+import pathlib
+
+## Define temporary file
+temp_file = tempfile.NamedTemporaryFile(mode="w+t", prefix="GC_", suffix=".html", delete=False)
 
 ## Fetch meanmax power for all Bike activities
 yy = GC.seasonMeanmax(all=True, filter='Sport="Bike"')["power"]
@@ -851,10 +862,10 @@ xx = [s/60 for s in range(1, len(yy)+1)]
 f = plotly.offline.plot({
     "data": [Scatter(x=xx, y=yy, mode = 'markers')],
     "layout": Layout(title="Power / Duration")
-}, auto_open=False, filename="/tmp/plotly-tmp.html")
+}, auto_open=False, filename=temp_file.name)
 
 ## Load Plot
-GC.webpage(f)
+GC.webpage(pathlib.Path(temp_file.name).as_uri())
 ```
 
 ### GC.seasonMetrics(all=False, filter="", compare=False)
