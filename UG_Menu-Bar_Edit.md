@@ -26,5 +26,7 @@ The edit menu contains functions which manipulate (fix, adjust, add) series data
 * [Fix Speed from Distance...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-speed-from-distance)
 * [Set XData.CdA from HR...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-set-xdatacda-from-hr)
 * [Snippet Export...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-snippet-export)
+* [Python fixes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python)
+
 
 BACK: [Menu Bar:Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
