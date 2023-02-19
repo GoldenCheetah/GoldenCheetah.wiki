@@ -90,6 +90,7 @@ The activity has to be a Run with Speed, Altitude and without Power data.
 ## Edit tool: Filter R-R Outliers
 
 Filter R-R outliers (see "R-R flag" in HRV Xdata). Non outliers are marked "1".
+Adds a measurement under [`Athlete Setting`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#measures)`->Measures->Hrv`.
 
 It takes 4 parameters:
 
