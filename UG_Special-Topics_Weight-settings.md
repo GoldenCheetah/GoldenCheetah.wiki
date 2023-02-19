@@ -9,13 +9,13 @@ If `Weight` is not listed then you will need to add this to the `Workout` tab - 
 
 * You can Manage Weight and other Body Measures in a time dependent way manually, download them from online services s.t. Withings web site and import from CSV files.
 
-To download Body Measurements from online sites the first step is to authorize via `[`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)->Share->Add Account...->Measurements->Service Name`, then download can be performed manually via the menu option `Menu Bar->Share->Get Measures...->Body`:
+To download Body Measurements from online sites the first step is to authorize via [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`->Share->Add Account...->Measures->Service type`, then download can be performed manually via the menu option [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`->Share->Get Measures...->Body`:
 
 ![Body Measurements Download](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/BodyMeasurementsDownload.png)
 
 where you can select the data source and the date range and if you wish to merge with existing data or to discard them. The imported data is used to update the local measures database.
 
-The local measures database can be managed via `Preferences->Athlete->Measurements`.
+The local measures database can be managed via `Preferences->Athlete->`[`Measures`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#measures).
 
 _Note on precedence: the weight from last entry previous to activity day in the local measures database is used, if there are none, then the activity specific value is used if present, and if that is not available we then fall back to the default value for the athlete. The weight from the local measures database and weight from the activity can both be plotted separately in the 'Metric Trends' chart(s) of 'Trends' view._
 
