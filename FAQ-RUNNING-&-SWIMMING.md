@@ -8,7 +8,7 @@ By default activities are considered rides, the value of the Sport metadata tag 
 
 Sport specific training zones for Heart Rate, Pace and Power can be defined as explained in [Athlete’s Training Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 
-Charts in Activities View involving several activities are automatically filtered for the selected activity sports while in Trends View you have to use a Sport filter.
+Charts in Activities View involving several activities, s.t. CP chart, are automatically filtered for the sport of the selected activity; while in Trends View you have to use a sport filter.
 
 ### How to add manual runs and swims with time and distance data?
 
