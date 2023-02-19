@@ -3,13 +3,13 @@ Preferences: Athlete
 ___Note:___ in v3.6 Athlete preferences are separated from general settings and they are accessible via the settings ("gear") icon in the new Athletes View and [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) `->Athlete-> Settings...`. See [the FAQ on the topic](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#where-are-athlete-settings-in-v36)
 ***
 
-_Select:_ [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) `->Athlete-> Settings...`to get to the 'Athletes Settings' Popup. Athletes Settings is taken from the currently selected athlete.
+_Select:_ [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) `->Athlete-> Settings...`to get the `Athletes Settings` Popup. `Athletes Settings` is taken from the currently selected athlete.
  
-The athlete specific data allows to change the settings you have done when creating a new athlete and also completes them by setting up the 'Power' and 'Heartrate' zones for the athlete.
+The athlete specific data allows to change the settings you have done when creating a new athlete and also completes them by setting up the `Power`, `Heartrate` and `Pace` `zones` for the athlete.
 
 ![Preferences: Athlete - About](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete.jpg)
 
-In the `About` tab you can change some basic settings, and add a picture for the athlete (if you want to). To add a picture, just click on the 'picture' area to open a 'File Selector' dialog box. You can select image files of types (.png, .bmp, .jpg). If your file selector does not show any files, use the operating system dependent search syntax in the 'File Name' field. (e.g. in Windows its "*.*). When selecting a picture it's automatically loaded and copied to your athlete specific data in the 'Athlete Library'.
+In the `About` tab you can change some basic settings, and add a picture for the athlete (if you want to). To add a picture, just click on the `picture` area to open a `File Selector` dialog box. You can select image files of types (.png, .bmp, .jpg). If your file selector does not show any files, use the operating system dependent search syntax in the `File Name` field. (e.g. in Windows its "*.*). When selecting a picture it's automatically loaded and copied to your athlete specific data in the `Athlete Library`.
 
 Fields which you have to maintain on this view are:
 
@@ -18,14 +18,14 @@ Fields which you have to maintain on this view are:
 * `Height` - used to compute BMI and to estimate aerodynamic frontal area.
 * `Weight` - default weight, it can be overridden by daily measures or activity metadata, see [Weight settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings)
 * `Crank Length` - is an important parameter for some of the metrics calculated in GoldenCheetah. So maintain correctly. Known use is to calculate AEPF and CPV both in Scatter Plot and PfPv Plot. In PfPv Plot you can overwrite the value used to plot as required, in the Scatter Plot the preference is used.
-* `Wheelsize` - is the default value for the wheel size in GoldenCheetah used in the 'Train' view (e.g. if not a device specific wheel size is configured) - and the wheel size used in 'Train' view in (some) for which no explicite wheel size can be maintained
+* `Wheelsize` - is the default value for the wheel size in GoldenCheetah used in the `Train` view (e.g. if not a device specific wheel size is configured) - and the wheel size used in `Train` view in (some) for which no explicite wheel size can be maintained
 
 ## Accounts
 Please follow the link for more information [Preferences Accounts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Accounts)
 
 ## Zones
 
-The next three tabs `Power Zones`, `Heartrate Zones`, and `Pace Zones` allow you to setup the training zones for the athlete. GoldenCheetah allows a time dependent and very flexible definition of zones for 'Power' and 'Heartrate' as well as the definition of 'Pace Zones' separate for 'Run' and 'Swim' activities. In this documentation we assume that you are familiar with the concepts behind training zones and will just explain how zones are configured.
+The next three tabs `Power Zones`, `Heartrate Zones`, and `Pace Zones` allow you to setup the training zones for the athlete. GoldenCheetah allows a time dependent and very flexible definition of zones for `Power` and `Heartrate` as well as the definition of `Pace Zones` separate for `Run` and `Swim` activities. In this documentation we assume that you are familiar with the concepts behind training zones and will just explain how zones are configured.
 
 * [How-to: Configure Training Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 
