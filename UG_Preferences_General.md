@@ -23,5 +23,9 @@ _Note: A recommendation is NOT too use any of such smart-recording features. Con
 
 * `Workout Library` - Directory to store the 'Train' view related files, moved to `Training > Preferences` in v3.6
 
+* `R Installation Directory` - see detailed description here: [Working with R](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R)
+
+* `Python Home` - see detailed description here: [Working with Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
+
 BACK: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
 
