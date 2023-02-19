@@ -20,12 +20,14 @@ Fields which you have to maintain on this view are:
 * `Crank Length` - is an important parameter for some of the metrics calculated in GoldenCheetah. So maintain correctly. Known use is to calculate AEPF and CPV both in Scatter Plot and PfPv Plot. In PfPv Plot you can overwrite the value used to plot as required, in the Scatter Plot the preference is used.
 * `Wheelsize` - is the default value for the wheel size in GoldenCheetah used in the 'Train' view (e.g. if not a device specific wheel size is configured) - and the wheel size used in 'Train' view in (some) for which no explicite wheel size can be maintained
 
-## Backup
+## Accounts
+Please follow the link for more information [Preferences Accounts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Accounts)
 
-* `Auto Backup Folder`- is a folder where GoldenCheetah will store .ZIP files containing the relevant athlete data on closing the Athlete Window. This folder can be located on a network drive provided it is mounted on the local computer. The number of times a athlete needs to be closed before such an .ZIP file is created has to be maintained in field...
-* `Auto Backup execution every` <xxx> times - if this value is set to 1 each time you close the athlete a .ZIP file is created - setting it to 0 de-activates the auto backup
+## Zones
 
-_Note_: The backup file contains you activity data, athlete specific configuration,... - but not any /cache files and non of the configuration files which are valid for all athletes_
+The next three tabs `Power Zones`, `Heartrate Zones`, and `Pace Zones` allow you to setup the training zones for the athlete. GoldenCheetah allows a time dependent and very flexible definition of zones for 'Power' and 'Heartrate' as well as the definition of 'Pace Zones' separate for 'Run' and 'Swim' activities. In this documentation we assume that you are familiar with the concepts behind training zones and will just explain how zones are configured.
+
+* [How-to: Configure Training Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 
 ## Measures
 
@@ -43,19 +45,11 @@ _Note_: The backup file contains you activity data, athlete specific configurati
 * `STS average (days) / LTS average (days)` - STS (Short Term Stress) and LTS (Long Term Stress) days are the time constants used in the calculation of STS and LTS in the PMC charts 
 * `PMC Stress Balance Today` - if checked, the training of a certain day is considered in the SB value of this day already. If not checked, the SB change will take effect on the next day. So if checked the calculation is : `TSB of today = CTL of today - ATL of today`; if NOT checked the calculation is : `TSB of today = CTL of yesterday - ATL of yesterday`
 
-***
-
-The next three tabs `Power Zones`, `Heartrate Zones`, and `Pace Zones` allow you to setup the training zones for the athlete. GoldenCheetah allows a time dependent and very flexible definition of zones for 'Power' and 'Heartrate' as well as the definition of 'Pace Zones' separate for 'Run' and 'Swim' activities. In this documentation we assume that you are familiar with the concepts behind training zones and will just explain how zones are configured.
-
-* [How-to: Configure Training Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
-
-***
-
 ## Auto Import
 
 ![Preferences: Athlete - Auto Import](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_Autoimport.jpg)
 
-The last tab `Auto Import` allows the configuration of a number of directories which are scan for activity/activity files when Golden Cheetah is started. There are 2 different types of import rules associated.
+The tab `Auto Import` allows the configuration of a number of directories which are scan for activity/activity files when Golden Cheetah is started. There are 2 different types of import rules associated.
 
 * `Autoimport with dialog` - with this rule a dialog window opens and for the files the standard GoldenCheetah import dialog is executed.
 * `Autoimport in background` - by using this rule the import takes place without a visible import dialog window. Only in case you need to manually add activity date/time data the import dialog windows shows up. 
@@ -66,4 +60,11 @@ Both types of import rules do also exist with extension `- past <xxx> days` - th
 
 Caveat: currently there is no option to auto-import only the files added to the directory from the last auto-import, and deleted activities in GoldenCheetah still present in the auto-import folder will be imported again if they fit the import window dates. Considering auto-imported files are automatically copied to athlete's import folder you could delete the files already imported for faster auto-import and to avoid re-importing deleted activities without loss of data.
  
+## Backup
+
+* `Auto Backup Folder`- is a folder where GoldenCheetah will store .ZIP files containing the relevant athlete data on closing the Athlete Window. This folder can be located on a network drive provided it is mounted on the local computer. The number of times a athlete needs to be closed before such an .ZIP file is created has to be maintained in field...
+* `Auto Backup execution every` <xxx> times - if this value is set to 1 each time you close the athlete a .ZIP file is created - setting it to 0 de-activates the auto backup
+
+_Note_: The backup file contains you activity data, athlete specific configuration,... - but not any /cache files and non of the configuration files which are valid for all athletes_ 
+
 BACK: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
