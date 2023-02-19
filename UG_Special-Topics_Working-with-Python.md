@@ -59,7 +59,7 @@ We build binaries using Python v3.x and they are only compatible with this relea
 If Python is not installed in (OS dependent) standard locations or present in PATH, the location needs to be configured in Preferences before to enable Python integration.
 
 The path you need to configure Python in GoldenCheetah can be obtained running the Python interpreter and executing the following commands:
-```
+```python
 import sys
 sys.exec_prefix
 ```
@@ -103,7 +103,7 @@ There are a good number of alternatives to plotly you might consider using such 
 
 A simple example to plot a cadence and power scatter plot:
 
-```
+```python
 ##
 ## Python program will run on selection.
 ##
@@ -608,7 +608,7 @@ ___New in v3.6___ GC.intervalType(type=1) return the localized interval type des
 
 For example the following script will plot power vs cadence -similar to the initial example- but only for the samples corresponding to the selected intervals:
 
-```
+```python
 import numpy as np
 import plotly
 from plotly.graph_objs import Scatter, Layout
@@ -643,7 +643,7 @@ GC.webpage(pathlib.Path(temp_file.name).as_uri())
 ### Example
 To showcase the possibility with python charts and the use of [plotly](https://plot.ly/python/).
 This chart shows the average power of every USER interval, the color of the bar represents the color of the power zone. Furthermore a percentage of your CP at the time of the activity, distance and duration is annotated 
-```
+```python
 # This chart plots for every USER interval the average power the athlete has produced
 import bisect
 import plotly
@@ -844,7 +844,7 @@ As for GC.activities() you can pass a datafilter to get results for activities t
 
 For example to plot an all-time power-duration curve of bike activities:
 
-```
+```python
 import plotly
 from plotly.graph_objs import Scatter, Layout
 import tempfile
