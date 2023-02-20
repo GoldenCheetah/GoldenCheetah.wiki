@@ -3,7 +3,7 @@ Scope Bar: Views
 
 The vertical 'Scope Bar' at the left provides access to the 'Main View' variants GoldenCheetah is offering. Each view has a specific purpose and therefore specific capabilities. The general layout and UI for all views follows the same pattern but there are differences, which are important to understand when using GoldenCheetah:
 
-![Athletes View](https://user-images.githubusercontent.com/142876/92300854-35610c80-ef56-11ea-84f7-9c920fe278cf.png)
+![Athletes View](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ScopeBar_Views.png)
 
 ___Note:___ The gray icons are disabled because those functions are not available yet.
 
