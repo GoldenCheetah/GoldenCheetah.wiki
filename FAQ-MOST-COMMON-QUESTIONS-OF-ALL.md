@@ -63,9 +63,9 @@ Depending upon which view you are on the charts available will differ. For examp
 plots only appear on the Train view, whilst charts that work with individual rides will only
 appear on the analysis view.
 
-To remove a chart, when you mouse over a chart (in tabbed or tiled mode) the word 'More...'
+To remove a chart, when you mouse over a chart (in tabbed or tiled mode) the word `More...`
 will appear in the top left of the chart. This is a menu drop down, if you click on it
-you will see a 'Close' option. This is the option to remove (close) the chart.
+you will see a `Close` option. This is the option to remove (close) the chart.
 
 ### Can I enter my weight and track/plot it?
 
@@ -106,7 +106,7 @@ If you also set the font DPI manually in xrdb to support other toolkits - ```QT_
 
 In v3.1 it is now possible to plot custom durations for any data series on a metric
 trends chart in the Trends view. You will need to add a curve for the data series
-and select 'Best' instead of 'Metric' or 'Estimate' on the curve settings.
+and select `Best` instead of `Metric` or `Estimate` on the curve settings.
 
 For v3.0 or earlier it is still not possible to plot custom durations for power bests. We are
 looking to add this in version 3.1, but for now you can only plot 1s, 5s, 10s, 15s, 20s,
@@ -117,12 +117,12 @@ looking to add this in version 3.1, but for now you can only plot 1s, 5s, 10s, 1
 ### I can't find Aerolab / Performance Manager?
 
 By default we do not add these charts to the layout. Aerolab can be added to the Analysis
-view via the '+' menu found to the right hand side of the GoldenCheetah scope bar.
+view via the `+` menu found to the right hand side of the GoldenCheetah scope bar.
 
 The Performance manager has been deprecated in preference for using a trends chart
 and we have added 3 PMC style charts to the chart library to help transition. 
 
-We will be adding an 'interactive' PMC in v3.2 to support planning and this will allow
+We will be adding an `interactive` PMC in v3.2 to support planning and this will allow
 you to set goals and drag the curves/load to set and adjust your plan, before looking at
 specific workouts -- but this won't be available till 2015.
 
@@ -147,7 +147,7 @@ If you have chosen to navigate charts using tabs then the chart settings will be
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/TabBar_Menu.png)
 Otherwise chart settings can be found under the drop down menu that appears in the top left hand
-corner of a chart when you mouse over it, titled 'More...'. They will appear as a popup dialog box.
+corner of a chart when you mouse over it, titled `More...`. They will appear as a popup dialog box.
 
 Additionally, when you move the cursor towards the title of a chart in a view that is tabbed
 (not tiled) then a small selection of the most important settings for the chart will appear
@@ -155,8 +155,8 @@ for convenience.
 
 ### Where is the preferences / options panel?
 
-On a Mac the configurations page can be found under 'GoldenCheetah -> Preferences' on the
-main menu. Whilst on all other platforms it is found via 'Tools -> Options'.
+On a Mac the configurations page can be found under `GoldenCheetah -> Preferences` on the
+main menu. Whilst on all other platforms it is found via `Tools -> Options`.
 
 We do this to match the general guidelines for the operating system.
 
@@ -164,9 +164,9 @@ In v3.6 general options can be accessed using the options icon in the views side
 
 ### Where are Athlete settings in v3.6?
 
-In v3.6 Athlete settings are separated from general settings and can be accessed via Athlete > Settings menu, or the settings icon for the athlete in Athletes View:
+In v3.6 Athlete settings are separated from general settings and can be accessed via [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)` ->Athlete-> Settings...`, or the settings ("gear") icon for the athlete in `Athletes` View:
 
-![Athletes View](https://user-images.githubusercontent.com/142876/92300854-35610c80-ef56-11ea-84f7-9c920fe278cf.png)
+![Athletes View](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Athlete_Gear.png)
 
 General options can be accessed as usual, or using the options icon in the views sidebar.
 
@@ -174,15 +174,15 @@ General options can be accessed as usual, or using the options icon in the views
 
 Activities are coloured according to keywords embedded in their details (metadata) you can
 configure the field that is used and the values that are matched and the colours they are
-shown in from the preferences pane via the 'Data Fields' toolbar option then select Notes
+shown in from the preferences pane via the `Data Fields` toolbar option then select Notes
 Processing. The keywords and related words are scanned for to determine if the associated
 colour should be used for this ride.
 
 They are processed in the order they are defined with the first match being returned. Take
-care when using values such as 'TT' and 'race' since these can also be part of an English
-word (e.g. ATTEMPT contains 'TT' and graceful contains 'race'.
+care when using values such as `TT` and `race` since these can also be part of an English
+word (e.g. ATTEMPT contains `TT` and graceful contains `race`.
 
-### GoldenCheetah doesn't find my PowerTap/Joule/SRM on Ubuntu Linux.
+### GoldenCheetah doesn`t find my PowerTap/Joule/SRM on Ubuntu Linux.
 
 If you're using the USB cradle (as opposed to the older, serial one), the FTDI driver sometimes
 conflicts with the braille terminal in the default Ubuntu installation. Try unplugging the PT cradle
