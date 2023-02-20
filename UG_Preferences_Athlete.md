@@ -1,6 +1,13 @@
 Preferences: Athlete
 
-___Note:___ in v3.6 Athlete preferences are separated from general settings and they are accessible via the settings ("gear") icon in the new Athletes View and [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) `->Athlete-> Settings...`. See [the FAQ on the topic](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#where-are-athlete-settings-in-v36)
+___Note:___ in v3.6 Athlete preferences are separated from general settings and they are accessible via the settings ("gear") icon in the new Athletes View:
+
+![Preferences: Athlete - About](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Athlete_Gear.png)
+
+and [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) `->Athlete-> Settings...`.
+
+See [the FAQ on the topic](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#where-are-athlete-settings-in-v36)
+
 ***
 
 _Select:_ [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) `->Athlete-> Settings...`to get the `Athletes Settings` Popup. `Athletes Settings` is taken from the currently selected athlete.
