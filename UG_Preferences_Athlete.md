@@ -1,6 +1,6 @@
 Preferences: Athlete
 
-___Note:___ in v3.6 Athlete preferences are separated from general settings and they are accessible via the settings ("gear") icon in the new Athletes View:
+In v3.6 Athlete preferences are separated from general settings and they are accessible via the settings ("gear") icon in the new Athletes View:
 
 ![Preferences: Athlete - About](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Athlete_Gear.png)
 
