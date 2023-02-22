@@ -6,7 +6,7 @@ Preferences: Training (Version 3.6)
 List defined Train Devices, available operations are:
 
 * `-` button to remove the selected device.
-* `+` button to open the 'Add Device Wizard'. 
+* `+` button to open the `Add Device Wizard`. 
 
 
 ### Add Device Wizard
@@ -23,7 +23,7 @@ If you have problems connecting to ANT+ or Bluetooth devices, please see [ANT an
 
 ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers. Both Garmin and Suunto ANT+ USB sticks are known to work with GoldenCheetah and USB extender cables are recommended to minimize interferences.
 
-When devices are recognized/paired 'Status' will change to 'Paired' and 'ANT+ Id' will not be 'None' anymore. It will pair Heart rate monitors as well. And if you are wearing HR monitor and/or start pedaling, you should see some numbers (HR, Speed, Cadence, etc.).
+When devices are recognized/paired `Status` will change to `Paired` and `ANT+ Id` will not be `None` anymore. It will pair Heart rate monitors as well. And if you are wearing HR monitor and/or start pedaling, you should see some numbers (HR, Speed, Cadence, etc.).
 
 Currently only one data stream of each kind is supported, __please don’t pair sensors generating the same information to avoid data problems__. For example if your trainer already provide Speed via the FE-C channel you shouldn’t pair separate Speed channels for the same device or an external Speed sensor.
 Exceptions are:
