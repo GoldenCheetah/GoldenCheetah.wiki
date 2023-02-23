@@ -277,7 +277,7 @@ The ```c()``` function can be used to create a vector, it takes 1 or more parame
 a<-c(1,2,3,4,5);
 ```
 
-Creates a vector of 5 entries and assigns it to a. A would now contain:
+Creates a vector of 5 entries and assigns it to a. a would now contain:
 ```
 [1,2,3,4,5]
 ```
