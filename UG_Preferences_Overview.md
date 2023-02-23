@@ -6,7 +6,7 @@ _Choose:_ `Menu Bar->Tools->Options...` to open the main configuration screen of
 
 ![Preferences](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesBar.jpg)
 
-Preferences provide multiple configuration views, which are selected through the 'Preferences Bar' on the upper border of the screen. Next we will explain all configuration views, and the most important fields in these views. Fields which are considered self-explanatory will not be mentioned explicitly here.
+Preferences provide multiple configuration views, which are selected through the `Preferences Bar` on the upper border of the screen. Next we will explain all configuration views, and the most important fields in these views. Fields which are considered self-explanatory will not be mentioned explicitly here.
 
 ### General
 
@@ -65,21 +65,8 @@ Here you can configure Daily Measures (New in v3.6):
 
 ### Training
 
-Here you maintain your device(s) and preferences for the 'Train' view : 
+Here you maintain your device(s) and preferences for the `Train` view : 
 
 * [Train Devices and Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)
 
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
-
-
-
-
-
-
-
-
-
-
-
-
-
