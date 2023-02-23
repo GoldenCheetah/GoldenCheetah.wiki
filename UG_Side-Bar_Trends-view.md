@@ -3,7 +3,7 @@ Side Bar: Trends view
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Trends.jpg)
 
-The 'Side Bar' for the 'Trends' view offers four different panes - as illustrated above.
+The `Side Bar` for the `Trends` view offers four different panes - as illustrated above.
 
 * [Date Ranges](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#date-ranges)
 * [Events](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#events)
@@ -15,9 +15,9 @@ ___Note: Summary pane was deprecated in v3.5___
 
 ## Date Ranges
 
-Date ranges define for which period in time data is shown/accumulated in the main view of 'Trends'. GoldenCheetah comes with a number of pre-defined 'Date Ranges' - which start with 'All Dates' and end with 'Last 12 months'. The predefined date ranges cannot be deleted or changed.
+Date ranges define for which period in time data is shown/accumulated in the main view of `Trends`. GoldenCheetah comes with a number of pre-defined `Date Ranges` - which start with `All Dates` and end with `Last 12 months`. The predefined date ranges cannot be deleted or changed.
 
-You can add you own data ranges - also called 'Seasons' in multiple ways.
+You can add you own data ranges - also called `Seasons` in multiple ways.
 
 * Pane Header Menu (all options)
 
@@ -37,29 +37,29 @@ In all cases, `Add Season` opens a popup to define your new season:
 
 * `Name` - your season name
 * `Type` - currently 3 types are possible (Season, Cycle, Ad-hoc) - as of now they are for information purpose only, there is no functionality associated
-* `From` - the 'from date' of the season/date range
-* `To` - the 'to date' of the season/date range
+* `From` - the `from date` of the season/date range
+* `To` - the `to date` of the season/date range
 * `Starting LTS` - sets both the Long Term Stress (LTS) and Short Term Stress (STS) starting value for the PMC charts (independent of the PMC metrics used). 
 
-_Note: Please observe, that the 'Starting LTS' value set in a season, is also considered when selecting a different 'Date Range' - so make sure that seasons, which shall not influence the overall PMC calculations, have the 'Starting LTS' set to '0' (so they are not considered in PMC calculation)_
+_Note: Please observe, that the `Starting LTS` value set in a season, is also considered when selecting a different `Date Range` - so make sure that seasons, which shall not influence the overall PMC calculations, have the `Starting LTS` set to `0` (so they are not considered in PMC calculation)_
 
 _Important Hint: You may need to close / restart Golden Cheetah so that the `Starting LTS` set in a Season is considered in the PMC calculation of your charts._
 
 * `Lowest SB` -  currently for information purposes only, no functionality associated 
 
-_Note: Please observe that some charts can have their own date range defined in the chart specific settings. In such cases the 'Date Range' in the 'Side Bar' does not have any effect on the chart data._
+_Note: Please observe that some charts can have their own date range defined in the chart specific settings. In such cases the `Date Range` in the `Side Bar` does not have any effect on the chart data._
 
-### Other Functions on 'Date Ranges'
+### Other Functions on `Date Ranges`
 
-* `Edit Season` - allows to change season settings (same fields to 'Add Season')
+* `Edit Season` - allows to change season settings (same fields to `Add Season`)
 * `Delete Season` - deletes the selected season (please observe - no additional dialog box - the season is immediately deleted)
-* `Add Event` - creates an 'Event' for the selected season (see section 'Events' for more details)
+* `Add Event` - creates an `Event` for the selected season (see section `Events` for more details)
 
 ## Events
 
-Events are single dates which can be races,etc. Events are created and maintained for a user defined 'Date Range/Season'. When selecting a user created season, only the events created for that season are shown in the Long Term Metrics (LTM) charts. When selecting a pre-defined 'Date Range/Season' all user defined events which fall into that range are shown on the charts.
+Events are single dates which can be races,etc. Events are created and maintained for a user defined `Date Range/Season`. When selecting a user created season, only the events created for that season are shown in the Long Term Metrics (LTM) charts. When selecting a pre-defined `Date Range/Season` all user defined events which fall into that range are shown on the charts.
 
-* `Pane Header Menu` - allows only to create events - the 'Season' for such an event is the actual selected season in the 'Date Range' pane, and the event date must be between start and end dates for that season. The popup does not appear/function is not possible, if the currently selected 'Date Range' is a system pre-defined range. (Events can only be created for user-defined seasons.)
+* `Pane Header Menu` - allows only to create events - the `Season` for such an event is the actual selected season in the `Date Range` pane, and the event date must be between start and end dates for that season. The popup does not appear/function is not possible, if the currently selected `Date Range` is a system pre-defined range. (Events can only be created for user-defined seasons.)
 
 ![Add Event - Border Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Event-Add.jpg)
 
@@ -78,19 +78,19 @@ In all cases, `Add Event` opens a popup to define your new event:
 
 ## Filters
 
-Filtering via the 'Side Bar' is one of multiple ways, how you can select the activities, which are then analysed in the 'Trends View'. The special feature of filtering in the 'Side Bar', compared to other filtering options is, the 'Auto Filter' provided here:
+Filtering via the `Side Bar` is one of multiple ways, how you can select the activities, which are then analysed in the `Trends View`. The special feature of filtering in the `Side Bar`, compared to other filtering options is, the `Auto Filter` provided here:
 
 ![Filters - Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Filters_Settings.jpg)
 
-* Section 'Filters' - shows the list of your predefined filter queries - you can select one or multiple filters (using Windows, the multi-select is done via "Shift" or "CTRL" and "mouse-click. Other OS might work differently, but offer the same feature). Multiple filters here are applied with an logical "AND", so that only the data of activities which fulfill ALL filter rules is considered in a chart. CTRL+Click on a selected filter allows to deselect it.
+* Section `Filters` - shows the list of your predefined filter queries - you can select one or multiple filters (using Windows, the multi-select is done via "Shift" or "CTRL" and "mouse-click. Other OS might work differently, but offer the same feature). Multiple filters here are applied with an logical "AND", so that only the data of activities which fulfill ALL filter rules is considered in a chart. CTRL+Click on a selected filter allows to deselect it.
 
-* Sections 'Workout Code', 'Sport',... are the 'Autofilter's. The values shown for each 'Autofilter' is the list of values used in that particular 'Autofilter' field of your activities. You can select one or many of these values which then limit the activities to those where one of the selected values is assigned (logical "OR").
+* Sections `Workout Code`, `Sport`,... are the `Autofilter`s. The values shown for each `Autofilter` is the list of values used in that particular `Autofilter` field of your activities. You can select one or many of these values which then limit the activities to those where one of the selected values is assigned (logical "OR").
 
-_Note: All fields which are of type "ShortText" or "Text" in the 'Preferences->Data Fields->Field' list and are assigned to a "Screen Tab", are available as 'Autofilters'._
+_Note: All fields which are of type "ShortText" or "Text" in the `Preferences->Data Fields->Field` list and are assigned to a "Screen Tab", are available as `Autofilters`._
 
 ### Filters - Menu
 
-* `Autofilter` - the list shows all possible 'Autofilter' fields - which you can either activate or de-activate to be shown/used in the 'Side Bar'
+* `Autofilter` - the list shows all possible `Autofilter` fields - which you can either activate or de-activate to be shown/used in the `Side Bar`
 
 * `Manage Filters` - open a dialog box which allows to create your own filter queries (the filter queries created here are available for all GoldenCheetah Filter functions)
 
@@ -101,13 +101,13 @@ Further information on filtering can be found under: [Filtering/Searching](https
 
 ## Charts
 
-The 'Charts' section is new with 3.1. It provides a different way to access Metrics Trends charts which are shown in the 'Main View' without having the need to add every single chart to the 'Charts Bar'.
+The `Charts` section is new with 3.1. It provides a different way to access Metrics Trends charts which are shown in the `Main View` without having the need to add every single chart to the `Charts Bar`.
 
 ![SideBar - Charts](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar-Charts.jpg)
 
-The 'Side Bar - Charts' functionality needs a special chart (Default - "Library") on the main view. If you display any other chart on the 'Main View', selection of a chart in the 'Side Bar - Charts' has no effect.
+The `Side Bar - Charts` functionality needs a special chart (Default - "Library") on the main view. If you display any other chart on the `Main View`, selection of a chart in the `Side Bar - Charts` has no effect.
 
-Here the configuration of the 'Library' Chart:
+Here the configuration of the `Library` Chart:
 
 ![SideBar - Library](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Sidebar-Chart-Library.jpg)
 
