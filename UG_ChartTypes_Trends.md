@@ -466,8 +466,9 @@ _Note: On the `Activities View` the `Date Range` parameter are a drop-down list,
 * `Show grid`- if checked, the plot area get's a grid for easier analysis
 * `Show Performance Tests` - shows the intervals that have been marked as performance tests. [Set performance tests](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#performance-tests)
 * `Show Bests `- if checked, shows the `MMP` curve (the best value for point of duration of the X-Axis) for the `Data Series` selected
-* `Filter Unique Bests` - The best value with the highest power output and the longest duration is filtered out of each activity.
-* `Show Sustained Eofforts` - 
+* `Filter Unique Bests` - The best value with the highest power output and the longest duration is filtered out of each activity. The option [Sustained efforts and matches using power](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Intervals) must be enabled.
+* `Show Sustained Eofforts` - Displayed only when under `Menu Bar -> Tools -> Options... -> Intervals` the option [Sustained efforts and matches using power](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Intervals) be enabled.
+* Show as Power Index - 
 * `Show as percentage` - only for single activities on the `Activities` view - if checked, it shows not the absolute values, but the percentage of the actual activity value in relation to `Bests`
 * `Show curve heat` - shows the number of activities, whose maximal power duration is within 10% of the best
 * `Show curve heat by date` - ...
