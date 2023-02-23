@@ -1,26 +1,26 @@
 Special Topics: Search & Filter
 ****
 
-Searching and Filtering are ways to find activities which fulfill specific criteria (e.g. to limit the number of activities shown in the activity navigator - or to find a particular activity). But also to only consider specific activities in summary and cumulative charts, like on the 'Trends' view.
+Searching and Filtering are ways to find activities which fulfill specific criteria (e.g. to limit the number of activities shown in the activity navigator - or to find a particular activity). But also to only consider specific activities in summary and cumulative charts, like on the `Trends` view.
 
 ## Search & Filter - Common Functions
 
-Before going into any details, here the common functions available for both 'Search' and 'Filter' queries. The logic for 'Search' and 'Filter' is similar in all places of GoldenCheetah:
+Before going into any details, here the common functions available for both `Search` and `Filter` queries. The logic for `Search` and `Filter` is similar in all places of GoldenCheetah:
 
 ### UI Handling
 
-The input box for 'Search/Filter' functionality contains multiple functions. It has 
-* a selector to switch between 'Search' and 'Filter' mode, 
+The input box for `Search/Filter` functionality contains multiple functions. It has 
+* a selector to switch between `Search` and `Filter` mode, 
 * a drop-down menu contain the pre-defined queries and related functions, 
 * and is the text input field to enter your queries.
 
-_Note: Please do always check if you have chosen the right type for your query 'Search' or 'Filter' as they have a slightly different query syntax and purpose._
+_Note: Please do always check if you have chosen the right type for your query `Search` or `Filter` as they have a slightly different query syntax and purpose._
 
 ![Search Filter - UI](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Search_Filter_UI.gif)
 
 ### Manage Filters (Manage Queries)
 
-You can create and store 'Search' and 'Filter' queries using the 'Manage Filters' menu. Queries stored here  appear in the drop-down menu for faster access.
+You can create and store `Search` and `Filter` queries using the `Manage Filters` menu. Queries stored here  appear in the drop-down menu for faster access.
 
 ![Search Filter - ManageFilters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Search_Filter_ManageFilters.jpg)
 
@@ -36,15 +36,15 @@ You can always just enter the query into the text field and press `Enter` to run
 
 ![Search Filter - Apply/Remove](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Search_Filter_Apply_Remove.gif)
 
-_Note:To de-activate a 'Search/Filter' query, just click on the little (x) on the right side of the input field._
+_Note:To de-activate a `Search/Filter` query, just click on the little (x) on the right side of the input field._
 
 ## Search
 
-The 'Search' function in GoldenCheetah is pretty straight forward. If 'Search' is active (check if the correct icon - "magnifying glass" is shown) and just enter the text you are search for. The activity list will be reduced/filtered to those activities where the text appears in any of the text fields.
+The `Search` function in GoldenCheetah is pretty straight forward. If `Search` is active (check if the correct icon - "magnifying glass" is shown) and just enter the text you are search for. The activity list will be reduced/filtered to those activities where the text appears in any of the text fields.
   
 ## Filter
 
-Filtering is like searching, a way to find activities which fulfill specific criteria. Where searching mainly works on text fields, filtering can do a lot more. But this 'more' also means you have to make yourself familiar with the query syntax for filtering.
+Filtering is like searching, a way to find activities which fulfill specific criteria. Where searching mainly works on text fields, filtering can do a lot more. But this `more` also means you have to make yourself familiar with the query syntax for filtering.
 
 ### Filter Query Syntax 
 
@@ -54,7 +54,7 @@ In a simplified way, a filter query is a bit like a database query - (which is d
   * a rule how to look at that field (Operator)
   * a comparison value (Value)
 
-Easy example: The query `TSS >= 100` - finds all activities where TSS is 100 or more. This example already illustrates the major point of what a 'Filter' can do better than a 'Search'. You cannot define a search which can do this (in GoldenCheetah). (But, also 'Filter' queries cannot do it all and easy. E.g. 'Search' makes most sense for text fields and is perfect if e.g. you do not even know in which field you have stored your text - 'Search' will find it.)
+Easy example: The query `TSS >= 100` - finds all activities where TSS is 100 or more. This example already illustrates the major point of what a `Filter` can do better than a `Search`. You cannot define a search which can do this (in GoldenCheetah). (But, also `Filter` queries cannot do it all and easy. E.g. `Search` makes most sense for text fields and is perfect if e.g. you do not even know in which field you have stored your text - `Search` will find it.)
 
 _Note: You need to separate field names, operator, keywords, function as well as values or string by " " (Space) so that the query parser can recognize them - otherwise you will see the query text color changing to "red". To see the error text, just click into the query text and wait until an error text appears._
 
@@ -64,9 +64,9 @@ A simple query is structured: `<field_name> <operator> <value_or_string>`
 
 ### `<field_name>`
 
-GoldenCheetah uses a "semi"technical field name for the queries - which is basically the English metric or field name, where all 'spaces' are substituted by '_' to get the `<field>` as one text string. Since it's difficult to remember all the field names, and (for longer field names) to type the name correctly, you can "Drag&Drop" field name in the required format using the 'Column Chooser' tool. (It's in the filter menu - next to 'Manage Filter').
+GoldenCheetah uses a "semi"technical field name for the queries - which is basically the English metric or field name, where all `spaces` are substituted by `_` to get the `<field>` as one text string. Since it`s difficult to remember all the field names, and (for longer field names) to type the name correctly, you can "Drag&Drop" field name in the required format using the `Column Chooser` tool. (It's in the filter menu - next to `Manage Filter`).
 
-_Note: In releases before 3.1 the field names were partly translated into your "preferences - language". Depending on the use of "special characters" in the translated field names, the filtering on such field partly worked, partly not. In order to be independent of any translation, from 3.1 on, only the English field names (as described above) are valid <field_name>s for 'Filter' queries._
+_Note: In releases before 3.1 the field names were partly translated into your "preferences - language". Depending on the use of "special characters" in the translated field names, the filtering on such field partly worked, partly not. In order to be independent of any translation, from 3.1 on, only the English field names (as described above) are valid <field_name>s for `Filter` queries._
 
 ### `<operator>`
 
@@ -85,12 +85,12 @@ _Note: In releases before 3.1 the field names were partly translated into your "
   * `>` - Greater
   * `>=` - Greater or equal
 
-_Note: For text fields mainly `=` and `<>` make sense, comparison of text on 'greater' or 'smaller' works as well, but uses the character codes to compare_
+_Note: For text fields mainly `=` and `<>` make sense, comparison of text on `greater` or `smaller` works as well, but uses the character codes to compare_
 
 ### `<value_or_string>`
 
 * `<string>` can be a single word, or a sequence of words (which then need to be put into quotes "" or '')
-* `<value>` can be an 'integer' (like 123 or -456) or a 'float' (like 123.567 or -123.456 or 123.567e3 or 123.567e-3 )
+* `<value>` can be an `integer` (like 123 or -456) or a `float` (like 123.567 or -123.456 or 123.567e3 or 123.567e-3 )
 
 ## Combined Queries
 
@@ -100,7 +100,7 @@ You can combine multiple simple queries with
   * `AND` or `&&` - both simple queries have to be fulfilled 
   * `OR` or `||` - either one or both simple queries have to be fulfilled
 
-_Note: This can be done as often as the query input field allows for a text size perspective. In contrast to the 'Search' queries, the filter queries don't care on upper/lower case for the operator keywords._
+_Note: This can be done as often as the query input field allows for a text size perspective. In contrast to the `Search` queries, the filter queries don't care on upper/lower case for the operator keywords._
 
 * Using bracket "(" ")" - in more complex queries it is often either required / and useful to put certain sub-query or calculations in brackets - so that execution is done in the right sequence. 
 
@@ -144,9 +144,9 @@ The supported `<metric>` are e.g. `TSS`, and the similar ones.
 ### NEW with 3.5
 
 #### SET/UNSET FUNCTIONS
-* set(symbol, value, filter) - set 'symbol' to 'value' for activities that match 'filter', e.g. `set(Sport, "Bike", Data contains "P")`
-* unset(symbol, filter) - clear 'symbol' for activities that match 'filter'
-* isset(symbol) - if 'symbol' is set to nonzero or non-blank returns true
+* set(symbol, value, filter) - set `symbol` to `value` for activities that match `filter`, e.g. `set(Sport, "Bike", Data contains "P")`
+* unset(symbol, filter) - clear `symbol` for activities that match `filter`
+* isset(symbol) - if `symbol` is set to nonzero or non-blank returns true
 
 #### DATA PROCESSOR FUNCTIONS
 * autoprocess(filter) - run processors configured as automatic/import on activities selected by the filter parameter.
@@ -170,7 +170,7 @@ This is NOT a regular expression, it is the same format of pattern used to match
 
 * Duration fields and values - always have to be provided in "seconds" in a query.
 * Date values can be entered as `“yyyy/mm/dd”` in comparisons and there are builtins for the date of the activity (`Date`) and current date (`Today`), see also [Working with Dates and Times](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-dates-and-times)
-* Some technical fields (s.t. Start Date and Start Time) are also not supported - when you enter such a field with the 'Column Chooser' you will get a 'syntax error' e.g. "field not known" - You can use built in functions Date and Time instead.
+* Some technical fields (s.t. Start Date and Start Time) are also not supported - when you enter such a field with the `Column Chooser` you will get a `syntax error` e.g. "field not known" - You can use built in functions Date and Time instead.
 * Syntax errors - when a query is invalid, the query input field text color changes to "red". By clicking at any part of the query text with your mouse and waiting a short moment, an error text will appear, telling you why GoldenCheetah failed to parse your query. 
 
 For further information see: [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
