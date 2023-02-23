@@ -121,5 +121,9 @@ Additional options to search for intervals:
 * `Heart Rate` - similar to Peak Power, but using the HR channel.
 * `Peak Speed` - similar to Peak Power, but using the speed channel, it may differ from average speed, which is computed from distance and time.
 * `Peak Pace` - similar to Peak Power, but using the speed channel in pace units, it may differ from average pace, which is computed from time and distance.
+***
+
+## Performance Tests
+
 
 BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
