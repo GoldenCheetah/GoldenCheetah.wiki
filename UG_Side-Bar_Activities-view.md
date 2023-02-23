@@ -125,5 +125,20 @@ Additional options to search for intervals:
 
 ## Performance Tests
 
+### General
+
+* Performance tests can be used to mark the maximum effort in a activity.
+* Intervals can be marked as `Performance Tests`.
+* In the [Critical Mean Maximal Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal) can set `Performance Tests` under `Model` at `Data to fit` if `Model` is set to `3 parameters`. 
+* There are also filter options for `Performance Tests`. [Search Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter#performance-tests)
+* How to work with Chart and `Performance Tests`. [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-performance-tests)
+
+### Mark Interval as Performance Tests
+Right-click on the interval name to open a pop-up menu. Select `Mark as a performance test` from the menu to mark the interval.
+
+After saving, the interval name is displayed in bold.
+If the interval name is not bold, the interval is not yet saved and would be lost if GoldenCheetah is closed without saving.
+
+To change the performance test, right-click on the interval and select `Edit interval` from the pop-up menu.
 
 BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
