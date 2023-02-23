@@ -1,6 +1,6 @@
 # Custom Data Processors in Python
 
-The ability to create custom data processors in Python, called Python fixes, is a new GoldenCheetah v3.5 feature accessible via Edit > Python fixes menu:
+The ability to create custom data processors in Python, called Python fixes, is a new GoldenCheetah v3.5 feature accessible via [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`Edit > Python fixes`
 
 ![Python Fixes Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PythonFixesMenu.png)
 
@@ -10,29 +10,29 @@ It allows to run existing custom data processors (Fix Missing Initial Temperatur
 
 ## Running Existing Python Fixes
 
-Existing Python fixes can be executed directly from Edit > Python Fixes menu and they behave like builtin Data Processors: they are able to add, modify and delete standard or XData series for the currently selected activity in Activities View.
+Existing Python fixes can be executed directly from [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`Edit > Python Fixes -> name of the Python Fixes` and they behave like builtin Data Processors: they are able to add, modify and delete standard or `XData` series for the currently selected activity in `Activities` View.
 
-These changes are subject to Undo/Redo in Editor until they are made permanent via Save or discarded via Revert to Saved Version or Exit without saving.
+These changes are subject to `Undo/Redo` in Editor until they are made permanent via `Save` or discarded via Revert to Saved Version or `Exit` without saving.
 
 ## Managing Existing Python Fixes
 
-Edit > Python fixes > Manage Python Fixes menu allows to see existing custom data processors, and select one to edit or delete:
+[`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) `Edit > Python fixes > Manage Python Fixes...` menu allows to see existing custom data processors, and select one to `edit` or `delete`:
 
 ![Manage Python Fixes](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PythonFixesManage.png)
 
-Editing a Python Fix is similar to creating a new one but prefilled with the name and script for the selected Python Fix.
+Editing a Python Fix is similar to creating a new one but prefilled with the name and script for the selected `Python Fix`.
 
 ## Creating New Python Fixes
 
-The following dialog window allows to create a new Python Fix (or edit an existing one) editing the name and script on the upper left panel, and test its behaviour on the selected activity, which is shown in the Editor on the right panel. Script output is shown in the lower left panel, which behaves like an standard Python interpreter REPL.
+The following dialog window allows to create a new `Python Fix` (or edit an existing one) editing the name and script on the upper left panel, and test its behaviour on the selected activity, which is shown in the Editor on the right panel. Script output is shown in the lower left panel, which behaves like an standard Python interpreter REPL.
 
-This is handy since it allows to preview the data, both standard and XData, run the data processor using Run button and immediately see the script effects on the selected activity, undo them if needed and run again, until you are satisfied enough to save and close to create a new Python Fix (or edit an existing one) with the provided name and script.
+This is handy since it allows to preview the data, both standard and `XData`, run the data processor using `Run` button and immediately see the script effects on the selected activity, `undo` them if needed and run again, until you are satisfied enough to save and close to create a new `Python Fix` (or edit an existing one) with the provided name and script.
 
 ![Create and Edit Python Fixes](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PythonFixesEdit.png)
 
 To access activity data the Python script uses the [GC activity API](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python#activity), which in the context of a custom data processor is augmented with the ability to modify the objects returned by GC.series  and GC.xdataSeries by assignment to object[index], as shown in the example, since they implement [\_\_setitem__](https://docs.python.org/3/reference/datamodel.html#object.__setitem__).
 
-Additionally the objects returned by xdataSeries support append and remove methods, and the Python-API was extended with the following methods available for custom data processors:
+Additionally the objects returned by `xdataSeries` support append and remove methods, and the Python-API was extended with the following methods available for custom data processors:
 
 * `GC.deleteActivitySample(index, activity)` to delete standard data rows
 * `GC.deleteSeries(type, activity)` to delete standard data columns
@@ -49,7 +49,7 @@ __New in v3.6__ is Metadata and Metrics Override handling, similar to set/unset/
 * `GC.delTag(name[, activity])` to delete metadata field or override metric `name` from `activity`, defaults to current activity when not present.
 * `GC.hasTag(name[, activity])` to check if metadata field or override metric `name` is set for `activity`, defaults to current activity when not present.
 
-All return a boolean success indicator, setTag and delTag also mark the activity as modified and notify metadata has changed on success.
+All return a boolean success indicator, `setTag` and `delTag` also mark the activity as modified and notify metadata has changed on success.
 
 ## Examples
 
@@ -59,7 +59,7 @@ The following examples were motivated by users requests:
 
 The first is a simple one: Garmin 800 devices are slow to start to report temperature so at the start there are several samples without the data which messes some charts, this script search for the first valid temperature data and uses it to fill the missing values from the start:
 
-```
+```python
 # pad temperature (assuming -255 == unset)
 activity = GC.activity()
 if 'temperature' in activity.keys():
@@ -78,9 +78,9 @@ if 'temperature' in activity.keys():
 
 ### Fix Garmin-Stryd Power and Cadence
 
-This example is intended to override Power and Run Cadence standard fields recorded by a Garmin device with native power (s.t. 255 or 955) with the corresponding field from a paired Stryd sensor:
+This example is intended to override `Power` and `Run Cadence` standard fields recorded by a Garmin device with native `power` (s.t. 255 or 955) with the corresponding field from a paired Stryd sensor:
 
-```
+```python
 activity = GC.activity()
 series = activity.keys()
 if 'power' in series and 'DEVELOPER_POWER-2' in series:
@@ -95,9 +95,9 @@ if 'rcad' in activity.keys() and 'DEVELOPER_CADENCE-2' in series:
 
 ### Add Weather Data
 
-This one is slightly more complex, it creates a WEATHER XData series with TEMPERATURE, HUMIDITY, WINDSPEED and WINDHEADING and it adds a Weather record at 1h intervals, it uses the Meteostat api so you need to get your own API key from [https://api.meteostat.net/](https://api.meteostat.net/) and insert in the code.
+This one is slightly more complex, it creates a WEATHER `XData` series with `TEMPERATURE`, HUMIDITY, WINDSPEED and WINDHEADING and it adds a Weather record at 1h intervals, it uses the Meteostat api so you need to get your own API key from [https://api.meteostat.net/](https://api.meteostat.net/) and insert in the code.
 
-```
+```python
 import requests
 from datetime import timedelta
 from datetime import datetime
@@ -199,7 +199,7 @@ if __name__ == "__main__":
 
 Another example for filtering spikes in power data for MTB rides. Downhill segments often produce power spikes when riding downhill on trails/rough terrain due to impacts. The filter is removing all spikes on downhill slopes that are above a certain threshold.
 
-```
+```python
 import numpy as np
 from scipy.stats import linregress
 
