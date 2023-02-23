@@ -1,7 +1,7 @@
 Chart Types: Train view
 ***
 
-The 'Train' view offers 'Chart Types' that relate to the current training session. These charts present various metrics, the current position on a map, the current workout or a video of the simulated course. The 'Train' view charts are by default tiled from left to right, overflowing on subsequent rows, in the main view. As explained in the [charts bar general handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling), the charts in the main view can be moved and resized, and their settings edited. It is also possible to have each chart in a separate tab. However, except for the Video Player with overlaid meters, you typically want to see several charts at a time.
+The `Train` view offers `Chart Types` that relate to the current training session. These charts present various metrics, the current position on a map, the current workout or a video of the simulated course. The `Train` view charts are by default tiled from left to right, overflowing on subsequent rows, in the main view. As explained in the [charts bar general handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling), the charts in the main view can be moved and resized, and their settings edited. It is also possible to have each chart in a separate tab. However, except for the Video Player with overlaid meters, you typically want to see several charts at a time.
 
 * [Telemetry](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#telemetry)
 * [Workout](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout)
@@ -21,7 +21,7 @@ Available realtime data series in v3.6 are: `Time, Lap, Lap Time, Lap Time Remai
 
 ## Workout
 
-The 'Workout' chart displays the content of the currently selected workout. For a simulated course, this will correspond to the ride profile (altitude versus distance). For a power based workout, it will display the target power as a function of time.
+The `Workout` chart displays the content of the currently selected workout. For a simulated course, this will correspond to the ride profile (altitude versus distance). For a power based workout, it will display the target power as a function of time.
 
 Once the workout is started additional curves are displayed showing Power, W'bal, Cadence, Heart Rate and Speed smoothed using a 5 seconds moving average window.
 
@@ -29,13 +29,13 @@ Once the workout is started additional curves are displayed showing Power, W'bal
 
 ## Realtime
 
-A Realtime chart displays a graph over time of the selected metrics, as you ride through your current training session. Each metric is displayed in a different color on the graph. The colors can be defined in the 'Tools->Options->Appearance->Colors' menu.
+A Realtime chart displays a graph over time of the selected metrics, as you ride through your current training session. Each metric is displayed in a different color on the graph. The colors can be defined in the `Tools->Options->Appearance->Colors` menu.
 
 ![Realtime chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Realtime.png)
 
 ## Pedal Stroke
 
-The 'Pedal Stroke' chart displays the torque on each pedal as a function of the angle, over the past few rotations. It is available for Computrainer devices and is sometimes called spin scan.
+The `Pedal Stroke` chart displays the torque on each pedal as a function of the angle, over the past few rotations. It is available for Computrainer devices and is sometimes called spin scan.
 
 ![Pedal Stroke](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Pedal_Stroke.png)
 
@@ -47,7 +47,7 @@ On Windows and Linux, but not macOS, builds it is possible to overlay different 
 
 The interest of using overlay meters, rather than regular charts, is to reserve the full screen for the video player, while still having key data available as overlay.
 
-By default, four layouts are defined: 'Graphical Meters', 'Graphical Meters with Map', 'Text Meters' and 'No Meters'. The desired layout can be selected in the 'Video Player' chart settings.
+By default, four layouts are defined: `Graphical Meters`, `Graphical Meters with Map`, `Text Meters` and `No Meters`. The desired layout can be selected in the `Video Player` chart settings.
 
 ![Text Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Text_Meters.png)
 ![Graphical Meters](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Video_Player_Graphical_Meters.png)
