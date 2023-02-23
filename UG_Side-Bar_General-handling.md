@@ -1,7 +1,7 @@
 Side Bar: General handling (Version 3.2)
 ***
 
-The 'Side Bar' contains important tools to influence what is shown in the 'Main View'. The features available differ for the different views you can select in the 'Scope Bar'. But the general structure and the way how to work with 'Side Bar' is the same for all views.
+The `Side Bar` contains important tools to influence what is shown in the `Main View`. The features available differ for the different views you can select in the `Scope Bar`. But the general structure and the way how to work with `Side Bar` is the same for all views.
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_General_Pane.jpg)
 
