@@ -3,7 +3,7 @@ Tool Bar: Functions (v3.6)
 
 ![Tool Bar](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ToolBar.jpg)
 
-The 'Tool Bar' provides direct access to commonly used functions in GoldenCheetah, from left to right:
+The `Tool Bar` provides direct access to commonly used functions in GoldenCheetah, from left to right:
 
 ### Back
 
@@ -69,7 +69,7 @@ Changes the current view layout between Tabbed and Tiled presentations.
 
 ### Search/Filter
 
-The 'Search/Filter' box applies to Activities and Trends views, since this powerful functionality is used in multiple parts of GoldenCheetah, it is therefore described just once in: [Special Topics: Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
+The `Search/Filter` box applies to Activities and Trends views, since this powerful functionality is used in multiple parts of GoldenCheetah, it is therefore described just once in: [Special Topics: Search/Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
 
 
 ### What's This?
