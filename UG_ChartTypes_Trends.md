@@ -1,9 +1,9 @@
 Chart Types: Trends view
 ***
 
-The 'Trends' view offers 'Chart Types' which work on a range of activities. The activities which are considered when opening a chart here selected based on the 'Date Range' selected - as well as the actual 'Search/Filter' settings. 
+The `Trends` view offers `Chart Types` which work on a range of activities. The activities which are considered when opening a chart here selected based on the `Date Range` selected - as well as the actual `Search/Filter` settings. 
 
-_Note: Both selection criteria 'Date Range' and 'Search/Filter' can also be configured within a concrete chart of the 'Chart' bar. This means the more general settings of the 'Side Bar' are ignored in such cases._
+_Note: Both selection criteria `Date Range` and `Search/Filter` can also be configured within a concrete chart of the `Chart` bar. This means the more general settings of the `Side Bar` are ignored in such cases._
 
 * [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#Overview)
 * [Metric Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#metric-trends)
@@ -265,47 +265,47 @@ The language used for the programs above is documented in [Formula Syntax and Ex
 
 ## Metric Trends
 
-The long term metrics provided by the 'Metrics Trends' covers all pre-defined metrics but allows also to add self-defined 'Best value' metrics as well as 'Estimate' metrics.
+The long term metrics provided by the `Metrics Trends` covers all pre-defined metrics but allows also to add self-defined `Best value` metrics as well as `Estimate` metrics.
 
 ### Basic Settings
 
-The first screen of the dialog box to add a 'Metric Trends' chart are the basic settings. To ease the configuration, you will see the results of your configuration already in the 'Preview' section on the left side of the dialog box. This simplifies configuration without a lot navigation between the settings and the resulting chart.
+The first screen of the dialog box to add a `Metric Trends` chart are the basic settings. To ease the configuration, you will see the results of your configuration already in the `Preview` section on the left side of the dialog box. This simplifies configuration without a lot navigation between the settings and the resulting chart.
 
 ![Metric Trends - New Basic](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Basic.jpg)
 
-* [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific 'Search/Filter' criteria 
-* [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific 'Date Range' settings
+* [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
+* [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings
 * `Group by` - defines the default grouping setting of the metrics - you can interactively change the grouping when displaying the chart
 * `Data Table` - if checked, not curves, but a table with the data / curve values used is shown. **Note:** table rows are truncated to the shortest data series, unlike the curves plot, there is no zero padding.
-* `Show Stack` - if checked, the different curves are shown separately one above the other (see also 'Stack Zoom')
+* `Show Stack` - if checked, the different curves are shown separately one above the other (see also `Stack Zoom`)
 * `Shade Zones` - if checked / and the chart has a power related metrics - shows the power-zones
 * `Show Legend` - if checked, shows the legend of the curves included in the chart
 * `Show Events` - if checked, shows events (if events are defined)
-* `Stack Zoom` - zooms the diagrams if 'Show Stack' is checked
+* `Stack Zoom` - zooms the diagrams if `Show Stack` is checked
 
 ### Presets
 
-GoldenCheetah comes with a number of 'Presets' for your charts - when creating a new 'Athlete' the presets are taken over to the athlete's library - and from that point on, any changes, enhancements of this presets are athlete specific.
+GoldenCheetah comes with a number of `Presets` for your charts - when creating a new `Athlete` the presets are taken over to the athlete's library - and from that point on, any changes, enhancements of this presets are athlete specific.
 
 ![Metric Trends - New Basic](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Preset.jpg)
 
-The 'Presets' view of the dialog box is multi-functional, so besides using a 'Preset' to configure a new chart, the dialog box offers a full set of 'Preset' administration functions.
+The `Presets` view of the dialog box is multi-functional, so besides using a `Preset` to configure a new chart, the dialog box offers a full set of `Preset` administration functions.
 
 * Using a preset
-  * `Apply` - applies the settings of the currently selected preset in the list (= takes over the 'Curves' defined in the 'Preset')
+  * `Apply` - applies the settings of the currently selected preset in the list (= takes over the `Curves` defined in the `Preset`)
 
 * Maintain presets
   * `Rename` - change the name
   * `Delete` - removes/delete a preset
-  * `Move Up` - moves the selected preset 'up' in the list
-  * `Move Down` - moves the selected preset 'down' in the list
+  * `Move Up` - moves the selected preset `up` in the list
+  * `Move Down` - moves the selected preset `down` in the list
 
 ___Note: most preset administrative functions, except for `Apply` and `Add Current`, were moved to the hamburger menu in Trends Sidebar Charts pane. See [Side Bar - Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)___
 
 * Get more presets
   * `Import...` - imports an XML File with presets - the imported presets are ADDED to the current preset - the import does not check of duplicates,... (_Note: since the file format of the XML is specific to GoldenCheetah and also contains "serialized" for certain configuration settings, manual creation of a valid XML file is not recommended (and will most likely not work)_)
-  * `Export...` - exports ALL presets available in the list to an XML File (_Note: Only by using the 'Export...' function you get a valid XML file which can be imported to other GoldenCheetah installations. Please observe - since the file format might differ between GoldenCheetah version, you can only expect this to work when using the same GoldenCheetah version.)
-  * `Add current` - adds the chart definition (curves, settings,...) you are currently working on, to the 'Preset' list as a new preset. (Basically this feature provides a 'Create Preset' function using the settings in focus.
+  * `Export...` - exports ALL presets available in the list to an XML File (_Note: Only by using the `Export...` function you get a valid XML file which can be imported to other GoldenCheetah installations. Please observe - since the file format might differ between GoldenCheetah version, you can only expect this to work when using the same GoldenCheetah version.)
+  * `Add current` - adds the chart definition (curves, settings,...) you are currently working on, to the `Preset` list as a new preset. (Basically this feature provides a `Create Preset` function using the settings in focus.
 
 ### Curves
 
@@ -323,7 +323,7 @@ The curves are what is actually shown on the charts. The curves can either come 
 
 #### Curves - Details - Metric
 
-A large number of commonly used 'Metric's are pre-defined in GoldenCheetah and new ones can added as User Metrics. Each metric determines the data to be shown in the curve/diagram.
+A large number of commonly used `Metric`s are pre-defined in GoldenCheetah and new ones can added as User Metrics. Each metric determines the data to be shown in the curve/diagram.
 
 ![Metric Trends - New Curve - Metric](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit.jpg)
 
@@ -337,7 +337,7 @@ For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/
 
 #### Curves - Details - Best
 
-'Best's are user-defined metrics. 'Best' delivers curves which show the best value / for a defined period in time / for a defined data series.
+`Best`s are user-defined metrics. `Best` delivers curves which show the best value / for a defined period in time / for a defined data series.
 
 ![Metric Trends - New Curve - Metric](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit_Best.jpg)
 
@@ -360,7 +360,7 @@ For the further settings see: [Curve Settings](https://github.com/GoldenCheetah/
 
 #### Curves - Details - PMC
 
-'PMC' metrics allows to have user defined stress metric (like Long Term Stress, Short Term Stress, Stress Balance and Stress Ramp Rate) depending on any other metric as an input parameter. So you can e.g. define a Stress Metric which only considers "Duration" if you training as an input parameter - (probably not the best example - but just to illustrate the option). 
+`PMC` metrics allows to have user defined stress metric (like Long Term Stress, Short Term Stress, Stress Balance and Stress Ramp Rate) depending on any other metric as an input parameter. So you can e.g. define a Stress Metric which only considers "Duration" if you training as an input parameter - (probably not the best example - but just to illustrate the option). 
 
 ![Metric Trends - New Curve - PMC](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit_PMC.png)
 
@@ -396,7 +396,7 @@ _NB:_ Average aggregation is weighted by Duration, so it correctly averages form
 
 ### Curve Settings
 
-The 'Curve' settings configure how a 'Metric', 'Best', 'Estimate', etc. curve is plotted in your diagram. 
+The `Curve` settings configure how a `Metric`, `Best`, `Estimate`, etc. curve is plotted in your diagram. 
 
 ![Curve - Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Details.jpg)
 
@@ -407,16 +407,16 @@ The 'Curve' settings configure how a 'Metric', 'Best', 'Estimate', etc. curve is
 * Style and Color
   * `Style` - is the plot style (you can have a line, dots, bars,...)
   * `Symbol` - is an additional marker for the single data point - works for the style, where adding a symbol makes sense
-  * `Stack` - is special - it works only for curves where the style is set to 'Bar' AND you need to define more that one curve where style is 'Bar' - when checking 'Stack' for such 2 or more curves then, there is just ONE bar which contains the different curve data as sections in the bar 
-  * `Color` - the color to be used for the curve (to select a color, "Mouse-Click" on the color box to open a 'Color Chooser' dialog box
+  * `Stack` - is special - it works only for curves where the style is set to `Bar` AND you need to define more that one curve where style is `Bar` - when checking `Stack` for such 2 or more curves then, there is just ONE bar which contains the different curve data as sections in the bar 
+  * `Color` - the color to be used for the curve (to select a color, "Mouse-Click" on the color box to open a `Color Chooser` dialog box
   * `Fill curve` - fills the area "below" the curve with a color shade
 
 * Special Options
-  * `Highlight Highest` - puts markers on the curve for the 'X' highest values (if '0' - no point is marked)
-  * `Highlight Lowest` - puts markers on the curve for the 'X' lowest values (if '0' - no point is marked)
-  * `Highlight Outliers` - puts markers on the curve for the 'X' outliers (if '0' - no point is marked)
-  * `Baseline` - sets a value for the curve which is considered as '0' regarding the Y-Axis scale (Example: If you set 100 as the 'Baseline' for your TSS curve, any value above 100 will be treated as positive, every value below 100 negative so 150 TSS shows +50 on the Y-Axis, 70 TSS shows -30 on the Y-Axis.)
-  * `Trend Line` - 'No trend Line' or 'Linear Trend' or 'Quadratic Trend' decides if a 'Trend Line' for the curve data is shown at all, and if yes, how the trend is calculated
+  * `Highlight Highest` - puts markers on the curve for the `X` highest values (if `0` - no point is marked)
+  * `Highlight Lowest` - puts markers on the curve for the `X` lowest values (if `0` - no point is marked)
+  * `Highlight Outliers` - puts markers on the curve for the `X` outliers (if `0` - no point is marked)
+  * `Baseline` - sets a value for the curve which is considered as `0` regarding the Y-Axis scale (Example: If you set 100 as the `Baseline` for your TSS curve, any value above 100 will be treated as positive, every value below 100 negative so 150 TSS shows +50 on the Y-Axis, 70 TSS shows -30 on the Y-Axis.)
+  * `Trend Line` - `No trend Line` or `Linear Trend` or `Quadratic Trend` decides if a `Trend Line` for the curve data is shown at all, and if yes, how the trend is calculated
   * `Smooth Curve` - makes curves with many small peaks/changes better readable/understandable  
   * `Data labels` - if checked, also the value for a data point is shown in the plot
 
@@ -424,19 +424,19 @@ The 'Curve' settings configure how a 'Metric', 'Best', 'Estimate', etc. curve is
 
 ## Collection Tree Map
 
-The 'Collection Tree Map' is an very useful tool to analyse how your activities distribute - e.g. regarding your "Workout Codes", or equipment (if you maintain it).
+The `Collection Tree Map` is an very useful tool to analyse how your activities distribute - e.g. regarding your "Workout Codes", or equipment (if you maintain it).
 
 What the graphics does is a 2-dimensional map where you can 
-* define the 2 Dimensions (here called 'First' and 'Second') and
+* define the 2 Dimensions (here called `First` and `Second`) and
 * define the metrics used to calculate the size of a tree/map-segment.
 
-What GoldenCheetah does is to summarize the selected metrics for all selected activities ('Date Range' and 'Filter' is considered) and shows for each separate value combination of the configured dimensions, a tile which goes in line with the accumulated metric value for the tile.
+What GoldenCheetah does is to summarize the selected metrics for all selected activities (`Date Range` and `Filter` is considered) and shows for each separate value combination of the configured dimensions, a tile which goes in line with the accumulated metric value for the tile.
 
-_Note: Possible dimensions for 'First' and 'Second' are all text fields from the activities - details (as defined in the preferences). So like for 'Search/Filter' only if you maintain data and the values are consistent, you will get useful output here._
+_Note: Possible dimensions for `First` and `Second` are all text fields from the activities - details (as defined in the preferences). So like for `Search/Filter` only if you maintain data and the values are consistent, you will get useful output here._
 
-_Note2: Unlike 'Search/Filter' the field content is treated as 'Case Sensitive'_
+_Note2: Unlike `Search/Filter` the field content is treated as `Case Sensitive`_
 
-The example summarizes 'TSS' values, first by 'Workout Code' and second by 'Keywords' (which in the example data was to defined the bicycle used for a workout).
+The example summarizes `TSS` values, first by `Workout Code` and second by `Keywords` (which in the example data was to defined the bicycle used for a workout).
 
 ![Collection Tree Map - First](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CollectionTree_First.jpg)
 
@@ -444,31 +444,34 @@ The example summarizes 'TSS' values, first by 'Workout Code' and second by 'Keyw
 
 ***
 
-If you do a 'Mouse-Click' on one of the tiles, the list of activities which added up to this tile are shown - together with their metric values. You can scroll through the list to get some activity detail information displayed.
+If you do a `Mouse-Click` on one of the tiles, the list of activities which added up to this tile are shown - together with their metric values. You can scroll through the list to get some activity detail information displayed.
 
 ![Collection Tree Map - Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CollectionTree_ActivityPopup.jpg)
 
 
 ## Critical Mean Maximal
 
-This curve, also called 'MMP' curve is again one of the central and assumed 'Standard' ways for analyzing power. Here only the handling / available option are described.
+This curve, also called `MMP` curve is again one of the central and assumed `Standard` ways for analyzing power. Here only the handling / available option are described.
 
 ![CP](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CriticalMeanMaximal_Basic.jpg)
 
 As in most other charts, also here you have several options, and the options partly relate to each other. Knowing which combinations are supported (and also which not) - is important to maximize the use of the chart.
 
-* [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific 'Search/Filter' criteria 
-* [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific 'Date Range' settings
-_Note: On the 'Activities View' the 'Date Range' parameter are a drop-down list, where you can select 'Date Range' which are then considered in the 'Bests' calculation._
-* `Data series `- here you have multiple sets of data which can be analyzed in the 'MMP' curve style. Important to know is that you also need to check 'Show Bests' to show the curve for any of the 'Data Series' - otherwise you might see only the 'CP Model' curve (for 'Data Series' = 'Power', or an empty chart for any other 'Data Series'). `Veloclinic Plot` produces the W' plot explained in [Veloclinic Plot (W' plot)](http://veloclinic.com/veloclinic-plot-w-cp-subtraction-plot/).
-* `Power Shading `- if checked, shows the power zones, along the curve. Only has effect for 'Data Series' = 'Power'.
+* [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
+* [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings
+_Note: On the `Activities View` the `Date Range` parameter are a drop-down list, where you can select `Date Range` which are then considered in the `Bests` calculation._
+* `Data series `- here you have multiple sets of data which can be analyzed in the `MMP` curve style. Important to know is that you also need to check `Show Bests` to show the curve for any of the `Data Series` - otherwise you might see only the `CP Model` curve (for `Data Series` = `Power`, or an empty chart for any other `Data Series`). `Veloclinic Plot` produces the W' plot explained in [Veloclinic Plot (W' plot)](http://veloclinic.com/veloclinic-plot-w-cp-subtraction-plot/).
+* `Zone Shading `- if checked, shows the power zones, along the curve. Only has effect for `Data Series` = `Power`.
 * `Show Power Profile` - show curves representing percentiles from contributing GC users, coloring separates the central (50%), medium (>50% but < 95% or <50% but >5%), and extremes (>=95% or <=5%). Data used is available at [Power Profile Tables](https://github.com/GoldenCheetah/GoldenCheetah/tree/master/src/Resources/data)
-* `Show Grid`- if checked, the plot area get's a grid for easier analysis
-* `Show Bests `- if checked, shows the 'MMP' curve (the best value for point of duration of the X-Axis) for the 'Data Series' selected
-* `Show as percentage` - only for single activities on the 'Activities' view - if checked, it shows not the absolute values, but the percentage of the actual activity value in relation to 'Bests'
+* `Show grid`- if checked, the plot area get's a grid for easier analysis
+* `Show Performance Tests` - shows the intervals that have been marked as performance tests. [Set performance tests](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#performance-tests)
+* `Show Bests `- if checked, shows the `MMP` curve (the best value for point of duration of the X-Axis) for the `Data Series` selected
+* `Filter Unique Bests` - The best value with the highest power output and the longest duration is filtered out of each activity.
+* `Show Sustained Eofforts` - 
+* `Show as percentage` - only for single activities on the `Activities` view - if checked, it shows not the absolute values, but the percentage of the actual activity value in relation to `Bests`
 * `Show curve heat` - shows the number of activities, whose maximal power duration is within 10% of the best
 * `Show curve heat by date` - ...
-* `Shade Intervals` - only for single activities on the 'Activities' view - shows separate curves for an interval, if you select it on the 'Side Bar' - multiple selection of intervals is possible
+* `Shade Intervals` - only for single activities on the `Activities` view - shows separate curves for an interval, if you select it on the `Side Bar` - multiple selection of intervals is possible
 * `Delta compare` and `as percentage` - Only for compare mode - shows differences with respect to the first item as absolute values or percentages. 
 
 ![CP Model](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CriticalMeanMaximal_CP_Model_Extended.jpg)
@@ -478,68 +481,68 @@ ___Note:___ to use the Extended model you need some activities longer than 1hr t
 
 ## Distribution
 
-This chart type allows to show the distribution of either 'Activity Data Samples' or 'Activity Metric' in different dimensions. 
+This chart type allows to show the distribution of either `Activity Data Samples` or `Activity Metric` in different dimensions. 
 
 ![Distribution - Activity Data](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Distribution%20-%20Activity%20Data%20Samples.jpg)
 
-When choosing 'Activity Data Samples' the selected data series applies to the X-Axis, where the time is shown on the Y-Axis:
+When choosing `Activity Data Samples` the selected data series applies to the X-Axis, where the time is shown on the Y-Axis:
 
-* [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific 'Search/Filter' criteria 
-* [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific 'Date Range' settings
-* 'Plot' section 
+* [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
+* [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings
+* `Plot` section 
   * `Activity Data Samples` has to be checked for this variant
   * `Data Series Box` - Selection of available activity data series
-* 'Show' section
-  * `Time` - select between 'Absolute Time' or 'Percentage Time'
+* `Show` section
+  * `Time` - select between `Absolute Time` or `Percentage Time`
   * `Log Y` - if checked, shows the time axis (here Y) in logarithmic scale
   * `With zeros` - if checked, also zeros are considered in the plot
-  * `Shade zones` - only for single activities on the 'Activities' view - if checked, the power and HR zones are shown (available for data series: 'Power', 'Watts per Kilogram' and 'Heart rate') 
-  * `Show in zones` - if checked shows the data according to your zone settings (available for data series: 'Power', 'Watts per Kilogram' and 'Heart rate')
-  * `Use polarized zones` - you need to have 'Show in zones' checked as well - if checked, shows for 'Power' and 'Watts per Kilogram' series the distribution to 3 fix defined zones (I = 0 to 85% of CP, II = 85 to 100% of CP and III > 100% of CP), for 'Heartrate' the zones are (I - 0 to 90% of LTHR, II - 90% of LTHR to LTHR, III > 100% of CV) and for 'Speed' the zones depend on sport: Run (I - 0 to 90% of CV, II - 90% of CV to CV, III > 100% of CV) and Swim (I - 0 to 97.5% of CV, II - 97.5% of CV to CV, III > 100% of CV).
+  * `Shade zones` - only for single activities on the `Activities` view - if checked, the power and HR zones are shown (available for data series: `Power`, `Watts per Kilogram` and `Heart rate`) 
+  * `Show in zones` - if checked shows the data according to your zone settings (available for data series: `Power`, `Watts per Kilogram` and `Heart rate`)
+  * `Use polarized zones` - you need to have `Show in zones` checked as well - if checked, shows for `Power` and `Watts per Kilogram` series the distribution to 3 fix defined zones (I = 0 to 85% of CP, II = 85 to 100% of CP and III > 100% of CP), for `Heartrate` the zones are (I - 0 to 90% of LTHR, II - 90% of LTHR to LTHR, III > 100% of CV) and for `Speed` the zones depend on sport: Run (I - 0 to 90% of CV, II - 90% of CV to CV, III > 100% of CV) and Swim (I - 0 to 97.5% of CV, II - 97.5% of CV to CV, III > 100% of CV).
 
-* `Bin width `- both input field and slider to set the value - defines the X-Size of data range accumulated into one bar of the diagram (the size defined here is not used if 'Show in zones' is checked)
+* `Bin width `- both input field and slider to set the value - defines the X-Size of data range accumulated into one bar of the diagram (the size defined here is not used if `Show in zones` is checked)
 
-_Note: 'Bin width', 'Shade Zones' and 'Show in Zones' are also available in the drop down area on the upper border of the graphics view pane._
+_Note: `Bin width`, `Shade Zones` and `Show in Zones` are also available in the drop down area on the upper border of the graphics view pane._
 
 ***
 
 ![Distribution - Activity Metrics](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Distribution%20-%20Activity%20Metrics.jpg)
 
-When choosing 'Activity Metrics' you can select both X-Axis and Y-Axis metrics from the provided lists. Besides the metrics the only other parameter is the `Color` for drawing and the `Bin width` (like before).
+When choosing `Activity Metrics` you can select both X-Axis and Y-Axis metrics from the provided lists. Besides the metrics the only other parameter is the `Color` for drawing and the `Bin width` (like before).
 
 ## Summary
 
 ___Note:___ This chart was deprecated for v3.6
 
-A summary chart is chart with fixed structure, which displays a summary about the selected 'Date Range'. 'Search/Filter' settings are considered when creating the charts.
+A summary chart is chart with fixed structure, which displays a summary about the selected `Date Range`. `Search/Filter` settings are considered when creating the charts.
 
 * Contents Section are:
-  * Totals, Average, Maximums, Metrics, Model information - the 'Metrics' shown are configurable through 'Preferences' -> 'Metrics' -> 'Summary' and Model estimates computed weekly, based on the last 6 weeks of data using the CP Extended model, which requires activities with power data longer than 1hr in that period. PMC derived metrics are added automatically using a base metric dependent on activity sport:
+  * Totals, Average, Maximums, Metrics, Model information - the `Metrics` shown are configurable through `Preferences -> Metrics -> Summary` and Model estimates computed weekly, based on the last 6 weeks of data using the CP Extended model, which requires activities with power data longer than 1hr in that period. PMC derived metrics are added automatically using a base metric dependent on activity sport:
     * BikeStress for all Bike
     * GOVSS for all Run
     * SwimScore for all Swim
     * TriScore otherwise
 
-  * Athlete Best - the fields shown are configurable through 'Preferences', results are ordered from best to worst, displayed with the date it happened (today is highlighted) and stress balance (aka TSB) for the day in brackets.
-  * Power Zones - the power zones as configured in 'Preferences', considering the 'Date Range' settings (as far as they fit to the date ranges in your power zone settings) for Cycling or Running, displayed only when all the involved activities are Rides or Runs, use a sport filter if you have mixed activities.
-  * Heart Rate Zones - the heart rate zones as configured in 'Preferences', considering the 'Date Range' settings (as far as they fit to the date ranges in your heart rate zone settings) for Cycling or Running, displayed only when all the involved activities are Rides or Runs, use a sport filter if you have mixed activities.
-  * Pace Zones - the pace rate zones as configured in 'Preferences', considering the 'Date Range' settings (as far as they fit to the date ranges in your pace zone settings) for Running or Swimming, displayed only when all the involved activities are Runs or Swims, use a sport filter if you have mixed activities.
-  * "##" Activities - activity list - the fields shown are configurable through 'Preferences' -> 'Metrics' -> 'Summary'
+  * Athlete Best - the fields shown are configurable through `Preferences`, results are ordered from best to worst, displayed with the date it happened (today is highlighted) and stress balance (aka TSB) for the day in brackets.
+  * Power Zones - the power zones as configured in `Preferences`, considering the `Date Range` settings (as far as they fit to the date ranges in your power zone settings) for Cycling or Running, displayed only when all the involved activities are Rides or Runs, use a sport filter if you have mixed activities.
+  * Heart Rate Zones - the heart rate zones as configured in `Preferences`, considering the `Date Range` settings (as far as they fit to the date ranges in your heart rate zone settings) for Cycling or Running, displayed only when all the involved activities are Rides or Runs, use a sport filter if you have mixed activities.
+  * Pace Zones - the pace rate zones as configured in `Preferences`, considering the `Date Range` settings (as far as they fit to the date ranges in your pace zone settings) for Running or Swimming, displayed only when all the involved activities are Runs or Swims, use a sport filter if you have mixed activities.
+  * "##" Activities - activity list - the fields shown are configurable through `Preferences -> `Metrics -> Summary`
 
-* Configuration of 'Summary' chart itself offers:
-  * [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific 'Search/Filter' criteria 
-  * [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific 'Date Range' settings
+* Configuration of `Summary` chart itself offers:
+  * [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
+  * [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings
 
 
 ### Date Range Selection
 
 ![Date Range](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsGeneral_DateRange.jpg)
 
-* `Current selection` - uses the date range active in the 'Date Ranges' pane of the 'Side Bar'
-* `Current selection thru today` - uses the date range active, (like the one before), but limits the 'to-date' to the current date
-* `From 'date' to today` - starts with the defined 'date' and ends today
-* `Between 'from' and 'to'` - does what is says
-* `Last 'x' (days, weeks, months or years)` - goes backward the given time frame
-* T`his (week, month, year) prior 'x'` - subtracts a number of (weeks, months, years) from the actual (week, month, year) to define the new date range (e.g. "This 'month' prior '3'" - means the time range 3 month back - so if it is 'July', date range will be 'April'). 
+* `Current selection` - uses the date range active in the `Date Ranges` pane of the `Side Bar`
+* `Current selection thru today` - uses the date range active, (like the one before), but limits the `to-date` to the current date
+* `From `date` to today` - starts with the defined `date` and ends today
+* `Between `from` and `to`` - does what is says
+* `Last `x` (days, weeks, months or years)` - goes backward the given time frame
+* T`his (week, month, year) prior `x`` - subtracts a number of (weeks, months, years) from the actual (week, month, year) to define the new date range (e.g. "This `month` prior `3`" - means the time range 3 month back - so if it is `July`, date range will be `April`). 
 
 BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
