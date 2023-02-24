@@ -21,7 +21,10 @@ The drop-down list at the center top allows to select the sport to which the zon
 
 * `Critical Power` - This is your CP - computed using the Scherer/Monod protocol using 3 and 20 minutes. A second threshold which is commonly used in power metrics is FTP (Functional threshold power). In GoldenCheetah all metrics (whether they are in theory defined based on CP, or on FTP) are computed using the value defined in the `Critical Power` field. So depending on which metrics you want to use, you need to set this field accordingly (either CP or FTP). In all UI texts in GoldenCheetah the value is referenced as `CP` or `Critical Power`. You need to consider which concept/value you have used, if you compare metrics computed by GoldenCheetah to metrics calculated by other tools.
 
-* `W'`: (spoken W Prime) is (very simplified) the work you can deliver above CP (in Joules/kJ). It's important to be set and is also part of the CP estimator. ´Menu Bar -> xxx -> yyy´. There are some more metrics related to it e.g. `Minimum W'bal` and `Maximum W` match.
+* `AeT` - the Aerobic Threshold (AeT) can set for `Power`, `HR` and `Pace` in `Power`, `HR` and `Pace` zone tabs, `AeT` is similar to `Critical Power`, `Lactate Threshold` and `Critical Velocity`. <br>
+AeTs can be used to analyse training using the 3 zone model (Polarized model). They are used to delineate Polarised Zones I and II on histogram chart and also on [Overview Zones Tile](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-zones-tile). The user can set them to estimates from lab or field test, or left them unset (value 0) so they default to the same values used before in charts. They can be used in formulas via: `config(aethr)`, `config(aetp)` and `config(aetv)`. <br> In 3.6 new charts are available: `Scope bar -> trend view -> `[`Library chart`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
+
+* `W'`: (spoken W Prime) is (very simplified) the work you can deliver above CP (in Joules/kJ). It's important to be set and is also part of the CP and W' Estimator. [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)` -> tools -> `[`CP and W' Estimator...`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Tools). There are some more metrics related to it e.g. `Minimum W'bal` and `Maximum W` match.
 
 * `'+' or 'Add'` button: Depending on your operating system, you will see either +/- buttons or Add/Delete buttons on the screen. `+` or `Add` is used to create a new set of zones using the data you entered in the `Create New` section of the screen. Newly added data sets appear in the `Zones Header` section. And if you select a line in the `Zones Header` section, the `Zones Details` section shows the different Zones for this line.
 
@@ -97,7 +100,3 @@ Input fields are:
 
 
 Back: [Preferences: Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
-
-
-
- 
