@@ -135,6 +135,7 @@ Additional options to search for intervals:
 
 ### Mark Interval as Performance Tests
 Right-click on the interval name to open a pop-up menu. Select `Mark as a performance test` from the menu to mark the interval.
+
 ![Activities - columns](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Tests_Set.png)
 
 After saving, the interval name is displayed in bold.
