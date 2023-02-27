@@ -1,4 +1,4 @@
-Side Bar: Activities view (v3.5)
+Side Bar: Activities view
 ***
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities.JPG)
@@ -127,18 +127,20 @@ Additional options to search for intervals:
 
 ### General
 
-* Performance tests can be used to mark the maximum effort in a activity.
-* Intervals can be marked as `Performance Tests`.
+* `Performance tests` can be used to mark the maximum effort in a activity.
+* All Interval types can be set as `Performance tests` . The marked `Performance tests` always appears under `USER`.
 * In the [Critical Mean Maximal Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal) can set `Performance Tests` under `Model` at `Data to fit` if `Model` is set to `3 parameters`. 
 * There are also filter options for `Performance Tests`. [Search Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter#performance-tests)
 * How to work with Chart and `Performance Tests`. [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-performance-tests)
 
 ### Mark Interval as Performance Tests
 Right-click on the interval name to open a pop-up menu. Select `Mark as a performance test` from the menu to mark the interval.
+![Activities - columns](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Tests_Set.png)
 
 After saving, the interval name is displayed in bold.
 If the interval name is not bold, the interval is not yet saved and would be lost if GoldenCheetah is closed without saving.
 
-To change the performance test, right-click on the interval and select `Edit interval` from the pop-up menu.
+To change the performance test, right-click on the interval name and select `Edit interval` from the pop-up menu.
+![Activities - columns](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Tests_Edit.png)
 
 BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
