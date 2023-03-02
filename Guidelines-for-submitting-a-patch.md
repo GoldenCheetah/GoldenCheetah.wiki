@@ -36,3 +36,7 @@ Please make sure that in the commit message for the patch you put in a line: `Fi
 ### 4: Check out [[Sean's original developers guide]]. It is a good read.
 
 ___Caveat:___ Golden Cheetah maintainers are volunteers, we cannot warrant when, and if, your contribution will be reviewed and merged. Failure to adhere to the above guidelines can further delay the process.
+
+### 5: consider the Chesterton’s fence
+
+The principle that reforms should not be made until the reasoning behind the existing state of affairs is understood.
