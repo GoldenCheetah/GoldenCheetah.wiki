@@ -12,6 +12,8 @@ To assist the about dialog lists the folder where ride data is stored for the cu
 
 Athlete library is the parent folder, there you can find athlete independent configuration and goldencheetah.log files.
 
+Starting with version 3.2 each athlete’s folder is structured as described in the [Troubleshooting Guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide#information)
+
 ### Where are settings located?
 
 From v3.3 most of the Settings are not stored system specific any more, but in .INI files in the Athlete Root (for general Settings) and Athlete /config (for Athlete specific settings). Also stored in Athlete /config folder are View layouts and chart library (.xml) files, Power/HR/Pace (.zones) files, and measures (.json) files.
