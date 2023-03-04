@@ -48,8 +48,9 @@ __New in v3.6__ is Metadata and Metrics Override handling, similar to set/unset/
 * `GC.setTag(name, value[, activity])` to set metadata field or override metric `name` to `value` for `activity`, defaults to current activity when not present, value must be of type str.
 * `GC.delTag(name[, activity])` to delete metadata field or override metric `name` from `activity`, defaults to current activity when not present.
 * `GC.hasTag(name[, activity])` to check if metadata field or override metric `name` is set for `activity`, defaults to current activity when not present.
+* `GC.getTag(name[, activity])` to get metadata field or override metric `name` value string for `activity`, defaults to current activity when not present.
 
-All return a boolean success indicator, `setTag` and `delTag` also mark the activity as modified and notify metadata has changed on success.
+All but getTag return a boolean success indicator, `setTag` and `delTag` also mark the activity as modified and notify metadata has changed on success.
 
 ## Examples
 
