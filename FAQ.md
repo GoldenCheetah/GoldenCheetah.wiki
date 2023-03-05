@@ -30,6 +30,8 @@
 * [How do I report a bug or request a new feature?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#How-do-I-report-a-bug-or-request-a-new-feature)
 * [How can I contribute?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#How-can-I-contribute)
 * [Can I donate to the project?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#Can-I-donate-to-the-project)
+* [Can I use GoldenCheetah Train on a Raspberry-Pi?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#can-i-use-goldencheetah-train-on-a-raspberry-pi)
+
 
 ## METRICS
 
