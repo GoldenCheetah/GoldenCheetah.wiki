@@ -150,7 +150,7 @@ The supported `<metric>` are e.g. `TSS`, and the similar ones.
 
 #### DATA PROCESSOR FUNCTIONS
 * autoprocess(filter) - run processors configured as automatic/import on activities selected by the filter parameter.
-* postprocess(processor, filter) - run the specified builtin processor on activities selected by the filter parameter, the processor parameter is the data processor name in English, as a string constant.
+* postprocess(processor, filter) - run the specified dat processor on activities selected by the filter parameter, the processor parameter is the data processor name in English, as a string constant.
 
 #### PERFORMANCE TESTS
 * tests() - returns the number of intervals in the activity that are marked as performance tests.
