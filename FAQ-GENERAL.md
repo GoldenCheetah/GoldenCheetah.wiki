@@ -47,8 +47,6 @@ We generate binary distributions for Windows, macOS and Linux on x64/amd64 archi
 The GoldenCheetah source code is hosted on github and can be cloned using the following url;
         git://github.com/GoldenCheetah/GoldenCheetah.git
 
-
-
 ### I am a triathlete. Is GoldenCheetah appropriate for me?
 
 While the majority of features in GoldenCheetah are cycling-related, since v3.2, the application has support for tracking running and swimming performance: Pace Zones, aerobic decoupling, GOVSS, SwimScore, xPace, etc. See the [FAQ on Running & Swimming](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING)
@@ -88,3 +86,7 @@ We are a free software project. Free as in freedom. Our software is developed by
 We do not have any facility to collect funding or spend it! We would rather you spread the word if you
 think our software is good, and maybe help out with documentation, tutorials or
 translations if you can.
+
+### Can I use GoldenCheetah Train on a Raspberry-Pi?
+
+There are no official binaries for it and no core team developer is working on this platform, notwithstanding enthusiastic user have successfully build GoldenCheetah on some versions for dedicated trainer user, and contributed their experiences in [Building GoldenCheetah on Raspberry-Pi](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Building-Golden-Cheetah-on-Raspberry-Pi), feel free to use that document, discuss at the forum, and contribute to keep it updated.
