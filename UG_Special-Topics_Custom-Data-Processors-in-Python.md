@@ -12,7 +12,11 @@ It allows to run existing custom data processors (Fix Missing Initial Temperatur
 
 Existing Python fixes can be executed directly from [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`Edit > Python Fixes -> name of the Python Fixes` and they behave like builtin Data Processors: they are able to add, modify and delete standard or `XData` series for the currently selected activity in `Activities` View.
 
+They can also be executed from the filter box using `postprocess` and `autoprocess` functions, like built in data processors.
+
 These changes are subject to `Undo/Redo` in Editor until they are made permanent via `Save` or discarded via Revert to Saved Version or `Exit` without saving.
+
+Python fixes can be enabled to run automatically on import or save, like built in data processors. Be careful to use `getTag` to access metadata since `activityMetrics` is not available in this context.
 
 ## Managing Existing Python Fixes
 
@@ -36,7 +40,7 @@ Additionally the objects returned by `xdataSeries` support append and remove met
 
 * `GC.deleteActivitySample(index, activity)` to delete standard data rows
 * `GC.deleteSeries(type, activity)` to delete standard data columns
-* `GC.postProcess(processor)` to execute a builtin data processor
+* `GC.postProcess(processor)` to execute another data processor
 * `GC.createXDataSeries(xdata, series, unit)` to create a new XData series
 
 All of them return True or False to indicate success or failure.
