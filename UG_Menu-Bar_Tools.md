@@ -24,7 +24,7 @@ The tools menu contains functions which either manipulate activities or relate t
 
 ***
 * `Create a new workout...` - opens a workout wizard to create a new `Train` view workout. 
-* `Download workouts from ErgDB...` - opens a dialog to select and download `Train` view workouts from the internet ErgDB.org web-site.
+* `Download workouts from ErgDB...` - opens a dialog to select and download `Train` view workouts from the internet [ErgDB/TrainerDay](https://trainerday.com/a-new-name-trainerday/) web-site.
 * `Download workouts from Today's Plan...` - opens a dialog to select and download `Train` view workouts from the internet Today's Plan web-site. You need a Today's Plan premium account.
 * `Import Workouts, Videos or VideoSyncs ...` - opens a file dialog to select and import Workouts, Videos or VideoSyncs into your `Train` workout library. Videos are not copied, just referenced.
 * `Scan disk for Workouts, Videos and VideoSyncs...` opens a file dialog to scan directories for Workouts, Videos and VideoSyncs, and reference them into your `Train` workout library.
