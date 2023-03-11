@@ -2,6 +2,6 @@ The build instructions for Windows have been updated together with an "SDK" of p
 
 Any feedback on the official build instructions is welcome.
 
-https://github.com/GoldenCheetah/GoldenCheetah/blob/master/INSTALL-WIN32
+[Install](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 
 ---
