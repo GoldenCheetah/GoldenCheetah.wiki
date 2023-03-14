@@ -4,11 +4,11 @@
 
 ### I want to plot month -1,-2 and -3 how do I do that?
 
-Assuming the chart allows you to specify a date range you can select 'This' 'month'
-and select prior '3' to specify a month 3 years prior, similarly 'This' 'month' and
-prior '2' is a month 2 months ago, whilst 'This' 'month' and prior '1' is last month.
+Assuming the chart allows you to specify a date range you can select `This` `month`
+and select prior `3` to specify a month 3 years prior, similarly `This` `month` and
+prior `2` is a month 2 months ago, whilst `This` `month` and prior `1` is last month.
 
-'This' 'month' prior and 0 is just this month.
+`This` `month` prior and 0 is just this month.
 
 
 
@@ -38,7 +38,7 @@ of Quarq:
 <http://www.youtube.com/watch?v=b8tJnFE_BFg&feature=youtu.be&t=27m58s>
 
 Finally, Robert Chung's original paper is included in the docs section of the GoldenCheetah
-repository, you can it up here (click on 'View Raw' to download):
+repository, you can it up here (click on `View Raw` to download):
 
 <https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/contrib/ChungVE.pdf>
 
@@ -52,7 +52,7 @@ One reason for this to happen is because you have a proxy that requires authenti
 
 For OpenStreeMap, Tile Servers frequently change and you may need to check their documentation for availability and usage rules. See [Map Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map) and [Live Map Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#live-map) documentation for details.
 
-### My map shows 'For Development Purpose Only'
+### My map shows `For Development Purpose Only`
 
 Google has changed the licensing of maps. In v3.5 you can change the maps provider to OpenStreetMap (OSM), or add your Google API key if you prefer so, in map chart properties. See [Map Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map) documentation for details.
 
@@ -110,7 +110,7 @@ It was replaced with a little down arrow right to the chart name in tabbed mode,
 
 ### What happened with Details and Editor in v3.6?
 
-We have now unified the metadata chart and ride editor under 'Data', with the editor now just another tab on the metadata chart called 'raw data'.
+We have now unified the metadata chart and ride editor under `Data`, with the editor now just another tab on the metadata chart called `raw data`.
 
 This is to simplify the UX and reduce the proliferation of charts. As part of this the summary and details chart has been deprecated.
 
