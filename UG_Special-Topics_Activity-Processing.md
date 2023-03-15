@@ -1,4 +1,4 @@
-Special Topics: Activity Processing (Version 3.5)
+Special Topics: Activity Processing
 ***
 
 GoldenCheetah provides a number of tools (Data Processors) to fix/adjust/correct activity data. The adjustments can either be executing manually for a specific activity, or automatically during import of activities.
@@ -93,10 +93,10 @@ Filter R-R outliers (see "R-R flag" in HRV Xdata). Non outliers are marked "1".
 
 It takes 4 parameters:
 
-* `R-R min and maximum` exclude samples outside (flag -1). Also excluded when filtering range.`
-* `Filter range` of the average within a window (flag 0)`
-* `Filter window size` distance on either side of the current interval`
-* `Set Rest HRV` if checked the computed HRV metrics are set as Rest HRV Measures`
+* `R-R min and maximum` exclude samples outside (flag -1). Also excluded when filtering range.
+* `Filter range` of the average within a window (flag 0)
+* `Filter window size` distance on either side of the current interval
+* `Set Rest HRV` if checked the computed HRV metrics are set as Rest HRV Measures. This option is intended for interactive use only, it doesn’t apply if you configure this data processor to run automatically on import.
 
 For more information see [Heart Rate Variability (HRV)](https://github.com/GoldenCheetah/GoldenCheetah/wiki/HRV)
 
