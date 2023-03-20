@@ -12,7 +12,7 @@ Function related to activities:
 ***
 
 * `Export...` - Opens a dialog box to export the currently selected activity. You can choose the directory and the file format - _Note: The file formats are implemented to best knowledge - but since formats evolve or other software does different interpretation there is a risk, that exported files cannot be interpreted, even if the software claims to be able to read a particular format._
-* `Batch export...` - In addition to "Export..." allows the selection of multiple files to be exported. The files listed for selection will be those currently displayed on Activities View left side bar, so you can narrow the list using search/filter before Batch export. Files are generated in the chosen format like above, in the selected folder with names including date and time for unique identification. **_In v3.6 this was extended to running a Data Processor or delete the selected activities and renamed as Batch Processing_**.
+* `Batch export...` - In addition to "Export..." allows the selection of multiple files to be exported. The files listed for selection will be those currently displayed on Activities View left side bar, so you can narrow the list using search/filter before Batch export. Files are generated in the chosen format like above, in the selected folder with names including date and time for unique identification. **_In v3.6 this was extended to running a Data Processor on, or delete the selected activities and renamed as `Batch Processing`_**.
 
 ***
 
