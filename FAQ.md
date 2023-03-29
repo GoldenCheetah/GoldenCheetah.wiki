@@ -129,7 +129,7 @@
 * [Can I use a Power Meter to control my Smart Trainer?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-use-a-power-meter-to-control-my-smart-trainer)
 * [Can I set cadence or heart rate targets for workouts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#can-i-set-cadence-or-heart-rate-targets-for-workouts)
 * [How can I set text cues for workouts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#how-can-i-set-text-cues-for-workouts)
-
+* [What is workout scaling and how does it work?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-TRAIN#what-is-workout-scaling-and-how-does-it-work)
 
 ## RUNNING & SWIMMING
 
