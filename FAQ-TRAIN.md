@@ -208,3 +208,7 @@ No, but you can add guidelines as text cues.
 ### How can I set text cues for workouts?
 
 V3.6 supports text cues from erg, mrc and crs formats (See description in [TrainerRoad documentation](https://support.trainerroad.com/hc/en-us/articles/201944204-Creating-a-Workout-from-an-ERG-or-MRC-File)) and Zwift workouts. They will be displayed in the notification pane of [Train Bottom Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General) at the corresponding time or distance during the specified seconds or until a new notification overrides it.
+
+### What is workout scaling and how does it work?
+
+Ergometer type workouts and express define duration vs power in absolute (watts in .erg files) or relative (% in .mrc files) to "threshold" (FTP) terms. Relative workouts are scaled in GoldenCheetah Train using current CP for the athlete. Absolute workouts can also be scaled if they include the reference "threshold" power. For example an erg file with FTP=300 with target power 150 will be scaled to 100 for an athlete with CP=200. 
