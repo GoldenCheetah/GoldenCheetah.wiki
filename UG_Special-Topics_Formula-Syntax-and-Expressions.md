@@ -1857,13 +1857,13 @@ i {
 }
 
 ```
-### isNumber - since v3.6
+### isNumber(v) - since v3.6
 
-Will return 1 if the variable is numeric, 0 if not.
+Will return 1 if ```v``` is numeric, 0 if not.
 
-### isString - since v3.6
+### isString(v) - since v3.6
 
-Will return 0 if the variable is numeric, 1 if not.
+Will return 0 if ```v``` is numeric, 1 if not.
 
 ### isRide
 
