@@ -118,6 +118,19 @@ This is to simplify the UX and reduce the proliferation of charts. As part of th
 
 Fixed format Summary charts were deprecated in v3.6 and replaced by fully configurable and modern looking Overview charts, for both Activities and Trends views. Included Overview charts can be customized and View > Download Chart can be used to view and download alternative designs. 
 
+### What happened with Summary Charts in v3.5?
+
+If you are running a recent version of Linux then you may find that even after a reset view the summary chart no longer displays. This
+may also happen with Python plots. It is because the built-in web browser in version 3.5 that is used to render has a problem. It
+can be resolved by setting an environment variable to disable sandboxing.
+
+```
+QTWEBENGINE_DISABLE_SANDBOX=1 ./GoldenCheetah_v3.5-DEV_x64.AppImage
+```
+
+Obviously in the above you should use a path to the version of GoldenCheetah you are using. Or alternatively you can set the environment
+variable and export for all executables, see the documentation for your shell or desktop environment.
+
 ### How can I set format and limits for y-axis in charts?
 
 User charts, introduced in v3.6, allow to configure the y-axis including format and fixed min/max limits, besides the automatic mode which is the only option for legacy charts. See specific information in [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details).
