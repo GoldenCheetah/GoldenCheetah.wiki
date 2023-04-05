@@ -125,7 +125,7 @@ may also happen with Python plots. It is because the built-in web browser in ver
 can be resolved by setting an environment variable to disable sandboxing.
 
 ```
-QTWEBENGINE_DISABLE_SANDBOX=1 ./GoldenCheetah_v3.5-DEV_x64.AppImage
+QTWEBENGINE_DISABLE_SANDBOX=1 ./GoldenCheetah_v3.5_amd64_Linux.AppImage
 ```
 
 Obviously in the above you should use a path to the version of GoldenCheetah you are using. Or alternatively you can set the environment
