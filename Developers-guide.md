@@ -1,4 +1,5 @@
 # Developer Guide
+* [[Code Documentation]]
 * [[Guidelines for submitting a patch]]
 * [[Using the Cloud Services API]]
   * [[Strava Configuration]]
