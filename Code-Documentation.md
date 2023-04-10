@@ -5,35 +5,35 @@ For general guidance on getting the sources, working with dependencies and worki
 ## Navigating the source tree
 
 You will have noticed there are a few subdirectories, they contain:
-* contrib - to reduce dependencies we sometimes include source files here
-* deprecated - old source code that is no longer used gets put into this graveyard folder
-* doc - general documents related to sports science and metrics
-* qwt - we have our own local copy of the QWT library because we patch it to support multiple axes (amongst a couple of other things)
-* src - the main source folder - this is where developers will spend all their time
-* test - we do not have a testing framework, but this folder has some sample ride files and workouts to test functionality manually
-* travis - files for the travis build system
-* util - some scripts that may or may not be helpful (none are required)
+* ```contrib``` - to reduce dependencies we sometimes include source files here
+* ```deprecated``` - old source code that is no longer used gets put into this graveyard folder
+* ```doc``` - general documents related to sports science and metrics
+* ```qwt``` - we have our own local copy of the QWT library because we patch it to support multiple axes (amongst a couple of other things)
+* ```src``` - the main source folder - this is where developers will spend all their time
+* ```test``` - we do not have a testing framework, but this folder has some sample ride files and workouts to test functionality manually
+* ```travis``` - files for the travis build system
+* ```util``` - some scripts that may or may not be helpful (none are required)
 
 ## Navigating the source folder
 
 The main folder ```src``` contains folders grouping source code to specific functionality:
-* ANT - we have our own library for working with ANT devices to avoid licensing issues
-* Charts - code related to charting, including overview, ride plots and so on
-* Cloud - all cloud integration sources are here
-* Core - core structures such as Athlete, Measures, Expression
-* FileIO - file readers including our own implementation for reading FIT files to avoid licensing issues
-* Gui - Dialogs and GUI elements
-* Metrics - All code for calculating metrics like BikeStress (TSS) 
-* Planning - Largely empty and reserved for planning functionality
-* Python - Embedding Python (see also Python/SIP)
-* R - Embedding R
-* Resources - Images and related application resources
-* Train - All sources related to indoor training functionality
-* translations - Translation files
+* ```ANT``` - we have our own library for working with ANT devices to avoid licensing issues
+* ```Charts``` - code related to charting, including overview, ride plots and so on
+* ```Cloud``` - all cloud integration sources are here
+* ```Core``` - core structures such as Athlete, Measures, Expression
+* ```FileIO``` - file readers including our own implementation for reading FIT files to avoid licensing issues
+* ```Gui``` - Dialogs and GUI elements
+* ```Metrics``` - All code for calculating metrics like BikeStress (TSS) 
+* ```Planning``` - Largely empty and reserved for planning functionality
+* ```Python``` - Embedding Python (see also Python/SIP)
+* ```R``` - Embedding R
+* ```Resources``` - Images and related application resources
+* ```Train``` - All sources related to indoor training functionality
+* ```translations``` - Translation files
 
 ## Generating Doxygen pages
 
-You can generate doxygen documentation:
+You can generate doxygen documentation that can be viewed via a browser:
 ```
 cd doc/doxygen
 make
