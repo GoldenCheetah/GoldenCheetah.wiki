@@ -13,7 +13,7 @@ __[Athlete](#athlete)__
 
 __[Activity](#activity)__
 * GC.activities(filter="") to get a list of activities (as dates)
-* GC.activity(activity=None) to get the activity data
+* GC.activity(join="repeat", activity=None) to get the activity data
 * GC.series(type, activity=None) to get an individual series data
 * GC.activityWbal(activity=None) to get wbal series data
 * GC.xdataNames(name="", activity=None) to get activity xdata series names
@@ -443,9 +443,9 @@ datetime.datetime(2009, 3, 9, 12, 35, 23),
 datetime.datetime(2009, 4, 20, 11, 33, 16)]
 ```
 
-### GC.activity(activity=None)
+### GC.activity(join="repeat", activity=None)
 
-By default (activity=None) it will return a dict representing the data for the currently selected ride. The keys have been selected to remain compatible with the names in the R API, the values are the same kind of objects returned by GC.series.
+By default (activity=None) it will return a dict representing the data for the currently selected ride. The keys have been selected to remain compatible with the names in the R API, the values are the same kind of objects returned by GC.series. The join parameter specifies how the xdata series are interpolated, allowed values are "repeat" (missing values are copied from the previous one), "sparse" (missing values are filled with zeroes) and "interpolate" (missing values are interpolated from adjacent ones).
 
 ```
 >>> ride = GC.activity()
