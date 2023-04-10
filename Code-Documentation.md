@@ -24,6 +24,7 @@ __RideFile and Metrics__
 * RideFile and RideItem - representing a ridefile and its attributes, metadata etc
 * RideMetric - the base class for all metrics
 * UserMetric - user definable metrics
+* RideMetadata - ride metadata handling and definitions
 
 __DataFilters and Analytics__
 * DataFilter - runtime execution of data filters (see also DataFilter.l, DataFilter.y for the grammar)
