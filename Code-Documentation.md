@@ -51,3 +51,9 @@ __Cloud__
 * See [[Using the Cloud Services API]]
 * CloudService - the base class for all cloud services
 * See also: Strava.cpp Strava.h for an exemplar of integrating cloud services
+
+__Configuration and Preferences__
+* ConfigDialog - the main dialog for configuring settings
+* GSettings - wrapper for saving/loading all settings
+* See also: Settings.h and Secrets.h for definitions of all settings/defaults
+* See also: Context.h for types of settings and configChanged() signal to notify when they changed
