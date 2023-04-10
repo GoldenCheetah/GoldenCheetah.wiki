@@ -5,7 +5,7 @@ For general guidance on getting the sources, working with dependencies and worki
 ## Navigating the source tree
 
 You will have noticed there are a few subdirectories, they contain:
-* ```contrib``` - to reduce dependencies we sometimes include source files here
+* ```contrib``` - to reduce dependencies we sometimes include external project source files here
 * ```deprecated``` - old source code that is no longer used gets put into this graveyard folder
 * ```doc``` - general documents related to sports science and metrics
 * ```qwt``` - we have our own local copy of the QWT library because we patch it to support multiple axes (amongst a couple of other things)
