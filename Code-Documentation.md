@@ -36,7 +36,7 @@ __Modelling__
 * Banister - generates Banister Performance model from supplied data
 * PDModel - base class for all power duration models
 * CP2Model2, CP3Model - Monod and Scherer, Morton Criticial Power Models
-* Extended Model - GoldenCheetah Multifactoral Model based upon Margaria Hydraulic Bioenergetic model
+* ExtendedModel - GoldenCheetah Multifactoral Model based upon Margaria Hydraulic Bioenergetic model
 * See also: lmmin.c lmmin.h for contributed Levenberg-Marquardt curve fitting
 
 __Charts__
