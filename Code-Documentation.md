@@ -30,6 +30,15 @@ __DataFilters and Analytics__
 * PythonEmbed - embedded python (see also Python/sip/goldencheetah.sip for wrapper functions)
 * REmbed - embedded R language (see also RTool.cpp for wrapper functions)
 
+__Modelling__
+* Estimator - runs in background to generate model estimates & identify peak performances
+* PMCData - generates PMC from supplied data
+* Banister - generates Banister Performance model from supplied data
+* PDModel - base class for all power duration models
+* CP2Model2, CP3Model - Monod and Scherer, Morton Criticial Power Models
+* Extended Model - GoldenCheetah Multifactoral Model based upon Margaria Hydraulic Bioenergetic model
+* See also: lmmin.c lmmin.h for contributed Levenberg-Marquardt curve fitting
+
 __Charts__
 * GcWindow - base class for all charts
 * ChartSpace - base class for user managed dashboards
