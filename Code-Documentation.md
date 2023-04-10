@@ -50,5 +50,4 @@ __Charts__
 __Cloud__
 * See [[Using the Cloud Services API]]
 * CloudService - the base class for all cloud services
-* CloudSetting - for setting cloud integration paramaters
 * See also: Strava.cpp Strava.h for an exemplar of integrating cloud services
