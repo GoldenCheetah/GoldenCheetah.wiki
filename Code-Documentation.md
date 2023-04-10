@@ -1,3 +1,7 @@
+## Getting started
+
+For general guidance on getting the sources, working with dependencies and working with git then you should read [[Sean's original developers guide]]. On this page we want to give some clues about the codebase and the more important classes.
+
 ## Generating Doxygen pages
 
 You can generate doxygen documentation:
