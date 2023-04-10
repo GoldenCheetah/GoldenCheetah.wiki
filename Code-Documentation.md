@@ -46,3 +46,9 @@ __Charts__
 * AllPlot and AllPlotWindow - example chart (the performance chart)
 * UserChart and GenericPlot - user definable charts
 * LTMPlot and LTMWindow - the trends chart
+
+__Cloud__
+* See [[Using the Cloud Services API]]
+* CloudService - the base class for all cloud services
+* CloudSetting - for setting cloud integration paramaters
+* See also: Strava.cpp Strava.h for an exemplar of integrating cloud services
