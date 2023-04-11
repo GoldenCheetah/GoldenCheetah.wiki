@@ -451,7 +451,7 @@ The `join` parameter specifies how the xdata series are interpolated, allowed va
 
 The `activity` parameter is the datetime of the specific activity requested, likely obtained from GC.activities().
 
-The `compareindex` parameter can be used to obtain data for a compare item when compare mode is enabled, valid compareindex starts from 0 and can reference any of the selected compare items, compatible with the arrays returned by GC.activityMetrics(compare=True) and GC.activityMeanmax(compare=True) functions.
+The `compareindex` parameter was added in v3.6 and it can be used to obtain data for a compare item when compare mode is enabled, valid compareindex starts from 0 and can reference any of the selected compare items, compatible with the arrays returned by GC.activityMetrics(compare=True) and GC.activityMeanmax(compare=True) functions.
 
 ```
 >>> ride = GC.activity()
