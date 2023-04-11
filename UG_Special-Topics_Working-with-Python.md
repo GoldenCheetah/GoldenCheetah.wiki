@@ -13,12 +13,12 @@ __[Athlete](#athlete)__
 
 __[Activity](#activity)__
 * GC.activities(filter="") to get a list of activities (as dates)
-* GC.activity(join="repeat", activity=None) to get the activity data
-* GC.series(type, activity=None) to get an individual series data
-* GC.activityWbal(activity=None) to get wbal series data
-* GC.xdataNames(name="", activity=None) to get activity xdata series names
-* GC.xdataSeries(name, series, activity=None) to get activity xdata series in its own sampling interval
-* GC.xdata(name, series, join="repeat", activity=None) to get interpolated activity xdata series
+* GC.activity(join="repeat", activity=None, compareindex=-1) to get the activity data
+* GC.series(type, activity=None, compareindex=-1) to get an individual series data
+* GC.activityWbal(activity=None, compareindex=-1) to get wbal series data
+* GC.xdataNames(name="", activity=None, compareindex=-1) to get activity xdata series names
+* GC.xdataSeries(name, series, activity=None, compareindex=-1) to get activity xdata series in its own sampling interval
+* GC.xdata(name, series, join="repeat", activity=None, compareindex=-1) to get interpolated activity xdata series
 * GC.activityMetrics(compare=False) to get the activity metrics and metadata
 * GC.activityMeanmax(compare=False) to get mean maximals for all activity data
 * GC.activityIntervals(type="", activity=None) to get information about activity intervals
@@ -443,9 +443,15 @@ datetime.datetime(2009, 3, 9, 12, 35, 23),
 datetime.datetime(2009, 4, 20, 11, 33, 16)]
 ```
 
-### GC.activity(join="repeat", activity=None)
+### GC.activity(join="repeat", activity=None, compareindex=-1)
 
-By default (activity=None) it will return a dict representing the data for the currently selected ride. The keys have been selected to remain compatible with the names in the R API, the values are the same kind of objects returned by GC.series. The join parameter specifies how the xdata series are interpolated, allowed values are "repeat" (missing values are copied from the previous one), "sparse" (missing values are filled with zeroes) and "interpolate" (missing values are interpolated from adjacent ones).
+By default (activity=None) it will return a dict representing the data for the currently selected ride. The keys have been selected to remain compatible with the names in the R API, the values are the same kind of objects returned by GC.series.
+
+The `join` parameter specifies how the xdata series are interpolated, allowed values are "repeat" (missing values are copied from the previous one), "sparse" (missing values are filled with zeroes) and "interpolate" (missing values are interpolated from adjacent ones).
+
+The `activity` parameter is the datetime of the specific activity requested, likely obtained from GC.activities().
+
+The `compareindex` parameter can be used to obtain data for a compare item when compare mode is enabled, valid compareindex starts from 0 and can reference any of the selected compare items, compatible with the arrays returned by GC.activityMetrics(compare=True) and GC.activityMeanmax(compare=True) functions.
 
 ```
 >>> ride = GC.activity()
@@ -472,7 +478,7 @@ By default (activity=None) it will return a dict representing the data for the c
 
 Depending upon the data you have available in the activity you may see more columns, for example pedal based power meters and muscle oxygen devices will return additional data.
 
-**GC.series(series, activity=None)**
+### GC.series(series, activity=None, compareindex=-1)
 
 If you only want to retrieve a specific data series from the activity. You will need to specify the series you want to retrieve, which can be one of:
 * SERIES_SECS SERIES_CAD SERIES_CADD SERIES_HR SERIES_HRD SERIES_KM
@@ -504,13 +510,13 @@ power
 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
 ```
 
-### GC.activityWbal(activity=None)
+### GC.activityWbal(activity=None, compareindex=-1)
 
 Because the W'bal data series is always calculated in 1 second intervals it is not returned with the activity data -- it would cause problems when data is recorded in 0.5 seconds from a track PM or 1.26s by an old Powertap.
 
 Instead, we return it a simple array of values, and when using compare mode is in a list in the same way as the other activity data.
 
-### GC.xdataNames(name="", activity=None)
+### GC.xdataNames(name="", activity=None, compareindex=-1)
 
 This allows to retrieve xdata series group names when name="" or the individual series when name identifies an xseries group, for example:
 
@@ -522,7 +528,7 @@ This allows to retrieve xdata series group names when name="" or the individual 
 ['R-R', 'R-R flag']
 ```
 
-### GC.xdataSeries(name, series, activity=None)
+### GC.xdataSeries(name, series, activity=None, compareindex=-1)
 
 This allows to retrieve xdata series specified by its group and series name on its own sampling interval, "secs" and "km" are used to retrieve the time and distance base, for example to retrieve R-R intervals from HRV data:
 
@@ -531,7 +537,7 @@ This allows to retrieve xdata series specified by its group and series name on i
 [0.406, 0.405, 0.407, ... , 0.436]
 ```
 
-### GC.xdata(name, series, join="repeat", activity=None)
+### GC.xdata(name, series, join="repeat", activity=None, compareindex=-1)
 
 This allows to retrieve xdata series specified by its group and series name on the same time base as the standard series, the join parameter specifies how the xdata series is interpolated, allowed values are "repeat" (missing values are copied from the previous one), "sparse" (missing values are filled with zeroes) and "interpolate" (missing values are interpolated from adjacent ones). For example to obtain the stroke type in second-by-second time base we can use:
 
