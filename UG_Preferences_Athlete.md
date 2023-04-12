@@ -59,7 +59,7 @@ _Note: As long as the background import is active, you cannot close the athlete 
 
 Both types of import rules do also exist with extension `- past <xxx> days` - this variant limits the number of activity files considered during the import phase to those which have been "LAST CHANGED" within the given time period. As date the last file change tracked by your operating system is used.
 
-Caveat: currently there is no option to auto-import only the files added to the directory from the last auto-import, and deleted activities in GoldenCheetah still present in the auto-import folder will be imported again if they fit the import window dates. Considering auto-imported files are automatically copied to athlete's import folder you could delete the files already imported for faster auto-import and to avoid re-importing deleted activities without loss of data.
+___New in v3.6___: Candidate files files for auto-import according the above rules are skipped if they are present in athlete's imports folder, since this indicates they were previously imported. The result is improved auto-import performance since parsing already imported files is avoided, and activities deleted are not re-created when the original file is not deleted from the auto-import folder. This verification is overridden by manual import and it works at the importable file level, .zip/.gz archives are expanded on auto-import.
  
 ## Backup
 
