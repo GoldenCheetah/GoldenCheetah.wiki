@@ -156,6 +156,7 @@ For the most part GoldenCheetah will just work. The majority of users will not e
 
 ### Startup or Crashing
 * [[Version 3.6 not starting on Windows 10]]
+* [[Developer cannot be verified on MacOS]]
 * [Possible Startup crashes due to incompatible versions of R or Python](Disable-R-Or-Python)
 * [3.2 Folder Structure Upgrade reports Errors - what to do now?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide)
 * [[GoldenCheetah crashes on exit or when saving files]]
