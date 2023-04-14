@@ -1957,7 +1957,7 @@ Computes the base 10 logarithm of v, returning the computed value or values if a
 
 ### lowerbound(vector, value) - since v3.6
 
-Returns the index of the first entry in ```vector``` that does not compare less than ```value```, analogous to std::lower_bound, it will return -1 if no value found. The vector should be sorted first.
+Returns the index of the first entry in ```vector``` that does not compare less than ```value```, analogous to std::lower_bound, it will return length(v) if no value found. The vector should be sorted first.
 
 ### lr(xvector, yvector) - since v3.6
 
