@@ -200,6 +200,7 @@ GC.result(data.mean())
 Note 
 * the script is formatted with no white space and the expression is terminated with a ```;```
 * Although the example only has one embedded python script you can embed multiple scripts if needed.
+* Python API to access GC data is documented in [Working with Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
