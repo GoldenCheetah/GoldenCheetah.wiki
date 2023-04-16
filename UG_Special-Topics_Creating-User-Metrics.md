@@ -197,7 +197,7 @@ GC.result(data.mean())
    }
 }
 ```
-Note 
+___Notes___
 * the script is formatted with no white space and the expression is terminated with a ```;```
 * Although the example only has one embedded python script you can embed multiple scripts if needed.
 * Python API to access GC data is documented in [Working with Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
