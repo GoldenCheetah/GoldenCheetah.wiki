@@ -16,7 +16,7 @@ They can also be executed from the filter box using `postprocess` and `autoproce
 
 These changes are subject to `Undo/Redo` in Editor until they are made permanent via `Save` or discarded via Revert to Saved Version or `Exit` without saving.
 
-Python fixes can be enabled to run automatically on import or save, like built in data processors. Be careful to use `getTag` to access metadata since `activityMetrics` is not available in this context.
+Python fixes can be enabled to run automatically on import or save, like built in data processors. In v3.6 be careful to use `getTag` to access metadata since `activityMetrics` doesn't work correctly in this context.
 
 ## Managing Existing Python Fixes
 
@@ -47,7 +47,9 @@ All of them return True or False to indicate success or failure.
 
 In v3.5 is not possible to manage metadata or metrics override in Python data processors, but this can be accomplished  [using filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter#setunset-functions).
 
-### Metadata and Metrics Override handling, similar to set/unset/isset in formulas (__New in v3.6__):
+### Metadata and Metrics Override handling
+
+__New in v3.6__, similar to set/unset/isset in formulas:
 
 * `GC.setTag(name, value[, activity])` to set metadata field or override metric `name` to `value` for `activity`, defaults to current activity when not present, value must be of type str.
 * `GC.delTag(name[, activity])` to delete metadata field or override metric `name` from `activity`, defaults to current activity when not present.
