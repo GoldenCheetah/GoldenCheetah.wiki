@@ -16,7 +16,7 @@ They can also be executed from the filter box using `postprocess` and `autoproce
 
 These changes are subject to `Undo/Redo` in Editor until they are made permanent via `Save` or discarded via Revert to Saved Version or `Exit` without saving.
 
-Python fixes can be enabled to run automatically on import or save, like built in data processors. In v3.6 be careful to use `getTag` to access metadata since `activityMetrics` doesn't work correctly in this context.
+Python fixes can be enabled to run automatically on import or save, like built in data processors. Be careful to use `getTag` to access metadata since `activityMetrics` doesn't work correctly in this context.
 
 ## Managing Existing Python Fixes
 
