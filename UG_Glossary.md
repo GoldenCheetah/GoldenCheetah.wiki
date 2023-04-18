@@ -22,7 +22,7 @@
 
 `P-max` : maximal power over one full rotation of the cranks.
 
-`BikeStress/TSS` : Training Stress Score®. A quantification of the training session that takes into account the duration and intensity of the training based on the power data. It's intended to estimate the training load and physiological stress created by that session (it's conceptually modeled after the heart rate-based training load, TRIMP).
+`BikeStress/TSS` : Training Stress Score®. A quantification of the training session that takes into account the duration and intensity of the training based on the power data. It's intended to estimate the training load and physiological stress created by that session (it's conceptually modeled after the heart rate-based training load, TRIMP). Applies only to Bike activities.
 
 `ATL/STS` : Acute Training Load/Short Term Stress. The dose of training that you accumulated over a short period of time, computed as an exponentially weighted moving average of the selected Training Load metric typically with 3 to 10 days time constant, 7 by default. It is claimed to relate to your fatigue.
 
@@ -41,13 +41,13 @@
 
 `IsoPower/NP` : Normalized Power. It's an estimate of the power an athlete could have maintained for the same physiological cost if power had been perfectly constant instead of highly variable. In general, it's not valid for shorter efforts; in these cases average power should be used instead.
 
-`xPower` : In practice, NP and xPower are largely the same, the only difference is xPower uses 25sec EWMA smoothing while TSS uses 30sec MA. Daniels EqP place much higher emphasis on upper intensity work. 
+`xPower` : In practice, NP and xPower are largely the same, the only difference is xPower uses 25sec EWMA smoothing while TSS uses 30sec MA. Daniels EqP place much higher emphasis on upper intensity work.
 
-`TISS` : Training Impact Scoring System. It's a metric to quantify the training strain or response, as opposed to the training load/stress (like TSS and TRIMP).
+`TISS` : Training Impact Scoring System. It's a metric to quantify the training strain or response, as opposed to the training load/stress (like TSS and TRIMP). Applies only to Bike activities.
 
 `Relative intensity` : This is how your xPower relates to your CP. When xPower = CP, the intensity is 1.
 
-`BikeScore` :  A quantification of the training session that takes into account the duration and intensity of the training (it's based on the power data and CP). Like TSS, it is intended to estimate the training load and physiological stress created by that session. For more info see [Dr Skiba's paper on BikeScore](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/user/bikescore.pdf)
+`BikeScore` :  A quantification of the training session that takes into account the duration and intensity of the training (it's based on the power data and CP). Like TSS, it is intended to estimate the training load and physiological stress created by that session. For more info see [Dr Skiba's paper on BikeScore](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/user/bikescore.pdf). Applies only to Bike activities.
 
 
  `SmO2` : the abbreviation for Muscle Oxygen Saturation, that is, the percentage of hemoglobin that is carrying oxygen within the muscle tissue. Essentially you’re looking at how your body, specifically your muscles, responds to exertion over time. It's measured by some devices like MOxy Muscle Oxygen Monitor and BXSinsight.
