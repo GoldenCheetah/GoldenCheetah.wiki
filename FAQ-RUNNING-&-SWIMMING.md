@@ -61,6 +61,10 @@ ___Update:___ In v3.6 multisport activities are automatically split in its compo
 TriScore metric is computed based on sport as: BikeScore for Cycling, GOVSS for Running and SwimScore for swimming, with a fallback to TRIMP Zonal Points. It depends on CP/CV so you need to have Power/Pace zones defined for the date for the activity: the From data for some of your zones should be anterior to the date of the activity: zero values when there is Power/Speed data are usually due to the lack of Power/Pace zones defined for the data of the activity.  
 TriScore also depends on the Power/Speed data channel: too high values are normally caused for spikes on Power/Speed data, see above how to fix this.
 
+### Are GoldenCheetah PMCs multisport?
+
+GC includes several PMCs by default, those based on TriScore/TRIMPs/SessionRPE are multisport unless you filter them by a specific sport, while Skiba (based on BikeScore) and Coggan (based on TSS/BikeStress) are Bike only. Additionally it is possible to build PMCs based on other metrics, including user defined ones.
+
 ### How can I choose pace units for running and swimming?
 
 Pace units for Running and Swimming can be defined independently of the metric/imperial setting, there is a checkbox in the corresponding Pace Zones tab to choose from min/km or min/mile for running and min/100m or min/100yd for swimming. Beware these settings are global to all your athletes: when you change them for one of your athletes they change for all of them.
