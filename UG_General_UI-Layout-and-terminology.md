@@ -41,6 +41,10 @@ _Note: The `Charts Bar` differs for each view of the `Scope Bar` and is configur
 
 If you want to add, delete `Charts` or reset the `Charts Bar` to the GoldenCheetah defaults, you find the details here: [Chart Bar: General handling](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling)
 
+### Cache Refresh Progress Bar
+
+This blue line appears just below the charts bar when a cache refresh is ongoing showing the operation progress, it disappears on completion. The cache is intended to speed-up charts pre-computing activity metrics and derived data. Usually the process is incremental when activities are added or their data or metadata changes, but there are cases s.t. modifying user defined metrics or upgrading versions which require a full re-computation, this process may take a while depending on the number of activities, user metrics and hardware configuration, so you will be cued when it is happening since performance can be degraded and charts summarizing information from long periods can change until completion, to minimize this impact update goes backward in time so the latest information is updated first. If GoldenCheetah is closed before completion the refresh will start a new on the next start.
+
 ### Side Bar 
 The `Side Bar` contains selections and lists that are most appropriate for what a user is currently doing. 
 
