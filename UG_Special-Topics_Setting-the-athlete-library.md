@@ -21,7 +21,7 @@ When pressing `Save` on the info popup after changing the `Athlete Library`, Gol
 
 __Note: The Athlete library you need to configure is the parent directory of you athlete folder, it should not include the athlete name displayed in About dialog.__
 
-Warning: to configure the Athlete library on a shared directory (s.t. DropBox) is not a recommended or supported configuration, please use Cloud Services (LocalStore, DropBox, etc.) instead if you have issues.
+Warning: to configure the Athlete library on a shared directory (s.t. DropBox, Google Drive, etc.) is not a recommended or supported configuration, please use Cloud Services (DropBox, LocalStore, etc.) instead if you have issues.
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
