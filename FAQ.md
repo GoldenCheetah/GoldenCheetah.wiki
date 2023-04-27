@@ -175,7 +175,7 @@ For the most part GoldenCheetah will just work. The majority of users will not e
 * [GoldenCheetah memory consumption and recommendations](https://github.com/GoldenCheetah/GoldenCheetah/wiki/GoldenCheetah-memory-consumption-and-recommendations)
 * [Poor performance after adding custom metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics#poor-performance-using-the-sample-function)
 * [Poor performance autoprocessing](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Poor-performance-autoprocessing)
-* [[Periodic force quit or wait notice on Linux]]
+* [Periodic force quit or wait notice on Linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Periodic--force-quit-or-wait-notice-on-Linux)
 
 ### Networking and Devices
 * [Network connectivity issues on Windows 10 for eg. Strava, Todays Plan](Windows-10-Connectivity-Issues)
