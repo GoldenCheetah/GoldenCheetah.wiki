@@ -1,4 +1,4 @@
-This has been reported to happen on some Linux systems , likely on [cache refresh](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology#cache-refresh-progress-bar), a workaround is to set the timeout for mutter either to 0 or to a higher value (default is 5000ms):
+This has been reported to happen on some Linux systems , likely on [cache refresh](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology#cache-refresh-progress-bar), if you are using the Gnome desktop environment a workaround is to set the timeout for mutter either to 0 or to a higher value (default is 5000ms):
 
 `$ gsettings set org.gnome.mutter check-alive-timeout 0`
 
