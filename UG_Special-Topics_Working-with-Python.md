@@ -56,7 +56,7 @@ Python chart is introduced with v3.5 of GoldenCheetah and it can be used in acti
 
 We build binaries using Python v3.x and they are only compatible with this release, we do not support embedded use of Python 2.7. __Since Python is embedded the runtime must match the versions supported by each release of GoldenCheetah, currently at least major and minor Python version (s.t. 3.6) must match the one reported in Help > About > Versions, if you are experiencing problems we recommend to install exactly the same version informed there__.
 
-If Python is not installed in (OS dependent) standard locations or present in PATH, the location needs to be configured in Preferences before to enable Python integration.
+If Python is not installed in (OS dependent) standard locations or present in PATH, the location needs to be configured in Preferences before to enable Python integration. Python venv/virtualenv are not supported.
 
 The path you need to configure Python in GoldenCheetah can be obtained running the Python interpreter and executing the following commands:
 ```python
