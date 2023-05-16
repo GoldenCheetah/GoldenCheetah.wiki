@@ -138,3 +138,7 @@ User charts, introduced in v3.6, allow to configure the y-axis including format 
 ### What happened with Reveal Controls in v3.6?
 
 Until v3.5 some charts had chart settings which revealed themselves when hovering the cursor at the top center, while practical for fast access to some options they interfered with other chart functions, so they were disabled in v3.6 and newer charts (Overview/User) don't include them.
+
+### How can I forecast my training plan load in PMC/Banister Charts?
+
+You can define and select a Date Range (Season or Phase) spanning future dates and events and use `Current selection` (instead of default `Current selection thru today`) in chart options, then add future workouts using Activity > Manual Entry including the values for the training load metric of choice. For Bike Workouts you can use the proposed BikeStress/BikeScore estimates by time or distance or, for better precision, the Workout Editor in Train view. For Run and Swim workouts you can use Laps Editor to enter time and distance details to estimate TriScore values.
