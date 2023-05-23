@@ -212,9 +212,9 @@ values {
 }
 ```
 
-The Activities legacy program, customized to your current preferred metrics, is a more complete example since it also includes interval selection using the `i` function and coloring using the `heat` function.
+The Intervals legacy program, customized to your current preferred metrics, is a more complete example since it also includes interval selection using the `i` function and coloring using the `heat` function.
 
-![Overview for Activities - Table Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Table_activities.png)
+![Overview for Activities - Table Intervals](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Table_activities.png)
 
 ```
 {
