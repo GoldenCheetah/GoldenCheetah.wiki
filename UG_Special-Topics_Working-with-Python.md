@@ -1065,6 +1065,57 @@ In addition to the metrics each row also contains the interval type and the inte
 
 ___New in v3.6___ GC.intervalType(type=1) return the localized interval type description to allow language independent filtering of intervals.
 
+The following example build a table for all the segments in the current date range including selected metrics ordered by name, then duration:
+
+```
+##
+## Python program will run on selection.
+##
+import plotly.graph_objects as go
+import pandas as pd
+import tempfile, pathlib
+
+# Metrics to be displayed as colums
+metric_list = ['name', 'Duration', 'Distance', 'Elevation_Gain', 'Average_Speed', 'Average_Power', 'VAM', 'date']
+
+# Segment list, if empty all are displayed
+interval_list = []
+
+# get season intervals as Pandas dataframe
+# SEGMENTS are required, but it could be
+# USER, EFFORTS, etc.
+df = pd.DataFrame(GC.seasonIntervals(type="SEGMENTS"))
+
+# filter selected metrics
+if metric_list:
+    df = df[metric_list]
+
+# filter selected intervals
+if interval_list:
+    df = df.loc[df['name'].isin(interval_list)]
+
+# sort by first 2 columns
+df = df.sort_values(metric_list[0:2])
+
+fig = go.Figure(data=[go.Table(
+    header=dict(values=list(df.columns),
+                fill_color='paleturquoise',
+                align='left'),
+    cells=dict(values=[df[m] for m in metric_list],
+               fill_color='lavender',
+               align='left'))
+])
+
+# Define temporary file
+temp_file = tempfile.NamedTemporaryFile(mode="w+t", prefix="GC_", suffix=".html", delete=False)
+
+# Write generated html to temporary file
+temp_file.write(fig.to_html())
+
+# Load the html page to GC browser
+GC.webpage(pathlib.Path(temp_file.name).as_uri())
+```
+
 ### GC.seasonMeasures(all=False, group="Body")
 
 To fetch daily measures for the currently selected date range, or all dates if all=True, this method returns a dict containing arrays for all the measures group fields and additionally the dates.
