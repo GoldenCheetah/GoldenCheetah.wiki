@@ -260,6 +260,48 @@ f {
 }
 ```
 
+In a similar way it is possible to tabulate selected metrics for specific intervals, which can be useful to compare performance across a segment in a date range, for example the following program will show date, duration, cadence, hr, power and speed for intervals named "My Test Segment":
+
+```
+{
+
+names { 
+    metricname(date,
+              Duration,
+              Average_Cadence,
+              Average_Heart_Rate,
+              Average_Power,
+              Average_Speed);
+}
+
+units { 
+    metricunit(date,
+              Duration,
+              Average_Cadence,
+              Average_Heart_Rate,
+              Average_Power,
+              Average_Speed);
+}
+
+values {
+    idx <- nonzero(sapply(intervalstrings(name), x="My Test Segment")); 
+    c(intervalstrings(date)[idx],
+      intervalstrings(Duration)[idx],
+      intervalstrings(Average_Cadence)[idx],
+      intervalstrings(Average_Heart_Rate)[idx],
+      intervalstrings(Average_Power)[idx],
+      intervalstrings(Average_Speed)[idx]);
+}
+
+f {
+    idx <- nonzero(sapply(intervalstrings(name), x="My Test Segment")); 
+    intervalstrings(filename)[idx];
+}
+}
+```
+
+In this case default order will be by date, it is possible to use multisort to change it, or just click on the column headers to reorder by that criterium.
+
 The language used for the programs above is documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions).
 
 
