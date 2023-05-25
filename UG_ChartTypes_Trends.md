@@ -300,7 +300,7 @@ f {
 }
 ```
 
-In this case default order will be by date, it is possible to use multisort to change it, or just click on the column headers to reorder by that criterium.
+In this case default order will be by date, it is possible to use argsort to change it, or just click on the column headers to reorder by that criterium.
 
 The language used for the programs above is documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions).
 
