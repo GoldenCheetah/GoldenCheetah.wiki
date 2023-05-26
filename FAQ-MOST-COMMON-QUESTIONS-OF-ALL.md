@@ -75,8 +75,7 @@ See [Weight Settings ](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Sp
 
 From v3.2 we publish binaries using QT5, from v3.3 we only publish binaries using QT5. You must use a QT5 based build on a high resolution display since it has builtin support for such devices. General advice regarding this can be found here: (http://doc.qt.io/qt-5/highdpi.html).
 
-**GoldenCheetah v3.5 has font scaling on Options/Preferences > Appearance**
-
+Font scaling can be set in Options/Preferences > Appearance and will show you the font as it will be rendered across GoldenCheetah. Also, new with Goldencheetah v3.6 there is a default font fallback scheme (to pick the most appropriate font on the basis of the fonts you have installed in your system. It will also automatically set a scaling factor for hidpi displays. This can be re-applied once installed by clicking on the Reset settings to default button that is at the bottom of the appearances configuration page.
 
 #### Windows
 When you start GoldenCheetah from the command line you need to pass a parameter to it to force text and graphics to be scaled to the higher resolution you have available. This means running:
