@@ -68,7 +68,7 @@ Different programs will use different hysteresis values to smooth the small chan
 altitude. In GC we use a hysteresis value of 3m.
 
 If this is of great concern you can adjust the hysteresis value in preferences under the
-general tab.
+general tab (minimum value is 0.1m), or create a user metric to fit your preferences.
 
 
 
