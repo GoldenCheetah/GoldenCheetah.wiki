@@ -361,22 +361,16 @@ For running activities containing Running Dynamics data, STEPLENGTH is available
 
 ### Example using Intervals
 
-Suppose you have test intervals named "My Test Segment" in this example, may be maximal efforts over the same route or submaximal efforts at a constant heart rate, and you want to plot average power (or speed) over time in a Trends chart:
+Suppose you have test intervals named "My Test Segment" in this example, may be maximal efforts over the same route or submaximal efforts at a constant heart rate, and you want to plot average power (or speed) over time in a Scatter chart for Trends view, the following code filters intervals in the selected date range and plot the data, with the ability to drill-down to the corresponding activity clicking a data point:
 
 ```
 {
     init {
         idx <- nonzero(sapply(intervalstrings(name), x="My Test Segment"));
     }
-
-    finalise {
-        # we just fetch metrics at the end
-        xx <- intervals(date)[idx];
-        yy <- intervals(Average_Power)[idx];
-    }
-
-    x { xx; }
-    y { yy; }
+    x { intervals(date)[idx]; }
+    y { intervals(Average_Speed)[idx]; }
+    f { intervalstrings(filename)[idx]; }
 }
 ```
 
