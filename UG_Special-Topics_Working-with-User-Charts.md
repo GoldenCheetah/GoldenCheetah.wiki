@@ -128,7 +128,7 @@ The following functions are supported:
 * ```x``` - returns the data series x values as a vector
 * ```y``` - returns the data series y values as a vector
 * ```z``` - returns the data series z values as a vector
-* ```f``` - returns the filenames for each point as a vector (for click-thru on a trends chart)
+* ```f``` - returns the filenames for each point as a vector (for click-thru on a scatter trends chart)
 
 ### Functions: x,y,z and f
 In order to retrieve, wrangle and prepare data for a series the user writes a small program. Like the user metrics program there are a number of functions available, and are all optional. If you do not provide an ```x``` or ```y``` function nothing will be plotted.
