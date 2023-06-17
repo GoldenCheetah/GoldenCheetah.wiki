@@ -83,6 +83,14 @@ As a result it is really comprised of three things;
 
 In this tutorial we are going to work through the language in that order.
 
+## Code Blocks
+
+Code blocks are a sequence of expressions ending in semicolons and enclosed in curly brackets, which are evaluated in order producing side effects (i.e. changing values of variables), and a value corresponding to the last expression in the sequence. For example the following block of code:
+```
+{ x<-x+2; x^2; }
+```
+increments the variable `x` by 2 (variables are automatically initialized to zero) and returns the new value of `x` squared.
+
 ## Conditional and Logical expressions
 
 You can control execution of code based upon a conditional expression. A conditional expression evaluates to zero or non-zero, where zero indicates ```False``` and non-zero indicates ```True```. Some examples;
