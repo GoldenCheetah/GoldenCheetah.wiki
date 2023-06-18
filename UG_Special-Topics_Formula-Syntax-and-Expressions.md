@@ -170,7 +170,7 @@ A code blocks is a sequence of expressions ending in semicolons and enclosed in 
 ```
 { x<-x+2; x^2; }
 ```
-increments the global variable `x` by 2 (global variables are automatically initialized to zero) and evaluates to the new value of `x` squared.
+increments the global variable `x` by 2 (global variables are automatically initialized to zero on first use) and evaluates to the new value of `x` squared.
 
 ### User functions
 
