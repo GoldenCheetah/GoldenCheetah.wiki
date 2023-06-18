@@ -166,11 +166,11 @@ if (xx >= 5) {
 
 ## Code Blocks
 
-A code blocks is a sequence of expressions ending in semicolons and enclosed in curly brackets, which are evaluated in order producing side effects (i.e. changing values of global variables), and generating a value corresponding to the last expression in the sequence. For example the following block of code:
+A code blocks is a sequence of expressions ending in semicolons and enclosed in curly brackets, which are evaluated in order producing side effects (i.e. changing values of variables), and generating a value corresponding to the last expression in the sequence. For example the following block of code:
 ```
 { x<-x+2; x^2; }
 ```
-increments the global variable `x` by 2 (global variables are automatically initialized to zero on first use) and evaluates to the new value of `x` squared.
+increments the variable `x` by 2 (variables are automatically initialized to zero on first use) and evaluates to the new value of `x` squared.
 
 ### User functions
 
