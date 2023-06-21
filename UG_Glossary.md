@@ -35,7 +35,7 @@
 `TRIMP`: Training Impulse. A method to quantify training load. It takes into consideration the intensity of exercise as calculated by the heart rate (HR) and the duration of exercise (Strava's Suffer Score is a modified TRIMP score)
 `TRIMP Points`: the original Morton/Banister with Green et al coefficient.
 `TRIMP(100) Points`: same as above but scaled so 1 hour at LTHR gives 100 points to "align" it with TSS/BikeScore.
-`TRIMP Zonal Points`: points are accumulated according to time in zone weighted by a zone coefficient, which is defined in HR Zones: https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones
+`TRIMP Zonal Points`: points are accumulated according to time in zone weighted by a zone coefficient, which is defined in [HR Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones).
 
 `QA` : Quadrant Analysis. It tells you how you created the watts, since the same quantinty of watts can be created by a different percentage of force and cadence. It helps to give you an understanding of the muscular and cardiovascular demands created by each ride. It can also help you determine if in training you are creating wattage in the same quadrants that you would in a race. If not, you can change the way you create the wattage so you’re training just as specifically as you race.  Quadrant 1 (upper right: high force and high cadence. Quadrant 2 (upper left): high force and low cadence. Quadrant 3 (lower left): low force and low cadence. Quadrant 4 (lower right): low force and high cadence.
 
