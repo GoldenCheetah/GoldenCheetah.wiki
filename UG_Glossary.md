@@ -18,7 +18,7 @@
 
 `Tau` : your rate of replenishing your W' stores.
 
-`Endurance index` : the ratio of W' to CP, the limiting time for an athlete to perform a power output that is twice CP according to the 2 parameter model. It was introduced as Endurance Parameter Ratio in Fukuba Y., Whipp B.J. (1996) The “Endurance Parameter Ratio” of the Power-Duration Curve and Race Variation Strategy for Distance Running. See also [Yoshiyuki Fukuba and Brian J. Whipp  - A metabolic limit on the ability to make up for lost time in endurance events](https://journals.physiology.org/doi/full/10.1152/jappl.1999.87.2.853).
+`Endurance index` : the ratio of W' to CP, in the 2 parameters model the limiting time for an athlete to perform a power output that is twice CP. It was introduced as Endurance Parameter Ratio in Fukuba Y., Whipp B.J. (1996) The “Endurance Parameter Ratio” of the Power-Duration Curve and Race Variation Strategy for Distance Running. See also [Yoshiyuki Fukuba and Brian J. Whipp  - A metabolic limit on the ability to make up for lost time in endurance events](https://journals.physiology.org/doi/full/10.1152/jappl.1999.87.2.853).
 
 `P-max` : maximal power over one full rotation of the cranks.
 
