@@ -41,6 +41,24 @@ We generate binary distributions for Windows, macOS and Linux on x64/amd64 archi
 * Latest Linux builds are generated on Ubuntu 18.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in most modern Linux distributions, and are currently being used on Ubuntu 18.04 or newer and derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivative, Gentoo, OpenSUSE and Fedora.
 
 
+### How do I install the binary distribution in my Operating System?
+
+**Windows installation notes:**
+1. Run the installer, but do not install to the same folder as an existing install
+1. install the vc++ redistributable
+1. reboot before running
+All 3 steps are required.
+
+**MacOS installation notes:**
+1. Open the DMG and drag-n-drop where you would like to install, likely Applications folder
+1. [Authorize GoldenCheetah to run](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
+1. Don't run directly from the DMG.
+
+**Linux installation notes:**
+1. Make it executable: `$ chmod a+x GoldenCheetah_v3.6-DEV_x64.AppImage`
+1. and run: `$ ./GoldenCheetah_v3.6-DEV_x64.AppImage`
+1. Don't use the version from your distro applications store, it is likely outdated or incomplete.
+
 
 ### Where can I get the source code?
 
