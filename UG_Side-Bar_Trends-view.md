@@ -105,9 +105,9 @@ The `Charts` section is new with 3.1. It provides a different way to access Metr
 
 ![SideBar - Charts](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar-Charts.jpg)
 
-The `Side Bar - Charts` functionality needs a special chart (Default - "Library") on the main view. If you display any other chart on the `Main View`, selection of a chart in the `Side Bar - Charts` has no effect.
+The `Side Bar - Charts` functionality needs a special chart (Default - "Library") on the main view. In tabbed mode, if you select any other chart on the `Main View`, selection of a chart in the `Side Bar - Charts` will change to the first "Library" chart provided there is at least one, and will do nothing otherwise. In v3.6 this applies at the perspective level: the current perspective needs to contain a "Library" chart to use the charts on the side bar.
 
-Here the configuration of the `Library` Chart:
+Here is the configuration of the `Library` Chart:
 
 ![SideBar - Library](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Sidebar-Chart-Library.jpg)
 
