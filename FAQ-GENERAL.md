@@ -41,7 +41,7 @@ We generate binary distributions for Windows, macOS and Linux on x64/amd64 archi
 * Latest Linux builds are generated on Ubuntu 18.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in most modern Linux distributions, and are currently being used on Ubuntu 18.04 or newer and derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivative, Gentoo, OpenSUSE and Fedora.
 
 
-### How do I install the binary distribution in my System?
+### How do I install the binary distribution on my system?
 
 **Windows installation notes:**
 1. Run the installer, but do not install to the same folder as an existing install
