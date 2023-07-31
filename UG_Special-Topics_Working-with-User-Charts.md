@@ -275,6 +275,8 @@ Plotting configured Bike CP as a data series by iterating over activities in the
 }
 ```
 
+Alternatively the [activities() function](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#activitiesfilter-expression-expression---since-v36) allows to apply an expression to a filtered list of activities. 
+
 ### Retrieving curve data
 
 Often you want to avoid recomputing the same data series as you plot, a good example is when plotting models and actuals and wanting to compute the residuals. In this case the ```curve(series, x|y|z|d|t)``` function is really handy. It will fetch the data from another curve to avoid having to calculate again.
