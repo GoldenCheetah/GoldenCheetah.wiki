@@ -43,7 +43,7 @@ The CSV file can be created as a text file or from a spreadsheet.
 
 For decimal numbers, use a period. e.g. `75.5`.
 
-* A table can be created using a spreadsheet program (e.g. libreoffice calc). The file must be saved as `.cvs`
+* A table can be created using a spreadsheet program (e.g. libreoffice calc). The file must be saved as `.csv`
 .
 * Here is an example of what a table might look like.
 * The first row is the name of the `CSV headers`.
@@ -55,6 +55,7 @@ For decimal numbers, use a period. e.g. `75.5`.
 | 2023-02-10T07:50:00Z |   2000       |  80     |    35     | 15     |Here the comment text contain commas itself, so it needs quotes|
 | 2023-02-19T09:07:32Z |   5400       |  130     | 60        |  25    |
 
+If you can write Python scripts CSV files can be generated from date obtained via web services using readily available Python modules with user/password authentication, s.t. https://pypi.org/project/garminconnect/ or https://pypi.org/project/myfitnesspal/, you can find an example in https://github.com/kaverna/Garmin_to_GoldenCheetah
 
 ## access measures data from formulas charts and APIs
 * [metric to the details screen](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#how-do-i-add-a-metric-to-the-details-screen-so-i-can-override-it-)
