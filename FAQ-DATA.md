@@ -226,10 +226,10 @@ From v3.6 metadata configuration is global for all athletes and metadata.xml is 
 
 Current default metadata configuration can be found in https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Resources/xml/metadata.xml
 
-Where is Zone configuration stored?
+### Where is Zone configuration stored?
 
 Zones configuration is stored as .zones text files under athlete's config folder, there are default (Bike) Power and HR zones plus sport specific ones if you configure them, s.t. hr.zones power.zones run-hr.zones run-pace.zones run-power.zones swim-hr.zones swim-pace.zones swim-power.zones
 
-Where are Measures stored?
+### Where are Measures stored?
 
 Measures configuration is stored in measures.ini file parallel to athletes folders, for each athlete and measures group there is a .json file storing data under athlete's config folder, s.t. bodymeasures.json, hrvmeasures.json 
