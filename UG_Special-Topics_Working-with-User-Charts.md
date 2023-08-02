@@ -160,7 +160,25 @@ For obvious reasons the ```x,y,z,d``` and ```t``` functions must all return vect
 
 The ```init``` function is always called, regardless of anything else. It is an opportunity to set variables and get ready. Typically it is used to set values to a starting point. It is called _before_ ```relevant```.
 
-The ```relevant``` function returns a zero or non-zero value to indicate if this data series is relevant to the plot. For example, if you are plotting power related data and the power series is not present in the activity you might return a zero value. This means that no further processing will take place (and make your plotting a little faster.
+The ```relevant``` function returns a zero or non-zero value to indicate if this data series is relevant to the plot. For example, if you are plotting power related data and the power series is not present in the activity you might return a zero value. This means that no further processing will take place (and make your plotting a little faster).<br>
+Here are a few examples of the data series:
+
+* T - Time
+* D - Distance
+* S - Speed
+* P - Power
+* H - Heartrate
+* C - Cadence
+* N - Torque
+* A - Altitude
+* G - GPS
+* L - Slope
+* W - Windspeed
+* E - Temperature
+* V - "Vector" aka Left/Right pedal data
+* O - "Moxy" SMO2/Haemoglobin
+* R - Garmin Running Dynamics
+
 
 In this example, smoothed power is being plotted, but only if POWER is present in the activity:
 ```
