@@ -74,6 +74,8 @@
 * [What do the letters mean in the data field?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#what-do-the-letters-mean-in-the-data-field)
 * [How can I set Metadata Fields based on conditions?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-can-i-set-metadata-fields-based-on-conditions)
 * [Where is Metadata configuration stored?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#where-is-metadata-configuration-stored)
+* [Where is Zone configuration stored?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#where-is-zone-configuration-stored)
+* [Where are Measures stored?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#where-are-measures-stored)
 
 ## UPLOADING AND DOWNLOADING
 
