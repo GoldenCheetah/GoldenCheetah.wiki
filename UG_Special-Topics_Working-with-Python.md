@@ -44,9 +44,9 @@ __[Charts](#charts)__
 
 ___New in v3.6:___ GoldenCheetah v3.6 builds include Python 3.7, with required and recommended modules pre-installed, to allow easier access to curated Python charts on CloudDB for non-technical users. To use it check `Enable Python`, leave `Python Home` empty in options and restart GC, save and restart GC. For advanced users, willing to install additional packages, a separate Python installation is recommended, as documented below.
 
-Python embedding is the most powerful and flexible way to extend GoldenCheetah, but that flexibility comes with a price; to use it you need to know or be willing to learn about Python. Even to use Python charts developed by others, the minimum is to be able to install Python, configure for embedding in GoldenCheetah and manage Python packages using the standard Python package manager (PIP) at the command line in OS. There are lots of freely available resources to educate yourself on these topics, please use them before asking for help.
+Python embedding is the most powerful and flexible way to extend GoldenCheetah, but that flexibility comes with a price; to use it you need to know or be willing to learn about Python. Even to use Python charts developed by others, the minimum is to be able to install Python, configure for embedding in GoldenCheetah and manage Python packages using the standard Python package manager (PIP) at the command line in your OS, some script debugging abilities may be necessary. There are lots of freely available resources to educate yourself on these topics, please use them.
 
-Simpler alternatives are available, s.t. in decreasing order of complexity and flexibility: R Charts, Metrics Trends Charts and User Data/Custom Metrics with formulas, and configurable standard charts.
+Simpler alternatives are available, s.t. in decreasing order of complexity and flexibility: R Charts, User Charts, Metrics Trends Charts and User Data/Custom Metrics with formulas, and configurable standard charts.
 
 ![python chart screenshot]( https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/plotlypythongc.PNG )
 
