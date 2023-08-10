@@ -1,6 +1,9 @@
 ## CHARTS
 
+### How can update the charts library on Trends Sidebar?
 
+New GoldenCheetah versions include new and updated charts for the chart library, you can update them using `Reset to Default` in the Charts Library Trends Sidebar hamburger menu. If you have added your own charts to the library you can preserve them using export before reset and import afterwards.
+This will solve issues s.t. the change of estimates names from v3.5 to v3.6 and languages changes, besides to incorporate the latest charts.
 
 ### I want to plot month -1,-2 and -3 how do I do that?
 
