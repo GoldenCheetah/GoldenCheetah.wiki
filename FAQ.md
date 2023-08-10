@@ -95,6 +95,7 @@
 
 ## CHARTS
 
+* [How can update the charts library on Trends Sidebar?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#how-can-update-the-charts-library-on-trends-sidebar)
 * [I want to plot month -1,-2 and -3 how do I do that?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#I-want-to-plot-month--1-2-and--3-how-do-I-do-that)
 * [How should I use Aerolab?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#How-should-I-use-Aerolab)
 * [My map doesn't show?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#My-map-doesnt-show)
