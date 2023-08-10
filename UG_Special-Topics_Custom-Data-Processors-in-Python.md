@@ -36,6 +36,8 @@ This is handy since it allows to preview the data, both standard and `XData`, ru
 
 To access activity data the Python script uses the [GC activity API](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python#activity), which in the context of a custom data processor is augmented with the ability to modify the objects returned by GC.series  and GC.xdataSeries by assignment to object[index], as shown in the example, since they implement [\_\_setitem__](https://docs.python.org/3/reference/datamodel.html#object.__setitem__).
 
+All standard series are created by default, but they are marked as not present when all values are zero, so you can make a standard series present just setting some item to non zero value. For example `GC.series(SERIES_WATTS)[0]=999` will make the power series present.
+
 Additionally the objects returned by `xdataSeries` support append and remove methods, and the Python-API was extended with the following methods available for custom data processors:
 
 * `GC.deleteActivitySample(index, activity)` to delete standard data rows
