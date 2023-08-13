@@ -155,7 +155,7 @@ The supported `<metric>` are e.g. `TSS`, and the similar ones.
 #### PERFORMANCE TESTS
 * tests() - returns the number of intervals in the activity that are marked as performance tests.
 
-#### DATE RANGE SELECTION
+#### DATE RANGE SELECTION - only trend view 
 * daterange(start)
 * daterange(stop)
 
@@ -170,6 +170,7 @@ This is NOT a regular expression, it is the same format of pattern used to match
 
 * Duration fields and values - always have to be provided in "seconds" in a query.
 * Date values can be entered as `“yyyy/mm/dd”` in comparisons and there are builtins for the date of the activity (`Date`) and current date (`Today`), see also [Working with Dates and Times](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#working-with-dates-and-times)
+* For filter a date range in `Activity view` can by `Activity_Date > "2022/08/01" && Activity_Date < "2022/09/01"`
 * Some technical fields (s.t. Start Date and Start Time) are also not supported - when you enter such a field with the `Column Chooser` you will get a `syntax error` e.g. "field not known" - You can use built in functions Date and Time instead.
 * Syntax errors - when a query is invalid, the query input field text color changes to "red". By clicking at any part of the query text with your mouse and waiting a short moment, an error text will appear, telling you why GoldenCheetah failed to parse your query. 
 
