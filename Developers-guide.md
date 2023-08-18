@@ -5,6 +5,7 @@
   * [[Strava Configuration]]
 * [[Guidelines for translators]]
 * [[Dev Howto - Ubuntu 17.10 and QtCreator (debug mode) setup]]
+* [[Docker container for Ubuntu development]]
 * [[Building Golden Cheetah for Windows]]
 * [[Building Golden Cheetah on Raspberry Pi]]
 
