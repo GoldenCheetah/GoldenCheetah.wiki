@@ -70,11 +70,9 @@ RUN sudo addgroup fuse && sudo adduser appuser fuse
 * Then, in the container, you can follow the steps to build the binary and the appimage. For example:
  ```
   cd $TRAVIS_BUILD_DIR
-
+  git pull
   ./travis/linux/before_script.sh
-
   ./travis/linux/script.sh
-
   ./travis/linux/after_success.sh
  ```
 # Next Steps
