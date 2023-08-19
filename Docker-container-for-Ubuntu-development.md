@@ -49,8 +49,8 @@ RUN cd $TRAVIS_BUILD_DIR && rm awscliv2.zip libftd2xx-x86_64-1.3.6.tgz sip-4.19.
 #For after_success.sh script
 RUN sudo addgroup fuse && sudo adduser appuser fuse
 
-#That can be useful if running in a limited memory host
-#RUN sed -i 's/-j4/-j1/' $TRAVIS_BUILD_DIR/travis/linux/script.sh
+#Adjust the number of parallel processes in make to the physical processors
+RUN sed -i "s/-j4/-j$(lscpu -p | egrep -v '^#' | sort -u -t, -k 2,4 | wc -l)/" $TRAVIS_BUILD_DIR/travis/linux/script.sh
 
 ```
 
