@@ -5,7 +5,7 @@ Menu Bar: Help
 
 * `What's This?`
 
-Context sensitive help, once this button is clicked the cursor changes to a pointer with a question mark and, in that state, clicking any element of the user interface will popup a short description of its function plus a link to the wiki entry with the full documentation. This function is also available using the question mark icon on the toolbar, and on dialog titles for Windows builds.
+Context sensitive help, once this button is clicked the cursor changes to a pointer with a question mark and, in that state, clicking any element of the user interface will popup a short description of its function plus a link to the wiki entry with the full documentation. This function is also available using the `Shift+F1` keyboard accelerator, the question mark icon on the toolbar, and on dialog titles for Windows builds.
 
 * `Help Overview` - directs you to the different Help Options available
 
