@@ -3,7 +3,7 @@ This provides URLs that you can call from Matlab, R et al to retrieve data. You 
 these URLs using a standard browser too.
 
 Data is made available for all athletes regardless of who GC is currently working with (i.e. which
-athlete you selected) based on the on-disk repository, so data modifications when an athlete is open will be available only after athlete close. Alternatively, you can start GoldenCheetah with the command line option --server
+athlete you selected) based on the on-disk repository, so data modifications when an athlete is open will be available only after athlete close when the activity cache is written to disk. Alternatively, you can start GoldenCheetah with the command line option --server
 and it will run as a service without a GUI.
 
 **SUPPORTED ENDPOINTS**
