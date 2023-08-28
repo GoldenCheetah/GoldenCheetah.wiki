@@ -101,7 +101,7 @@ GoldenCheetah ships with a number of fields defined in the config but with no sc
 If you wish to use them simply set the screen tab to the tab you would like it to be
 shown on. To remove a field set the field tab to blank.
 
-If you are already using v3.6 and want to reset metadata to incorporate new fields from a
+If you are already using v3.6 and want to reset metadata to incorporate new fields from a GC
 release, delete metadata.xml parallel to your athletes folders or better move it to the folder of
 your first athlete, before a GC restart. Moving metadata.xml to the folder of your first
 athlete will retain any existing metadata.
