@@ -93,7 +93,7 @@ Each of the fix tools opens a dialog that displays texts to explain what the fix
 
 ### How can I add/remove a field to edit on the details screen?
 
-The fields (metadata) that is editable can be configured in the preferences pane under
+The fields (metadata) that are editable can be configured in the preferences pane under
 the data fields tab. Where no screen is specified (its left blank) it will not be made
 available.
 
@@ -101,7 +101,12 @@ GoldenCheetah ships with a number of fields defined in the config but with no sc
 If you wish to use them simply set the screen tab to the tab you would like it to be
 shown on. To remove a field set the field tab to blank.
 
+If you are already using v3.6 and want to reset metadata to incorporate new fields,
+delete metadata.xml parallel to your athletes folders or better move it to the folder of
+your first athlete, before a GC restart. Moving metadata.xml to the folder of your first
+athlete will retain any existing metadata.
 
+ 
 
 ### What are 'special fields' ?
 
