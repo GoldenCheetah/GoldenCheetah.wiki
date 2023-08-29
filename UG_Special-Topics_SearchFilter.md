@@ -64,7 +64,7 @@ A simple query is structured: `<field_name> <operator> <value_or_string>`
 
 ### `<field_name>`
 
-GoldenCheetah uses a "semi"technical field name for the queries - which is basically the English metric or field name, where all `spaces` are substituted by `_` to get the `<field>` as one text string. Since it`s difficult to remember all the field names, and (for longer field names) to type the name correctly, you can "Drag&Drop" field name in the required format using the `Column Chooser` tool. (It's in the filter menu - next to `Manage Filter`).
+GoldenCheetah uses a "semi"technical field name for the queries - which is basically the English metric or field name, where all `spaces` are substituted by `_` to get the `<field>` as one text string. Since it iss difficult to remember all the field names, and (for longer field names) to type the name correctly, you can "Drag&Drop" field name in the required format using the `Column Chooser` tool. (It is in the filter menu - next to `Manage Filter`).
 
 _Note: The field has to be defined in Preferences > Data Fields with a non blank Screen Tab. Some technical fields, s.t. Start Date and Start Time, are not available this way and can be accessed via builtin functions s.t. Date and Time instead._
 
