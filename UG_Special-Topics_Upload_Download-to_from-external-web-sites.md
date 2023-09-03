@@ -63,6 +63,7 @@ After entering a proper CalID you need to authorize GoldenCheetah to access this
 ## Execution - Upload, Download and Sync
 
 Most of the execution (Upload or Download) functions are self-explanatory.
+
 **Note** that not all accounts support both upload and download, e.g. RidewithGPS is upload only.
 Placing the mouse over `Share->Upload—>` will list configured accounts with upload capability.
 Placing the mouse over `Share->Synchronise->` will list configured accounts with additional options. 
