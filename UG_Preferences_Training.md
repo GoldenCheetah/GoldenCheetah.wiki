@@ -3,6 +3,8 @@ Preferences: Training (Version 3.6)
 
 ## Train Devices
 
+![Training Devices](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesTrainingDevices.png)
+
 List defined Train Devices, available operations are:
 
 * `-` button to remove the selected device.
@@ -54,6 +56,8 @@ Rotational Inertia Field: Trainer inertia will be modelled if you provide a valu
 
 ## Preferences
 
+![Training Preferences](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesTrainingPreferences.png)
+
 Train View preferences include:
 
 `Workout and VideoSync Library` the folder where imported Workouts and VideoSyncs are stored.
@@ -74,6 +78,8 @@ Train View preferences include:
 
 ## Remote Controls
 
+![Training Remote Controls](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesTrainingRemotes.png)
+
 This tab allows to define mappings for the remote control supported commands.
 
 There are a couple of hardware devices in this category s.t. the "O-Synce ANT+ remote" and Garmin Edge Ant+ Remote (for this one you just need to hold any 2 buttons for a few seconds to start the pairing process every time you start the ant+ in train view).
@@ -81,6 +87,8 @@ There are a couple of hardware devices in this category s.t. the "O-Synce ANT+ r
 There is an Android App useful for phones with ANT+ support: https://github.com/dresco/ANTRemote
 
 ## Virtual Bicycle Specifications
+
+![Virtual Bike Specifications](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesTrainingVirtualBike.png)
 
 Allows to configure the parameters used in Train View simulation rides, for an explanation of the theoretical basis see [Exploiting the trainer capabilities to simulate the physics of a bicycle ride](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Simulate_the_physics_of_bicycle_ride)
 
