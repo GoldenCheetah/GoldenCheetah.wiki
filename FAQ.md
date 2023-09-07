@@ -187,3 +187,6 @@ For the most part GoldenCheetah will just work. The majority of users will not e
 * [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
 * [Powertap and Joule usb permissions on linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Powertap-and-Joule-usb-permissions-on-linux)
 * [[SSL problems in some Linux distributions]]
+
+### Files
+ * [Workouts cannot be saved](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Workout-cannot-be-saved)
