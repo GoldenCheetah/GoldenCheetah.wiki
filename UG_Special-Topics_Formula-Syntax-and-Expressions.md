@@ -2205,7 +2205,7 @@ Returns a value (or vector) for power and duration expressed as a powerindex. Wh
 
 ### print(expression)
 
-Outputs onto the console, helpful for debugging programs and seeing what the contents of vectors etc contain.
+Outputs onto the debugging log (in release builds goldencheetah.log, unless --debug command line parameter is used to redirect to the launching console/terminal). Helpful for debugging programs and seeing what the contents of vectors, etc. contain.
 
 ### quantile(vector, quantiles) - since v3.6
 
