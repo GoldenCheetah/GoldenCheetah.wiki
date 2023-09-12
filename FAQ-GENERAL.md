@@ -55,10 +55,11 @@ All 3 steps are required.
 1. Don't run directly from the DMG.
 
 **Linux installation notes:**
-1. Make it executable: `$ chmod a+x GoldenCheetah_v3.6-DEV_x64.AppImage`
-1. and run: `$ ./GoldenCheetah_v3.6-DEV_x64.AppImage`
+1. Make it executable: `$ chmod a+x GoldenCheetah_v3.6_x64.AppImage`
+1. and run: `$ ./GoldenCheetah_v3.6_x64.AppImage`
 1. Don't use the version from your distro applications store, it is likely outdated or incomplete.
 
+Note: you need libfuse2 in your system for the above method to work, otherwise you can self-extract to the current directory: `$ ./GoldenCheetah_v3.6_x64.AppImage --appimage-extract` and run from there: `$ squashfs-root/AppRun`
 
 ### Where can I get the source code?
 
