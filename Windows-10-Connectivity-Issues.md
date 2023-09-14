@@ -1,4 +1,4 @@
-Some Windows 10 users report network connectivity no longer works for services like Strava or Todays Plan withe errors like `Error retrieving access token, Socket operation timed out (4)`.
+Some Windows 10 users report network connectivity no longer works for services like Strava or Todays Plan withe errors like `Network Error` or `Error retrieving access token, Socket operation timed out (4)`.
 
 Steps that has been proved useful to solve this problem include:
 
