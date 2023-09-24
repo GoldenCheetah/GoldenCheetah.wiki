@@ -70,6 +70,7 @@ altitude. In GC we use a hysteresis value of 3m.
 If this is of great concern you can adjust the hysteresis value in preferences under the
 general tab (minimum value is 0.1m), or create a user metric to fit your preferences.
 
+Some head units can report 0 altitude for the first few samples which regrettably is a valid altitude and, if you start from a significantly higher altitude point, can inflate elevation gain. So you may need to review and fix your data.
 
 
 ### Why is a metric e.g. TSS or average power different in GoldenCheetah to Garmin Connect?
