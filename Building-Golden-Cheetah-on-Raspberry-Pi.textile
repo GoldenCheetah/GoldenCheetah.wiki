@@ -347,7 +347,7 @@ $ make
 *Notes*
 
 * I highly advise disabling the screen saver on your Raspberry Pi.
-* Troubles with ANT+ or BTLE> "ANT and BTLE Troubleshooting":https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE Troubleshooting
+* Troubles with ANT+ or BTLE> "ANT and BTLE Troubleshooting":https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting
 * To install Strava sync you need to create your own API keys and add to the gcconfig.pri file. See "Strava Sync for GC":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration.
 
 ----
