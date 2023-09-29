@@ -180,10 +180,10 @@ $ nano gcconfig.pri
     > Uncomment line: #DEFINES += GC_WANT_R
 ```
 
-Note comparing gcconfig.pri.in and gcconfig.pri using diff outputs the following:
+Note comparing gcconfig.pri and gcconfig.pri.in using diff outputs the following:
 
 ```
-$ diff gcconfig.pri.in gcconfig.pri
+$ diff gcconfig.pri gcconfig.pri.in
 9c9
 < CONFIG += release
 ---
