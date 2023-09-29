@@ -6,14 +6,14 @@ If you configure a swapfile you can get the code to compile and run on a Raspber
 
 There are cues in the walk-through where you need to take action to include ANT+ and Strava support.
 
-*Status of environments, OS, and GC version combinations that have been tried*
+*Status of environments, OS, and GC version combinations that have been tested*
 
 ```
-Success - Raspberry Pi 4B 2GB, Raspberry Pi OS Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
-Success - Raspberry Pi 4B 2GB, Raspberry Pi OS Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
-Success - Raspberry Pi 3B+ 1 GB, Raspberry Pi OS Buster, GC 3.5. (Run in console-mode, 16 MB GPU-ram and make -j1', pg memory), working with VLC-video also
-Success - Raspberry Pi 4B 8GB, Raspberry Pi OS Bullseye 64-bit, GC 3.6
-Success - Raspberry Pi CM4 8GB, Raspberry Pi OS Bullseye 32-bit, GC 3.6
+Raspberry Pi 4B 2GB, Raspberry Pi OS Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
+Raspberry Pi 4B 2GB, Raspberry Pi OS Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
+Raspberry Pi 3B+ 1 GB, Raspberry Pi OS Buster, GC 3.5. (Run in console-mode, 16 MB GPU-ram and make -j1', pg memory), working with VLC-video also
+Raspberry Pi 4B 8GB, Raspberry Pi OS Bullseye 64-bit, GC 3.6 - successfully tested with Wahoo Kickr (ANT+ and Bluetooth), Garmin cadence sensor (ANT+), Garmin HRM (ANT+) and Polar HRM (Bluetooth)
+Raspberry Pi CM4 8GB, Raspberry Pi OS Bullseye 32-bit, GC 3.6 (compilation only)
 ```
 
 *1. Update the Raspberry Pi's Software*
@@ -180,12 +180,6 @@ $ nano gcconfig.pri
     > Uncomment line: #DEFINES += GC_WANT_R
 ```
 
-*Important* - run this command:
-
-```
-$ sip -c src/Python/SIP src/Python/SIP/goldencheetah.sip
-```
-
 Note comparing gcconfig.pri.in and gcconfig.pri using diff outputs the following:
 
 ```
@@ -287,6 +281,7 @@ $ diff gcconfig.pri.in gcconfig.pri
 
 ```
 $ cd ~/projects/GoldenCheetah
+$ sip -c src/Python/SIP src/Python/SIP/goldencheetah.sip
 $ qmake -recursive  {if you see translation language and missing file errors, ignore them}
 $ make
 ```
@@ -300,7 +295,7 @@ $ cp src/RideDB_yacc.h src/RideDB.tab.h
 $ make
 ```
 
-Now just sit back and wait. Should take about 1.5 hours with a good heat sink on a 2 gig Rpi4
+Now just sit back and wait. Should take about 1.5 hours with a good heat sink on a Pi4 with 2GB RAM.
 When it is all done you will have a GoldenCheetah executable file in your projects/GoldenCheetah/src directory. You can copy it wherever you like, if you want to run it from the command line here just type:
 
 ```
@@ -351,14 +346,8 @@ $ make
 
 *Notes*
 
-* I highly advise disabling the screen saver on your Pi trainer.
-* Troubles with ANT+ or BTLE> "ANT and BTLE Troubleshooting":https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-
-Troubleshooting
-* Updated to include iCal (libical). Tested good
+* I highly advise disabling the screen saver on your Raspberry Pi.
+* Troubles with ANT+ or BTLE> "ANT and BTLE Troubleshooting":https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE Troubleshooting
+* To install Strava sync you need to create your own API keys and add to the gcconfig.pri file. See "Strava Sync for GC":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration.
 
 ----
-
-*Things left to do*
-
-* BlueTooth operation not verified (I only use ANT+ with Wahoo Kickr, Candence, HR)
-* To install Strava upload/download/sync you need to create your own API keys. See "Strava Sync for GC":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration.
