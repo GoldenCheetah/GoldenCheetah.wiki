@@ -2,7 +2,7 @@ Below are instructions to create a base install of GC on a clean install of Rasp
 
 Since this is a rather manual and prone error process, we have created a "Makefile":https://github.com/GoldenCheetah/GoldenCheetah/tree/master/util/rpi that captures all the steps described here (Raspbian Buster / GC 3.5.0 only). Use that if you are planning to run GC in your RPI.
 
-IMPORTANT NOTE: This Makefile only works for the current release version of GoldenCheetah V3.5.0. Additional instructions for compiling GoldenCheetah V3.6 RC2 on Raspbian Bullseye are also provided.
+IMPORTANT NOTE: This Makefile only works for the current release version of GoldenCheetah V3.5.0. Additional instructions for compiling GoldenCheetah V3.6 on Raspberry Pi OS Bullseye are also provided.
 
 If you configure a swapfile you can get the code to compile and run on a Raspberry Pi 3b+, but it is pretty slow and you are almost out of memory just starting the app. 
 
@@ -14,7 +14,8 @@ There are cues in the walk-through where you need to take action to include ANT+
 Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
 Success - Raspberry Pi 4B 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
 Success - Raspberry Pi 3B+ 1 GB, Raspbian Buster, GC 3.5. (Run in consol-mode, 16 MB GPU-ram and make -j1', pg memory), working with VLC-video also
-Compilation Success - Raspberry Pi 4B 8GB, Raspbian Bullseye, GC 3.6 RC2 (not yet run the executable in a graphical desktop)
+Success - Raspberry Pi 4B 8GB, Raspberry Pi OS Bullseye 64-bit, GC 3.6
+Success - Raspberry Pi CM4 8GB, Raspberry Pi OS Bullseye 32-bit, GC 3.6
 ```
 
 *1. Update the Raspberry Pi's Software*
@@ -39,8 +40,16 @@ Compilation Success - Raspberry Pi 4B 8GB, Raspbian Bullseye, GC 3.6 RC2 (not ye
 On Raspbian Bullseye:
 
 ```
-    $ sudo apt-get -y install cmake sip-dev libfontconfig1-dev libdbus-1-dev libfreetype6-dev libicu-dev libudev-dev libinput-dev libxkbcommon-dev libssl-dev libpng-dev libjpeg-dev libglib2.0-dev libraspberrypi-dev libgsl-dev libusb-1.0-0-dev libical-dev libvlc-dev libvlccore-dev bison flex
-    $ sudo apt-get -y install qtchooser qtcreator qtcreator-data qt5-qmake qtbase5-dev qtbase5-dev-tools libqt5svg5-dev libqt5serialport5-dev libqt5webkit5-dev libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev qtwebengine5-dev qtwebengine5-dev-tools
+$ sudo apt-get -y install build-essential cmake bison flex gperf automake libtool
+$ sudo apt-get -y install libglu1-mesa-dev libgles2-mesa-dev libgbm-dev libdrm-dev libgsl-dev libusb-dev libusb-1.0-0-dev libical-dev libvlc-dev libvlccore-dev
+$ sudo apt-get -y install libfontconfig1-dev libdbus-1-dev libfreetype6-dev libicu-dev icu-devtools libudev-dev libinput-dev libxkbcommon-dev libssl-dev libpng-dev libjpeg-dev libglib2.0-dev libsqlite3-dev libraspberrypi-dev
+$ sudo apt-get -y install libxtst-dev libpulse-dev libasound2-dev libxrandr-dev libxcb1-dev libxcb1 libxcb-xkb-dev libx11-xcb-dev libkml-dev
+$ sudo apt-get -y install qtbase5-dev qtbase5-dev-tools qt5-qmake qtcreator libqt5svg5-dev libqt5serialport5-dev libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev libqt5webkit5-dev qtbase5-private-dev
+$ sudo apt-get -y install qtchooser qtcreator qtcreator-data qt5-qmake libqt5svg5-dev libqt5serialport5-dev libqt5webkit5-dev libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev libqt5webchannel5-dev libqt5webchannel5 qtpositioning5-dev
+$ sudo apt-get -y install sip-dev r-base python3-pip bluez libbluetooth-dev libre2-dev libnss3-dev python2 nodejs
+$ sudo apt-get -y install libdrm-dev libxdamage-dev libxkbfile-dev libxml2-dev libxslt1-dev libminizip-dev libjsoncpp-dev liblcms2-dev libevent-dev libprotobuf-dev protobuf-compiler libwebp-dev libpoppler-cpp-dev ninja-build re2c libopus-dev libvpx-dev libxcb-dri3-dev libxcomposite-dev libharfbuzz-dev libsnappy-dev libxcursor-dev libxi-dev libavcodec-dev
+$ sudo apt-get -y install qml-module-qtquick-privatewidgets qml-module-qtquick2 qml-module-qtquick-xmllistmodel qml-module-qtquick-controls qml-module-qtquick-controls2 libqt5quick5 libqt5quickwidgets5 qml-module-qtwebkit libqt5quicktest5 libqt5quickwidgets5 qml-module-qtmultimedia qtdeclarative5-dev qtdeclarative5-dev-tools qtdeclarative5-private-dev
+
 ```
 
 *3. Add ANT+ stick support* {not necessary if you do not plan to use an ANT+ stick/devices}
