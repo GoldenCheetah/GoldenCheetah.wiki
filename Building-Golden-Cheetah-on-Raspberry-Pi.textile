@@ -44,13 +44,13 @@ $ sudo apt-get -y install qml-module-qtquick-privatewidgets qml-module-qtquick2 
 
 32-bit:
 ```
-wget https://ftdichip.com/wp-content/uploads/2022/07/libftd2xx-arm-v7-hf-1.4.27.tgz
-tar xf libftd2xx-arm-v7-hf-1.4.27.tgz
-mv release libftd2xx-arm-v7-hf-1.4.27
-cd libftd2xx-arm-v7-hf-1.4.27
-sudo cp build/libftd2xx.a build/libftd2xx.so.1.4.27 /usr/local/lib/.
-sudo ln -sf /usr/local/lib/libftd2xx.so.1.4.27 /usr/local/lib/libftd2xx.so
-sudo cp ftd2xx.h /usr/local/include/.
+$ wget https://ftdichip.com/wp-content/uploads/2022/07/libftd2xx-arm-v7-hf-1.4.27.tgz
+$ tar xf libftd2xx-arm-v7-hf-1.4.27.tgz
+$ mv release libftd2xx-arm-v7-hf-1.4.27
+$ cd libftd2xx-arm-v7-hf-1.4.27
+$ sudo cp build/libftd2xx.a build/libftd2xx.so.1.4.27 /usr/local/lib/.
+$ sudo ln -sf /usr/local/lib/libftd2xx.so.1.4.27 /usr/local/lib/libftd2xx.so
+$ sudo cp ftd2xx.h /usr/local/include/.
 ```
 
 On 64-bit change `arm-v7` to `arm-v8`.
@@ -58,12 +58,12 @@ On 64-bit change `arm-v7` to `arm-v8`.
 *2.2 SRMIO library* (if required)
 
 ```
-git clone https://github.com/rclasen/srmio
-cd srmio
-sh ./genautomake.sh
-./configure
-make
-sudo make install
+$ git clone https://github.com/rclasen/srmio
+$ cd srmio
+$ sh ./genautomake.sh
+$ ./configure
+$ make
+$ sudo make install
 ```
 
 *2.3 QT WebEngine*
@@ -73,14 +73,14 @@ Unfortunately Raspberry Pi OS does not include the QT5 WebEngine modules. Buildi
 This compile takes about a day on a Pi4/CM4 with 8GB RAM - the 4 parallel build jobs ensures that all cores are used. Even with 8GB RAM the build will fail when compiling at various points with 4 parallel build jobs due to running out of memory. When you hit this, simply run with `make -j1 NINJAJOBS=-j1`.
 
 ```
-wget https://download.qt.io/official_releases/qt/5.15/5.15.2/submodules/qtwebengine-everywhere-src-5.15.2.tar.xz
-tar xf qtwebengine-everywhere-src-5.15.2.tar.xz
-cd qtwebengine-everywhere-src-5.15.2
-mkdir build
-cd build
-qmake .. -- -no-webengine-geolocation
-make -j4 NINJAJOBS=-j4
-make install
+$ wget https://download.qt.io/official_releases/qt/5.15/5.15.2/submodules/qtwebengine-everywhere-src-5.15.2.tar.xz
+$ tar xf qtwebengine-everywhere-src-5.15.2.tar.xz
+$ cd qtwebengine-everywhere-src-5.15.2
+$ mkdir build
+$ cd build
+$ qmake .. -- -no-webengine-geolocation
+$ make -j4 NINJAJOBS=-j4
+$ make install
 ```
 
 *3. Add ANT+ stick support* {not necessary if you do not plan to use an ANT+ stick/devices}
@@ -104,7 +104,7 @@ Important note: if you want to sync with Strava, you will need to add custom lin
 Git should already be installed if not run:
 
 ```
-sudo apt-get install git
+$ sudo apt-get install git
 ```
 
 ```
@@ -118,43 +118,43 @@ $ cp qwtconfig.pri.in qwtconfig.pri
 $ cd ../src
 $ cp gcconfig.pri.in gcconfig.pri
 $ nano gcconfig.pri
-    > uncomment line (remove the leading '#' character): #CONFIG += release
-    > uncomment line: #GSL_INCLUDES = /usr/include
-    > uncomment line: #GSL_LIBS = -lgsl -lgslcblas -lm
-    > uncomment line: #QMAKE_LRELEASE = /usr/bin/lrelease
-    > uncomment line: #QMAKE_CXXFLAGS += -03
-    > uncomment line: #QMAKE_LEX  = flex
-    > uncomment line: #QMAKE_YACC = bison
-    > uncomment line: #QMAKE_MOVE = cp
-    > uncomment line: #KML_INSTALL = /usr/local
-    > change the value to: KML_INSTALL = /usr
-    > comment out the line (add a '#' character to the start of the line): QMAKE_CXXFLAGS_X86_64 = $$QMAKE_CFLAGS_X86_64
-    > uncomment line: #BOOST_INCLUDE = /usr/include
-    > uncomment line: #ICAL_INSTALL =
-    > change the value to: ICAL_INSTALL = /usr/lib
-    > uncomment line: #LIBUSB_INSTALL = /usr/local
-    > change the value to: LIBUSB_INSTALL = /usr/lib
-    > uncomment line: #LIBUSB_USE_V_1
-    > uncomment line: #LIBS += -lz
+    > Uncomment line (remove the leading '#' character): #CONFIG += release
+    > Uncomment line: #GSL_INCLUDES = /usr/include
+    > Uncomment line: #GSL_LIBS = -lgsl -lgslcblas -lm
+    > Uncomment line: #QMAKE_LRELEASE = /usr/bin/lrelease
+    > Uncomment line: #QMAKE_CXXFLAGS += -03
+    > Uncomment line: #QMAKE_LEX  = flex
+    > Uncomment line: #QMAKE_YACC = bison
+    > Uncomment line: #QMAKE_MOVE = cp
+    > Uncomment line: #KML_INSTALL = /usr/local
+    > Change the value to: KML_INSTALL = /usr
+    > Comment out the line (add a '#' character to the start of the line): QMAKE_CXXFLAGS_X86_64 = $$QMAKE_CFLAGS_X86_64
+    > Uncomment line: #BOOST_INCLUDE = /usr/include
+    > Uncomment line: #ICAL_INSTALL =
+    > Change the value to: ICAL_INSTALL = /usr/lib
+    > Uncomment line: #LIBUSB_INSTALL = /usr/local
+    > Change the value to: LIBUSB_INSTALL = /usr/lib
+    > Uncomment line: #LIBUSB_USE_V_1
+    > Uncomment line: #LIBS += -lz
 ```
 
 **Python support:**
 
 ```
-    > uncomment line #DEFINES += GC_WANT_PYTHON
-    > uncomment line #PYTHONINCLUDES += -I/usr/include/python3.6
-    > change the value of PYTHONINCLUDES to "-I/usr/include/python3.9"
-    > uncomment the line #PYTHONLIBS = -L/usr/lib/python3.6/config-3.6m_x86_64-linux-gnu -lpython3.6m
-    > (32-bit) change the value of PYTHONLIBS to "-L/usr/lib/python3.9/config-3.9-arm-linux-gnueabihf -lpython3.9"
-    > (64-bit) change the value of PYTHONLIBS to "-L/usr/lib/python3.9/config-3.9-aarch64-linux-gnu -lpython3.9"
+    > Uncomment line: #DEFINES += GC_WANT_PYTHON
+    > Uncomment line: #PYTHONINCLUDES += -I/usr/include/python3.6
+    > Change the value to: PYTHONINCLUDES = -I/usr/include/python3.9
+    > Uncomment the line: #PYTHONLIBS = -L/usr/lib/python3.6/config-3.6m_x86_64-linux-gnu -lpython3.6m
+    > (32-bit) Change the value to: PYTHONLIBS = -L/usr/lib/python3.9/config-3.9-arm-linux-gnueabihf -lpython3.9
+    > (64-bit) Change the value to: PYTHONLIBS = -L/usr/lib/python3.9/config-3.9-aarch64-linux-gnu -lpython3.9
 ```
 
 **FTDI D2XX support:**
 
 ```
-    > Add: D2XX = /usr/local
-    > Add: D2XX_INSTALL = /usr/local
-    > Add: D2XX_INCLUDE = /usr/local/include
+    > Add line: D2XX = /usr/local
+    > Add line: D2XX_INSTALL = /usr/local
+    > Add line: D2XX_INCLUDE = /usr/local/include
 ```
 
 **SRMIO support:**
@@ -167,23 +167,23 @@ $ nano gcconfig.pri
 **To enable VLC-video:**
 
 ```
-    > uncomment line #VLC_INSTALL
-    > change the value of the VLC_INSTALL = /usr
-    > uncomment line #VLC_LIBS = -lvlc
-    > comment out the line DEFINES += GC_VIDEO_NONE
-    > uncomment line #DEFINES += GC_VIDEO_VLC
+    > Uncomment line: #VLC_INSTALL
+    > Change the value to: VLC_INSTALL = /usr
+    > Uncomment line: #VLC_LIBS = -lvlc
+    > Comment out the line: DEFINES += GC_VIDEO_NONE
+    > Uncomment line: #DEFINES += GC_VIDEO_VLC
 ```
 
 **R support:**
 
 ```
-    > uncomment line #DEFINES += GC_WANT_R
+    > Uncomment line: #DEFINES += GC_WANT_R
 ```
 
 *Important* - run this command:
 
 ```
-sip -c src/Python/SIP src/Python/SIP/goldencheetah.sip
+$ sip -c src/Python/SIP src/Python/SIP/goldencheetah.sip
 ```
 
 Note comparing gcconfig.pri.in and gcconfig.pri using diff outputs the following:
@@ -286,18 +286,18 @@ $ diff gcconfig.pri.in gcconfig.pri
 *5. Compile GC*
 
 ```
-     $ cd ~/projects/GoldenCheetah
-     $ qmake -recursive  {if you see translation language and missing file errors, ignore them}
-     $ make
+$ cd ~/projects/GoldenCheetah
+$ qmake -recursive  {if you see translation language and missing file errors, ignore them}
+$ make
 ```
 
 On Raspberry Pi OS Bullseye and GC versions prior to v3.6 the build will fail reporting that it cannot find DataFilter.tab.h. To fix run the following commands:
 
 ```
-cp src/DataFilter_yacc.h src/DataFilter.tab.h
-cp src/JsonRideFile_yacc.h src/JsonRideFile.tab.h
-cp src/RideDB_yacc.h src/RideDB.tab.h
-make
+$ cp src/DataFilter_yacc.h src/DataFilter.tab.h
+$ cp src/JsonRideFile_yacc.h src/JsonRideFile.tab.h
+$ cp src/RideDB_yacc.h src/RideDB.tab.h
+$ make
 ```
 
 Now just sit back and wait. Should take about 1.5 hours with a good heat sink on a 2 gig Rpi4
