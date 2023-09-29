@@ -70,7 +70,7 @@ sudo make install
 
 *2.3 QT WebEngine*
 
-Unfortunately Raspberry Pi OS does not include the QT5 WebEngine modules. Building is very complicated and time consuming - the instructions provided below are based on [this article](https://www.tal.org/tutorials/building-qtwebengine). The dependencies should already have been install in the steps above.
+Unfortunately Raspberry Pi OS does not include the QT5 WebEngine modules. Building is very complicated and time consuming - the instructions provided below are based on "this article":https://www.tal.org/tutorials/building-qtwebengine. The dependencies should already have been install in the steps above.
 
 This compile takes about a day on a Pi4/CM4 with 8GB RAM - the 4 parallel build jobs ensures that all cores are used. Even with 8GB RAM the build will fail when compiling at various points with 4 parallel build jobs due to running out of memory. When you hit this, simply run with `make -j1 NINJAJOBS=-j1`.
 
