@@ -1,8 +1,6 @@
-Below are instructions to create a base install of GC on a clean install of Raspbian Buster and Bullseye using QT5. You can download the latest version of Raspbian from "Download Raspbian":https://www.raspberrypi.org/downloads/raspbian/. This walk-through assumes the user has successfully installed a fresh version of Raspbian Buster or Bullseye ("Installing OS images on Raspberry Pi":https://www.raspberrypi.org/documentation/installation/installing-images/README.md). 
+Below are instructions to create a base install of GC on a clean install of Raspberry Pi OS Buster and Bullseye using QT5. You can download the latest version of Raspberry Pi OS from the "Raspberry Pi Website":https://www.raspberrypi.com/software/. This walk-through assumes the user has successfully installed a fresh version of Raspberry Pi OS Bullseye ("Installing OS images on Raspberry Pi":https://www.raspberrypi.org/documentation/installation/installing-images/README.md). 
 
-Since this is a rather manual and prone error process, we have created a "Makefile":https://github.com/GoldenCheetah/GoldenCheetah/tree/master/util/rpi that captures all the steps described here (Raspbian Buster / GC 3.5.0 only). Use that if you are planning to run GC in your RPI.
-
-IMPORTANT NOTE: This Makefile only works for the current release version of GoldenCheetah V3.5.0. Additional instructions for compiling GoldenCheetah V3.6 on Raspberry Pi OS Bullseye are also provided.
+Since this is a rather time consuming and error prone process, we have created a "Makefile":https://github.com/GoldenCheetah/GoldenCheetah/tree/master/util/rpi that captures all the steps described here for building GoldenCheetah *v3.5 on Raspberry Pi OS Buster only*. *IMPORTANT NOTE*: This Makefile only works for GoldenCheetah V3.5. Instructions for compiling GoldenCheetah V3.6 on Raspberry Pi OS Bullseye are provided here.
 
 If you configure a swapfile you can get the code to compile and run on a Raspberry Pi 3b+, but it is pretty slow and you are almost out of memory just starting the app. 
 
@@ -11,9 +9,9 @@ There are cues in the walk-through where you need to take action to include ANT+
 *Status of environments, OS, and GC version combinations that have been tried*
 
 ```
-Success - Raspberry Pi 4.b 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
-Success - Raspberry Pi 4B 2GB, Raspbian Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
-Success - Raspberry Pi 3B+ 1 GB, Raspbian Buster, GC 3.5. (Run in consol-mode, 16 MB GPU-ram and make -j1', pg memory), working with VLC-video also
+Success - Raspberry Pi 4B 2GB, Raspberry Pi OS Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
+Success - Raspberry Pi 4B 2GB, Raspberry Pi OS Buster (2019-09-26) normal version (not full or lite), GC 3.5 RC2
+Success - Raspberry Pi 3B+ 1 GB, Raspberry Pi OS Buster, GC 3.5. (Run in console-mode, 16 MB GPU-ram and make -j1', pg memory), working with VLC-video also
 Success - Raspberry Pi 4B 8GB, Raspberry Pi OS Bullseye 64-bit, GC 3.6
 Success - Raspberry Pi CM4 8GB, Raspberry Pi OS Bullseye 32-bit, GC 3.6
 ```
@@ -21,14 +19,14 @@ Success - Raspberry Pi CM4 8GB, Raspberry Pi OS Bullseye 32-bit, GC 3.6
 *1. Update the Raspberry Pi's Software*
 
 ```
-     $ sudo apt update  {if you not run yet updated, it may fail saying library date is in future, just run it again}
-     $ sudo apt -yf full-upgrade
-     $ sudo apt-get -y --purge autoremove 
-     $ sudo apt-get autoclean
-     $ sudo reboot now
+$ sudo apt update  {if you not run yet updated, it may fail saying library date is in future, just run it again}
+$ sudo apt -yf full-upgrade
+$ sudo apt-get -y --purge autoremove 
+$ sudo apt-get autoclean
+$ sudo reboot now
 ```
 
-*2. Install QT5 and necessary libraries (Raspberry Pi OS Bullseye)*
+*2. Install QT5 and necessary libraries* (Raspberry Pi OS Bullseye)
 
 ```
 $ sudo apt-get -y install build-essential cmake bison flex gperf automake libtool
@@ -110,51 +108,82 @@ sudo apt-get install git
 ```
 
 ```
-     $ cd ~
-     $ mkdir projects
-     $ cd projects
-     $ git clone git://github.com/GoldenCheetah/GoldenCheetah.git --branch release_3.5.0
-     $ cd ~/projects/GoldenCheetah/qwt
-     $ cp qwtconfig.pri.in qwtconfig.pri
-     $ cd ~/projects/GoldenCheetah/src
-     $ cp gcconfig.pri.in gcconfig.pri
-     $ nano gcconfig.pri
-        > uncomment line #CONFIG += release
-        > uncomment line #QMAKE_LRELEASE = /usr/bin/lrelease
-        > uncomment line #QMAKE_CXXFLAGS += -03
-        > comment out the line QMAKE_CXXFLAGS_X86_64 = $$QMAKE_CFLAGS_X86_64 by added a '#' in front of it
-        > uncomment line #ICAL_INSTALL =
-        > change the value of the ICAL_INSTALL = (line above this one) to "ICAL_INSTALL = /usr/lib"
-        > uncomment line #LIBUSB_INSTALL = /usr/local
-        > change the value of the LIBUSB_INSTALL (line above this one) to “= /usr/lib” instead of “= /usr/local”
-        > uncomment line #LIBUSB_USE_V_1
-        > uncomment line #LIBS += -lz
+$ cd ~
+$ mkdir projects
+$ cd projects
+$ git clone git://github.com/GoldenCheetah/GoldenCheetah.git
+$ git switch v3.6
+$ cd ~/projects/GoldenCheetah/qwt
+$ cp qwtconfig.pri.in qwtconfig.pri
+$ cd ../src
+$ cp gcconfig.pri.in gcconfig.pri
+$ nano gcconfig.pri
+    > uncomment line (remove the leading '#' character): #CONFIG += release
+    > uncomment line: #GSL_INCLUDES = /usr/include
+    > uncomment line: #GSL_LIBS = -lgsl -lgslcblas -lm
+    > uncomment line: #QMAKE_LRELEASE = /usr/bin/lrelease
+    > uncomment line: #QMAKE_CXXFLAGS += -03
+    > uncomment line: #QMAKE_LEX  = flex
+    > uncomment line: #QMAKE_YACC = bison
+    > uncomment line: #QMAKE_MOVE = cp
+    > uncomment line: #KML_INSTALL = /usr/local
+    > change the value to: KML_INSTALL = /usr
+    > comment out the line (add a '#' character to the start of the line): QMAKE_CXXFLAGS_X86_64 = $$QMAKE_CFLAGS_X86_64
+    > uncomment line: #BOOST_INCLUDE = /usr/include
+    > uncomment line: #ICAL_INSTALL =
+    > change the value to: ICAL_INSTALL = /usr/lib
+    > uncomment line: #LIBUSB_INSTALL = /usr/local
+    > change the value to: LIBUSB_INSTALL = /usr/lib
+    > uncomment line: #LIBUSB_USE_V_1
+    > uncomment line: #LIBS += -lz
+```
+
+**Python support:**
+
+```
+    > uncomment line #DEFINES += GC_WANT_PYTHON
+    > uncomment line #PYTHONINCLUDES += -I/usr/include/python3.6
+    > change the value of PYTHONINCLUDES to "-I/usr/include/python3.9"
+    > uncomment the line #PYTHONLIBS = -L/usr/lib/python3.6/config-3.6m_x86_64-linux-gnu -lpython3.6m
+    > (32-bit) change the value of PYTHONLIBS to "-L/usr/lib/python3.9/config-3.9-arm-linux-gnueabihf -lpython3.9"
+    > (64-bit) change the value of PYTHONLIBS to "-L/usr/lib/python3.9/config-3.9-aarch64-linux-gnu -lpython3.9"
+```
+
+**FTDI D2XX support:**
+
+```
+    > Add: D2XX = /usr/local
+    > Add: D2XX_INSTALL = /usr/local
+    > Add: D2XX_INCLUDE = /usr/local/include
+```
+
+**SRMIO support:**
+
+```
+    > Uncomment line: #SRMIO_INSTALL =
+    > Change value to: SRMIO_INSTALL = /usr/local
 ```
 
 **To enable VLC-video:**
 
 ```
-        > uncomment line #VLC_INSTALL
-        > change the value of the VLC_INSTALL = /usr/bin
-        > uncomment line #VLC_INCLUDE
-        > change the value of the VLC_INCLUDE = /usr/include/vlc
-        > uncomment line #DEFINES += GC_VIDEO_VLC
-
+    > uncomment line #VLC_INSTALL
+    > change the value of the VLC_INSTALL = /usr
+    > uncomment line #VLC_LIBS = -lvlc
+    > comment out the line DEFINES += GC_VIDEO_NONE
+    > uncomment line #DEFINES += GC_VIDEO_VLC
 ```
 
-Additional steps to perform on Raspbian Bullseye:
+**R support:**
 
 ```
-        > uncomment line #GSL_INCLUDES = /usr/include
-        > uncomment line #GSL_LIBS = -lgsl -lgslcblas -lm
-        > uncomment line #GSL_LIBS = -lgsl -lgslcblas -lm
-        > uncomment line #DEFINES += GC_WANT_PYTHON
-        > uncomment line #PYTHONINCLUDES += -I/usr/include/python3.6
-        > change the value of PYTHONINCLUDES to "-I/usr/include/python3.9"
-        > uncomment the line #PYTHONLIBS = -L/usr/lib/python3.6/config-3.6m_x86_64-linux-gnu -lpython3.6m
-        > change the value of PYTHONLIBS to "-L/usr/lib/python3.9/config-3.9-aarch64-linux-gnu -lpython3.9"
-        > run this command:
-sip -c Python/SIP Python/SIP/goldencheetah.sip
+    > uncomment line #DEFINES += GC_WANT_R
+```
+
+*Important* - run this command:
+
+```
+sip -c src/Python/SIP src/Python/SIP/goldencheetah.sip
 ```
 
 Note comparing gcconfig.pri.in and gcconfig.pri using diff outputs the following:
@@ -162,49 +191,96 @@ Note comparing gcconfig.pri.in and gcconfig.pri using diff outputs the following
 ```
 $ diff gcconfig.pri.in gcconfig.pri
 9c9
-< #CONFIG += release
+< CONFIG += release
 ---
-> CONFIG += release
+> #CONFIG += release
 15,16c15,16
-< #GSL_INCLUDES = /usr/include
-< #GSL_LIBS = -lgsl -lgslcblas -lm
+< GSL_INCLUDES = /usr/include
+< GSL_LIBS = -lgsl -lgslcblas -lm
 ---
-> GSL_INCLUDES = /usr/include
-> GSL_LIBS = -lgsl -lgslcblas -lm
-35,37c35,38
-< #DEFINES += GC_WANT_PYTHON
-< #PYTHONINCLUDES = -I/usr/include/python3.6
-< #PYTHONLIBS = -L/usr/lib/python3.6/config-3.6m-x86_64-linux-gnu -lpython3.6m
+> #GSL_INCLUDES = /usr/include
+> #GSL_LIBS = -lgsl -lgslcblas -lm
+26c26
+< DEFINES += GC_WANT_R
 ---
-> DEFINES += GC_WANT_PYTHON
-> PYTHONINCLUDES = -I/usr/include/python3.9
-> #PYTHONLIBS = -L/usr/lib/python3.9/config-3.9m-x86_64-linux-gnu -lpython3.9m
-> PYTHONLIBS = -L/usr/lib/python3.9/config-3.9-aarch64-linux-gnu -lpython3.9
-67c68
-< #QMAKE_LRELEASE = /usr/bin/lrelease
+> #DEFINES += GC_WANT_R
+35,36c35,36
+< DEFINES += GC_WANT_PYTHON
+< PYTHONINCLUDES = -I/usr/include/python3.9
 ---
-> QMAKE_LRELEASE = /usr/bin/lrelease
-74c75
-< #QMAKE_CXXFLAGS += -O3
+> #DEFINES += GC_WANT_PYTHON
+> #PYTHONINCLUDES = -I/usr/include/python3.6
+38d37
+< PYTHONLIBS = -L/usr/lib/python3.9/config-3.9-arm-linux-gnueabihf -lpython3.9
+68c67
+< QMAKE_LRELEASE = /usr/bin/lrelease
 ---
-> QMAKE_CXXFLAGS += -O3
-140c141,142
-< # ICAL_INSTALL = /usr/local/libical
+> #QMAKE_LRELEASE = /usr/bin/lrelease
+75c74
+< QMAKE_CXXFLAGS += -O3
 ---
-> #ICAL_INSTALL = /usr/local/libical
-> ICAL_INSTALL = /usr/lib
-170a173
-> LIBUSB_INSTALL = /usr/lib
-173c176
-< #LIBUSB_USE_V_1 = true # don't use on Windows
+> #QMAKE_CXXFLAGS += -O3
+79,80c78,79
+< QMAKE_LEX  = flex
+< QMAKE_YACC = bison
 ---
-> LIBUSB_USE_V_1 = true # don't use on Windows
-221,222c224,225
-< #LIBZ_INCLUDE =
-< #LIBZ_LIBS    = -lz
+> #QMAKE_LEX  = flex
+> #QMAKE_YACC = bison
+82c81
+< QMAKE_MOVE = cp
 ---
-> LIBZ_INCLUDE = /usr/include
-> LIBZ_LIBS    = -lz
+> #QMAKE_MOVE = cp
+101c100
+< SRMIO_INSTALL = /usr/local
+---
+> #SRMIO_INSTALL =
+110,111d108
+< D2XX = /usr/local
+< D2XX_INSTALL = /usr/local
+116d112
+< D2XX_INCLUDE = /usr/local/include
+127c123
+< KML_INSTALL = /usr
+---
+> #KML_INSTALL = /usr/local
+133c129
+< BOOST_INCLUDE = /usr/include
+---
+> #BOOST_INCLUDE = /usr/include
+149c145
+< ICAL_INSTALL = /usr/lib
+---
+> #ICAL_INSTALL =
+174d169
+< LIBUSB_INSTALL = /usr/lib
+177c172
+< LIBUSB_USE_V_1 = true # don't use on Windows
+---
+> #LIBUSB_USE_V_1 = true # don't use on Windows
+189d183
+< VLC_INSTALL = /usr
+195c189
+< VLC_LIBS    = -lvlc
+---
+> # VLC_LIBS    = -lvlc
+226,227c220,221
+< LIBZ_INCLUDE = /usr/include
+< LIBZ_LIBS    = -lz
+---
+> #LIBZ_INCLUDE =
+> #LIBZ_LIBS    = -lz
+268c262
+< #DEFINES += GC_VIDEO_NONE             # dont add any video playback support
+---
+> DEFINES += GC_VIDEO_NONE             # dont add any video playback support
+271c265
+< DEFINES += GC_VIDEO_VLC             # use VideoLan library needs VLC_INSTALL defined above
+---
+> #DEFINES += GC_VIDEO_VLC             # use VideoLan library needs VLC_INSTALL defined above
+281,283d274
+<
+< DEFINES += GC_STRAVA_CLIENT_ID=\\\"xxxx\\\"
+< DEFINES += GC_STRAVA_CLIENT_SECRET=\\\"xxxxxxxxxxxxxxxxxx\\\"
 ```
 
 *5. Compile GC*
@@ -215,7 +291,7 @@ $ diff gcconfig.pri.in gcconfig.pri
      $ make
 ```
 
-On Raspbian Bullseye the build will fail reporting that it cannot find DataFilter.tab.h. To fix run the following commands:
+On Raspberry Pi OS Bullseye and GC versions prior to v3.6 the build will fail reporting that it cannot find DataFilter.tab.h. To fix run the following commands:
 
 ```
 cp src/DataFilter_yacc.h src/DataFilter.tab.h
@@ -228,7 +304,7 @@ Now just sit back and wait. Should take about 1.5 hours with a good heat sink on
 When it is all done you will have a GoldenCheetah executable file in your projects/GoldenCheetah/src directory. You can copy it wherever you like, if you want to run it from the command line here just type:
 
 ```
-     $ ~/projects/GoldenCheetah/src/GoldenCheetah
+$ ~/projects/GoldenCheetah/src/GoldenCheetah
 ```
 
 ----
@@ -236,23 +312,23 @@ When it is all done you will have a GoldenCheetah executable file in your projec
 *Make a Raspbian desktop icon* {optional}
 
 ```
-     $ cd ~/Desktop
-     $ nano GoldenCheetah.desktop
+$ cd ~/Desktop
+$ nano GoldenCheetah.desktop
 ```
 
 Add (copy/paste) the following nine lines to the file. Then exit and save the file.
 
 ```
-    [Desktop Entry]
-    Name=GoldenCheetah
-    Comment=Built for suffering
-    Icon=/usr/share/pixmaps/openbox.xpm
-    Exec=/home/pi/projects/GoldenCheetah/src/GoldenCheetah
-    Type=Application
-    Encoding=UTF-8
-    Terminal=false
-    StartUpNotify=true
-    Categories=None;
+[Desktop Entry]
+Name=GoldenCheetah
+Comment=Built for suffering
+Icon=/usr/share/pixmaps/openbox.xpm
+Exec=/home/pi/projects/GoldenCheetah/src/GoldenCheetah
+Type=Application
+Encoding=UTF-8
+Terminal=false
+StartUpNotify=true
+Categories=None;
 ```
 
 Every time you use the desktop icon it will ask if you want to execute it. Select execute. You can disable this in Raspbian config files, but that is beyond the scope of this document.
@@ -264,10 +340,11 @@ Every time you use the desktop icon it will ask if you want to execute it. Selec
 Before you compile, make sure you update the software/libraries on the Pi. You can do this by re-performing step 1 from the instructions above. Then:
 
 ```
-     $ cd ~/projects/GoldenCheetah
-     $ git pull
-     $ qmake -recursive
-     $ make 
+$ cd ~/projects/GoldenCheetah
+$ git pull
+$ make clean
+$ qmake -recursive
+$ make 
 ```
 
 ----
