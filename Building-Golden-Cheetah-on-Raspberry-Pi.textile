@@ -28,16 +28,7 @@ Success - Raspberry Pi CM4 8GB, Raspberry Pi OS Bullseye 32-bit, GC 3.6
      $ sudo reboot now
 ```
 
-*2. Install QT5 and necessary libraries*
-
-```
-     $ sudo apt-get install qt5-default qtcreator libqt5svg5-dev libqt5serialport5-dev 
-     $ sudo apt-get install libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev
-     $ sudo apt-get install libqt5webkit5-dev libusb-1.0-0-dev libical-dev libvlc-dev 
-     $ sudo apt-get install libvlccore-dev bison flex
-```
-
-On Raspbian Bullseye:
+*2. Install QT5 and necessary libraries (Raspberry Pi OS Bullseye)*
 
 ```
 $ sudo apt-get -y install build-essential cmake bison flex gperf automake libtool
@@ -49,7 +40,48 @@ $ sudo apt-get -y install qtchooser qtcreator qtcreator-data qt5-qmake libqt5svg
 $ sudo apt-get -y install sip-dev r-base python3-pip bluez libbluetooth-dev libre2-dev libnss3-dev python2 nodejs
 $ sudo apt-get -y install libdrm-dev libxdamage-dev libxkbfile-dev libxml2-dev libxslt1-dev libminizip-dev libjsoncpp-dev liblcms2-dev libevent-dev libprotobuf-dev protobuf-compiler libwebp-dev libpoppler-cpp-dev ninja-build re2c libopus-dev libvpx-dev libxcb-dri3-dev libxcomposite-dev libharfbuzz-dev libsnappy-dev libxcursor-dev libxi-dev libavcodec-dev
 $ sudo apt-get -y install qml-module-qtquick-privatewidgets qml-module-qtquick2 qml-module-qtquick-xmllistmodel qml-module-qtquick-controls qml-module-qtquick-controls2 libqt5quick5 libqt5quickwidgets5 qml-module-qtwebkit libqt5quicktest5 libqt5quickwidgets5 qml-module-qtmultimedia qtdeclarative5-dev qtdeclarative5-dev-tools qtdeclarative5-private-dev
+```
 
+*2.1 FTDI D2XX library* (if required)
+
+32-bit:
+```
+wget https://ftdichip.com/wp-content/uploads/2022/07/libftd2xx-arm-v7-hf-1.4.27.tgz
+tar xf libftd2xx-arm-v7-hf-1.4.27.tgz
+mv release libftd2xx-arm-v7-hf-1.4.27
+cd libftd2xx-arm-v7-hf-1.4.27
+sudo cp build/libftd2xx.a build/libftd2xx.so.1.4.27 /usr/local/lib/.
+sudo ln -sf /usr/local/lib/libftd2xx.so.1.4.27 /usr/local/lib/libftd2xx.so
+sudo cp ftd2xx.h /usr/local/include/.
+```
+On 64-bit change `arm-v7` to `arm-v8`.
+
+*2.2 SRMIO library* (if required)
+
+```
+git clone https://github.com/rclasen/srmio
+cd srmio
+sh ./genautomake.sh
+./configure
+make
+sudo make install
+```
+
+*2.3 QT WebEngine*
+
+Unfortunately Raspberry Pi OS does not include the QT5 WebEngine modules. Building is very complicated and time consuming - the instructions provided below are based on [this article](https://www.tal.org/tutorials/building-qtwebengine). The dependencies should already have been install in the steps above.
+
+This compile takes about a day on a Pi4/CM4 with 8GB RAM - the 4 parallel build jobs ensures that all cores are used. Even with 8GB RAM the build will fail when compiling at various points with 4 parallel build jobs due to running out of memory. When you hit this, simply run with `make -j1 NINJAJOBS=-j1`.
+
+```
+wget https://download.qt.io/official_releases/qt/5.15/5.15.2/submodules/qtwebengine-everywhere-src-5.15.2.tar.xz
+tar xf qtwebengine-everywhere-src-5.15.2.tar.xz
+cd qtwebengine-everywhere-src-5.15.2
+mkdir build
+cd build
+qmake .. -- -no-webengine-geolocation
+make -j4 NINJAJOBS=-j4
+make install
 ```
 
 *3. Add ANT+ stick support* {not necessary if you do not plan to use an ANT+ stick/devices}
