@@ -54,6 +54,7 @@ sudo cp build/libftd2xx.a build/libftd2xx.so.1.4.27 /usr/local/lib/.
 sudo ln -sf /usr/local/lib/libftd2xx.so.1.4.27 /usr/local/lib/libftd2xx.so
 sudo cp ftd2xx.h /usr/local/include/.
 ```
+
 On 64-bit change `arm-v7` to `arm-v8`.
 
 *2.2 SRMIO library* (if required)
