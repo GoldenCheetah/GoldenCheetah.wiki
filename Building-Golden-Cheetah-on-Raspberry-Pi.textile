@@ -2,7 +2,7 @@ Below are instructions to create a base install of GC on a clean install of Rasp
 
 Since this is a rather time consuming and error prone process, we have created a "Makefile":https://github.com/GoldenCheetah/GoldenCheetah/tree/master/util/rpi that captures all the steps described here for building GoldenCheetah *v3.5 on Raspberry Pi OS Buster only*. *IMPORTANT NOTE*: This Makefile only works for GoldenCheetah V3.5. Instructions for compiling GoldenCheetah V3.6 on Raspberry Pi OS Bullseye are provided here.
 
-If you configure a swapfile you can get the code to compile and run on a Raspberry Pi 3b+, but it is pretty slow and you are almost out of memory just starting the app. 
+If you configure a swapfile you can get the code to compile and run on a Raspberry Pi 3B+, but it is pretty slow and you are almost out of memory just starting the app. 
 
 There are cues in the walk-through where you need to take action to include ANT+ and Strava support.
 
@@ -20,10 +20,9 @@ Raspberry Pi CM4 8GB, Raspberry Pi OS Bullseye 32-bit, GC 3.6 (compilation only)
 
 ```
 $ sudo apt update  {if you not run yet updated, it may fail saying library date is in future, just run it again}
-$ sudo apt -yf full-upgrade
-$ sudo apt-get -y --purge autoremove 
-$ sudo apt-get autoclean
-$ sudo reboot now
+$ sudo apt -y full-upgrade --autoremove
+$ sudo apt -y autoclean
+$ sudo reboot
 ```
 
 *2. Install QT5 and necessary libraries* (Raspberry Pi OS Bullseye)
@@ -33,8 +32,7 @@ $ sudo apt-get -y install build-essential cmake bison flex gperf automake libtoo
 $ sudo apt-get -y install libglu1-mesa-dev libgles2-mesa-dev libgbm-dev libdrm-dev libgsl-dev libusb-dev libusb-1.0-0-dev libical-dev libvlc-dev libvlccore-dev
 $ sudo apt-get -y install libfontconfig1-dev libdbus-1-dev libfreetype6-dev libicu-dev icu-devtools libudev-dev libinput-dev libxkbcommon-dev libssl-dev libpng-dev libjpeg-dev libglib2.0-dev libsqlite3-dev libraspberrypi-dev
 $ sudo apt-get -y install libxtst-dev libpulse-dev libasound2-dev libxrandr-dev libxcb1-dev libxcb1 libxcb-xkb-dev libx11-xcb-dev libkml-dev
-$ sudo apt-get -y install qtbase5-dev qtbase5-dev-tools qt5-qmake qtcreator libqt5svg5-dev libqt5serialport5-dev libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev libqt5webkit5-dev qtbase5-private-dev
-$ sudo apt-get -y install qtchooser qtcreator qtcreator-data qt5-qmake libqt5svg5-dev libqt5serialport5-dev libqt5webkit5-dev libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev libqt5webchannel5-dev libqt5webchannel5 qtpositioning5-dev
+$ sudo apt-get -y install qtbase5-dev qtbase5-dev-tools qt5-qmake qtchooser qtcreator qtcreator-data libqt5svg5-dev libqt5serialport5-dev libqt5charts5-dev qtmultimedia5-dev qtconnectivity5-dev libqt5webkit5-dev qtbase5-private-dev libqt5webchannel5-dev libqt5webchannel5 qtpositioning5-dev
 $ sudo apt-get -y install sip-dev r-base python3-pip bluez libbluetooth-dev libre2-dev libnss3-dev python2 nodejs
 $ sudo apt-get -y install libdrm-dev libxdamage-dev libxkbfile-dev libxml2-dev libxslt1-dev libminizip-dev libjsoncpp-dev liblcms2-dev libevent-dev libprotobuf-dev protobuf-compiler libwebp-dev libpoppler-cpp-dev ninja-build re2c libopus-dev libvpx-dev libxcb-dri3-dev libxcomposite-dev libharfbuzz-dev libsnappy-dev libxcursor-dev libxi-dev libavcodec-dev
 $ sudo apt-get -y install qml-module-qtquick-privatewidgets qml-module-qtquick2 qml-module-qtquick-xmllistmodel qml-module-qtquick-controls qml-module-qtquick-controls2 libqt5quick5 libqt5quickwidgets5 qml-module-qtwebkit libqt5quicktest5 libqt5quickwidgets5 qml-module-qtmultimedia qtdeclarative5-dev qtdeclarative5-dev-tools qtdeclarative5-private-dev
@@ -53,7 +51,7 @@ $ sudo ln -sf /usr/local/lib/libftd2xx.so.1.4.27 /usr/local/lib/libftd2xx.so
 $ sudo cp ftd2xx.h /usr/local/include/.
 ```
 
-On 64-bit change `arm-v7` to `arm-v8`.
+On 64-bit change `arm-v7-hf` to `arm-v8`.
 
 *2.2 SRMIO library* (if required)
 
@@ -112,8 +110,9 @@ $ cd ~
 $ mkdir projects
 $ cd projects
 $ git clone git://github.com/GoldenCheetah/GoldenCheetah.git
-$ git switch v3.6
-$ cd ~/projects/GoldenCheetah/qwt
+$ cd GoldenCheetah
+$ git switch --detach v3.6
+$ cd qwt
 $ cp qwtconfig.pri.in qwtconfig.pri
 $ cd ../src
 $ cp gcconfig.pri.in gcconfig.pri
