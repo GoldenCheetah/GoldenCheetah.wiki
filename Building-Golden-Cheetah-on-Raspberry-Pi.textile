@@ -299,6 +299,14 @@ When it is all done you will have a GoldenCheetah executable file in your projec
 $ ~/projects/GoldenCheetah/src/GoldenCheetah
 ```
 
+Install it in /usr/local:
+
+```
+sudo cp ~/projects/GoldenCheetah/src/GoldenCheetah /usr/local/bin
+sudo mkdir -p /usr/local/share/images
+sudo wget http://www.goldencheetah.org/img/logo.png -O /usr/local/share/images/GoldenCheetah.png
+```
+
 ----
 
 *Make a Raspbian desktop icon* {optional}
@@ -314,8 +322,8 @@ Add (copy/paste) the following nine lines to the file. Then exit and save the fi
 [Desktop Entry]
 Name=GoldenCheetah
 Comment=Built for suffering
-Icon=/usr/share/pixmaps/openbox.xpm
-Exec=/home/pi/projects/GoldenCheetah/src/GoldenCheetah
+Icon=/usr/local/share/images/GoldenCheetah.png
+Exec=/usr/local/bin/GoldenCheetah
 Type=Application
 Encoding=UTF-8
 Terminal=false
