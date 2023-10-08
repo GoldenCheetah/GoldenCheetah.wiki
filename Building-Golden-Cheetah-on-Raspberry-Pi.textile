@@ -43,8 +43,7 @@ $ sudo apt-get -y install qml-module-qtquick-privatewidgets qml-module-qtquick2 
 32-bit:
 ```
 $ wget https://ftdichip.com/wp-content/uploads/2022/07/libftd2xx-arm-v7-hf-1.4.27.tgz
-$ tar xf libftd2xx-arm-v7-hf-1.4.27.tgz
-$ mv release libftd2xx-arm-v7-hf-1.4.27
+$ mkdir -p libftd2xx-arm-v7-hf-1.4.27 && tar zxf libftd2xx-arm-v7-hf-1.4.27.tgz --directory libftd2xx-arm-v7-hf-1.4.27 --strip-components=1
 $ cd libftd2xx-arm-v7-hf-1.4.27
 $ sudo cp build/libftd2xx.a build/libftd2xx.so.1.4.27 /usr/local/lib/.
 $ sudo ln -sf /usr/local/lib/libftd2xx.so.1.4.27 /usr/local/lib/libftd2xx.so
@@ -106,15 +105,14 @@ $ sudo apt-get install git
 ```
 
 ```
-$ cd ~
-$ mkdir projects
+$ cd
+$ mkdir -p projects
 $ cd projects
-$ git clone git://github.com/GoldenCheetah/GoldenCheetah.git
+$ git clone https://github.com/GoldenCheetah/GoldenCheetah.git
 $ cd GoldenCheetah
 $ git switch --detach v3.6
-$ cd qwt
-$ cp qwtconfig.pri.in qwtconfig.pri
-$ cd ../src
+$ cp qwt/qwtconfig.pri.in qwt/qwtconfig.pri
+$ cd src
 $ cp gcconfig.pri.in gcconfig.pri
 $ nano gcconfig.pri
     > Uncomment line (remove the leading '#' character): #CONFIG += release
