@@ -46,7 +46,7 @@ The section `Colour Keywords` defines which field / field content is used to det
 
 ![Preferences - Datafields - Defaults](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesDataFields_Defaults.jpg)
 
-The processing logic is: if `Field` is filled with `Value` (an exact match), then `Linked Field` is filled with `Default Value`. Default rules are applied on import and when metadata fields are changed in Data chart.
+The processing logic is: if `Field` is filled with `Value` (an exact match), then `Linked Field` is filled with `Default Value`. Default rules are applied on import and when metadata fields referenced by them are changed in Data chart.
 
 ### Processing
 
