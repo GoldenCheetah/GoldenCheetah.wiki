@@ -308,9 +308,7 @@ $ ~/projects/GoldenCheetah/src/GoldenCheetah
 Install it in /usr/local:
 
 ```
-sudo cp ~/projects/GoldenCheetah/src/GoldenCheetah /usr/local/bin
-sudo mkdir -p /usr/local/share/images
-sudo wget http://www.goldencheetah.org/img/logo.png -O /usr/local/share/images/GoldenCheetah.png
+$ sudo cp ~/projects/GoldenCheetah/src/GoldenCheetah /usr/local/bin
 ```
 
 ----
@@ -318,11 +316,13 @@ sudo wget http://www.goldencheetah.org/img/logo.png -O /usr/local/share/images/G
 *Make a Raspbian desktop icon* {optional}
 
 ```
+$ sudo mkdir -p /usr/local/share/images
+$ sudo wget http://www.goldencheetah.org/img/logo.png -O /usr/local/share/images/GoldenCheetah.png
 $ cd ~/Desktop
 $ nano GoldenCheetah.desktop
 ```
 
-Add (copy/paste) the following nine lines to the file. Then exit and save the file.
+Add (copy/paste) the following lines to the file and exit and save the file.
 
 ```
 [Desktop Entry]
@@ -333,11 +333,11 @@ Exec=/usr/local/bin/GoldenCheetah
 Type=Application
 Encoding=UTF-8
 Terminal=false
-StartUpNotify=true
 Categories=None;
+StartupNotify=true
 ```
 
-Every time you use the desktop icon it will ask if you want to execute it. Select execute. You can disable this in Raspbian config files, but that is beyond the scope of this document.
+Every time you use the desktop icon it will ask if you want to execute it - select execute. You can disable this in Raspberry Pi OS config files, but that is beyond the scope of this document. A simple but possibly insecure solution is to disable the prompt for all desktop applications - go to File Manager, Edit / Preferences menu and enable "Don't ask options on launch executable file".
 
 ----
 
@@ -350,7 +350,8 @@ $ cd ~/projects/GoldenCheetah
 $ git pull
 $ make clean
 $ qmake -recursive
-$ make 
+$ make
+$ sudo cp src/GoldenCheetah /usr/local/bin/.
 ```
 
 ----
