@@ -80,6 +80,22 @@ $ make -j4 NINJAJOBS=-j4
 $ make install
 ```
 
+The build might fail on Raspberry Pi OS Bullseye 64-bit with the following error:
+
+```
+...: relocation truncated to fit: R_AARCH64_CONDBR19 against symbol 'ff_prefetch_aarch64' defined in .text section in .../ffmpeg_internal/videodsp.o
+```
+
+This bug is described in more detail "here":https://bugzilla.redhat.com/show_bug.cgi?id=1869884. Very complicated, but one workaround is to change the assembler code in videodsp.S to:
+
+```
+        add       x0,  x0,  x1,  lsl #1
+        b.le      1f
+        b         X(ff_prefetch_aarch64)
+     1:
+        ret
+```
+
 *3. Add ANT+ stick support* {not necessary if you do not plan to use an ANT+ stick/devices}
 
 To allow GC to write to the USB device you need to create the following file {as root}: `/etc/udev/rules.d/52-garmin-usb.rules`
