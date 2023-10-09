@@ -112,14 +112,6 @@ ATTRS{idVendor}==”0fcf”, ATTRS{idProduct}==”1009″, MODE=”0666″
 
 *4. Download GoldenCheetah and configure*
 
-Important note: if you want to sync with Strava, you will need to add custom lines to the gcconfig.pri file below prior to compiling. Follow "Configure Strava":To install Strava upload/download/sync you need to create your own API keys. See "Strava Sync for GC":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration.
-
-Git should already be installed if not run:
-
-```
-$ sudo apt-get install git
-```
-
 ```
 $ cd
 $ mkdir -p projects
@@ -141,15 +133,18 @@ $ nano gcconfig.pri
     > Uncomment line: #QMAKE_MOVE = cp
     > Uncomment line: #KML_INSTALL = /usr/local
     > Change the value to: KML_INSTALL = /usr
-    > Comment out the line (add a '#' character to the start of the line): QMAKE_CXXFLAGS_X86_64 = $$QMAKE_CFLAGS_X86_64
     > Uncomment line: #BOOST_INCLUDE = /usr/include
     > Uncomment line: #ICAL_INSTALL =
     > Change the value to: ICAL_INSTALL = /usr/lib
     > Uncomment line: #LIBUSB_INSTALL = /usr/local
     > Change the value to: LIBUSB_INSTALL = /usr/lib
     > Uncomment line: #LIBUSB_USE_V_1
-    > Uncomment line: #LIBS += -lz
+    > Uncomment line: #LIBZ_LIBS += -lz
 ```
+
+**Strava support:**
+
+If you want to sync with Strava, you will need to add custom lines to the gcconfig.pri file prior to compiling. See the "Strava configuration":https://github.com/GoldenCheetah/GoldenCheetah/wiki/Strava-configuration page for details.
 
 **Python support:**
 
@@ -167,7 +162,6 @@ $ nano gcconfig.pri
 ```
     > Add line: D2XX = /usr/local
     > Add line: D2XX_INSTALL = /usr/local
-    > Add line: D2XX_INCLUDE = /usr/local/include
 ```
 
 **SRMIO support:**
@@ -244,8 +238,6 @@ $ diff gcconfig.pri gcconfig.pri.in
 110,111d108
 < D2XX = /usr/local
 < D2XX_INSTALL = /usr/local
-116d112
-< D2XX_INCLUDE = /usr/local/include
 127c123
 < KML_INSTALL = /usr
 ---
@@ -257,7 +249,7 @@ $ diff gcconfig.pri gcconfig.pri.in
 149c145
 < ICAL_INSTALL = /usr/lib
 ---
-> #ICAL_INSTALL =
+> #ICAL_INSTALL = /usr/local/libical
 174d169
 < LIBUSB_INSTALL = /usr/lib
 177c172
@@ -271,10 +263,8 @@ $ diff gcconfig.pri gcconfig.pri.in
 ---
 > # VLC_LIBS    = -lvlc
 226,227c220,221
-< LIBZ_INCLUDE = /usr/include
 < LIBZ_LIBS    = -lz
 ---
-> #LIBZ_INCLUDE =
 > #LIBZ_LIBS    = -lz
 268c262
 < #DEFINES += GC_VIDEO_NONE             # dont add any video playback support
