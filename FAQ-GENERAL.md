@@ -36,7 +36,7 @@ ___Note for Linux users:___ you may find GoldenCheetah in the application center
 
 We generate binary distributions for Windows, macOS and Linux on x64/amd64 architectures.
 
-* Latest Windows binaries are generated on and targeted for Windows 10 64bit, they also run on Windows 11 64bit.
+* Release v3.6 and latest Windows binaries are targeted for Windows 10 64bit, they also run on Windows 11 64bit.
 * Release v3.6 macOS binaries are generated on macOS 10.14 and intended to be used in that version and newer ones. Latest macOS binaries were switched to macOS 11, since it is currently the oldest still supported version.
 * Release Linux builds are generated on Ubuntu 18.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in most modern Linux distributions, and are currently being used on Ubuntu 18.04 or newer and derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivative, Gentoo, OpenSUSE and Fedora. Latest Linux binaries were switched to Ubuntu 20.04, since it is currently the oldest still supported version.
 
