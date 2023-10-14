@@ -6,6 +6,8 @@ __CONTENTS__
 
 [Data Series Program](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#the-series-program)
 
+[Example Programs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#example-programs)
+
 __RELATED TOPICS__
 
 [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
@@ -357,6 +359,8 @@ and this one a vertical line for each event in the current season in a Trends ch
 sapply(events(date), { annotate(vline, events(name)[i], solid, x); });
 ```
 
+## Example Programs
+
 ### Example using XData
 
 For running activities containing Running Dynamics data, STEPLENGTH is available as an EXTRA XData field, this example plots the sample by sample data with an average annotation:
@@ -391,6 +395,48 @@ Suppose you have test intervals named "My Test Segment" in this example, may be 
     x { intervals(date)[idx]; }
     y { intervals(Average_Speed)[idx]; }
     f { intervalstrings(filename)[idx]; }
+}
+```
+
+### Example using mean maximal power data and configured model parameters
+
+The following code plots 2 series using the same x-axis in seconds, typically using a log scale. The first series is called `Power` and represents the mean maximal power for the selected ride if used in Activities view or the selected date range in Trends view:
+
+```
+{
+    relevant {
+        Data contains "P";
+    }
+
+    finalise {
+        mmp <- meanmax(POWER);
+        secs <- seq(1,length(mmp),1);
+        multiuniq(mmp,secs);
+    }
+    x { secs; }
+    y { round(mmp); }
+}
+```
+
+The second series is the Morton 3 parameters model using Pmax, CP and W' configured athlete's zones:
+
+```
+{
+    relevant {
+        Data contains "P";
+    }
+
+    finalise {
+        # Morton 3 param model
+        secs <- curve(Power, x);
+        model <- config(cp) + config(w')/(secs+config(w')/(config(pmax)-config(cp)));
+        annotate(label, "Pmax", config(pmax)); 
+        annotate(label, "CP", config(cp));
+        annotate(label, "W'", config(w'));
+    }
+
+    x { secs; }
+    y { round(model); }
 }
 ```
 
