@@ -95,7 +95,7 @@ In trend view the chart is refreshed when a date range or season is selected, or
 
 When the chart is refreshed the user supplied Python script is executed, and it can collect data using calls via a python API provided by GoldenCheetah (```GC```), prepare a plot and then render it as a web page. 
 
-Since there is no standard graphics system available in python we have chosen to provide a web browser as the output pane for the python chart. So the python script should generate some form of html output that can be loaded by the browser. Since there are a fair number of python modules for plotting and visualisation via a browser, we have chosen to standardise on plotly since it is so popular and capable.
+Since there is no standard graphics system available in python we have chosen to provide two options, which are configuralble in the chart settings; firstly, you can render via the native charting system or secondly via a web browser. So the python script should use APIs listed below for working with the local graphics system or generate some form of html output that can be loaded by the browser. Since there are a fair number of python modules for plotting and visualisation via a browser, we have chosen to standardise on plotly since it is so popular and capable.
 
 Plotly is built using d3.js and stack.gl. The web library plotly.js is a high-level, declarative charting library. plotly.js ships with 20 chart types, including 3D charts, statistical graphs, and SVG maps all of which can be rendered in the python chart's webview.
 
@@ -132,6 +132,7 @@ GC.webpage(pathlib.Path(temp_file.name).as_uri())
 ```
 This basically calls a GC function to fetch the data for the current ride and then puts the data into numpy arrays so that plotly can prepare a plot, before rendering it on the chart webpage.
 
+For details on rendering via the local graphics system see the section at the bottom of this page entitled 'Charts'
 
 **Local Data, $$ and avoiding data refresh**
 
