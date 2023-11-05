@@ -54,7 +54,7 @@ GoldenCheetah v3.5 was built using Qt5.9 which doesn't support Bluetooth On Wind
 
 For v3.6 we are building with Qt5.15.2, which supports BTLE on Windows 10, and including that backend in the distribution, so Windows 10 users should have the same BTLE support previously available on Linux and macOS.
 
-V3.6-DEV Users on Windows 7 and 8 are reporting failures indicating that Qt5Bluetooth.dll version only works with win10, likely because it depends on features not present in these OS versions. A workaround is to copy Qt5Bluetooth.dll from version 3.5, that would allow GC to run without BTLE support.
+V3.6-DEV Users on Windows 7 and 8 reported failures indicating that Qt5Bluetooth.dll version only works with win10, likely because it depends on features not present in these unsupported OS versions. A workaround is to copy Qt5Bluetooth.dll from version 3.5, that would allow GC to run without BTLE support.
 
 ### Cycplus/Anself ANT+ Stick
 
