@@ -18,7 +18,7 @@ This is a modern looking fully configurable dashboard introduced in v3.6:
 
 ![Overview for Trends](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends.png)
 
-Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Tiles can be removed and configured using the "cog" icon in the upper right:
+Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Font sizes are updated automatically when columns are added, removed or resized. Tiles can be removed and configured using the "cog" icon in the upper right:
 
 ![Overview for Trends - Tile Options](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Tile_Settings.png)
 
