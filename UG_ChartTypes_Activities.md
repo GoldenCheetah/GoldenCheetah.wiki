@@ -24,7 +24,7 @@ This is a modern looking dashboard introduced as preview in v3.5, the tiles can 
 
 ![Overview for Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities.png)
 
-In v3.6 it is fully configurable: Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Tiles can be removed and configured using the "cog" icon in the upper right:
+In v3.6 it is fully configurable: Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Font sizes are updated automatically when columns are added, removed or resized. Tiles can be removed and configured using the "cog" icon in the upper right:
 
 ![Overview for Activities - Tile Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Tile_Settings.png)
 
