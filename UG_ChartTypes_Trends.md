@@ -365,7 +365,7 @@ The curves are what is actually shown on the charts. The curves can either come 
 
 #### Curves - Details - Metric
 
-A large number of commonly used `Metric`s are pre-defined in GoldenCheetah and new ones can added as User Metrics. Each metric determines the data to be shown in the curve/diagram.
+A large number of commonly used `Metric`s are pre-defined in GoldenCheetah and new ones can added as User Metrics. Each metric determines the data to be shown in the curve/diagram. This option also allows to plot numeric metadata fields defined in [Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields) configuration.
 
 ![Metric Trends - New Curve - Metric](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MetricTrends_New_Curve_Edit.jpg)
 
