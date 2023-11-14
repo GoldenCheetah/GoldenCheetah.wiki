@@ -34,7 +34,7 @@ If you do not restore then you will find charts are blank or data is missing in 
 and the library sidebar.
 
 To resolve this issue in trends view you can reset the layout from the menu item View > Reset Layout and
-the sidebar chart library can be reset to default from the chart sidebar menu > Reset to default.
+the sidebar chart library can be reset to default from the chart sidebar menu > Reset to default. In all cases layouts and charts will be updated to the newest application defaults.
 
 ### Speed / Pace are "incorrect" when using Garmin's Smart Recording
 
