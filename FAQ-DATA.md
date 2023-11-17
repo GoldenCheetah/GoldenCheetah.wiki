@@ -149,7 +149,7 @@ No. It is something we may add in v3.2
 
 ### Can I delete an athlete and all his/her data?
 
-Yes. From the Choose an Athlete dialog at startup you can delete an athlete and all their data. Beware, this cannot be undone.
+Yes. From the Choose an Athlete dialog at startup you can delete an athlete and all their data. New in v3.6 is `Athlete > Delete` menu to delete a closed athlete. Beware, this cannot be undone. 
 
 
 
