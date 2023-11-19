@@ -1470,7 +1470,7 @@ The arcus, inverse hyperbolic cosine operation is performed for the value or vec
 
 ### activities("filter expression", expression) - since v3.6
 
-Runs the ```expression``` for all activities that pass the ```"filter expression"``` (as a string). This provides a closure mechanism in the same way as the daterange() function.
+Runs the ```expression``` for all activities that pass the ```"filter expression"``` (as a string, so " in the filter has to be escaped as \"). This provides a closure mechanism in the same way as the daterange() function.
 
 e.g:
 ```
