@@ -728,7 +728,7 @@ datestring(date) and timestring(time) can do the conversion for a single number 
 
 # Working with strings
 
-It is possible to create and manipulate strings and vectors of strings. There are a number of operators that only apply to strings, such as ```contains```, ```matches```, ```beginsWith``` and ```endsWith```. Additionally there are some functions for manipulating strings.
+It is possible to create and manipulate strings and vectors of strings. String constants are delimited by `""`, if you need to include `"` they has to be escaped as `\"`. There are a number of operators that only apply to strings, such as ```contains```, ```matches```, ```beginsWith``` and ```endsWith```. Additionally there are some functions for manipulating strings.
 
 ### Trimming, Joining and splitting strings
 
