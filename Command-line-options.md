@@ -65,11 +65,3 @@ usage: GoldenCheetah [[directory] athlete]
 Specify the folder and/or athlete to open on startup
 If no parameters are passed it will reopen the last athlete.
 ```
-
-Alternatively you can use the macOS open command, to run GoldenCheetah like you do from the GUI, but the output will not be redirected to the terminal since the application becomes detached, for example:
-
-```
-$ open /Applications/GoldenCheetah.app --args --no-python
-```
-
-will start GoldenCheetah in normal mode, but without Python embedding. 
