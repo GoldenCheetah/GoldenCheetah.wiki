@@ -155,6 +155,8 @@ Yes. From the Choose an Athlete dialog at startup you can delete an athlete and 
 
 ### How do I share data using Google Drive?
 
+___Note:___ Google Drive support was removed from v3.6 due to [restrictions in Google OAuth](https://github.com/GoldenCheetah/GoldenCheetah/issues/4259), the alternative is to use Dropbox.
+
 Assuming the Athlete wants to protect her data and invite the coach to look at it, either side could create the directory.
 
 
@@ -237,4 +239,4 @@ Zones configuration is stored as .zones text files under athlete's config folder
 
 ### Where are Measures stored?
 
-Measures configuration is stored in measures.ini file parallel to athletes folders, for each athlete and measures group there is a .json file storing data under athlete's config folder, s.t. bodymeasures.json, hrvmeasures.json 
+Measures configuration is stored in measures.ini file parallel to athletes folders, for each athlete and measures group there is a .json file storing data under athlete's config folder, s.t. bodymeasures.json, hrvmeasures.json [Incompatible changes in Google OAuth](https://github.com/GoldenCheetah/GoldenCheetah/issues/4259)
