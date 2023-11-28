@@ -16,6 +16,8 @@ Depending upon which GPU combination you have in your laptop you will need to op
 
 In Windows 10 it is now possible to select which adapter to use on a program by program basis. To control this open Settings > System > Display and at the bottom of the page you will see a small link to Graphics Settings. From here you will be able to select the program to manage (select GoldenCheetah.exe in whichever folder you installed it) and follow each step to select the NVIDIA/AMD GPU.
 
+By default GoldenCheetah v3.6 uses ANGLE, which is an OpenGL layer built on top of Directx, to avoid problems with cards that have dodgy implementations of OpenGL. You can disable this with the --no-angle command line option in which case it will use native OpenGL drivers.
+
 # MacOS
 
 If you are using a modern Macbook laptop you will have multiple GPUs available to use for GoldenCheetah. Apple have helpfully documented how to check for this and then configure which is used, see [this Apple KnowledgeBase article for more information](https://support.apple.com/en-gb/HT202053)
