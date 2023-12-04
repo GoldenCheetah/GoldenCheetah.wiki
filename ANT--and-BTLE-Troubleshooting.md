@@ -65,7 +65,7 @@ Bus 003 Device 002: ID 2357:0604 TP-Link TP-Link UB5A Adapter
 ```
 
 Note the 2 parts of the ID for the Apple controller I want to disable.
-If it exists add a line to the following file, create the file is it does not exist, use root privileges.
+If the following file exists add a line to the file, create the file if it does not exist, use root privileges.
 
 `/etc/udev/rules.d/81-bluetooth-hci.rules`
 
