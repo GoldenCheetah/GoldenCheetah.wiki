@@ -52,10 +52,14 @@ Golden Cheetah requires BT 4.0 or up to connect to sensors. You can add a BT4/5 
 The following example is for openSUSE on a MacBook, copied from the procedure for Mint and Ubuntu
 With the USB adapter installed, at a terminal, some output omitted:
 
-`~> lsusb` 
+`~> lsusb`
+
 `...`
+
 `Bus 004 Device 006: ID 05ac:8213 Apple, Inc. Bluetooth Host Controller`
+
 `...`
+
 `Bus 003 Device 002: ID 2357:0604 TP-Link TP-Link UB5A Adapter`
 
 Note the 2 parts of the ID for the Apple controller I want to disable.
