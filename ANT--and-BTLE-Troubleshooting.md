@@ -48,7 +48,11 @@ Some Linux distributions require the cap_net_admin capability for GoldenCheetah 
 
 `sudo setcap cap_net_admin+eip GoldenCheetah_v3.5_amd64_Linux.AppImage`
 
-Golden Cheetah requires BT 4.0 or up to connect to sensors. You can add a BT4/5 USB Bluetooth adapter to a PC/Laptop that has an an older BT adapter but this can lead to unreliable or intermittent connection of Golden Cheetah to the sensors. The older BT adapter can be disabled leaving only the USB BT adapter for Golden Cheetah to access with a reliable connection.
+Golden Cheetah requires BT 4.0 or up to connect to sensors. You can add a BT4/5 USB Bluetooth adapter to a PC/Laptop that has an an older BT adapter but this can lead to unreliable or intermittent connection of Golden Cheetah to the sensors. goldencheetah.log may show;
+
+`warning: Cannot find Bluez 5 adapter for device search false`
+
+The older BT adapter can be disabled leaving only the USB BT adapter for Golden Cheetah to access with a reliable connection.
 The following example is for openSUSE on a MacBook, copied from the procedure for Mint and Ubuntu
 With the USB adapter installed, at a terminal, some output omitted:
 
@@ -71,23 +75,25 @@ Add the rule below, substituting the 2 parts of ID derived from your machine in 
 
 With the following, check only one BT adapter is present at hci0.
 
-`~> hciconfig -a`
-`hci0:   Type: Primary  Bus: USB`
-`        BD Address: E8:48:B8:C8:40:00  ACL MTU: 1021:6  SCO MTU: 255:12`
-`        UP RUNNING` 
-`        RX bytes:2177 acl:0 sco:0 events:199 errors:0`
-`        TX bytes:29406 acl:0 sco:0 commands:199 errors:0`
-`        Features: 0xff 0xff 0xff 0xfe 0xdb 0xfd 0x7b 0x87`
-`        Packet type: DM1 DM3 DM5 DH1 DH3 DH5 HV1 HV2 HV3`
-`        Link policy: RSWITCH HOLD SNIFF PARK`
-`        Link mode: PERIPHERAL ACCEPT`
-`        Name: 'MBP'`
-`        Class: 0x7c010c`
-`        Service Classes: Rendering, Capturing, Object Transfer, Audio, Telephony`
-`        Device Class: Computer, Laptop`
-`        HCI Version: 5.1 (0xa)  Revision: 0x9a9`
-`        LMP Version: 5.1 (0xa)  Subversion: 0x8a6b`
-`        Manufacturer: Realtek Semiconductor Corporation (93)`
+```
+~> hciconfig -a
+hci0:   Type: Primary  Bus: USB
+        BD Address: E8:48:B8:C8:40:00  ACL MTU: 1021:6  SCO MTU: 255:12
+        UP RUNNING 
+        RX bytes:2177 acl:0 sco:0 events:199 errors:0
+        TX bytes:29406 acl:0 sco:0 commands:199 errors:0
+        Features: 0xff 0xff 0xff 0xfe 0xdb 0xfd 0x7b 0x87
+        Packet type: DM1 DM3 DM5 DH1 DH3 DH5 HV1 HV2 HV3
+        Link policy: RSWITCH HOLD SNIFF PARK
+        Link mode: PERIPHERAL ACCEPT
+        Name: 'MBP'
+        Class: 0x7c010c
+        Service Classes: Rendering, Capturing, Object Transfer, Audio, Telephony
+        Device Class: Computer, Laptop
+        HCI Version: 5.1 (0xa)  Revision: 0x9a9
+        LMP Version: 5.1 (0xa)  Subversion: 0x8a6b
+        Manufacturer: Realtek Semiconductor Corporation (93)
+```
 
 ### BTLE on Windows
 
