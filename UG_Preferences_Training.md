@@ -27,6 +27,8 @@ ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart 
 
 When devices are recognized/paired `Status` will change to `Paired` and `ANT+ Id` will not be `None` anymore. It will pair Heart rate monitors as well. And if you are wearing HR monitor and/or start pedaling, you should see some numbers (HR, Speed, Cadence, etc.).
 
+[doc/wiki/AddDeviceWizardANTplusPair.jpg](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/AddDeviceWizardANTplusPair.png)
+
 Currently only one data stream of each kind is supported, __please don’t pair sensors generating the same information to avoid data problems__. For example if your trainer already provide Speed via the FE-C channel you shouldn’t pair separate Speed channels for the same device or an external Speed sensor.
 Exceptions are:
 * Up to 2 power meters on ANT+ are supported, the second is displayed as alternate power.
@@ -40,7 +42,7 @@ There is no explicit "pairing" step for BTLE devices, the Add Device Wizard just
 
 Since the Power Channel includes Speed and Cadence data, Speed&Cadence sensors are automatically disabled when a Power sensor is present to avoid data problems.
 
-![Bluetooth 4.0 Sensors](https://github.com/GoldenCheetah/GoldenCheetah/blob/d881a2b3be87beae91347f02bb70a63ba12cf9ec/doc/wiki/AddDeviceWizardBT40Pair.png)
+![Bluetooth 4.0 Sensors](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/AddDeviceWizardBT40Pair.png)
 
 Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder, while starting GC with —debug command line parameter will display additional information to the launching console.
 
