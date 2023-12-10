@@ -21,7 +21,7 @@ Most are self-explicative but there are a couple with more options described bel
 
 If you have problems connecting to ANT+ or Bluetooth devices, please see [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
 
-**ANT+ and FE-C devices**
+#### ANT+ and FE-C devices
 
 ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers. Both Garmin and Suunto ANT+ USB sticks are known to work with GoldenCheetah and USB extender cables are recommended to minimize interferences.
 
@@ -34,7 +34,7 @@ Exceptions are:
 * Up to 2 power meters on ANT+ are supported, the second is displayed as alternate power.
 * An external Cadence sensor on ANT+ is used with priority respect to Power Meter Cadence data.
 
-**Bluetooth devices**
+#### Bluetooth devices
 
 Bluetooth 4.0 includes support for BTLE enabled sensors (Power, Heart Rate and Speed/Cadence) and it is available on macOS and Linux in v3.5, and Windows in v3.6. There is no support to control smart trainers via BTLE in v3.5, for v3.6 we currently have full capabilities control for the Wahoo Kickr (Core), load and gradient control using ANT+ over BTLE for TACX trainers including the Flow Smart, and Kurt Kinetic Smart Control.
 
