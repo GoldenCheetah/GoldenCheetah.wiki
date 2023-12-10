@@ -27,7 +27,7 @@ ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart 
 
 When devices are recognized/paired `Status` will change to `Paired` and `ANT+ Id` will not be `None` anymore. It will pair Heart rate monitors as well. And if you are wearing HR monitor and/or start pedaling, you should see some numbers (HR, Speed, Cadence, etc.).
 
-![doc/wiki/AddDeviceWizardANTplusPair.jpg](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/AddDeviceWizardANTplusPair.png)
+![ANT+ Sensors](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/AddDeviceWizardANTplusPair.jpg)
 
 Currently only one data stream of each kind is supported, __please don’t pair sensors generating the same information to avoid data problems__. For example if your trainer already provide Speed via the FE-C channel you shouldn’t pair separate Speed channels for the same device or an external Speed sensor.
 Exceptions are:
