@@ -2168,19 +2168,19 @@ nz <- nonzero(a)
 # nz contains [ 0, 1, 2, 4, 7, 8, 9 ] remember indexes start at 0
 ``` 
 
-### normalize(v, min, max) - since v3.6
+### normalize(min, max, v) - since v3.6
 
 Returns a normalized vector for values in v, performing a unity based normalization using the values min and max. The returned values will be between 0 and 1.
 
 ```
-tss <- c(75,150,180,240,300,500);
-nz <- normalize(tss, 0,300);
+tss <- c(75, 150, 180, 240, 300, 500);
+nz <- normalize(0, 300, tss);
 # nz now contains [ 0.25, 0.5, 0.6, 0.8, 1, 1 ]
 ```
 
 Converting values to a fixed range between 0 and 1 is useful in lot of algorithms and for normalising dimensions between different units, but we use it at the moment in the ```heat``` function in an overview data table, where it is used to determine the color for the cell (based upon a heatmap that ranges from 0 to 1).
 
-TIP: if you want to reverse the order ie range from 1 to 0 (in instances where a higher number is good and a lower number is bad) then just use ```1-normalize(v,min,max)```. When used for a heatmap color this will reverse the colors used.
+TIP: if you want to reverse the order ie range from 1 to 0 (in instances where a higher number is good and a lower number is bad) then just use ```1-normalize(min, max, v)```. When used for a heatmap color this will reverse the colors used.
 
 
 ### pdfbeta(a,b, v) - since v3.6
