@@ -699,7 +699,7 @@ For example, the ```measures``` function doesn't support providing a date range 
 
 ```
 # override the date range selection
-weight <- daterange("2020/01/01", "2020/05/01", measures("Body", "WeightKg"));
+weight <- daterange("2020/01/01", "2020/05/01", measures("Body", "WEIGHTKG"));
 ```
 
 In a similar way, using the pmc function you can get TSB for today:
@@ -1087,7 +1087,7 @@ Typically the ```measure``` function is called in a user metric to get the value
 
 In contrast, the ```measures``` function can be called to get measurements independent of any activities. This is useful to plot measurements alongside other data.
 
-The group field will be one of ```"Hrv"``` or ```"Body"``` to access HRV or Body measurements, and the field value will include ```"RMSSD"``` for HRV measurements and ```"Weight"``` for Body measurements respectively.
+The group field will be one of ```"Hrv"``` or ```"Body"``` to access HRV or Body measurements, and the field value will include ```"RMSSD"``` for HRV measurements and ```"WEIGHTKG"``` for Body measurements respectively.
 
 As new groups and fields are likely to be added over time you can use the autocompleter in the editor to get a list of the current values that are supported.
 
@@ -1095,7 +1095,7 @@ Here is an example user series program to plot weight over time:
 ```
 {
     x { measures("Body", "date"); }
-    y { measures("Body", "Weight"); }
+    y { measures("Body", "WEIGHTKG"); }
 }
 ```
 
