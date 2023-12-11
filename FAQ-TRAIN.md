@@ -14,11 +14,7 @@ Most are self-explicative but there are a couple with more options:
 
 ### How to "pair" BTLE sensors?
 
-See [Preferences - Bluetoth devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training#bluetooth-devices).
-
-Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder. Starting GC with —debug command line parameter will display additional information to the launching console.
-
-See [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting) for additional information.
+See [Preferences - Bluetoth devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training#bluetooth-devices) for details and [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting) for additional information.
 
 ### How can I use multiple sensors in a Train session?
 
