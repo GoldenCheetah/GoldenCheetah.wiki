@@ -1368,8 +1368,8 @@ The layout direction controls whether separate charts are laid out left to right
 
 `type `can take one of the following values:
 * GC.AXIS_CONTINUOUS=0 (default)
-* GC.AXIS_DATE=1 for x-axes on Trends charts
-* GC.AXIS_TIME=2 for x-aces on Activity charts
+* GC.AXIS_DATE=1 for x-axes on Trends charts, dates are represented as the number of days from 1900/01/01
+* GC.AXIS_TIME=2 for x-aces on Activity charts, times are represented as the number for seconds from midnight
 * GC.AXIS_CATEGORY=3 for bar and pie charts
 
 `labelcolor` and `color` are optional
