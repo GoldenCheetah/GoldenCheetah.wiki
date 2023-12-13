@@ -11,7 +11,7 @@ The main focus of this new GoldenCheetah User's Guide is to describe the feature
 * [country specific information (e.g. related to how things are translated)](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Translation_GeneralInformation)
 * [other sources of information](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Other-information)
 
-And here is a link to the 'Table of Contents' of this user guide:
+And here is a link to the `Table of Contents` of this user guide:
 
 * [Table of Contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
 
