@@ -445,8 +445,8 @@
   
 ## Troubleshooting 
 
- * [Upgrade to v3.2]
-    * [Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide)  
+ * [Upgrade version]
+    * [Upgrade to v3.2](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide)  
   
  * [Startup or Crashing](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#startup-or-crashing)
     * [[Version 3.6 not starting on Windows 10]]
