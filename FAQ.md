@@ -1,3 +1,26 @@
+## List of contents
+
+* [FAQ](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ)
+    * [Most common questions of all](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#most-common-questions-of-all)  
+    * [General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#general)  
+    * [Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#metrics)  
+    * [Data](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#data)  
+    * [Uploading & Downloading](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#uploading-and-downloading)  
+    * [Seasons & Events](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#seasons-and-events)  
+    * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#charts)  
+    * [TRAIN](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#train)  
+    * [RUNNING & SWIMMING](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#running--swimming)  
+
+
+* [Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map/_edit#troubleshooting)
+    * [Startup or Crashing](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#startup-or-crashing)  
+    * [Graphics and Video](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#graphics-and-video)  
+    * [Performance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#performance)  
+    * [Networking and Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#networking-and-devices)  
+    * [Files](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#networking-and-devices)  
+
+# FAQ
+
 ## MOST COMMON QUESTIONS OF ALL
 
 * [How can I get help about GoldenCheetah usage?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-can-i-get-help-about-goldencheetah-usage)
@@ -156,11 +179,11 @@
 * [Why are CV/D'/etc. N/A in CV chart model?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#why-are-cvdetc-na-in-cv-chart-model)
 * [How can I track my best times on predetermined distances?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-RUNNING-&-SWIMMING#how-can-i-track-my-best-times-on-predetermined-distances)
 
-## Troubleshooting
+# Troubleshooting
 
 For the most part GoldenCheetah will just work. The majority of users will not experience issues, but sadly, for some their PC or operating system will conspire to make life difficult. Below are the most common issues we have seen reported and the workaround to resolve. If you are experiencing problems that are not listed below, or the fix doesn't work for you please post to the [GoldenCheetah User Forums](https://groups.google.com/g/golden-cheetah-users) where we will try and help (especially if you have already tried the fixes described below).
 
-### Startup or Crashing
+## Startup or Crashing
 * [[Version 3.6 not starting on Windows 10]]
 * [[Developer cannot be verified on MacOS]]
 * [Possible Startup crashes due to incompatible versions of R or Python](Disable-R-Or-Python)
@@ -169,14 +192,14 @@ For the most part GoldenCheetah will just work. The majority of users will not e
 * [[Crash diagnosis]]
 * [[Command line options]]
 
-### Graphics and Video
+## Graphics and Video
 * [VLC Video Playback Doesn't Work](https://github.com/GoldenCheetah/GoldenCheetah/wiki/VLC-Troubleshooting)
 * [Dialog buttons don't react on KDE, due to automatic shortcut injection. Here is a workaround.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Working-around-KDE-shortcut-injection)
 * [[GoldenCheeetah locked in Full Screen mode and menus don't work]]
 * [[Windows font rendering issues]]
 * [[Graphics are slow on my laptop]]
 
-### Performance
+## Performance
 * [Severe Performance Issues](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Severe-Performance-Issues)
 * [GoldenCheetah memory consumption and recommendations](https://github.com/GoldenCheetah/GoldenCheetah/wiki/GoldenCheetah-memory-consumption-and-recommendations)
 * [Poor performance after adding custom metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics#poor-performance-using-the-sample-function)
@@ -184,11 +207,11 @@ For the most part GoldenCheetah will just work. The majority of users will not e
 * [Very high CPU and RAM usage on cache refresh](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology#cache-refresh-progress-bar)
 * [Periodic force quit or wait notice on Linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Periodic--force-quit-or-wait-notice-on-Linux)
 
-### Networking and Devices
+## Networking and Devices
 * [Network connectivity issues on Windows 10 for eg. Strava, Todays Plan](Windows-10-Connectivity-Issues)
 * [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
 * [Powertap and Joule usb permissions on linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Powertap-and-Joule-usb-permissions-on-linux)
 * [[SSL problems in some Linux distributions]]
 
-### Files
+## Files
  * [Workouts cannot be saved](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Workout-cannot-be-saved)
