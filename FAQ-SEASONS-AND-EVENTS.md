@@ -30,4 +30,4 @@ events are associated with a particular season.
 
 ### How can I plan my training and forecast my performance for an event?
 
-In v3.5 you can create activities in future dates (manual or imported) and Trends charts s.t. PMC and Banister will extend to the future selecting an appropriate date range. To preview what is planned for future versions see [Planning Features](https://github.com/GoldenCheetah/GoldenCheetah/issues?q=is%3Aopen+is%3Aissue+label%3APlanning) and [Version 3.6 Development (UX, Planning)](https://github.com/GoldenCheetah/GoldenCheetah/projects/1)
+In v3.6 you can create activities in future dates (manual or imported) and Trends charts s.t. PMC and Banister will extend to the future selecting an appropriate date range. If you want to view your activities in the calendar chart available in v3.5 Diary View you can import this [Calendar Chart](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/test/charts/Calendar.gchart) to v3.6 Activities View.
