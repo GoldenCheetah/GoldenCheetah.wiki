@@ -19,11 +19,11 @@
     * [Set up the first athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Your-first-athlete) 
       * [Athlete data fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
     * [Download or import activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import) 
-      * Downloading a activity from device  
-      * Importing from a file  
+      * [Downloading a activity from device](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#downloading-an-activity-from-device)
+      * [Importing from a file](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file)
     * [Check and configure your athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library) 
     * [Define language and other general settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General) 
-    * [*** Defining your training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)  
+    * [Defining your training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)  
 
 ## General Layout Structure and Terminology 
   * [UI: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)  
