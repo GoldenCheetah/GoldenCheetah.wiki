@@ -10,9 +10,9 @@ Simple search on the GoldenCheetah GitHub repository is as easy as: write the se
 
 ![GitHub Repository Search](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/300960f2349cb321ad27746a56c5acf8d9f3331c/doc/wiki/GitHubRepositorySearch.png)
 
-* Wikis (selected above) is useful when you are looking for documentation
-* Issues is useful when you think you found an unreported issue
-* Code is useful if you like to search the source code
+* Wikis (selected above) is useful when you are looking for documentation and FAQs
+* Issues is useful when you think you found an unreported issue or you want to check a new feature or pending issue status
+* Code is useful if you like to search the source code to see how some feature was implemented, etc.
 * Commits is more technical and refers to changes in code
 * Discussions are threads like Users forum, but in GitHub
 * Packages are not being used in GC.
