@@ -527,7 +527,7 @@ _Note: References Lines are not supported for any non-power related chart like e
 ![Performance - Reference Line](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Edit_Ref_Line.gif)
 
 
-* **Scaling Y-Axis** - by `Single Mouse-Click` into the Y-Axis label area, you get two sliders handles which you can drag (up and down) to change the scale of the Y-Axis of that specific chart (only in `Stacked` mode)
+* **Scaling Y-Axis** - by `Single Mouse-Click` into the Y-Axis label area, you get two sliders handles which you can drag (up and down) to change the scale of the Y-Axis of that specific chart (only in `Stacked` mode). This setting is not persistent, if you want to fix the Y-Axis scale you can use the new User Chart.
 
 `Single Mouse-Click`
 
