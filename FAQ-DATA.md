@@ -176,10 +176,6 @@ __Coach Side__
 
 The athlete can now control exactly what data the coach has access to and revoke the access at any point by simply removing access to one or more email address on his end in Google Drive. The athlete can also share the data with more coaches/friends should he want to.
 
-### Why some data series are missing when I synchronize from Strava?
-
-The Strava Synchronization feature introduced in GoldenCheetah v3.5 uses [Strava API](https://developers.strava.com/docs/reference/#api-models-StreamSet) to download activities, the data streams available currently are limited and they don't include L/R Power, Running Power, Swimming Lengths, etc. Strava Sync is convenient and depending on your needs and devices it may be enough, but to fully exploit data produced by some devices, s.t. Garmin Cycling and Running Dynamics or length-by-length pool swimming data, you need to import the original FIT file, which you can download from Strava using a [Web Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart).
-
 ### How external data can be incorporated as XDATA?
 
 XDATA can be added to an existing activity using the Editor, in v3.5 XDATA can also be imported from a CSV file using a format like:
