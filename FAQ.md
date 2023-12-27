@@ -92,7 +92,6 @@
 * [Can I use GC to convert data from one format to another on the command line?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Can-I-use-GC-to-convert-data-from-one-format-to-another-on-the-command-line)
 * [Can I delete an athlete and all his/her data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Can-I-delete-an-athlete-and-all-hisher-data)
 * [How do I share data using Google Drive?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#How-do-I-share-data-using-Google-Drive)
-* [Why some data series are missing when I synchronize from Strava?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#why-some-data-series-are-missing-when-i-synchronize-from-strava)
 * [How external data can be incorporated as XDATA?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-external-data-can-be-incorporated-as-xdata)
 * [What do the letters mean in the data field?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#what-do-the-letters-mean-in-the-data-field)
 * [How can I set Metadata Fields based on conditions?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-can-i-set-metadata-fields-based-on-conditions)
@@ -103,6 +102,7 @@
 ## UPLOADING AND DOWNLOADING
 
 * [How to import files automatically at startup?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#how-to-import-files-automatically-at-startup)
+* [Why some data series are missing when I synchronize from Strava?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#why-some-data-series-are-missing-when-i-synchronize-from-strava)
 * [How to fix "permission denied" when downloading from a device?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#How-to-fix-permission-denied)
 * [Why does upload to TrainingPeaks keep failing?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#Why-does-upload-to-TrainingPeaks-keep-failing)
 * [How to download from Garmin Connect?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#how-to-download-from-garmin-connect)
