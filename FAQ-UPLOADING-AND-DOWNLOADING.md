@@ -7,6 +7,10 @@ There are 2 mechanism you can use depending on the origin and your requirements:
 1. Cloud-Sync files from a cloud service, this can be very convenient for users of these services s.t. Strava, but beware data synced may not include all the data in the original file and, when using Local or DropBox services, only GC .json format is supported to enable full data sync. See [Cloud Service Config](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites) for details.
 1. Auto-import files from a local or network folder mounted locally, this works for any supported file format similar to manual import, see [Auto-Import Config](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#auto-import) for details.
 
+### Why some data series are missing when I synchronize from Strava?
+
+The Strava Synchronization feature introduced in GoldenCheetah v3.5 uses [Strava API](https://developers.strava.com/docs/reference/#api-models-StreamSet) to download activities, the data streams available currently are limited and they don't include L/R Power, Running Power, Swimming Lengths, etc. Strava Sync is convenient and depending on your needs and devices it may be enough, but to fully exploit data produced by some devices, s.t. Garmin Cycling and Running Dynamics or length-by-length pool swimming data, you need to import the original FIT file, which you can download from Strava using a [Web Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart).
+
 ### How to fix permission denied ?
 
 When downloading from a Joule, Osynce, Powertap, SRM or Moxy over a serial port on Linux you may see a permission denied error -- this is because you are not a member of the "dialout" user group that owns the serial device.
