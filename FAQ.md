@@ -102,6 +102,7 @@
 
 ## UPLOADING AND DOWNLOADING
 
+* [How to import files automatically at startup?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#how-to-import-files-automatically-at-startup)
 * [How to fix "permission denied" when downloading from a device?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#How-to-fix-permission-denied)
 * [Why does upload to TrainingPeaks keep failing?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#Why-does-upload-to-TrainingPeaks-keep-failing)
 * [How to download from Garmin Connect?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#how-to-download-from-garmin-connect)
