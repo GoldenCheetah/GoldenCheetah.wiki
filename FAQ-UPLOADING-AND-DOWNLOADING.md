@@ -1,5 +1,11 @@
 ## UPLOADING AND DOWNLOADING
 
+### How to import files automatically at startup?
+
+There are 2 mechanism you can use depending of the origin and your needs:
+
+1. Auto-import files from a local or network folder mounted locally, this works for any supported file format similar to manual import, see [Auto-Import Config](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#auto-import) for details.
+1. Cloud-Sync files from a cloud service, this can be very convenient for users of these services s.t. Strava, but beware data synced may not include all the data in the original file and, when using Local or DropBox services, only GC .json format is supported to enable full data sync. See [Cloud Service Config](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites) for details.
 
 ### How to fix permission denied ?
 
