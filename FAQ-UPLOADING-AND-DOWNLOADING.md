@@ -1,6 +1,6 @@
 ## UPLOADING AND DOWNLOADING
 
-### How to import files automatically at startup?
+### How to import activities automatically at startup?
 
 There are 2 mechanism you can use depending on the origin and your requirements:
 
