@@ -101,7 +101,7 @@
 
 ## UPLOADING AND DOWNLOADING
 
-* [How to import files automatically at startup?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#how-to-import-files-automatically-at-startup)
+* [How to import activities automatically at startup?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#how-to-import-activities-automatically-at-startup)
 * [Why some data series are missing when I synchronize from Strava?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#why-some-data-series-are-missing-when-i-synchronize-from-strava)
 * [How to fix "permission denied" when downloading from a device?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#How-to-fix-permission-denied)
 * [Why does upload to TrainingPeaks keep failing?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#Why-does-upload-to-TrainingPeaks-keep-failing)
