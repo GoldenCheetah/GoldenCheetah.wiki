@@ -14,7 +14,7 @@ Some advice and fixes for troubleshooting issues related to your PC or Network c
 
 A short explanation of how you can search the wiki for specific words.
 
-# [User manual to GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide) 
+# [User manual](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide) 
   
   * [Site Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map)
   * [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents) 
@@ -25,11 +25,6 @@ A short explanation of how you can search the wiki for specific words.
   * [Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#preferences)
   * [Analytics and Related Topics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#Analytics-and-Related-Topics)
   * [Translation/Localization](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#translationlocalization)
-
 # [Glossary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Glossary) 
-# [[Developers Guide]]
-# [[GoldenCheetah Project Privacy Policy]]
-# GoldenCheetah Website
-* [Main Website](http://www.goldencheetah.org/)
-* [Tutorials](http://www.goldencheetah.org/#section-tutorials)
-* [Download Versions](http://www.goldencheetah.org/#section-download)
+# [Developer guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Developers-guide)
+
