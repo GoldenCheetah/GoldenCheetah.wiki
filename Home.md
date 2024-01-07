@@ -1,4 +1,3 @@
-# User manual to GoldenCheetah
 Welcome to the GoldenCheetah wiki, a user-editable knowledge base around GoldenCheetah. Feel free use your editorial skills and experience to create a useful knowledge base and up-to-date source for everything related to GoldenCheetah.
 
 # [Frequently Asked Questions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ)
@@ -13,7 +12,7 @@ Some advice and fixes for troubleshooting issues related to your PC or Network c
 
 A short explanation of how you can search the wiki for specific words.
 
-# [User manual](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide) 
+# [User manual to GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide) 
   
   * [Site Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map)
   * [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents) 
