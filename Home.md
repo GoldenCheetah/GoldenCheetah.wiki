@@ -1,5 +1,7 @@
 Welcome to the GoldenCheetah wiki, a user-editable knowledge base around GoldenCheetah. Feel free use your editorial skills and experience to create a useful knowledge base and up-to-date source for everything related to GoldenCheetah.
 
+# [About GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah/wiki/About-GoldenCheetah)
+
 # [Frequently Asked Questions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ)
 
 Most common questions are answered in the FAQ, it is organised by topic.
