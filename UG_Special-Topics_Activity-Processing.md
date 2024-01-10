@@ -70,7 +70,7 @@ Derive estimated power data based on speed/elevation/weight etc
 
 Note: when the ride file already contain wind data it will be overridden if wind is entered manually
 
-The activity has to be a Ride with Speed, Altitude and without Power data.
+The activity has to be a Ride with Speed, Altitude and without Power data if running in automatic mode.
 
 ___Warning:___ the accuracy of power estimation can be too low to be of practical use for power analysis of general outdoor rides using typical GPS data. A power meter is recommended.
 
@@ -85,7 +85,7 @@ Derive estimated running power data based on speed/elevation/weight etc using di
 
 Note: when the file already contain wind data it will be overridden if wind is entered
 
-The activity has to be a Run with Speed, Altitude and without Power data.
+The activity has to be a Run with Speed, Altitude and without Power data if running in automatic mode.
 
 ## Edit tool: Filter R-R Outliers
 
