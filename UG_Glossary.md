@@ -14,6 +14,8 @@
 
 `FTP` : Functional Threshold Power. The highest power that a rider can maintain in a quasi-steady state without fatiguing for approximately one hour.
 
+`Fatigue Zones` : Fatigue Zones display how much time you spent at different levels of W’bal during an activity. W1 (Low or Recovered) denotes time at >75% of W’,  W2 (Med or Moderate Fatigue) time at 50-75%, W3 (High or Heavy Fatigue) time at 25-50%, and W4 (Ext, Severe Fatigue) time with W'bal <25% of W'.
+
 `Tau` : your rate of replenishing your W' stores.
 
 `Endurance index` : the ratio of W' to CP, in the 2 parameters model the limiting time for an athlete to perform a power output that is twice CP. It was introduced as Endurance Parameter Ratio in Fukuba Y., Whipp B.J. (1996) The “Endurance Parameter Ratio” of the Power-Duration Curve and Race Variation Strategy for Distance Running. See also [Yoshiyuki Fukuba and Brian J. Whipp  - A metabolic limit on the ability to make up for lost time in endurance events](https://journals.physiology.org/doi/full/10.1152/jappl.1999.87.2.853).
