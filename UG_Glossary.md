@@ -14,8 +14,6 @@
 
 `FTP` : Functional Threshold Power. The highest power that a rider can maintain in a quasi-steady state without fatiguing for approximately one hour.
 
-`W'` or `W'bal` : Formerly known as Anaerobic Work Capacity (AWC). A fixed amount of work, expressed in kJ, that you can do above Critical Power. See this explainer video: https://www.youtube.com/watch?v=86Sw3vOCq9U
-
 `Tau` : your rate of replenishing your W' stores.
 
 `Endurance index` : the ratio of W' to CP, in the 2 parameters model the limiting time for an athlete to perform a power output that is twice CP. It was introduced as Endurance Parameter Ratio in Fukuba Y., Whipp B.J. (1996) The “Endurance Parameter Ratio” of the Power-Duration Curve and Race Variation Strategy for Distance Running. See also [Yoshiyuki Fukuba and Brian J. Whipp  - A metabolic limit on the ability to make up for lost time in endurance events](https://journals.physiology.org/doi/full/10.1152/jappl.1999.87.2.853).
@@ -66,6 +64,10 @@ dominate the rating. The session RPE score is calculated by multiplying RPE by t
 `VI` : Variability Index. The ratio of NP divided by average power is called Variability Index (VI). The closer your VI is to 1.0, or the more similar your NP and average power, or the "smoother" your power output was.
 
 `BikeIntensity/IF` : Intensity Factor. IF is calculated as NP divided by FTP, or in other words, it's the percentage of your individual FTP that you maintained, on a normalized basis.
+
+`W'` : The maximum capacity of work, expressed in kJ, that can be done above Critical Power. See this explainer video: https://www.youtube.com/watch?v=86Sw3vOCq9U
+
+`W'bal` : The amount of W′ remaining at any given time. During power efforts above your CP, W'bal represents the remaining balance (reserve) of W' you have before exhaustion. See this explainer video: https://www.youtube.com/watch?v=86Sw3vOCq9U
 
 `VAM` : average ascent speed. VAM = (metres ascended x 60) / Minutes it took to ascend. A standard unit term with the same meaning is Vm/h, vertical metres per hour; the two are used interchangeably.The relationship between VAM and relative power output is expressed as follows:Relative power (Watts/kg) = VAM (metres/hour) / (Gradient factor x 100).
 
