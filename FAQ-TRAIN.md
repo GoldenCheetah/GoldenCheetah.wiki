@@ -65,7 +65,7 @@ It is possible to control the trainer session using an ANT+ Remote Control (just
 
 The `Training > Remote Controls` option tab allows to define mappings for the supported commands.
 
-There are a couple of hardware devices in this category s.t. the "O-Synce ANT+ remote" and Garmin Edge Ant+ Remote (for this one you just need to hold any 2 buttons for a few seconds to start the pairing process every time you start the ant+ in train view).
+There are a couple of hardware devices in this category s.t. the "O-Synce ANT+ remote" and Garmin Edge Ant+ Remote (for this one you just need to hold any 2 buttons for a few seconds to start the pairing process every time you start the ant+ in train view), other remotes implementing the ANT+ standard remote control should also work, but not the TACX 2022 which is proprietary.
 
 There is an Android App useful for phones with ANT+ support: https://github.com/dresco/ANTRemote
 
