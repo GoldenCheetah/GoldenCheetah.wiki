@@ -71,7 +71,7 @@ RUN sed -i "s/-j4/-j$(lscpu -p | egrep -v '^#' | sort -u -t, -k 2,4 | wc -l)/" $
   This command is an example of starting the container, and leaving it running, but you can decide to start in any other way
 * Enter in a terminal of the container, executing _bash_ command:
 
-   ```docker exec -it ubuntu18.08_GC bash ```
+   ```docker exec -it ubuntu20.04_GC bash ```
 * Then, in the container, you can follow the steps to build the binary and the appimage. For example:
  ```
   cd $TRAVIS_BUILD_DIR
