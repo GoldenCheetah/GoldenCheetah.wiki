@@ -123,6 +123,8 @@ Included `legacy` programs are intended to replace the tables in deprecated Summ
 
 When you select one of these the program text box is filled accordingly so you can customize it to your taste, an additional User Defined option shows a template program to get you started with a simple table:
 
+#### User Defined Example
+
 ![Overview for Activities - Table User Defined](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Table_user_defined.png)
 
 ```
@@ -170,6 +172,8 @@ values {
 
 `names, units and values` are the functions you need to define to return same length vectors of names, units and values respectively.
 
+#### Power Zones Example
+
 Multi tables are similar but the values vector is the concatenation of the values vectors for each name/unit, for example the legacy Power Zones table:
 
 ![Overview for Activities - Table Zones](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Table_zones.png)
@@ -211,6 +215,8 @@ values {
 
 }
 ```
+
+#### Intervals Example
 
 The Intervals legacy program, customized to your current preferred metrics, is a more complete example since it also includes interval selection using the `i` function and coloring using the `heat` function.
 
