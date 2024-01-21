@@ -102,6 +102,8 @@ Included `legacy` programs are intended to replace the tables in deprecated Summ
 
 When you select one of these the program text box is filled accordingly so you can customize it to your taste, an additional User Defined option shows a template program to get you started with a simple table:
 
+#### User Defined example
+
 ![Overview for Trends - Table User Defined](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Table_User_defined.png)
 
 ```
@@ -150,6 +152,8 @@ values {
 
 `names, units and values` are the functions you need to define to return same length vectors of names, units and values respectively.
 
+#### Power Zones example
+
 Multi tables are similar but the values vector is the concatenation of the values vectors for each name/unit, for example the legacy Power Zones table:
 
 ![Overview for Trends - Table Zones](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Trends_Table_Zones.png)
@@ -191,6 +195,8 @@ values {
 
 }
 ```
+
+#### Activities Example
 
 The Activities legacy program, customized to your current preferred metrics, is a more complete example since it also includes activity drilldown on click using the `f` function and coloring using the `heat` function:
 
@@ -260,6 +266,8 @@ f {
 }
 ```
 
+#### Intervals Example
+
 In a similar way it is possible to tabulate selected metrics for specific intervals, which can be useful to compare performance across a segment in a date range, for example the following program will show date, duration, cadence, hr, power and speed for intervals named "My Test Segment":
 
 ```
@@ -301,6 +309,88 @@ f {
 ```
 
 In this case default order will be by date, it is possible to use argsort to change it, or just click on the column headers to reorder by that criterium.
+
+#### Bests Example
+
+The following example allows to tabulate the 20 better values of a best type metric, in this case 5 min Peak Power, together with the date of the achievement and the possibility to click-trough a row to see the activity details:
+
+```
+{
+
+# column names, if using metrics then best
+# to use metricname() to get correct name for locale
+# otherwise it won't translate to other languages
+names {
+    c("#",metricname(5_min_Peak_Power), metricname(date));
+}
+
+# column units, if using metrics then best
+# to use metricunit() function to get correct string
+# for locale and metric/imperial
+units {
+    c("", metricunit(5_min_Peak_Power), "");
+}
+
+# values to display as doubles or strings
+# if using metrics always best to use asstring()
+# to convert correctly with dp, metric/imperial
+# or specific formats eg. rowing pace xx/500m
+values {
+
+# Preparation and calculation for the column
+    power <- round(metrics(5_min_Peak_Power));
+    top20 <- tail(argsort(ascend, power),20);
+
+    power20 <- power[top20];
+    powerpos20 <- rank(descend, power20);
+    date20 <- metricstrings(date)[top20];
+
+# Plot column
+    c(powerpos20,power20,date20);
+}
+
+# heatmap values are from 0-1 so we use the
+# normalize() function to calculate it for the metrics
+# in question. When we use normalize(0,0,metric) we
+# will always get no heat, you can edit the min
+# max values to set the range to set the heat color
+heat {
+    todayLength <-  metrics(date, today);
+
+    if (length(todayLength) = 1) {
+        heatdate <- metrics(date)[top20];
+        heattoday <- today;
+        heat <- sapply(heatdate,heattoday=x?1:0);
+
+        c(
+          normalize(0,3,heat),
+          normalize(0,3,heat),
+          normalize(0,3,heat)
+         );
+
+    } else if (length(todayLength) > 1) {
+        powerHead <- metrics(5_min_Peak_Power)[top20];
+        heatdate <- metrics(date)[top20];
+        heattoday <- today;
+        powerMax <- max(powerHead[heatdate[i]=heattoday]);
+        heat <- sapply(powerHead,powerMax=x?1:0);
+
+        c(
+          normalize(0,3,heat),
+          normalize(0,3,heat),
+          normalize(0,3,heat)
+         );
+    }
+}
+
+# Click thru for the row, we can set the file
+# this row represents. In the same way as a user chart.
+f {
+    filename()[top20];
+}
+
+}
+```
 
 The language used for the programs above is documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions).
 
