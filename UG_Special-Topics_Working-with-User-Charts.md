@@ -383,7 +383,39 @@ For running activities containing Running Dynamics data, STEPLENGTH is available
 }
 ```
 
-### Example using Intervals
+### Example using Intervals in Activities View
+
+The following code plots HR as a percentage of Heart Rate Reserve for the first selected activity in the side bar, or the whole activity when no interval is selected, plus an average line marker:
+
+```
+{
+    relevant {
+        Data contains "H";
+    }
+
+    init {
+        HRR<-config(maxhr)-config(rhr);
+    }
+
+    finalise {
+        # we just fetch samples at end
+        N <- length(samples(SECS));
+        sel <- nonzero(intervals(selected));
+        start <- length(sel)=0 ? 0 : intervals(start)[sel][0];
+        stop <- length(sel)=0 ? N : intervals(stop)[sel][0];
+        idx <- seq(0, N-1, 1)[samples(SECS)[x]>=start && samples(SECS)[x]<stop];
+        xx <- samples(SECS)[idx];
+        yy <- 100*(samples(HEARTRATE)[idx]-config(rhr))/HRR;
+        annotate(label, "Avg", round(mean(yy)));
+        annotate(hline, "HRR% Avg", solid,round(mean(yy)));
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
+
+### Example using Intervals in Trends View
 
 Suppose you have test intervals named "My Test Segment" in this example, may be maximal efforts over the same route or submaximal efforts at a constant heart rate, and you want to plot average power (or speed) over time in a Scatter chart for Trends view, the following code filters intervals in the selected date range and plot the data, with the ability to drill-down to the corresponding activity clicking a data point:
 
