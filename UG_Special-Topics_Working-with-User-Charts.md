@@ -385,7 +385,7 @@ For running activities containing Running Dynamics data, STEPLENGTH is available
 
 ### Example using Intervals in Activities View
 
-The following code plots HR as a percentage of Heart Rate Reserve for the first selected activity in the side bar, or the whole activity when no interval is selected, plus an average line marker:
+The following code plots HR as a percentage of Heart Rate Reserve for the first interval selected in the side bar, or the whole activity when no interval is selected, plus an average line marker:
 
 ```
 {
