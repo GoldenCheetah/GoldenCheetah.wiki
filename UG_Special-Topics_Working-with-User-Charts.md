@@ -72,7 +72,7 @@ The series tab lists all the series available, they can be created, edited and r
 
 When editing a series you write a small program that fetches and formats the data to plot. This program is described below.
 
-Additionally need to specify the units for the x and y axes along with the main aesthetic options, most of which should be self explanatory and related to the chart type. The `Show Data Labels` option applies only to Line and Scatter type charts.
+Additionally need to specify the units for the x and y axes along with the main aesthetic options, most of which should be self explanatory and related to the chart type. The `Show Data Labels` option applies only to Line and Scatter type charts. The `Aggregate` option (Sum, Average, Peak, Low, etc.) works in pair with the Group By setting for Date type x-axes.
 
 Note that ```fast graphics``` means opengl will be used for rendering. This is very fast and highly recommended for plotting sample by sample data. One of the drawbacks of this is the opengl functions used tend to ignore most of the aesthetic options like transparency and datalabels. 
 
@@ -87,7 +87,7 @@ The axis type can be ```continuous``` for normal y data such as power, cadence e
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxisdate.png)
 
-The ```date``` axis will format in dates, and is useful for the trends view, with an option to group by Days, Weeks, Months or Years.
+The ```date``` axis will format in dates, and is useful for the trends view, with an option to `Group By` Days, Weeks, Months or Years; which works in pair with the Aggregate option for the corresponding series.
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxistime.png)
 
