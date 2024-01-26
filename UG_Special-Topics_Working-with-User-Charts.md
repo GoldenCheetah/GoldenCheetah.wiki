@@ -83,15 +83,15 @@ Axes are generated from the series settings; the names you use there will be rem
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxissettings.png)
 
-The axis type can be ```continuous``` for normal y data such as power, cadence etc. with an option for a ```log scale```.
+The axis type can be ```Continuous``` for normal y data such as power, cadence etc. with an option for a ```log scale```.
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxisdate.png)
 
-The ```date``` axis will format in dates, and is useful for the trends view, with an option to `Group By` Days, Weeks, Months or Years; which works in pair with the Aggregate option for the corresponding series.
+The ```Date``` axis will format in dates, and is useful for the trends view, with an option to `Group By` Days, Weeks, Months or Years; which works in pair with the Aggregate option for the corresponding series.
 
 ![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxistime.png)
 
-Lastly, the ```time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45, with an optional smoothing to reduce the points in the plot.
+Lastly, the ```Time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45, with an optional smoothing to reduce the points in the plot.
 
 __NOTE__:
 * At this point it is not possible to customize major and minor ticks, but this may be added in the future.
