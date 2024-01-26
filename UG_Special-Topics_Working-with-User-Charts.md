@@ -399,11 +399,10 @@ The following code plots HR as a percentage of Heart Rate Reserve for the first 
 
     finalise {
         # we just fetch samples at end
-        N <- length(samples(SECS));
         sel <- nonzero(intervals(selected));
         start <- length(sel)=0 ? 0 : intervals(start)[sel][0];
-        stop <- length(sel)=0 ? N : intervals(stop)[sel][0];
-        idx <- seq(0, N-1, 1)[samples(SECS)[x]>=start && samples(SECS)[x]<stop];
+        stop <- length(sel)=0 ? length(samples(SECS)) : intervals(stop)[sel][0];
+        idx <- seq(lowerbound(samples(SECS),start), lowerbound(samples(SECS),stop), 1);
         xx <- samples(SECS)[idx];
         yy <- 100*(samples(HEARTRATE)[idx]-config(rhr))/HRR;
         annotate(label, "Avg", round(mean(yy)));
