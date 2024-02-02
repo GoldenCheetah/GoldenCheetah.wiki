@@ -40,7 +40,7 @@ Check for the presence of nearby transmitting electronic devices which can be in
 
 WIFI Routers can also be a source of interference for ANT+ connections, see [Solving WiFi Interference](https://support.trainerroad.com/hc/en-us/articles/201375484-Solving-WiFi-Interference) for details.
 
-BTLE tends to be a more robust protocol than ANT+ interference wise, if available it may worth the change.
+BTLE tends to be a more robust protocol than ANT+ interference wise, if available it may be worth to try.
 
 ### BTLE sensors not working on Linux
 
