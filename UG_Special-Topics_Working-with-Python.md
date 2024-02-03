@@ -166,7 +166,11 @@ Hitting the ```ESC``` key will terminate any long running scripts. This can be u
 
 **Copy from the console**
 
-Normal selection is disabled in the console output for technical reasons, but you can use Ctrl+A to select and Ctrl-Insert to copy the console contents .
+Normal selection is disabled in the console output for technical reasons, but you can use Ctrl+A to select and Ctrl-Insert to copy the console contents.
+
+**Line breaks in string constants**
+
+If you need to use a newline character in a string constant, please use chr(10) since ‘\n’ will break the script after restart. 
 
 **Keywords to avoid**
 
