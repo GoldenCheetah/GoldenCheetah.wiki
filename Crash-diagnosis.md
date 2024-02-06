@@ -4,7 +4,7 @@ Crash logs are text files containing the sequence of actions conducting to the c
 
 The way you can obtain a crash log depends on your Operating System:
 
-* Windows: a crash*.log file, parallel to athlete’s folders, is automatically generated after a crash. Starting GoldenCheetah v3.6 from the File Manager, instead of from a shortcut, will include source code file names and line numbers which may help to understand the issue.
+* Windows: a crash*.log file, parallel to athlete’s folders, is automatically generated after a crash. Starting GoldenCheetah v3.6 from the File Manager, instead of from a shortcut, will include source code file names and line numbers which are necessary to try to understand the problem.
 
 * macOS: after a crash the operating system gives you the option to see and save a crash log.
 
