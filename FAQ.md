@@ -12,7 +12,7 @@
     * [RUNNING & SWIMMING](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#running--swimming)  
 
 
-* [Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map/_edit#troubleshooting)
+* [Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#troubleshooting)
     * [Startup or Crashing](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#startup-or-crashing)  
     * [Graphics and Video](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#graphics-and-video)  
     * [Performance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#performance)  
