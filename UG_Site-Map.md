@@ -8,7 +8,7 @@
 [Special Topics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map#special-topics)  
 [Translation Localization](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map#translationlocalization)  
 [FAQ](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map#faq)  
-[Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map/_edit#troubleshooting)  
+[Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ#troubleshooting)  
 [Video Tutorials](https://vimeo.com/user3992403/videos)  
 
 
