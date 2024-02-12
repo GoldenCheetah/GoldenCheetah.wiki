@@ -37,7 +37,7 @@ The next three tabs `Power Zones`, `Heartrate Zones`, and `Pace Zones` allow you
 `Measures` allows to maintain athlete specific daily measures:
 
 * `Body` - Weight and related body measures see [Weight settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings)
-* `HRV` - Hear Rate Variability related measures see [HRV metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/HRV)
+* `HRV` - Heart Rate Variability related measures see [HRV metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/HRV)
 * `Nutrition` and additional measures defined in [Measures Configuration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Measures) 
 
 ## Model
