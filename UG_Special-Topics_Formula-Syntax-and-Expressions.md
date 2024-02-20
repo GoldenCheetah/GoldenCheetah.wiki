@@ -794,12 +794,12 @@ __General Data Series__
 * ```HEARTRATE``` - in bpm 
 * ```DISTANCE``` - in km
 * ```SPEED``` - in kph 
-* ```TORQUE``` - in nm
+* ```TORQUE``` - in Nm
 * ```POWER``` - in watts
 * ```ALTITUDE``` - in meters
 * ```LON``` - gps longitude
 * ```LAT``` - gps latitidue
-* ```HEADWIND``` - in meter per second
+* ```HEADWIND``` - in meters per second
 * ```SLOPE``` - in degrees
 * ```TEMPERATURE``` - in centigrade
 * ```BALANCE``` - as a percentage
@@ -2714,15 +2714,15 @@ The following metrics are available, computed for intervals and entire activitie
 * __Critical_Power__ -	Critical Power (CP) configured in Power Zones.
 * __Daniels_EqP__ -	Daniels EqP is the constant power which would produce equivalent Daniels Points.
 * __Daniels_Points__ -	Daniels Points adapted for cycling using power instead of pace and assuming VO2max-power=1.2*CP, normalized to assign 100 points to 1 hour at CP.
-* __Distance__ -	Total Distance in km or miles
+* __Distance__ -	Total Distance in kilometers or miles
 * __Distance_Swim__ -	Total Distance in meters or yards
 * __Duration__ -	Total Duration
 * __Effect_of_Altitude__ -	Relationship between altitude adjusted power and recorded power
 * __Efficiency_Factor__ -	The ratio between NP and Average HR for Cycling and xPace (in yd/min) and Average HR for Running
 * __Efficiency_Index__ -	Efficiency Index : average speed by average power
-* __Elevation_Gain__ -	Elevation Gain in meters of feets
+* __Elevation_Gain__ -	Elevation Gain in meters or feet
 * __Elevation_Gain_Carrying_(Est)__ -	Elevation gained at low speed with no power nor cadence
-* __Elevation_Loss__ -	Elevation Loss in meters of feets
+* __Elevation_Loss__ -	Elevation Loss in meters or feet
 * __Estimated_VO2MAX__ -	Estimated VO2max from 5 min Peak Power relative to Athlete Weight using new ACSM formula: 10.8 * Watts / KG + 7 (3.5 per leg).
 * __Exhaustion_Best_R__ -	Best value for R in differential model for exhaustion point.
 * __Fatigue_Index__ -	Fatigue Index is power decay from Max Power to Min Power as a percent of Max Power.
