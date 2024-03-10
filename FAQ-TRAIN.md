@@ -205,4 +205,4 @@ Ergometer type workouts and express define duration vs power in absolute (watts 
 
 Relative workouts are scaled in GoldenCheetah Train using current CP for the athlete.
 
-Absolute workouts can also be scaled if they include the reference "threshold" power, and erg files created using [Workout Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout-editor) include current athlete CP as FTP. For example an erg file with FTP=300 with target power 150 will be scaled to 100 for an athlete with CP=200.
+Absolute workouts can also be scaled if they include the reference "threshold" power, and erg files created using [Workout Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout-editor) include current athlete CP as reference threshold power. For example an erg file with FTP=300 as reference threshold power and target power 150 will be scaled to 100 for an athlete with CP=200.
