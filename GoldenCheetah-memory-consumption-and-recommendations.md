@@ -15,6 +15,8 @@ On top of this memory is consumed and kept:
 2. chart curves for every chart for the current ride or date range selected
 3. aggregated meanmax curves for every date range defined in Trends view
 
+Memory requirements can be reduced by selectively disabling automatic interval discovery, user metrics or keeping historical data in a different athlete.
+
 ### Minimum Hardware Recommendations
 
 We would heartily recommend getting a SSD and replacing any old HD, and 8GB ram is pretty much the minimum for anyone these days and will be just fine unless you have > 1000 activities in your history.
