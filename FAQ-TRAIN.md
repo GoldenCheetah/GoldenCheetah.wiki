@@ -201,4 +201,8 @@ V3.6 supports text cues from erg, mrc and crs formats (See description in [Train
 
 ### What is workout scaling and how does it work?
 
-Ergometer type workouts and express define duration vs power in absolute (watts in .erg files) or relative (% in .mrc files) to "threshold" (FTP) terms. Relative workouts are scaled in GoldenCheetah Train using current CP for the athlete. Absolute workouts can also be scaled if they include the reference "threshold" power. For example an erg file with FTP=300 with target power 150 will be scaled to 100 for an athlete with CP=200. 
+Ergometer type workouts and express define duration vs power in absolute (watts in .erg files) or relative (% in .mrc files) to "threshold" (FTP) terms. 
+
+Relative workouts are scaled in GoldenCheetah Train using current CP for the athlete.
+
+Absolute workouts can also be scaled if they include the reference "threshold" power, and erg files created using Workout Editor include current athlete CP as FTP. For example an erg file with FTP=300 with target power 150 will be scaled to 100 for an athlete with CP=200.
