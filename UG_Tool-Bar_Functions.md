@@ -29,7 +29,7 @@ When creating a new Perspective, or editing an existing one, on Activities view 
 
 <img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveAddActivities.jpg" width="400">
 
-The switch filter allows the automatic change to that perspective when the newly selected activity fulfills the filter conditions. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` for rides with power data. After an activity is selected you can change the current perspective using the selector.
+The switch filter allows the automatic change to that perspective when the newly selected activity fulfills the filter conditions. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` for rides with power data. After an activity is selected you can change the current perspective using the selector. The switch filter function is exactly that, it doesn't exclude activities or data not matching the filter, that can be accomplished at the chart lever if necessary. 
 
 #### Add New Perspective on Trends
 
