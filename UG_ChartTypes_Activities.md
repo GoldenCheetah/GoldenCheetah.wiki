@@ -466,7 +466,7 @@ This chart type provides all the graphs for your activity data series. In additi
 
 ## Performance Basic
 * Basic Settings
-  * `Shading` - here you select if, and how your power data curve is shown
+  * `Shading` - here you select if, and how your power data curve is shown. Shading is based on power zones for the sport and date of the selected activity.
   * `X-Axis `- choose if your activity X-Axis is plotted `by time` or `by distance`
   * `Smooth` - smooths the graphs - the value set here is used for all curves 
 
