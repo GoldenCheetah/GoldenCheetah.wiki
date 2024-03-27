@@ -56,7 +56,14 @@ When new texts are included or modified in the source code existing translation 
 ```
 cd src
 lupdate src.pro
+
 ```
+Update the translation file by removing any obsolete texts.
+```
+cd src
+lupdate src.pro -no-obsolete 
+```
+
 If some texts cannot be translated even after updating translation files report the issue for developers to fix it.
 
 ## How to add a new language?
