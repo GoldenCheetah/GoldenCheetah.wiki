@@ -18,7 +18,7 @@ Starting with version 3.2 each athlete’s folder is structured as described in 
 
 From v3.3 most of the Settings are not stored system specific any more, but in .ini text files in the Athlete Root (for general Settings) and Athlete /config (for Athlete specific settings). Also stored in Athlete /config folder are View layouts and chart library (.xml) files, Power/HR/Pace (.zones) files, and measures (.json) files.
 
-Only OS/System specific settings - like Fonts, Colors, Window Position, Import Paths are still stored on each PC separately - but they are not stored in PLIST (OSX) or Registry (Windows) any more, but also in an .ini text file which is located like described here: <http://doc.qt.io/qt-5.9/qsettings.html#platform-specific-notes>, see section "if the file format is IniFormat, the following files are used on Unix, OS X, and iOS:...", Organization is "goldencheetah.org" and application is "GoldenCheetah".
+Only OS/System specific settings - like Fonts, Colors, Window Position, Import Paths and Home Directory are still stored on each PC separately - but they are not stored in PLIST (OSX) or Registry (Windows) any more, but also in an .ini text file which is located like described here: <http://doc.qt.io/qt-5.9/qsettings.html#platform-specific-notes>, see section "if the file format is IniFormat, the following files are used on Unix, OS X, and iOS:...", Organization is "goldencheetah.org" and application is "GoldenCheetah".
 
 Specifically:
 * **macOS/Linux**: `$HOME/.config/goldencheetah.org/GoldenCheetah.ini`, where $HOME typically points to /home/UserName
