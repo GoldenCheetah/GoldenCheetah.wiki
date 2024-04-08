@@ -564,7 +564,7 @@ _Note: References Lines are not supported for any non-power related chart like e
 ## Exhaustion points
 * for power and power-related charts, you can add an exhausted point to your chart.
 
-You can create an `Exhaustion point` by `clicking` and `holding` the `mouse button` on the X-axis label, moving the mouse to the `Exhaustion point` and releasing the mouse button. A yellow vertical line will appear.
+You can create an `Exhaustion point` by `clicking` and `holding` the `left mouse button` on the `X-axis label`. A yellow vertical line will appear. Move the mouse to the Exhaustion point and release the left mouse button.
 Double click on the X axis label to open a dialogue box. In the box dialogue you can `+` (add) and `-` (remove) the exhausted point.
 
 The modified activities must be saved to permanently retain the exhaustion point.
