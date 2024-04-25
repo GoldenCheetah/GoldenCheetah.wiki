@@ -16,7 +16,7 @@ Each pane can be shown/hidden independently using the 4 little icons at the bott
 
 ## Devices
 
-In the Devices pane, you can select the device to use, typically a smart trainer, for the training session. The menu, at the right of the `Devices` title, allows to add a device (refer [Training Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)), or to remove the currently selected device from the list.
+In the Devices pane, you can select the device to use, typically a smart trainer, for the training session. The menu, at the right of the `Devices` title, allows to add a device (refer [UG_Preferences_Training](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)), or to remove the currently selected device from the list.
 
 ![btDevice1](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/f397a783-e06f-4827-8c8f-d29b680a4d5c)
 
