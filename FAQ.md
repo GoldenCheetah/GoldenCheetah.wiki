@@ -136,6 +136,7 @@
 * [How can I set format and limits for y-axis in charts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#how-can-i-set-format-and-limits-for-y-axis-in-charts)
 * [What happened with Reveal Controls in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-reveal-controls-in-v36)
 * [How can I forecast my training plan load in PMC/Banister Charts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#how-can-i-forecast-my-training-plan-load-in-pmcbanister-charts)
+* [How can I add photos to an activity?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/How-can-I-add-photos-to-an-activity%3F)
 
 ## TRAIN
 
