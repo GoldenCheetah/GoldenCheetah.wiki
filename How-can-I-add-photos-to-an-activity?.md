@@ -11,6 +11,7 @@ This chart is only available when you start GC for the first time or when you ar
 In the `Sidebar`, select the activity in which you would like to save a image.
 Use drag & drop to save an image in the activity. Python charts with activated webchart and under `Sidebar -> Activities` drag and drop does not work. In order for the saved image to be displayed, the chart must be reloaded manually after saving the image. To do this, switch from the chart that shows the images to another chart and then back.
 
+[A short move to drag & drop](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ImagesImport.mp4)
 
 ***
 # Maintain images
@@ -21,15 +22,17 @@ Add an Field for image. Go to [`Menu Bar`](https://github.com/GoldenCheetah/Gold
 > Screen Tab = Images  
 > Field = Images  
 > Type = Textbox  
-> Values, Summary, Interval and Expression are empty.  
+> Values, Summary, Interval and Expression are empty.
 
+The picture shows what a field looks like when it is created.
+![Adding Images Data Field](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ImagesDataField.png)
 
 ## 2. Display Saved Images of one Activity
 All saved photos are displayed under `Charts Bar -> Details -> Images`.
+The picture shows two saved images in the selected activity.
+![Adding Images Data Field](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ImagesStorage.png)
 
 ## 3. Delete images from Activity.
 In the `Sidebar`, select the activity in which you want to delete an image.
 Under `Charts Bar -> Details -> Images`, delete the row of the image that is no longer required.
 Note: The images are no longer displayed in the GC, but they are still stored in athlete’s `media` folder.
-
-
