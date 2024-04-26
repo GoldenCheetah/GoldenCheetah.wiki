@@ -56,6 +56,23 @@ Note: Do not forget to add a Custom Virtual Power Curve Name and click "Create" 
 
 Rotational Inertia Field: Trainer inertia will be modelled if you provide a value in the Rotational Inertia box. For wheel on trainer this should be the combined inertial moment of bicycle wheel and trainer, which can be computed as: (trainerI * (trainerFlywheelRevolutionsPerWheelRevolution)^2) + bicycleWheelI). A good way to test the power curve and inertial value is to coast down from 30kph and see that predicted power hovers just above 0. If value is consistently below zero your value for I is too large, if it is consistently above 0 it is too small.
 
+New for v3.7, currently available in DEV builds, is explicit pairing of BTLE sensors. After clicking on Bluetooth 4.0 Golden Cheetah will start scanning for BT devices and when finished list those found as below.
+
+![btDevice3](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/9e89cb1a-8ca0-45be-b43e-bd643d465f4d)
+
+Click on the sensors you wish to pair, ignore other devices which may be found such as your phone, and click "Next".
+
+![btDevice4](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/03f7a3a9-26c9-4cac-ad91-20ea1e3e07e0)
+
+You will then be presented with the dialogue to set up Virtual Power, as explained above. Enter the data or if use of Virtual Power is not required, just click "Next".
+
+![btDevice5](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/740ef087-a47f-4d03-84c8-46549f75377d)
+
+Finally you will be presented with the confirmation dialogue, enter a name for the Train Device you have just configured and click "Finish". 
+Note that it may take some time to save the configuration for a slower computer.
+
+![btDevice6](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/cb0d30ec-4df0-4f15-b4e1-5b2f3f72a103)
+
 ## Preferences
 
 ![Training Preferences](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesTrainingPreferences.png)
