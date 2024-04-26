@@ -28,6 +28,6 @@ All saved photos are displayed under `Charts Bar -> Details -> Images`.
 ## 3. Delete images from Activity.
 In the `Sidebar`, select the activity in which you want to delete an image.
 Under `Charts Bar -> Details -> Images`, delete the row of the image that is no longer required.
-Note: The images are no longer displayed in the GC, but they are still stored in the location where they were saved.
+Note: The images are no longer displayed in the GC, but they are still stored in athlete’s `media` folder.
 
 
