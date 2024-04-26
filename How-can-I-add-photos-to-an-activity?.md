@@ -1,12 +1,14 @@
-This function is still under development and is only available in version 3.7-dev or newer.
+Adding an image to GC is still under development and is only available in version v3.7-dev or newer.
 The DEV version of GC can be downloaded from https://www.goldencheetah.org/#section-download.
 
-## 1. Download Diagram
-To use this function, a chart must be downloaded from the CloudDB.
-To do this, go to `View -> Download Diagram...` and open the dialog. At the top right is the search function with which you can search for the chart `images` and `photo_gallery` and download them.
+## 1. Make sure that the chart is available in the Activities view
+- In version 3.7, the default layout in the General perspective for the `Activities view` now includes the **Images chart**.
+This chart is only available when you start GC for the first time or when you are upgrading from an earlier version to v3.7 and choose `View > Reset Layout` in `Activities View`. [Warning](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View) `Reset Layout` resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults.
+- Use an chart from the CloudDB.
+  To do this, go to `View -> Download Diagram...` and open the dialog. At the top right is the search function with which you can search for the chart `images` and `photo_gallery` and download them.
 
 ## 2. Save image
-In the `Sidebar`, select the activity in which you would like to save a photo.
+In the `Sidebar`, select the activity in which you would like to save a image.
 Use drag & drop to save an image in the activity. Python charts with activated webchart and under `Sidebar -> Activities` drag and drop does not work. In order for the saved image to be displayed, the chart must be reloaded manually after saving the image. To do this, switch from the chart that shows the images to another chart and then back.
 
 
