@@ -3,9 +3,10 @@ The DEV version of GC can be downloaded from https://www.goldencheetah.org/#sect
 
 ## 1. Make sure that the chart is available in the Activities view
 - In version 3.7, the default layout in the General perspective for the `Activities view` now includes the **Images chart**.
-This chart is only available when you start GC for the first time or when you are upgrading from an earlier version to v3.7 and choose `View > Reset Layout` in `Activities View`. [Warning](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View) `Reset Layout` resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults.
-- Use an chart from the CloudDB.
-  To do this, go to `View -> Download Diagram...` and open the dialog. At the top right is the search function with which you can search for the chart `images` and `photo_gallery` and download them.
+This chart is only available when you start GC for the first time or when you are upgrading from an earlier version to v3.7 and choose `View > Reset Layout` in `Activities View`. 
+> [!WARNING]
+> [`Reset Layout`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View) resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults.
+- Use an chart from the CloudDB. To do this, go to `View -> Download Diagram...` and open the dialog. At the top right is the search function with which you can search for the chart `images` and `photo_gallery` and download them.
 
 ## 2. Save image
 In the `Sidebar`, select the activity in which you would like to save a image.
@@ -35,4 +36,5 @@ The picture shows two saved images in the selected activity.
 ## 3. Delete images from Activity.
 In the `Sidebar`, select the activity in which you want to delete an image.
 Under `Charts Bar -> Details -> Images`, delete the row of the image that is no longer required.
-Note: The images are no longer displayed in the GC, but they are still stored in athlete’s `media` folder.
+> [!NOTE]
+> The images are no longer displayed in the GC, but they are still stored in athlete’s `media` folder.
