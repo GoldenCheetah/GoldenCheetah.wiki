@@ -95,6 +95,9 @@ hci0:   Type: Primary  Bus: USB
         Manufacturer: Realtek Semiconductor Corporation (93)
 ```
 
+Sometimes BT sensors will fail to reconnect when starting a Train session when previously configured with Explicit Pairing in v3.7 DEV builds, possibly triggered by running an updated DEV release or OS USB subsystem (i.e. blueZ) update.
+After simply re-adding the device temporarily and checking it connects it should be possible to use the previously connected device again and delete the temporary device just created.
+
 ### BTLE on Windows
 
 GoldenCheetah v3.5 was built using Qt5.9 which doesn't support Bluetooth On Windows, but includes a dummy backend to allow the application to run anyway and BTLE functions are disabled.
