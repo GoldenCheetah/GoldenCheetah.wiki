@@ -10,7 +10,7 @@ This chart is only available when you start GC for the first time or when you ar
 
 ## 2. Save image
 In the `Sidebar`, select the activity in which you would like to save a image.
-Use drag & drop to save an image in the activity. Python charts with activated webchart and under `Sidebar -> Activities` drag and drop does not work. In order for the saved image to be displayed, the chart must be reloaded manually after saving the image. To do this, switch from the chart that shows the images to another chart and then back.
+Use drag & drop to save an image in the activity. `Sidebar -> Activities` drag and drop does not work.
 
 [A short move to drag & drop](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ImagesImport.mp4)
 
