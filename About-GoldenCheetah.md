@@ -1,5 +1,8 @@
 # What is GoldenCheetah?
-[GoldenCheetah](https://www.goldencheetah.org) is a comprehensive open-source software designed for athletes, coaches, and fitness enthusiasts to track, analyze, and visualize their training data. 
+[GoldenCheetah](https://www.goldencheetah.org) is a comprehensive open-source software designed for athletes, coaches, and fitness enthusiasts to track, analyze, and visualize their training data.
+
+![splashscreen](https://github.com/GoldenCheetah/GoldenCheetah/assets/781063/2bc2eaef-594a-4f8e-9c23-041714080411)
+
 # [Features](https://www.goldencheetah.org/#section-features)
 # [Contributers](https://www.goldencheetah.org/#section-contributor)
 # [Developers](https://github.com/GoldenCheetah/GoldenCheetah/graphs/contributors)
