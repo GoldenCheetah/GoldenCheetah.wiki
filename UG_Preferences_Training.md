@@ -56,7 +56,7 @@ Note: Do not forget to add a Custom Virtual Power Curve Name and click "Create" 
 
 Rotational Inertia Field: Trainer inertia will be modelled if you provide a value in the Rotational Inertia box. For wheel on trainer this should be the combined inertial moment of bicycle wheel and trainer, which can be computed as: (trainerI * (trainerFlywheelRevolutionsPerWheelRevolution)^2) + bicycleWheelI). A good way to test the power curve and inertial value is to coast down from 30kph and see that predicted power hovers just above 0. If value is consistently below zero your value for I is too large, if it is consistently above 0 it is too small.
 
-New for v3.7, currently available in DEV builds, is explicit pairing of BTLE sensors. After clicking on Bluetooth 4.0 Golden Cheetah will start scanning for BT devices and when finished list those found as below.
+New for v3.7, currently available in DEV builds, is explicit pairing of BTLE sensors. After clicking on Bluetooth 4.0 in the Add Device Wizard Golden Cheetah will start scanning for BT devices and when finished list those found as below.
 
 ![btDevice3](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/9e89cb1a-8ca0-45be-b43e-bd643d465f4d)
 
