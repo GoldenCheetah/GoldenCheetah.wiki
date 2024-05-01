@@ -46,16 +46,6 @@ Since the Power Channel includes Speed and Cadence data, Speed&Cadence sensors a
 
 Any errors happening at device start time will be logged in the file goldencheetah.log, parallel to the athlete's folder, while starting GC with —debug command line parameter will display additional information to the launching console.
 
-**Virtual Power Curve (only for dumb trainers used without power meters)**
-
-GoldenCheetah v3.5 includes the ability to estimate power from speed data using dumb trainers power-speed curves, if your trainer is included in the list of pre-configured ones, you can just select it in the last step of Add Device Wizard to enable virtual power.
-
-New in v3.6 is the ability to enter a group of speed/power points to automatically fit a curve and enable virtual power for any dumb trainer, this video explains the setup: https://www.youtube.com/watch?v=wMuf8Zavjvw
-
-Note: Do not forget to add a Custom Virtual Power Curve Name and click "Create" and select the newly created curve, otherwise the custom power curve won't be applied to the device.
-
-Rotational Inertia Field: Trainer inertia will be modelled if you provide a value in the Rotational Inertia box. For wheel on trainer this should be the combined inertial moment of bicycle wheel and trainer, which can be computed as: (trainerI * (trainerFlywheelRevolutionsPerWheelRevolution)^2) + bicycleWheelI). A good way to test the power curve and inertial value is to coast down from 30kph and see that predicted power hovers just above 0. If value is consistently below zero your value for I is too large, if it is consistently above 0 it is too small.
-
 New for v3.7, currently available in DEV builds, is explicit pairing of BTLE sensors. After clicking on Bluetooth 4.0 in the Add Device Wizard Golden Cheetah will start scanning for BT devices and when finished list those found as below.
 
 ![btDevice3](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/9e89cb1a-8ca0-45be-b43e-bd643d465f4d)
@@ -64,7 +54,17 @@ Click on the sensors you wish to pair, ignore other devices which may be found s
 
 ![btDevice4](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/03f7a3a9-26c9-4cac-ad91-20ea1e3e07e0)
 
-You will then be presented with the dialogue to set up Virtual Power, as explained above. Enter the data or if use of Virtual Power is not required, just click "Next".
+#### Virtual Power Curve (only for dumb trainers used without power meters)
+
+You will then be presented with the dialogue to set up Virtual Power, as explained below. Enter the data or if use of Virtual Power is not required, just click "Next".
+
+GoldenCheetah v3.5 includes the ability to estimate power from speed data using dumb trainers power-speed curves, if your trainer is included in the list of pre-configured ones, you can just select it in the last step of Add Device Wizard to enable virtual power.
+
+New in v3.6 is the ability to enter a group of speed/power points to automatically fit a curve and enable virtual power for any dumb trainer, this video explains the setup: https://www.youtube.com/watch?v=wMuf8Zavjvw
+
+Note: Do not forget to add a Custom Virtual Power Curve Name and click "Create" and select the newly created curve, otherwise the custom power curve won't be applied to the device.
+
+Rotational Inertia Field: Trainer inertia will be modelled if you provide a value in the Rotational Inertia box. For wheel on trainer this should be the combined inertial moment of bicycle wheel and trainer, which can be computed as: (trainerI * (trainerFlywheelRevolutionsPerWheelRevolution)^2) + bicycleWheelI). A good way to test the power curve and inertial value is to coast down from 30kph and see that predicted power hovers just above 0. If value is consistently below zero your value for I is too large, if it is consistently above 0 it is too small.
 
 ![btDevice5](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/740ef087-a47f-4d03-84c8-46549f75377d)
 
