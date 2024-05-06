@@ -14,6 +14,11 @@ Function related to activities:
 * `Export...` - Opens a dialog box to export the currently selected activity. You can choose the directory and the file format - _Note: The file formats are implemented to best knowledge - but since formats evolve or other software does different interpretation there is a risk, that exported files cannot be interpreted, even if the software claims to be able to read a particular format._
 * `Batch export...` - In addition to "Export..." allows the selection of multiple files to be exported. The files listed for selection will be those currently displayed on Activities View left side bar, so you can narrow the list using search/filter before Batch export. Files are generated in the chosen format like above, in the selected folder with names including date and time for unique identification. **_In v3.6 this was extended to running a Data Processor on, or delete the selected activities and renamed as `Batch Processing`_**.
 
+___Export Formats:___
+1. `Export all data (*.csv)` format includes the following columns: `secs,cad,hr,km,kph,nm,watts,alt,lon,lat,headwind,slope,temp,interval,lrbalance,lte,rte,lps,rps,smo2,thb,o2hb,hhb`
+1. `Export W' balance (*.csv)` format includes the following colums: `secs,watts,w'bal`
+1. All other available formats are a subset of import formats.
+
 ***
 
 * `Save activity` - does what is says. Important to know - metrics are only updated, once the activity is saved and only based on saved data. _Note: When closing GoldenCheetah, the system checks if are still any changed but unsaved activities and shows those in a dialog box - offering to save, discard or going back to GoldenCheetah._
