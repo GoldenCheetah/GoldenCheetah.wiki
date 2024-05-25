@@ -75,6 +75,16 @@ dominate the rating. The session RPE score is calculated by multiplying RPE by t
 
 `Estimated VO2MAX` : computed from 5 min Peak Power (measured or estimated using a model) relative to Athlete Weight using new ACSM formula: 10.8 * watts / kg + 7 (3.5 per leg) ml/min/kg.
 
+`HRV - RR` : beat-to-beat or NN intervals, normally filtered of anomalies.
+
+`HRV - AVNN` : the average of normal RR intervals, the inverse of Heart Rate.
+
+`HRV - SDNN` : standard deviation of NN intervals).
+
+`HRV - RMSSD` : the square root of the mean of the squares of the successive differences between adjacent normal RR intervals.
+
+`HRV - Recovery Points` : computed as 2*ln(RMSSD) to give a range of approximately 0-10 
+
 ## Triathlon-Specific vocabulary
 
 
