@@ -18,7 +18,7 @@ FROM ubuntu:20.04
 RUN useradd --create-home appuser
 
 #Install necessary packages
-RUN apt update && DEBIAN_FRONTEND=noninteractive apt install -y sudo git wget automake libtool bison flex curl software-properties-common fuse libfuse2 && usermod -aG sudo appuser
+RUN apt update && DEBIAN_FRONTEND=noninteractive apt install -y sudo git wget automake libtool bison flex curl software-properties-common fuse libfuse2 gnupg dirmngr && usermod -aG sudo appuser
 RUN rm -rf /var/lib/apt/lists/*
 
 #User must have 'sudo' privileges
@@ -49,8 +49,9 @@ RUN echo 'debconf debconf/frontend select Noninteractive' | sudo debconf-set-sel
 #(https://stackoverflow.com/questions/63823964/importerror-cannot-import-name-sysconfig-from-distutils-usr-lib-python3-8)
 RUN sed -i '/python3.7 configure.py/ i sudo apt-get install -qq python3.7-distutils' $TRAVIS_BUILD_DIR/travis/linux/before_install.sh
 RUN cd $TRAVIS_BUILD_DIR && DEBIAN_FRONTEND=noninteractive ./travis/linux/before_install.sh
-RUN cd $TRAVIS_BUILD_DIR && rm awscliv2.zip libftd2xx-x86_64-1.4.27.tgz sip-4.19.8.tar.gz v0.1.1git1.tar.gz
+RUN cd $TRAVIS_BUILD_DIR && rm libftd2xx-x86_64-1.4.27.tgz sip-4.19.8.tar.gz v0.1.1git1.tar.gz
 
+RUN sudo apt clean && sudo rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 
 #For after_success.sh script
 RUN sudo addgroup fuse && sudo adduser appuser fuse
