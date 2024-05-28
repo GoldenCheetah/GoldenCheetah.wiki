@@ -26,4 +26,4 @@ $ LD_PRELOAD=/usr/lib/libjpeg.so.8
 $ ./GoldenCheetah_v3.7-DEV_x64.AppImage
 ```
 
-Other issues usually can be diagnosed and fixed by experienced Linux users extracting the AppImage to the squash-root folder on a local file system running it with `—AppImage-extract` parameter. Search the users forum and ask there if you need help but, please, don’t open GitHub issues for this.
+Other issues usually can be diagnosed and fixed by experienced Linux users extracting the AppImage to a local file systemas explained above. Search the users forum and ask there if you need help but, please, don’t open GitHub issues for this.
