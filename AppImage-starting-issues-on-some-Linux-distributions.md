@@ -2,20 +2,18 @@ AppImage binary format is intended to be distribution neutral and to work on a w
 
 You can experiment library issues on the newest versions, especially in rolling-release distributions like Arch and its derivatives. These are currently known issues and their fixes:
 
-**Error**
-```
-$ ./GoldenCheetah_v3.6_x64.AppImage qt.qpa.plugin: Could not find the Qt platform plugin "wayland" in "" This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem. Available platform plugins are: xcb.
-```
+### Error 1
+`$ ./GoldenCheetah_v3.6_x64.AppImage qt.qpa.plugin: Could not find the Qt platform plugin "wayland" in "" This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem. Available platform plugins are: xcb.`
+
 **Fix**
 ```
 $ export QT_QPA_PLATFORM="wayland;xcb"
 $ ./GoldenCheetah_v3.6_x64.AppImage
 ```
 
-**Error**
-```
-$ ./GoldenCheetah_v3.7-DEV_x64.AppImage /tmp/.mount_GoldenTqPLAR/GoldenCheetah: symbol lookup error: /usr/lib/libtiff.so.6: undefined symbol: jpeg12_write_raw_data, version LIBJPEG_8.0
-```
+### Error 2
+`$ ./GoldenCheetah_v3.7-DEV_x64.AppImage /tmp/.mount_GoldenTqPLAR/GoldenCheetah: symbol lookup error: /usr/lib/libtiff.so.6: undefined symbol: jpeg12_write_raw_data, version LIBJPEG_8.0`
+
 **Fix**
 ```
 $ LD_PRELOAD=/usr/lib/libjpeg.so.8
