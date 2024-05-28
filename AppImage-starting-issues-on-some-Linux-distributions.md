@@ -27,3 +27,38 @@ $ ./GoldenCheetah_v3.7-DEV_x64.AppImage
 ```
 
 Other issues usually can be diagnosed and fixed by experienced Linux users extracting the AppImage to a local file systemas explained above. Search the users forum and ask there if you need help but, please, don’t open GitHub issues for this.
+
+### Create a menu entry with the fix.
+Create a `Desktop Entry Specification` compliant file named `GoldenCheetah.desktop`.
+For more information on `Desktop Entry Specification`, please refer to [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/)
+
+Enter the following into the file and adjust the file path and file name to your needs:
+
+In the example, Path=/opt/ and Exec=/opt/GoldenCheetah_v3.7-DEV_x64.AppImage.
+```
+[Desktop Entry]
+Comment[de_DE]=Software für die Leistungsanalyse im Radsport.
+Comment=Cycling Power Analysis Software.
+Exec=LD_PRELOAD=/usr/lib/libjpeg.so.8 /opt/GoldenCheetah_v3.7-DEV_x64.AppImage
+GenericName[de_DE]=
+GenericName=
+Icon=/home/User/.goldencheetah/gc.png
+Keywords=Cycling;Training;Bike;Ride
+MimeType=
+Name[de_DE]=GoldenCheetah
+Name=GoldenCheetah
+NoDisplay=false
+Path=/opt/
+StartupNotify=true
+Terminal=true
+TerminalOptions=
+Type=Application
+Version=3.3.0
+X-DBUS-ServiceName=
+X-DBUS-StartupType=
+X-KDE-SubstituteUID=false
+X-KDE-Username=
+
+```
+If your desktop environment follows the `Desktop Entry Specification`, save the file in /home/User/.local/share/applications. This is what KDE and Gnome should do. You can now access the `GoldenCheetah entry in the Menu and launch the application from there.
+
