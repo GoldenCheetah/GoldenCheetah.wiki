@@ -30,9 +30,20 @@ Scan never copies Workouts and VideoSync files to the Workout and VideoSync Libr
 
 ### Naming
 
-GoldenCheetah Workouts, Media and VideoSync Library entries are ordered alphabetically in the Train SideBar lists, it is important to use a consistent naming scheme when you have a large number of them for grouping and faster navigation. Typing the first character is a faster way to navigate longer lists.
+GoldenCheetah Workout Library entries are ordered by type first (built-ins, ERG mode workouts, slope workouts), then alphabetically. Media and VideoSync Library entries are ordered by alphabetically in the Train SideBar lists. It is important to use a consistent naming scheme when you have a large number of them for grouping and faster navigation. Typing the first character is a faster way to navigate longer lists.
 
 Simulation workouts needs all 3 kinds of files, usage is much simpler if you name corresponding files using the same basename, not only from a management point of view, but also because from v3.6 when you select the Workout, matching Video and VideoSync files will be selected automatically
+
+### Metrics Refresh (from v3.7 on)
+
+If the Zones or Critical Power configuration of any athlete is changed in [Athlete > Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones), the metrics within the TrainDB are automatically updated according to this update.
+
+### User Data (from v3.7 on)
+
+The Workout Library contains the following additional, user provided information for each workout:
+* User rating
+* User assigned tags
+* Last execution date and time
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
