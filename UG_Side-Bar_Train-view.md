@@ -117,7 +117,9 @@ The tables below describe the available keywords and their supported value forma
 | `duration 1:15..1:20, tough, intervals` | Workouts between 1:15 and 1:20, having both words in either the title, description or tag (not necessarily both words in the same field) |
 | `duration 1:15..1:20, tough intervals` | Workouts between 1:15 and 1:20, having one of the words in either the title, description or tag (not necessarily both words in the same field) |
 
-### Workout Info (from v3.7 on)
+### Workout Info
+
+(from v3.7 on)
 
 The Workout Info shows details about the currently selected workout and allows to rate and tag it.
 To tag a workout, use the `Add Tag...` input field. If the tag does not exist, it is created automatically. By pushing the x-Button, it is removed from this workout. If the tag is already assigned to the workout, it is not added a second time.
