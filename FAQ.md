@@ -218,3 +218,4 @@ For the most part GoldenCheetah will just work. The majority of users will not e
 
 ## Files
  * [Workouts cannot be saved](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Workout-cannot-be-saved)
+ * [Cache files and maintenance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Cache-files-and-maintenance)
