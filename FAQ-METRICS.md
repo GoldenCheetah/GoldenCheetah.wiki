@@ -175,6 +175,8 @@ If you prefer TSS/BikeStress instead of BikeScore, a similar logic can be setup 
 
 Stress metrics depend on some measure of intensity (Power, Pace, HR, etc.) and some intensity reference (CP, CV, LTHR, etc.), they can be zero due to the lack of the data required (this can be verified at the Editor tab) or due to the lack of reference settings for the date of the activity, which typically happens when activities older than the first zone range are added (See https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones).
 
+If, after checking the above is correct, your PMC chart are still flatlines, the cache files can be corrupt, see [Cache files and maintenance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Cache-files-and-maintenance) for details and how to fix that.
+
 ### Why Peak Speed/Pace metrics/intervals don’t match Average Speed/Pace?
 
 The most common reason are pauses and gaps in recording, which are skipped to compute Average Speed/Pace to match the common practice in devices and user's expectations, but included in Peak Speed/Pace intervals and metrics.
