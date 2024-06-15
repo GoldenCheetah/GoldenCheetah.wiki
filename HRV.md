@@ -141,21 +141,21 @@ Using the new User Charts in GoldenCheetah v3.6 we can plot these in Trends view
 
 ![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/32e501dc-d75a-4de4-aaad-9f32525ef3ea)
 
-The above chart is available for download from CloudDB, but it may be useful to understand how it works, here is how the daily values are retrieved and plotted:
+The above chart is available for download from CloudDB, but it may be useful to understand how it works since it illustrates the flexibility of User Charts and it may be a useful framework to track other physiological mesures, here is how the RMSSD daily values are retrieved and plotted filtering out zero values:
 
 ![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/010b811d-e3db-4f71-bb7f-d1e0fcae1bc8)
 
-The baseline is computed as 7-days moving average from the above:
+The baseline is computed as 7-days moving average retrieving the previous curve data to avoid recomputation:
 
 ![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/62f101eb-aeda-425d-a34c-b8cb25a185c7)
 
-And normal range using a 60-days moving averages plus/minus 75% of the standard deviation:
+And normal range is extimated using a 60-days moving averages plus/minus 75% of the standard deviation:
 
 ![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/03e5baa9-c23e-4e1e-9b9f-fe97637b0f11)
 
 ![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/9b44183a-fbe4-4296-9d9d-5b70527a7536)
 
-Feel free to adapt to your needs.
+Feel free to experiment and to adapt to your needs.
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
