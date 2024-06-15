@@ -133,5 +133,29 @@ There is a tool to filter R-R data, accessible from the main menu: [`Menu Bar`](
 which implements standard filtering options for R-R data and allows to set HRV Measures at Rest, when this option is checked a new record will be added to HRV Measures with the date/time of the activity.
 This option should be used only when the data was taken in the recommended conditions for tracking recovery: first thing in the morning during 1 to 5 minutes at rest.
 
+## Monitoring Trends
+
+To make sense of changes in physiology (s.t. HRV and HR) it is useful to have a "baseline" and to interpret them with respect to your "normal range". In the scientific literature, this is called the smallest worthwhile change (or SWC).
+
+Using the new User Charts in GoldenCheetah v3.6 we can plot these in Trends view for the selected date range as follows:
+
+![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/32e501dc-d75a-4de4-aaad-9f32525ef3ea)
+
+The above chart is available for download from CloudDB, but it may be useful to understand how it works, here is how the daily values are retrieved and plotted:
+
+![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/010b811d-e3db-4f71-bb7f-d1e0fcae1bc8)
+
+The baseline is computed as 7-days moving average from the above:
+
+![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/62f101eb-aeda-425d-a34c-b8cb25a185c7)
+
+And normal range using a 60-days moving averages plus/minus 75% of the standard deviation:
+
+![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/03e5baa9-c23e-4e1e-9b9f-fe97637b0f11)
+
+![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/9b44183a-fbe4-4296-9d9d-5b70527a7536)
+
+Feel free to adapt to your needs.
+
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
