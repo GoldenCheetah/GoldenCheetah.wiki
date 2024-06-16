@@ -151,9 +151,9 @@ The baseline is computed as 7-days moving average retrieving the previous curve 
 
 And normal range is extimated using a 60-days moving averages plus/minus 75% of the standard deviation:
 
-![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/03e5baa9-c23e-4e1e-9b9f-fe97637b0f11)
+![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/4ee50cdc-0fb9-4ea4-83b3-cf376e94002b)
 
-![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/9b44183a-fbe4-4296-9d9d-5b70527a7536)
+![image](https://github.com/GoldenCheetah/GoldenCheetah/assets/1444784/a2022dee-d3ef-40e8-961b-2ebdd90395e8)
 
 Feel free to experiment and to adapt to your needs.
 
