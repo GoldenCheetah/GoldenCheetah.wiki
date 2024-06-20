@@ -135,7 +135,7 @@ This option should be used only when the data was taken in the recommended condi
 
 ## Monitoring Trends
 
-To make sense of changes in physiology (s.t. HRV and HR) it is useful to have a "baseline" and to interpret them with respect to your "normal range". In the scientific literature, this is called the smallest worthwhile change (or SWC).
+To make sense of changes in physiological measures (s.t. HRV and HR) it is useful to have a "baseline", and to interpret them with respect to your "normal range". In the scientific literature, this is called the smallest worthwhile change (or SWC).
 
 Using the new User Charts in GoldenCheetah v3.6 we can plot these in Trends view for the selected date range as follows:
 
