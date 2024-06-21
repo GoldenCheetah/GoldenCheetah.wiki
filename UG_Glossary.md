@@ -122,3 +122,4 @@ dominate the rating. The session RPE score is calculated by multiplying RPE by t
 
 `RTP` : Running Threshold Power. Based on athlete's CV.
 
+`Efficiency Index` : expresses the speed per watt of a runner. A higher value means a higher running efficiency. Computed as Speed [m/min] / Power [W].
