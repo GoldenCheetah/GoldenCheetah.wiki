@@ -54,9 +54,9 @@ Simpler alternatives are available, s.t. in decreasing order of complexity and f
 
 Python chart is introduced with v3.5 of GoldenCheetah and it can be used in activity view and trend view.
 
-We build binaries using Python v3.x and they are only compatible with this release, we do not support embedded use of Python 2.7. __Since Python is embedded the runtime must match the versions supported by each release of GoldenCheetah, currently at least major and minor Python version (s.t. 3.6) must match the one reported in Help > About > Versions, if you are experiencing problems we recommend to install exactly the same version informed there__.
+We build binaries using Python v3.x and they are only compatible with this release, we do not support embedded use of Python 2.7. __Since Python is embedded the runtime must match the versions supported by each release of GoldenCheetah, currently at least major and minor Python version (s.t. 3.6) must match the one reported in Help > About > Versions, if you are experiencing problems we recommend to install exactly the same version informed there__. This is a Python embedding requirement, not a GoldenCheetah one.
 
-To use a different Python you need to build GoldenCheetah from source, to use a different SIP version you also need to regenerate the interface sources using sip compiler during the build process. This is a Python embedding requirement, not a GoldenCheetah one.
+If you want to use a different Python version, you can build GoldenCheetah from source using that Python version for the build and at runtime.
 
 If Python is not installed in (OS dependent) standard locations or present in PATH, the location needs to be configured in Preferences before to enable Python integration. Python venv/virtualenv are not supported.
 
