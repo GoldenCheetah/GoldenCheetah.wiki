@@ -31,7 +31,9 @@ Trailing whitespaces turn up as RED blobs.
 
 You did raise a bug or feature request didn't you if you initiated this?
 
-Please make sure that in the commit message for the patch you put in a line: `Fixes #xxx`
+Please make sure you close the related issue adding in the commit message for the patch a line: `Fixes #xxx`
+
+If you need to add additional changes after you create the Pull Request, please do that via new commits and regular push so they can be easily spotted, don’t force-push once your branch is shared.
 
 ### 4: Check out [[Sean's original developers guide]]. It is a good read.
 
