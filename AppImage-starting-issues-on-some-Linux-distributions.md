@@ -22,7 +22,7 @@ $ ./GoldenCheetah_v3.6_x64.AppImage
 
 **Fix**
 ```
-$ LD_PRELOAD=/usr/lib/libjpeg.so.8
+$ export LD_PRELOAD=/usr/lib/libjpeg.so.8
 $ ./GoldenCheetah_v3.7-DEV_x64.AppImage
 ```
 
