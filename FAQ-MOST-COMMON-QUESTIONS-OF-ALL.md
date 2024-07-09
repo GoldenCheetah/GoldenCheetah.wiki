@@ -127,19 +127,6 @@ specific workouts -- but this won't be available till 2015.
 
 
 
-### What happened to weekly summary?
-
-It has been deprecated since the Diary view allows you to summarise by day, week and month
-and add charts to the view that summarise for the selection. As the weekly summary was fixed
-on specific charts and did not handle other selections (e.g. monthly) it has been deprecated
-in view of the diary view.
-
-At present you can treat the Diary view as you would have the weekly summary -- they offer
-the same functionality. We expect the diary view to extend to planned workouts when we
-implement planning functionality in v3.1.
-
-
-
 ### Where are all the chart settings?
 
 If you have chosen to navigate charts using tabs then the chart settings will be found on the tab bar menu, which can be opened directly from the tab itself:
