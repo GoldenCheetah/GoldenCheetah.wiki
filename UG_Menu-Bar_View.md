@@ -23,7 +23,7 @@ The View menu provides a menu access to the
  where the perspective should be exported.
 
 ***
-* `Add Chart` - opens a sub-menu to select a chart to add to the charts bar of the specific view you are on (Trends / Diary / Activities / Train). Dependent on the main view a different selection of chart types is offered here. After selection a chart type, a dialog box appears, allowing you to adjust the chart settings as you want, before the chart is added to the current view. To get an overview of the different chart types please check: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
+* `Add Chart` - opens a sub-menu to select a chart to add to the charts bar of the specific view you are on (Trends / Activities / Train). Dependent on the main view a different selection of chart types is offered here. After selection a chart type, a dialog box appears, allowing you to adjust the chart settings as you want, before the chart is added to the current view. To get an overview of the different chart types please check: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
 * `Import Chat...` - Imports a chart from your hard disk.
 * `Upload Chat...` - If you want to share your charts with others, you can upload them to CloudDB.
 * `Download Chat..` - Charts can be downloaded from CloudDB.
