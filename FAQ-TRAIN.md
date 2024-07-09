@@ -89,7 +89,7 @@ Additionally several workout file formats are supported:
 
 GPX, JSON and TTS formats can contain GPS coordinates allowing map display while riding and in post ride analysis, crs and pgmf format can not.
 
-___Note:___ slope data from some files, especially GPX, can be too jumpy due to artifacts in altitude measurement, in these cases are lesser format like crs or pgmf can be more convenient even though they lack GPX data. An alternative is to import the GPX as an activity, smooth altitude and slope using GoldenCheetah edition facilities, and export the corrected file to be used in Train. The following video shows the process: https://www.youtube.com/watch?v=vqY_E6z04MU
+___Note:___ slope data from some files, especially GPX, can be too jumpy due to artifacts in altitude measurement, in these cases lesser format like crs or pgmf can be more convenient even though they lack GPX data. An alternative is to import the GPX as an activity, smooth altitude and slope using GoldenCheetah edition facilities, and export the corrected file to be used in Train. The following video explains this process: https://www.youtube.com/watch?v=vqY_E6z04MU
 
 ### How can I have synchronized Video in my training session?
 
