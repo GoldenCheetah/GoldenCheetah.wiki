@@ -1,4 +1,4 @@
-Side Bar: General handling (Version 3.2)
+Side Bar: General handling
 ***
 
 The `Side Bar` contains important tools to influence what is shown in the `Main View`. The features available differ for the different views you can select in the `Scope Bar`. But the general structure and the way how to work with `Side Bar` is the same for all views.
@@ -17,7 +17,6 @@ The `Side Bar` contains important tools to influence what is shown in the `Main 
 
 Here you find the details per view:
 * [Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view)
-* [Diary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view)
 * [Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view)
 * [Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view)
 
