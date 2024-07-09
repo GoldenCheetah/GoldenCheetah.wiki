@@ -678,4 +678,19 @@ A summary chart is chart with fixed structure, which displays a summary about th
 * `Last `x` (days, weeks, months or years)` - goes backward the given time frame
 * `This (week, month, year) prior 'x' ` - subtracts a number of (weeks, months, years) from the actual (week, month, year) to define the new date range (e.g. "This `month` prior `3` " - means the time range 3 month back - so if it is `July` , date range will be `April` ). 
 
+## Calendar
+
+Provides a full page / monthly / calendar view. Each activity you have done is shown using the same color code like the 'Side Bar' -> 'Calendar' pane and the 'Side Bar' -> 'Activities' pane as well as the 'Navigator' chart type.
+
+You can choose an entry - which is then highlighted - and switch to the 'Activities' view for detailed analysis. Depending on your preferences, certain data field content is populated as calendar text.
+
+The data fields shown as calendar text are those where the check-box 'Diary' is checked. Configuration is done in [`Preferences -> Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
+
+## Navigator
+
+Provides a full page 'Activities' list. You can apply an additional 'Search/Filter' query to reduce the list. And you can add, remove, re-order columns.
+
+The way how to add, remove and re-order of columns in the 'Navigator' works the same as [Side Bar - Activities View - Column Header]
+(https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side%20Bar_Activities%20view#activities---column-header)
+
 BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
