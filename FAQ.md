@@ -32,7 +32,6 @@
 * [How do I plot x sec power best?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#How-do-I-plot-x-sec-power-best)
 * [I can't find Aerolab / Performance Manager?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#I-cant-find-Aerolab--Performance-Manager)
 * [How do I fix tiny text on high-DPI displays?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-do-i-fix-tiny-text-on-high-dpi-displays)
-* [What happened to weekly summary?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#What-happened-to-weekly-summary)
 * [Where are all the chart settings?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Where-are-all-the-chart-settings)
 * [Where is the preferences / options panel?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Where-is-the-preferences--options-panel)
 * [Where are Athlete settings in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#where-are-athlete-settings-in-v36)
