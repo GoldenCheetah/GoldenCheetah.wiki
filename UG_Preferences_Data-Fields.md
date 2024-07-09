@@ -7,7 +7,7 @@ The `Data Fields` preferences cover three different areas:
 
 * [Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) - here you define the list of additional fields available to either store additional activity data and to add/overwrite activity data.
 
-* [Colour Keywords](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#Colour-keywords) - defines the rules, how your activities are "colored" in the calendar(s), in the activity list of the `Diary` view and in the activities section of the `Activities` view.
+* [Colour Keywords](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#Colour-keywords) - defines the rules, how your activities are "colored" in the calendar(s) and in the activities section of the `Activities` view.
 
 * [Defaults](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#defaults) - defines rules, how a field is filled in depending on the content in another field.
 
@@ -26,7 +26,7 @@ _Important Note: For case (1) - a completely new field, it is recommended to use
 
 * `Type` - technical type of a field - in case of existing GoldenCheetah fields, please use the correct field type (to understand the field types, please have a look at the standard examples GoldenCheetah is providing).
 * `Values` - is a way to restrict and simplify the input into fields of type `Text` and `Short Text` - by adding a list of values, seperated by "," for a specific field, only those values can be entered into that particular field. A value of * indicates previous values for the same field will be used to autocomplete input.
-* `Diary` - if checked, the concatenated contents of all checked fields is show in the `Activities` view - `Side Bar -> Activities Pane` and also in the `Diary` view - `Calendar` chart.
+* `Diary` - if checked, the concatenated contents of all checked fields is show in the `Activities` view - `Side Bar -> Activities Pane` and also in the `Calendar` chart.
 
 _Note: You can use this to enter data for activities, where certain data was not captured at all, or to overwrite/correct certain values_
 
