@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) Site Map (Version 3.2)
+![Logo](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) Site Map
 ***
 
 [First steps for the new user](UG_Site-Map#first-steps-for-the-new-user)   
@@ -70,7 +70,7 @@
       * ["View"](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View)
         * Toggle Full Screen  
         * Show: 'Side Bar' / 'Compare Pane' / 'Tool Bar' / 'Athlete Tabs'
-        * Scope: Trends / Diary / Activities / Train
+        * Scope: Trends / Activities / Train
         * [Add Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_General)
         * Reset Layout  
         * Tabbed not Tiled  
@@ -82,9 +82,6 @@
         * [Side Bar for Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view)
         * [Chart Types for Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends)
         * [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)
-      * Diary
-        * [Side Bar for Diary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view)
-        * [Chart Types for Diary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Diary)
       * Activities
         * [Side Bar for Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view)
         * [Chart Types for Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities)
@@ -111,14 +108,6 @@
           * General
           * Style & Colour
           * Other options
-      * [Chart Types for Diary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Diary)
-        * [Metric Trends - same as 'Trends View'](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#metric-trends)
-        * [Collection Tree Map - same as 'Trends View'](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#collection-tree-map)
-        * [Critical Mean Maximal - same as 'Trends View'](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal)
-        * [Distribution - same as 'Trends View'](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#distribution)
-        * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Diary#calendar)
-        * [Navigator](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Diary#navigator)
-        * [Summary - same as 'Trends View' ](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#summary)
       * [Chart Types for Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities)
         * [Activity Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity-summary)
         * [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details)
@@ -147,9 +136,6 @@
       * [Filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#filters)
       * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
       * [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#summary)
-    * [Side Bar: Diary View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view)
-      * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view#calendar)
-      * [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Diary-view#summary)
     * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view)
       * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#calendar)
         * Colours
