@@ -682,9 +682,9 @@ A summary chart is chart with fixed structure, which displays a summary about th
 
 Provides a full page / monthly / calendar view. Each activity you have done is shown using the same color code like the 'Side Bar' -> 'Calendar' pane and the 'Side Bar' -> 'Activities' pane as well as the 'Navigator' chart type.
 
-You can choose an entry - which is then highlighted - and switch to the 'Activities' view for detailed analysis. Depending on your preferences, certain data field content is populated as calendar text.
+You can choose an entry - which is then highlighted -to switch to the 'Activities' view for detailed analysis. Then you can use the backward navigation button on the toolbar to switch back to calendar.
 
-The data fields shown as calendar text are those where the check-box 'Diary' is checked. Configuration is done in [`Preferences -> Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
+Depending on your preferences, certain data field content is populated as calendar text. The data fields shown as calendar text are those where the check-box 'Diary' is checked. Configuration is done in [`Preferences -> Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
 
 ## Navigator
 
