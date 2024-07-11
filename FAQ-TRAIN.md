@@ -99,7 +99,19 @@ If you have a videosync file (currently rlv, tts, gpx and json formats are suppo
 
 The setting `Training > Preferences > Simulate Speed from Power` enables a full bike riding simulation to compute speed based on power, terrain, bike and rider characteristics instead of the measured speed, which may not consider all this factors. The parameters can be seen and modified in `Training > Virtual Bicycle Specifications`.
 
-A good source of free synchronized videos to start with is: [http://rlv-alucard.de/](http://rlv-alucard.de/)
+There is a library of free Ergo Planet Videos available at http://wiki.ergoplanet.de/myor/roadmovie-galerie, to be used as workouts and videosync the EPM files contain video sync plus geolocation information in XML format
+
+The problem is altitude set to zero in those examples, likely because it is
+redundant when you resort to the EPP (Ergo Planet Program) for slope data,
+but the EPP is an unpublished binary format we don't support directly.
+
+So the workflow to use the those synchronized videos is:
+1) Import the .epm file to GoldenCheetah as an activity
+2) Use Fix Elevation and Fix GPS to add and smooth elevation and route data
+3) Export the conditioned activity to GoldenCheetah JSON format
+4) Import the .json file as Workout and VideoSync files,
+   plus the .avi as media in GC Train mode using Scan Workouts and Media
+5) Train using a Video Window with overlay widgets and simulated speed for
 
 Video Overlay widgets are enabled by default on Windows and Linux (not macOS support yet) to display the relevant information for simulated rides:
 
