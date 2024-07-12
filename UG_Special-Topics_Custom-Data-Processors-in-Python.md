@@ -85,21 +85,29 @@ if 'temperature' in activity.keys():
 		temp[i] = firstTemp[1]
 ```
 
-### Fix Garmin-Stryd Power and Cadence
+### Fix Garmin-Stryd Power and Running Dynamics
 
-This example is intended to override `Power` and `Run Cadence` standard fields recorded by a Garmin device with native `power` (s.t. 255 or 955) with the corresponding field from a paired Stryd sensor:
+This example is intended to override `Power` and Running Dynamics standard fields recorded by a Garmin device with native `power` (s.t. 255 or 955) and/or Running Dynamics sensor with the corresponding field from a paired Stryd sensor:
 
 ```python
 activity = GC.activity()
 series = activity.keys()
-if 'power' in series and 'DEVELOPER_POWER-2' in series:
-	power = activity['power']
+if 'DEVELOPER_POWER-2' in series:
+	power = GC.series(GC.SERIES_WATTS)
 	for i,p in enumerate(activity['DEVELOPER_POWER-2']):
 		power[i] = p
-if 'rcad' in activity.keys() and 'DEVELOPER_CADENCE-2' in series:
-	rcad = activity['rcad']
+if 'DEVELOPER_CADENCE-2' in series:
+	rcad = GC.series(GC.SERIES_RCAD)
 	for i,c in enumerate(activity['DEVELOPER_CADENCE-2']):
 		rcad[i] = c
+if 'DEVELOPER_RUNVERT-2' in series:
+	rvert = GC.series(GC.SERIES_RVERT)
+	for i,v in enumerate(activity['DEVELOPER_RUNVERT-2']):
+		rvert[i] = v
+if 'DEVELOPER_RUNCONTACT-2' in series:
+	rcontact = GC.series(GC.SERIES_RCONTACT)
+	for i,c in enumerate(activity['DEVELOPER_RUNCONTACT-2']):
+		rcontact[i] = c
 ```
 
 ### Add Weather Data
