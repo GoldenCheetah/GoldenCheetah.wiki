@@ -87,7 +87,7 @@ if 'temperature' in activity.keys():
 
 ### Fix Garmin-Stryd Power and Running Dynamics
 
-This example is intended to override `Power` and Running Dynamics standard fields recorded by a Garmin device with native `power` (s.t. 255 or 955) and/or Running Dynamics sensor with the corresponding field from a paired Stryd sensor:
+This example is intended to override `Power` and Running Dynamics standard fields recorded by a Garmin device with native `power` (s.t. 255 or 955) and Running Dynamics sensor with the corresponding field from a paired Stryd sensor, if the target series is not present a new one is automatically created:
 
 ```python
 activity = GC.activity()
