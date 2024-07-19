@@ -2471,7 +2471,7 @@ Returns a vector of values for xdata series in an activity or the ```km``` or ``
 
 ### XDATA("XDATANAME", "XDATASERIES", sparse|repeat|interpolate|resample)
 
-When iterating over an activity with the ```sample {}``` function it returns XDATA values for the associated XDATANAME and XDATASERIES passed. Since  the XDATA can also have a different recording interval the third parameter controls how data will be interpolated, in other contexts s.t. filters and relevant function it indicates the presence of the XDATA series in activity. See Also: ```XDATA_UNITS()```.
+When iterating over an activity using the ```sample {}``` method it returns XDATA values for the associated XDATANAME and XDATASERIES passed. Since  the XDATA can also have a different recording interval the third parameter controls how data will be interpolated, in other contexts s.t. filters and relevant function it indicates the presence of the XDATA series in activity. See Also: ```XDATA_UNITS()```.
 
 ### XDATA_UNITS("XDATANAME", "XDATASERIES")
 
