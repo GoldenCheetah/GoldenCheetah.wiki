@@ -81,11 +81,11 @@ make future posts without moderation.
 
 ### How do I report a bug or request a new feature?
 
-We use Github issues to record bugs and feature requests. You will need to create an
+We use Github issues to record confirmed bugs and previously discussed feature requests. You will need to create an
 account on github and then post a new request or bug at
 <http://www.github.com/GoldenCheetah/GoldenCheetah/issues>.
 
-We have a [users forum](https://groups.google.com/g/golden-cheetah-users) and a [developers forum](https://groups.google.com/g/golden-cheetah-developers) on Google Groups for technical support and questions. If a feature doesn’t seem to work according to your expectations, or you have problems specific to your system, devices or configuration, please be sure you are using the latest build, read the documentation and discuss in the corresponding forum, a GitHub issue can be created later, when/if bugs are confirmed.
+We have a [users forum](https://groups.google.com/g/golden-cheetah-users) and a [developers forum](https://groups.google.com/g/golden-cheetah-developers) on Google Groups for technical support, feedback and questions. If a feature doesn’t seem to work according to your expectations, or you have problems specific to your system, devices or configuration, please be sure you are using the latest build, read the documentation and discuss in the corresponding forum, a GitHub issue can be created later, when/if bugs are confirmed.
 
 
 ### How can I contribute?
@@ -108,4 +108,4 @@ translations if you can.
 
 ### Can I use GoldenCheetah Train on a Raspberry-Pi?
 
-There are no official binaries for it and no core team developer is working on this platform, notwithstanding enthusiastic user have successfully build GoldenCheetah on some versions for dedicated trainer user, and contributed their experiences in [Building GoldenCheetah on Raspberry-Pi](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Building-Golden-Cheetah-on-Raspberry-Pi), feel free to use that document, discuss at the forum, and contribute to keep it updated.
+There are no official binaries for it and no core team developer is working on this platform, notwithstanding enthusiastic users have successfully build GoldenCheetah on some versions for dedicated trainer user, and contributed their experiences in [Building GoldenCheetah on Raspberry-Pi](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Building-Golden-Cheetah-on-Raspberry-Pi), feel free to use that document, discuss at the forum, and contribute to keep it updated.
