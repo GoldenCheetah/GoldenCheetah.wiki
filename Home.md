@@ -13,5 +13,5 @@ Welcome to the GoldenCheetah wiki, a user-editable knowledge base around GoldenC
 
 ### [Glossary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Glossary) 
 
-### [Developer guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Developers-guide)
+### [Developers guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Developers-guide)
 
