@@ -3,7 +3,7 @@
 
 ### Where can I find details of builtin metrics?
 
-You can find the main definitions in the [Glossary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Glossary) and the full list in [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference).
+You can find the main definitions in the [Glossary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Glossary) and the full list in the [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference).
 
 
 ### What is the difference between xPower, NP and Daniels EqP?
