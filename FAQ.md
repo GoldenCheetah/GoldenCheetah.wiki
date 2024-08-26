@@ -59,6 +59,7 @@
 
 ## METRICS
 
+* [Where can I find details of builtin metrics?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#where-can-i-find-details-of-builtin-metrics)
 * [What is the difference between xPower, NP and Daniels EqP?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#What-is-the-difference-between-xPower-NP-and-Daniels-EqP)
 * [What is the difference between CP and FTP?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#What-is-the-difference-between-CP-and-FTP)
 * [Why does my CP chart show higher watts for a longer duration?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#Why-does-my-CP-chart-show-higher-watts-for-a-longer-duration)
