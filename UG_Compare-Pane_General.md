@@ -22,14 +22,14 @@ _Note: You can select items (`Activities`, `Intervals` and `Date Ranges`) not on
 * You can also sort the items by `mouse-click` on the respective column header. With the sort, also the reference items changes (but is always the first item in the list).
 * The `Clear` button removes all items from list. 
 
-_Note: Comparison views have been implemented for most of the charts - but only for those, where a comparison makes sense. E.g. there is no comparison for the Map chart._
+_Note: Comparison views have been implemented for most of the charts, but for newer charts s.t. Overview and User is a pending issue._
 
 ![Compare Pane](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ComparePane_Pane.jpg)
 
 ## Columns in the compare pane
 
-* Trends view - pre-defined columns are `Athlete`, `From`, `To`, `Duration` and `Distance`. The other data fields are those metrics defined in `Preferences->Data Fields->Summary`.
-* Activities view - pre-defined columns are `Athlete`, `Date`, `Time`, `Duration` and `Distance`. The other data fields are those metrics defined in `Preferences->Data Fields->Intervals`.
+* Trends view - pre-defined columns are `Athlete`, `From`, `To`, `Duration` and `Distance`. The other data fields are those metrics defined in `Options->Metrics->Favourites`.
+* Activities view - pre-defined columns are `Athlete`, `Date`, `Time`, `Duration` and `Distance`. The other data fields are those metrics defined in `Options->Metrics->Favourites`.
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
 
