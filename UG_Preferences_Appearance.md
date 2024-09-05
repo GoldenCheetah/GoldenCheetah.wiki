@@ -15,6 +15,8 @@ Here you can define UI appearance of GoldenCheetah.
 ***
 * `Theme` - themes are predefined sets of color settings for GoldenCheetah - you can't add/remove any of themes. To use them, select a theme by marking the row with a "mouse-click" and press `Apply Theme`. After that, don't forget to press `Save` to make the change work.
 
+___New in v3.6___ `Reset Appearance to Defaults` button intended to fix display issues going back to default appearance settings.
+
 _Note: applying a theme does only change the main colors in GoldenCheetah, not the whole list. You can still define each color separately and overwrite any theme based settings_
 
 On the tab ``Colors`` you can do the individual adjustments to the GoldenCheetah colors:
