@@ -62,7 +62,7 @@ The workout can be scaled using the mouse wheel (while holding Ctrl key in v3.6)
 
 This chart adapts its display according to the space available, for example some characteristics s.t. Power Zone colored limits, Axes, and the ability to select points are available only when there is enough space. So, if you don't see a feature like that in your configuration, you may need to make the chart bigger.
 
-Once the workout is started additional curves are displayed showing Power, W'bal, Cadence, Heart Rate and Speed smoothed using a 1 second moving average window. Series can be excluded and the moving average window for each series can be changed for the session in chart options, but they are not preserved when GoldenCheetah is closed.
+Once the workout is started additional curves are displayed showing Power, W'bal, Cadence, Heart Rate and Speed smoothed using a 1 second moving average window. Series can be excluded and the moving average window for each series can be changed for the session in chart options, but they are not preserved when GoldenCheetah is closed until version 3.7.
 
 For a walkthrough see the main site tutorial section: http://www.goldencheetah.org/#section-tutorials
 
