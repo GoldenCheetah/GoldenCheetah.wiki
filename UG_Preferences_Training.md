@@ -56,7 +56,7 @@ Click on the sensors you wish to pair, ignore other devices which may be found s
 
 #### Virtual Power Curve (only for dumb trainers used without power meters)
 
-You will then be presented with the dialogue to set up Virtual Power, as explained below. Enter the data or if use of Virtual Power is not required, just click "Next".
+You will then be presented with the dialogue to set up Virtual Power, as explained below. Enter the data or, if use of Virtual Power is not required because your trainer already provides power data or you have a power meter, just click "Next".
 
 GoldenCheetah v3.5 includes the ability to estimate power from speed data using dumb trainers power-speed curves, if your trainer is included in the list of pre-configured ones, you can just select it in the last step of Add Device Wizard to enable virtual power.
 
