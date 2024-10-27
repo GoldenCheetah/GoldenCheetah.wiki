@@ -52,13 +52,13 @@ Once your work is complete and tested you can contribute the .ts file to be inco
 
 ## How update the translation files to consider new texts?
 
-When new texts are included or modified in the source code existing translation files can be updated to include them preserving existing translations:
+When new texts are included or modified in the source code existing translation files can be updated to include them preserving existing translations, including obsolete ones to be used as hints:
 ```
 cd src
 lupdate src.pro
 
 ```
-Update the translation file by removing any obsolete texts.
+Also you can update the translation file by removing any obsolete texts preserving only currently used strings for a cleaner translation file:
 ```
 cd src
 lupdate src.pro -no-obsolete 
