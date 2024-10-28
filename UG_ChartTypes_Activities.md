@@ -405,7 +405,7 @@ If you are new to GoldenCheetah, there is a tutorial from version 2.0 which may 
 
 `Anomalies` are listed in a `Dialog box` - "Mouse-Click" on a text line in the dialog box, moves the data view to the specific anomaly in the editor data list.
 
-Missing samples or gaps in recording will generally lead to metrics that are misleading. We strongly recommend you do not use Garmin Smart Recording on Garmin devices, but if you do please set the Garmin Smart Recording preference to remove these gaps. If they are due to automatic pausing (e.g. at traffic stops) we would suggest you disable this feature or use the tool `Fix Gaps in Recording` to remove them.
+Missing samples or gaps in recording will generally lead to metrics that are misleading. We strongly recommend you do not use Garmin Smart Recording on Garmin devices, but if you do please set the Garmin Smart Recording preference to remove these gaps on import. If they are due to automatic pausing (e.g. at traffic stops) we would suggest you disable this feature or use the tool `Fix Gaps in Recording` to remove them.
 
 ## First Column - Context Menu
 
