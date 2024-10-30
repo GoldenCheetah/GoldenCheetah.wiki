@@ -1,6 +1,6 @@
 Some users are reporting problems with v3.6 build not starting on Windows 10, to avoid this issue it is important to follow the **Windows installation notes**:
 
-1. Do not install to the same folder as an existing install. Uninstall first if you want to use the same folder or select a different one.
+1. Do not install to the same folder as an existing install. Uninstall and make sure it is empty first if you want to use the same folder, or select a different one.
 2. Install the vc++ redistributable
 3. Reboot before running GoldenCheetah for the first time.
 
