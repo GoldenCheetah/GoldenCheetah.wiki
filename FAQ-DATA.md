@@ -10,7 +10,7 @@ To assist the about dialog lists the folder where ride data is stored for the cu
 
 ![About GoldenCheetah](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Help_About.JPG)
 
-Athlete library is the parent folder, there you can find athlete independent configuration and goldencheetah.log files.
+Athlete library is the parent folder, there you can find athlete independent configuration and goldencheetah.log files. If you want to change that location, please read [Setting the athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library) carefully.
 
 Starting with version 3.2 each athlete’s folder is structured as described in the [Troubleshooting Guide](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Upgrade_v3.2_Troubleshooting_Guide#information)
 
