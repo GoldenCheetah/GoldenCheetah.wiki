@@ -2,7 +2,7 @@ Crashes can happens due to diverse reasons: faulty hardware, bugs in device driv
 
 Crash logs are text files containing the sequence of actions conducting to the crash (the stack trace or back trace), together with the contextual information about when the crash happens, they can be useful to understand the origin of the crash and to guide the searching of a solution.
 
-Before to continue, please doble check you have installed GoldenCheetah binaries following the [Install Guidelines](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#how-do-i-install-the-binary-distribution-on-my-system).
+Before to continue, please doble check you have installed GoldenCheetah binary following the [Install Guidelines](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#how-do-i-install-the-binary-distribution-on-my-system).
 
 The way you can obtain a crash log depends on your Operating System:
 
