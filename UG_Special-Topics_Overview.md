@@ -18,7 +18,6 @@ The topics are:
 * [Custom Data Processors in Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python) - explains what Python Fixes are, how how to create them and the extensions to the Python API to modify data.
 * [Web Chart for Activities and Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart) - explains how to configure and use the web chart to download and import files from web sites.
 * [REST API documentation](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_REST-API-documentation) - detailed description of the API to access GoldenCheetah data from external programs.
-* [Train Mode Controller Keys](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Train-Mode-Controller-Keys) - explains the functions of controller keys in Train mode.
 * [Other information sources](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special%20Topics_Other%20information) - this is a list of links to other valuable information about GoldenCheetah
 
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
