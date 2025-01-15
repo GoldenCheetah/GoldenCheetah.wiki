@@ -26,7 +26,7 @@ There are 6 methods to populate the Library:
 
 All methods described above, except the last one, copy Workout and VideoSync files to the Workout and VideoSync Library folder when the original files is in a different folder, so you end up with 2 copies of each file in this case: the original which remains untouched, and the copy in the Workout and VideoSync Library folder which is actually used, eventually modified and deleted if you remove it from the library using Train SideBar.
 
-Scan never copies Workouts and VideoSync files to the Workout and VideoSync Library folder, so beware they are always used, eventually modified and deleted from their original location. Additionally Scan rebuilds the TrainDB database, so it is an effective way to re-sync it when you add, move or delete files to the scanned folders without using the GoldenCheetah interfase.
+Scan never copies Workouts and VideoSync files to the Workout and VideoSync Library folder, so beware they are always used, eventually modified and deleted from their original location. Additionally Scan rebuilds the TrainDB database (References to files not present in current scan are removed from the library, newly scanned ones are added, and those already present remain unaffected), so it is an effective way to re-sync it when you add, move or delete files to the scanned folders without using the GoldenCheetah interfase.
 
 ### Naming
 
