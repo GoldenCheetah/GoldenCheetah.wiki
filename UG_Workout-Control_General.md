@@ -19,6 +19,6 @@ Finally, the up and down arrow buttons are used to increase or decrease manually
 
 The last element in the Intensity Adjustments and Workout Control pane is the `Notification` text window. Various messages about connecting to the training device, increasing the intensity or pausing are shown.
 
-___Note___: While the Power button is on (green) the computer may be prevented from turning the display off or going to sleep when idle to maintain connections to devices alive. Remember to turn the Power button off (red) or exit Golden Cheetah to ensure connections are released and display turn off / sleep when idle are not inhibited.
+___Note___: Beware required adapters and sensors are connected and active before to start a device. While the Power button is on (green) the computer may be prevented from turning the display off or going to sleep when idle to maintain connections to devices alive. Remember to turn the Power button off (red) or exit Golden Cheetah to ensure connections are released and display turn off / sleep when idle are not inhibited.
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
