@@ -122,4 +122,8 @@ There is an alternative v3.5 build intended to solve USB issues in newer macs an
 
 ### BTLE sensors not detected on macOS Monterrey and newer versions
 
-This is a [pending issue](https://github.com/GoldenCheetah/GoldenCheetah/issues/4093), fixes and ideas are welcome.
+This is affects v3.6 and older versions, it is fixed in v3.7 builds.
+
+### GoldenCheetah crashes if you start an ANT+ device without ANT+ adapter on macOS
+
+This is a known issue of macOS drivers, it cannot be fixed in GoldenCheetah code, the obvious workaround is to connect the ANT+ stick before to start the ANT+ device, which is the recommended workflow for all devices anyway.
