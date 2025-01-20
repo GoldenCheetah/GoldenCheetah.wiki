@@ -126,4 +126,4 @@ This is affects v3.6 and older versions, it is fixed in v3.7 builds.
 
 ### GoldenCheetah crashes if you start an ANT+ device without ANT+ adapter on macOS
 
-This is a known issue of macOS drivers, it cannot be fixed in GoldenCheetah code, the obvious workaround is to connect the ANT+ stick before to start the ANT+ device, which is the recommended workflow for all devices anyway.
+This is a known issue of macOS drivers not present on Windows or Linux versions, the obvious workaround is to connect the ANT+ stick before to start the ANT+ device, which is the recommended workflow for all devices anyway.
