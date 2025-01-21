@@ -14,4 +14,9 @@ In addition to minimum there is some configuration you should look at and config
 2. [Define language and other general settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General) 
 3. [Defining your training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 
+### If you will be connecting to a trainer to perform workouts
+Set up a training device with connected sensors.
+
+1. [Train Devices and Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)
+
 BACK: [To the Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Users-Guide)
