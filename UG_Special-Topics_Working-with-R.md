@@ -8,7 +8,7 @@ Since R is embedded the runtime must match the versions supported by each releas
 * GC v3.4 supports R < 3.4
 * GC v3.5 supports R >= 3.4
 
-___Warning:___ Beware to update your PATH environment variable on Windows after an R version upgrade to avoid errors on R charts.
+___Warning:___ Beware to update your PATH environment variable on Windows after an R version upgrade to avoid errors on R charts. R install must match the architecture of the GC builds, so if you are running GC under Rosetta on Apple Silicon hardware you need to install the an x86-64 version of R.
 
 This 10 minute tutorial video introduces the R chart and setup and shows it in use.
 
