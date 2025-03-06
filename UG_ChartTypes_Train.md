@@ -10,6 +10,7 @@ The `Train` view offers `Chart Types` that relate to the current training sessio
 * [Video Player](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#video-player)
 * [Workout Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout-editor)
 * [Live Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#live-map)
+* [Elevation chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#elevation-chart)
 
 ## Telemetry
 
@@ -87,5 +88,22 @@ A list can be found in https://wiki.openstreetmap.org/wiki/Tile_servers, please 
 It is also possible to use Tile servers requiring registration embedding your personal apikey there, see the provider documentation for details. For example to use Thunderforest OpenCycleMap the URL looks like: `https://tile.thunderforest.com/cycle/{z}/{x}/{y}.png?apikey=<your-apikey-here>`
 
 ![LiveMap](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Live_Map.png)
+
+## Elevation Chart
+
+New in 3.7, if selected workout has GPS data, this chart show a short term view of the slope, and the variation of the slope (delta slope) for the next few seconds.
+
+It shows:
+* Graphical view of the altitude profile for the next meters
+* Current slope, in a vertical line, indicating current position
+* View of slope variation in next seconds through a bubble that changes its color and vertical position (as a floating bubble), according to its value (higher position means bigger change in positive slope)
+
+Configuration data:
+
+ * **Profile Distance (m)**: meters ahead that are shown in the altitude graph (from 50 to 2000 meters).
+ * **Seconds for delta slope**: the bubble shows the incremet/decrement in slope for next seconds; it is computed as the difference in altitude between current position and position reached in those seconds, considering current speed. From 5 to 600 seconds
+ * **Elevation window size (%) relative to current altitude**: Vertical heigh of the chart is that percentage of horizontal distance shown; with this parameter, the graph can be adapted to the slope profile. A 5% may not be anough for a workout with big slopes, but can show small differences in slope. From 5% to 20%
+
+![Chart_Elevation](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Elevation.gif)
 
 BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
