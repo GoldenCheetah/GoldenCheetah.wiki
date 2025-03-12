@@ -73,7 +73,7 @@ A more general alternative is to use a remote control application in your phone,
 
 ### Which workout formats are supported to control smart trainers?
 
-GoldenCheetah Train can control smart trainers in 2 modes: ergometer and simulation.
+GoldenCheetah Train can control smart trainers in 2 modes: ergometer (power/time) and simulation (slope/distance).
 
 In ergometer mode a target power is sent to the trainer while in simulation mode a target gradient is sent to the trainer.
 
