@@ -100,7 +100,7 @@ Included `legacy` programs are intended to replace the tables in deprecated Summ
 * Totals, Averages, Maximums and Metrics are simple tables to display a list of metrics
 * Zones and Activities are multi tables to display time in zone distributions and activity metrics
 
-When you select one of these the program text box is filled accordingly so you can customize it to your taste, an additional User Defined option shows a template program to get you started with a simple table:
+When you select one of these the program text box is filled accordingly so you can customize it to your taste, the initial list of metrics is defined in [Options > Metrics Favourites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Metrics#favourites), an additional User Defined option shows a template program to get you started with a simple table:
 
 #### User Defined example
 
