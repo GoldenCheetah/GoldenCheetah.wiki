@@ -6,7 +6,7 @@ The Web Chart configuration is very simple, just the URL which the chart will lo
 
 ![Web Chart Config](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/WebChartConfig.png)
 
-For Garmin Connect once you are logged in, using https://connect.garmin.com/modern/ as URL, avoids to enter your credentials each time.
+For Garmin Connect once you are logged in, using https://connect.garmin.com/modern/ as URL, avoids to enter your credentials each time. Update: due to Garmin Connect changes, a GoldenCheetah v3.7 Qt6 build is required for this to work.
 
 ## Download intercept
 
