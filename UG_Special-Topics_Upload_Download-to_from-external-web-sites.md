@@ -1,4 +1,4 @@
-Special Topics: Upload/Download to/from external web sites (Version 3.5)
+Special Topics: Upload/Download to/from external web sites (Version 3.7)
 ****
 
 ## Configuration
@@ -22,6 +22,8 @@ The next step is authorization, which may include to enter user and password dir
 Clicking the Authorize button will open a window provided by the service to identify and validate the user, in Strava case it looks like:
 
 ![Strava identification ](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava1.png)
+
+Update: due to Strava changes, a GoldenCheetah v3.7 Qt6 build may be required for this to work.
 
 Once you login to Strava they will present an authorization window informing the permissions solicited by GoldenCheetah and giving you the option to authorize:
 
