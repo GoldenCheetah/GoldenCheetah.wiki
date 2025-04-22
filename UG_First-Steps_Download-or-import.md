@@ -13,14 +13,16 @@ To start the download go ahead and click the `Download from device` button. This
 
 ### Importing from a file
 
-To import files into GoldenCheetah you have a couple of options. You can drag and drop them from a file explorer or from the desktop into the main GoldenCheetah window, or you can select them via the import files button on the splash screen. Once you have done either, the import activities wizard will appear to process the selected files.
+To import files into GoldenCheetah you have a couple of options. You can drag and drop them from a locally mounted filesystem using a file explorer or from the desktop into the main GoldenCheetah window, or you can select them via the import files button on the splash screen. Once you have done either, the import activities wizard will appear to process the selected files.
 
 ![Import Dialog](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/FirstSteps_ImportFilesDialog.JPG)
 
 You will notice that the files are opened first to ensure you have the required permissions to read them before being validated. Once validated the dialog will prompt you to edit any of the dates (some file formats do not include date information). Once you have set the dates (if needed) you can click on `Save` to complete the import and save the files to disk.
 
+The splash screen will now disappear and reveal the main GoldenCheetah `Activities` view and you can now start analyzing and tracking your performance.
+
 _Note: You can either use the drop-down list to set a date, or you can click on the `Date` and `Time` field in the list of imported files, to make the field editable._
 
-The splash screen will now disappear and reveal the main GoldenCheetah `Activities` view and you can now start analysing and tracking your performance.
-
+_Warning: GoldenCheetah is not MTP aware so you may need to copy the files to a locally mounted filesystem before import from MTP devices s.t. Garmin 1050._
+  
 BACK: [First Steps: What you need to do](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_What-you-need-to-do)
