@@ -23,6 +23,6 @@ The splash screen will now disappear and reveal the main GoldenCheetah `Activiti
 
 _Note: You can either use the drop-down list to set a date, or you can click on the `Date` and `Time` field in the list of imported files, to make the field editable._
 
-_Warning: GoldenCheetah is not MTP aware so you may need to copy the files to a locally mounted filesystem before import from MTP devices s.t. Garmin 1050._
+_Warning: GoldenCheetah is not MTP aware, so you may need to copy the files to a locally mounted filesystem before import from MTP devices s.t. Garmin 1050. See [Garmin Support - Fitness and Outdoor Devices with Media Transfer Protocol](https://support.garmin.com/en-US/?faq=CZqibgTHMb0dAYEaj2UiU7) for more information._
   
 BACK: [First Steps: What you need to do](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_What-you-need-to-do)
