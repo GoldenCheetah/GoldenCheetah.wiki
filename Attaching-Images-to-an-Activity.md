@@ -1,5 +1,7 @@
-Adding an image to GC is still under development and is only available in version v3.7-dev or newer.
-The DEV version of GC can be downloaded from https://www.goldencheetah.org/#section-download.
+Attaching Images to an Activity is available from version 3.6.\
+The **Images chart** has been available since version 3.6 and can be found in the default `General` perspective.
+![Images chart](https://github.com/user-attachments/assets/cd18daac-4c89-4367-9eea-430d73071a55)
+
 
 ## 1. Make sure that the chart is available in the Activities view
 - In version 3.7, the default layout in the General perspective for the `Activities view` now includes the **Images chart**.
