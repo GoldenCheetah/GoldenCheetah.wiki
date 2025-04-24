@@ -1,7 +1,7 @@
-Menu Bar: Edit (Version 3.6)
+Menu Bar: Edit (Version 3.7)
 ***
 
-![Tools Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MenuBar_Edit.jpg)
+![MenuBar_Edit](https://github.com/user-attachments/assets/bd6c48dc-43c4-4e89-9a5c-43a6476aeaa2)
 
 The edit menu contains functions which manipulate (fix, adjust, add) series data of the current activity in multiple ways.
 
@@ -26,7 +26,7 @@ The edit menu contains functions which manipulate (fix, adjust, add) series data
 * [Fix Speed from Distance...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-speed-from-distance)
 * [Set XData.CdA from HR...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-set-xdatacda-from-hr)
 * [Snippet Export...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-snippet-export)
-* [Python fixes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python)
+* [Python fixes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python) since v3.7 under [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)` -> Tools -> Options -> Data Fields`
 
 
 BACK: [Menu Bar:Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
