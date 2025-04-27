@@ -61,7 +61,7 @@ The Google Calendar (CALDAV access) requires the Google Calendar ID - which you 
 
 After entering a proper CalID you need to authorize GoldenCheetah to access this Calendar - by pressing `Authorize`, login on to Google with your User/PW and granting GoldenCheetah the right to access your calendar.
 
-`This feature was deprecated in v3.7 due to Google authorization restrictions.`
+_This feature was deprecated in v3.7 due to Google authorization restrictions._
 
 ## Execution - Upload, Download and Sync
 
