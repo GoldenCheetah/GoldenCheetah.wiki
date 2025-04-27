@@ -31,7 +31,7 @@ An alternative workflow, useful for day to day interactive download, is explaine
 
 ### What settings do I need to get GoldenCheetah to upload to my Google Calendar?
 
-_This feature was deprecated in v3.7 due to Google authorization restrictions._
+_This feature was deprecated in v3.6 due to Google authorization restrictions._
 
 The upload to Google Calendar uses their CalDAV API, and as such needs to specify a
 collection. This means when entering the details in the passwords pane of preferences
