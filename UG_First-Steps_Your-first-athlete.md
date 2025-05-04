@@ -1,13 +1,14 @@
-First Steps: Your first athlete (Version 3.2)
+First Steps: Your first athlete (Version 3.7)
 ***
 When you run GoldenCheetah for the very first time, you need to create your first athlete through the "Choose an Athlete" dialog box.
 
 ![Choose an athlete](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/FirstSteps_YourFirstAthlete_ChooseAnAthlete.JPG)
 
 At a later stage (when having multiple athletes created) see [Special Topics: Handling multiple athletes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Handling-multiple-athletes) 
-you can select one of the existing ones. For now you have to select `New...` which opens another dialog box to create a new athlete and set some basic data.
+you can select one of the existing ones. For now you have to select `New...` which opens another dialog box to create a new athlete. The first page involves entering athlete data, while the second page focuses on performance metrics.
 
-![New athlete dialog](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/FirstSteps_YourFirstAthlete_NewAthlete.JPG)
+![FirstSteps_YourFirstAthlete_NewAthlete](https://github.com/user-attachments/assets/08200684-b8bd-49ef-97cc-7289ad3e9d19)
+![FirstSteps_YourFirstAthlete_NewAthlete_page2](https://github.com/user-attachments/assets/861104bd-8333-4d8d-824e-acf844e5588b)
 
 Whilst it is possible to configure these values in preferences or within an individual activity you should go ahead and set up as much of the data as accurately as possible. These values are used as defaults in many metric calculations.
 
@@ -18,7 +19,9 @@ after you have created and saved your first athlete and before importing any act
 
 Once you're happy with the athlete settings click `Save`. You will then be able to select your new athlete in that initial dialog (where your new athlete is listed now). Go ahead and open that athlete and you will be greeted with GoldenCheetah, but a splash page.
 
-![Analysis view splash screen](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/FirstSteps_YourFirstAthlete_ActivitiesViewSplashScreen.JPG)
+![Analysis view splash screen](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/First
+
+Steps_YourFirstAthlete_ActivitiesViewSplashScreen.JPG)
 
 This page is shown because there is no data associated with this athlete. We need to go ahead and download some data from your bike computer or import some data from disk or USB.
 
