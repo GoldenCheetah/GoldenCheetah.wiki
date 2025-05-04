@@ -1,10 +1,10 @@
-General: UI Layout and terminology
+General: UI Layout and terminology (v3.7)
 ***
 Before you start using GoldenCheetah let's get familiar with the general UI concept / screen layout and the terminology used for the different sections of the screen. This will help you in walking through the further documentation.
 
 The good news - the UI Layout and user interaction is basically the same on all GoldenCheetah views. But each view has its specific purpose and thus deviates in the content shown to the user.
 
-![Main Window Elements](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/UILayout_MainWindowElements.JPG)
+![UILayout_MainWindowElements](https://github.com/user-attachments/assets/8c1bc204-b180-4fd9-b467-978271dd398f)
 
 Looking at the figure above you find the following elements:
 
@@ -23,7 +23,6 @@ _Note: The `Tool Bar` layout and content is the same for all views and not confi
 More information on the `Tool Bar` and the available functions is provided here: [Tool Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool-Bar_Functions)
 
 ### Athlete Tabs
-
 These are present only when you have more than one athlete open simultaneously and they are used to switch between them and to drag and drop activities, intervals or date ranges when comparing across athletes.
 
 ### Scope Bar
