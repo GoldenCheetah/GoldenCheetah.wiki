@@ -1,8 +1,8 @@
+Options:DataFields:Processors & Automation (Version 3.7)
+***
 # Custom Data Processors in Python
 
-The ability to create custom data processors in Python, called Python fixes, is a new GoldenCheetah v3.5 feature accessible via [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`Edit > Python fixes`
-
-![Python Fixes Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PythonFixesMenu.png)
+The ability to create custom data processors in Python, called Python fixes, is a new GoldenCheetah v3.5 feature accessible via [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) -> `Tools` -> `Options...` -> `Data Fields` -> `Processors & Automation`
 
 This menu item is automatically available when Python embedding is enabled in GoldenCheetah, see [Working with Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python) for details.
 
@@ -10,7 +10,7 @@ It allows to run existing custom data processors (Fix Missing Initial Temperatur
 
 ## Running Existing Python Fixes
 
-Existing Python fixes can be executed directly from [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`Edit > Python Fixes -> name of the Python Fixes` and they behave like builtin Data Processors: they are able to add, modify and delete standard or `XData` series for the currently selected activity in `Activities` View.
+Existing Python fixes can be executed directly from [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) -> `Edit` -> **name of the Python Fixes** and they behave like builtin Data Processors: they are able to add, modify and delete standard or `XData` series for the currently selected activity in `Activities` View.
 
 They can also be executed from the filter box using `postprocess` and `autoprocess` functions, like built in data processors.
 
@@ -18,13 +18,16 @@ These changes are subject to `Undo/Redo` in Editor until they are made permanent
 
 Python fixes can be enabled to run automatically on import or save, like built in data processors. Be careful to use `getTag` to access metadata since `activityMetrics` is not valid in this context.
 
-## Managing Existing Python Fixes
+## Managing Python Fixes
 
-[`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) `Edit > Python fixes > Manage Python Fixes...` menu allows to see existing custom data processors, and select one to `edit` or `delete`:
+A new Python fix is created by clicking the `+` button. \
+The `Edit` button allows for the modification of existing Python fixes. \
+A Python fix is deleted using the `-` button. \
+If the `Hide core Processors` checkbox is selected, only the Python fixes will be shown. \
+The `Automation` setting controls whether the Python fix is executed upon importing an activity (via the `On Import` option), upon saving an activity (via the `On Save` option), or not executed at all (via the `none` option). \
+If the box for `Automated execution only` is checked, the Python fix will not be displayed under `Menu Bar` -> `Tools`.
 
-![Manage Python Fixes](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PythonFixesManage.png)
-
-Editing a Python Fix is similar to creating a new one but prefilled with the name and script for the selected `Python Fix`.
+![Python fix](https://github.com/user-attachments/assets/cd713122-0f84-481a-9b79-91bb4fab07a4)
 
 ## Creating New Python Fixes
 
