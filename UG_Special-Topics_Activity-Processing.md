@@ -1,4 +1,4 @@
-Special Topics: Activity Processing (v3.7)
+Special Topics: Activity Processing (Version 3.7)
 ***
 Table of contents
 * [Add Torque Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-add-torque)
