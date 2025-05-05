@@ -1,16 +1,15 @@
-Menu Bar: View (Version 3.6)
+Menu Bar: View (Version 3.7)
 ***
-
-![View Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MenuBar_View_TrendsCharts.jpg)
+![View Menu](https://github.com/user-attachments/assets/85c06e7d-f839-48b7-bbe7-91434cb4b28f)
 
 The View menu provides a menu access to the 
 
-* `Toggle Full Screen` - also (for some OS) available on 'F11' - use 'ESC' to return to 'Window' mode
-* `Show View Sidebar` - Toggles the selected UI elements on or off 
-* `Show Left Sidebar` - Toggles the selected UI elements on or off
-* `Show Compare Pane` - Toggles the selected UI elements on or off
-* `Show Toolbar` - Toggles the selected UI elements on or off
-* `Show Athlete Tabs` - Toggles the selected UI elements on or off
+* `Toggle Full Screen` - also (for some OS) available on `F11` - use `ESC` to return to `Window` mode
+* `Show View Sidebar` - Toggles the selected UI elements on or off - also vailable on `F2`
+* `Show Left Sidebar` - Toggles the selected UI elements on or off - also available on `F3`
+* `Show Compare Pane` - Toggles the selected UI elements on or off - also available on `F4`
+* `Show Toolbar` - Toggles the selected UI elements on or off - also available on `F5`
+* `Show Athlete Tabs` - Toggles the selected UI elements on or off - also available on `F6`
 
 ***
 * `Activities` - same as provided by the [Scope Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ScopeBar_Views)
