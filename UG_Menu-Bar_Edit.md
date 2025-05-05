@@ -26,7 +26,7 @@ The edit menu contains functions which manipulate (fix, adjust, add) series data
 * [Set SmO2/tHb from Speed and Cadence](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-set-smo2thb-from-speed-and-cadence)
 * [Set XData.CdA from HR...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-set-xdatacda-from-hr)
 * [Snippet Export...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-snippet-export)
-* [Python fixes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python) since v3.7 the **Python Fix Editor** is under [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)` -> Tools -> Options -> Data Fields`
+* [Python fixes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python) since v3.7 the **Python Fix Editor** is under [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) -> `Tools` -> `Options...` -> `Data Fields` -> `Processors & Automation`
 
 
 BACK: [Menu Bar:Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
