@@ -1,7 +1,6 @@
-Tool Bar: Functions (v3.6)
+Tool Bar: Functions (v3.7)
 ***
-
-![Tool Bar](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ToolBar.jpg)
+![ToolBar0](https://github.com/user-attachments/assets/3f551db6-0714-4105-ab58-6a852d5ce747)
 
 The `Tool Bar` provides direct access to commonly used functions in GoldenCheetah, from left to right:
 
@@ -17,7 +16,8 @@ Allows to go forward to the next view in the navigation stack.
 
 Allows to select the active perspective for the current view, create new perspectives, and manage existing ones. To change the active perspective for the current View you can select an existing one from the drop down list s.t General or Map in this example:
 
-<img src="https://github.com/GoldenCheetah/GoldenCheetah/blob/da01a8f39b4c6e0bbe11df55583c0a8f373ee05f/doc/wiki/ToolBar_PerspectiveSelector.jpg" width="200">
+
+![ToolBar_PerspectiveSelector](https://github.com/user-attachments/assets/f66e9774-90e1-4900-b8df-281400ab25d2)
 
 Additionally automatic change based on conditions is available for Activities and Train view as explained below. Perspectives are collections of charts for a View, together with some settings s.t. tiled/tabed and a filter.
 
