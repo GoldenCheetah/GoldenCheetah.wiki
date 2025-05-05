@@ -1,25 +1,52 @@
-Special Topics: Activity Processing
+Special Topics: Activity Processing (v3.7)
 ***
+Table of contents
+* [Add Torque Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-add-torque)
+* [Adjust Power Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-adjust-power)
+* [Adjust Torque Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-adjust-torque)
+* [Estimate Distance Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-estimate-distance-values)
+* [Estimate Headwind Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-estimate-headwind-values)
+* [Estimate Power Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-estimate-power-values)
+* [Estimate Running Values...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-estimate-running-power)
+* [Filter R-R Outliers...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-filter-r-r-outliers)
+* [Fix Elevation errors...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-elevation-errors)
+* [Fix freewheeling power/cadence...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-gps-freewheeling-power_cadence)
+* [Fix Gaps in Recording...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-gaps-in-recording)
+* [Fix GPS errors...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-gps-errors)
+* [Fix HR Spikes...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-hr-spikes)
+* [Fix Lap Swim from Length Data...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-lap-swim-from-length-data)
+* [Fix Power Spikes...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-power-spikes)
+* [Fix Running Cadence...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-running-cadence)
+* [Fix SmO2 and/or tHb Anomaly...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-smo2-andor-thb-anomaly)
+* [Fix Speed from Distance...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-fix-speed-from-distance)
+* [Set SmO2/tHb from Speed and Cadence](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-set-smo2thb-from-speed-and-cadence)
+* [Set XData.CdA from HR...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-set-xdatacda-from-hr)
+* [Snippet Export...](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing#edit-tool-snippet-export)
 
+***
 GoldenCheetah provides a number of tools (Data Processors) to fix/adjust/correct activity data. The adjustments can either be executing manually for a specific activity, or automatically during import of activities.
 
-The configuration of the available tools is done in ['Preferences' -> 'Data Fields'](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#processing)
+The configuration of the available tools is done in [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)` -> Tools -> Options...` -> [`Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#processing) -> `Processors & Automation` 
 
-* If you set a tool to 'Manual' in the preferences, you have to run it manually per activity through `Tools-><name of the tool>`. The values set in preferences then are taken as defaults, which you can still override in the tool dialog box, before running the tool.
 
-* If you set a tool to 'Auto' in the preferences, the tool is executed with the parameter settings from 'Preferences' for each activity import you are doing. You can still run the tool manually with different parameters after the import is done.
+* If you set a tool to `Manual` in the preferences, you have to run it manually per activity through `Menu Bar` -> `Tools`-> **name of the tool**. The values set in preferences then are taken as defaults, which you can still override in the tool dialog box, before running the tool.
+
+* If you set a tool to `Auto` in the preferences, the tool is executed with the parameter settings from `Preferences` for each activity import you are doing. You can still run the tool manually with different parameters after the import is done.
+![On Import](https://github.com/user-attachments/assets/578e592b-ad3a-4326-8f22-81860bdc29a3)
+
+
 
 _Note: The fixes/changes are only done to the activity file stored in GoldenCheetah format (.json) - GoldenCheetah does not manipulate any of original data files._
 
 ## General: Undo/Redo
 
-Any changes to the activity data done by the tools explained below, are not immediately stored. There are basically three ways to 'Undo' the changes made by the processing tools:
+Any changes to the activity data done by the tools explained below, are not immediately stored. There are basically three ways to `Undo` the changes made by the processing tools:
 
-* 'Leave without Saving' - you can always end GoldenCheetah without saving your activity data - (depending on your settings GoldenCheetah will ask / or not, if you have done any changes). When going this way ALL changes done since last saving of the activity file is lost.
+* `Leave without Saving` - you can always end GoldenCheetah without saving your activity data - (depending on your settings GoldenCheetah will ask / or not, if you have done any changes). When going this way ALL changes done since last saving of the activity file is lost.
 
-* 'Revert to Saved version' - on the 'Side Bar' -> 'Activities' pane, the context menu changes when activity data has changed - it then also offers a 'Revert to saved version' function.
+* `Revert to Saved version` - on the `Side Bar` -> `Activities` pane, the context menu changes when activity data has changed - it then also offers a `Revert to saved version` function.
 
-* 'Undo/Redo' - in the 'Activities' view - 'Editor' chart, you have an explicit 'Undo/Redo' feature available. Every run of a tool is collected into an 'Undo' stack, which can then be used to get back to the version of data before running the tool. You can also 'Redo' the changes - which re-applies the changes (only if you did an 'Undo' before. See also [Activities - Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#editor)
+* `Undo/Redo` - in the `Activities` view - `Editor` chart, you have an explicit `Undo/Redo` feature available. Every run of a tool is collected into an `Undo` stack, which can then be used to get back to the version of data before running the tool. You can also `Redo` the changes - which re-applies the changes (only if you did an `Undo` before. See also [Activities - Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#editor)
 
 ## Edit tool: Add Torque
 
@@ -44,7 +71,7 @@ Adjusting torque values allows you to uplift or degrade the torque values when t
 
 ## Edit tool: Estimate Distance Values
 
-Derive distance based on ridefile's GPS locations
+Derive distance based on ridefile`s GPS locations
 
 This process will populate distance information (and override existing distance information if present. The cubic splines processing estimates distance across polynomial curve, otherwise this feature will compute geometric arc distance between ride points.
 
@@ -60,8 +87,7 @@ Use weather broadcasted data in FIT file to derive Headwind.
 
 Derive estimated power data based on speed/elevation/weight etc
 
-`Bike Weight` parameter is added to athlete's weight to compound total mass, it should include apparel, shoes, etc
-
+* `Bike Weight` parameter is added to athlete`s weight to compound total mass, it should include apparel, shoes, etc
 * `CRR parameter` is the coefficient of rolling resistance, it depends on tires and surface
 * `CdA parameter` is the effective frontal area in m^2, it depends on position and equipment. If 0 estimated from anthropometric data
 * `Draft Mult.` parameter is the multiplier to adjust for drafting, 1 is no drafting  and 0.7 seems legit for drafting in a group
@@ -78,7 +104,7 @@ ___Warning:___ the accuracy of power estimation can be too low to be of practica
 
 Derive estimated running power data based on speed/elevation/weight etc using di Prampero coefficcients
 
-* `Equipment Weight` parameter is added to athlete's weight to compound total mass, it should include apparel, shoes, etc
+* `Equipment Weight` parameter is added to athlete`s weight to compound total mass, it should include apparel, shoes, etc
 * `Draft Mult.` parameter is the multiplier to adjust for drafting, 1 is no drafting  and 0.7 seems legit for drafting in a group
 * `wind speed` shall be indicated in kph
 * `wind direction` (origin) unit is degrees from -179 to +180 (-90=W, 0=N, 90=E, 180=S)
@@ -111,7 +137,7 @@ In v3.6 it takes 1 parameter:
 
 * `MapQuest API Key` is optional, you can set a personal key to have your own transaction limits, you can get a free one from https::/developer/mapquest.com/
 
-__Note 1:__ The Web Site does not provide exact information which elevation source data is used. Some texts refer to SRTM data - so it's quite probably that this data is used. Accuracy of the service is not documented.
+__Note 1:__ The Web Site does not provide exact information which elevation source data is used. Some texts refer to SRTM data - so it`s quite probably that this data is used. Accuracy of the service is not documented.
 
 __Note 2:__ The Web Service has limited free calls and this is the cause when you receive the error message `Fix Elevation Data Not Possible - Monthly Free Plan Limit Exceeded`. In v3.6 you can set your personal API Key to get your own quota. The alternative is to upload/download to/from an external website s.t. Strava or https://www.gpsvisualizer.com/elevation to fix altitude.
 
