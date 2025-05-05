@@ -14,7 +14,7 @@ Allows to go forward to the next view in the navigation stack.
 
 ### Perspective Selector
 
-Allows to select the active perspective for the current view, create new perspectives, and manage existing ones. To change the active perspective for the current View you can select an existing one from the drop down list s.t General or Map in this example:
+Allows to select the active perspective for the current view, create new perspectives, and manage existing ones. To change the active perspective for the current View you can select an existing one from the drop down list s.t General, Run, Swim or Map in this example:
 
 
 ![ToolBar_PerspectiveSelector](https://github.com/user-attachments/assets/f66e9774-90e1-4900-b8df-281400ab25d2)
