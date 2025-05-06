@@ -44,8 +44,8 @@ The interface for controlling your training device is laid out like many media p
 
 ***
 **Important Notes Before Starting:**
-* Ensure all necessary adapters and sensors are properly connected and active before connecting to your device using the Power button.
-* While the Power button is green (on), your computer may prevent the display from turning off or going to sleep to maintain a stable connection with your training device.
-* To allow your display to turn off or your computer to sleep when idle, remember to turn the Power button off (red) or exit Golden Cheetah to release the device connection.
+* Ensure all necessary adapters and sensors are properly connected and active before connecting to your device using the Connect Button.
+* While the Connect Button is connectet (on), your computer may prevent the display from turning off or going to sleep to maintain a stable connection with your training device.
+* To allow your display to turn off or your computer to sleep when idle, remember to turn the Connect Button off (red X) or exit Golden Cheetah to release the device connection.
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
