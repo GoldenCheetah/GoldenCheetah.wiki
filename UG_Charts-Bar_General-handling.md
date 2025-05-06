@@ -1,32 +1,34 @@
-Charts Bar: General handling
+Charts Bar: General handling (Version 3.7)
 ***
 
-![Charts Bar](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsBar_Activities.jpg)
+The `Charts Bar` is a quick access to the different data charts, metrics charts, CP charts, maps and other charts of GoldenCheetah. With the initial installation of GoldenCheetah the `Charts Bar` is pre-configured with a number of different charts.
 
-The `Charts Bar` is a quick access to the different data charts / metrics charts / CP charts / maps / etc. of GoldenCheetah. With the initial installation of GoldenCheetah the `Charts Bar` is pre-configured with a number of different charts.
+> [!NOTE] 
+>1. For each different view of GoldenCheetah (Trends/Diary/Activities/Train) the `Charts Bar` is different and also any change in configuration of the `Charts Bar` only takes effect for the respective view. 
+>
+>2. GoldenCheetah comes with a set of pre-defined Charts for the different views. At the first time you add/change/delete a chart the default charts are copied and are now your personal/athlete specific set of charts. Any further change is done on your personal version. If you want to go back to the default settings - you can do this via `Reset Layout` for each view (Trends/Diary/Activities/Train) separately.
 
-_Note: For each different view of GoldenCheetah (Trends/Diary/Activities/Train) the `Charts Bar` is different and also any change in configuration of the `Charts Bar` only takes effect for the respective view._
-
-_Note2: GoldenCheetah comes with a set of pre-defined Charts for the different views. At the first time you add/change/delete a chart the default charts are copied and are now your personal / athlete specific set of charts. Any further change is done on your personal version. If you want to go back to the default settings - you can do this via `Reset Layout` for each view (Trends/Diary/Activities/Train) separately._
-
-### Add Chart
+## Add Chart
 
 Adding a new chart to the `Charts Bar` of a view can be done in 2 ways:
 
-* `Mouse-click the icon` on the right hand side of each `Charts Bar` - which then opens open an `Add Chart` selection which contains the possible chart types for the the currently active `Scope Bar` view (Trends/Diary/Activities/Train).
+* Mouse-click the `+` icon on the right hand side of each `Charts Bar`. This will open an `New Chart` dialog, which presents the available chart types based on the currently active Scope Bar view (Trends, Diary, Activities, Train). \
+ ![Charts_Bar](https://github.com/user-attachments/assets/8023f2cb-f261-44d3-ba4d-288474b9b97d)
 
 * `Menu Bar->View->Add Chart` brings up exactly the same list like the variant before.
 
 The different `Chart Types`, their availability for the different `Scope Bar` views, and their configuration settings are explained here: 
 [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
 
-### Import and Download Chart
+## Import and Download Chart
 
 This options are parallel to Add Chart and they allow to create a new chart importing a chart definition file (.gchart) or downloading it from the CloudDB shared chart repository. 
 
-### Configure Chart / Close Chart
+## Configure Chart / Close Chart
 
-___Note for v3.6:___ in tabbed view the `More...` menu has been moved to the dropdown menu accessible from the little triangle right of chart title:
+
+> [!NOTE]
+> Starting with version 3.6: In the tabbed view, the `More...` menu has been relocated to a dropdown menu. This menu can be opened by clicking the small triangle to the right of the chart title.
 
 Move the mouse to the selected chart name and the little triangle will appear.
 
@@ -48,7 +50,8 @@ Depending on the type of chart, one or many options available. In our example yo
 [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)  )
 * `Remove Chart` - this is available for ANY chart: `Close` removes the chart from the `Charts Bar` after asking if you really want to do this. You can remove any of the charts, but beware if you remove the “Library” chart you will loose the Chart Library functionality.
 
-**Available until 3.5**. Configuration and closing (= removing from `Chart Bar`) of a chart is done using the `More...` function reached through mouse-over in the left/top corner of the `Main View`.
+> [!NOTE]
+> **Available until 3.5**. Configuration and closing (= removing from `Chart Bar`) of a chart is done using the `More...` function reached through mouse-over in the left/top corner of the `Main View`.
 
 ![ChartBar More 1](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsBar_Activities_More.GIF)
 
@@ -57,11 +60,14 @@ Depending on the type of chart, one or many options available. In our example yo
 
 _Note: For some of the chart types, an accelerated access of their most common configuration settings is also revealed by a `mouse-over` to `More...` as part of a semi-transparent overlap to the upper border of the `Main View`. You can change the available settings, without to go to `All Chart Settings`. The overlay is available as long as the mouse cursor stays in the semi-transparent area._
 
-### Reset Layout
+## Reset Layout
 
 Last function associated to charts is the `Reset Layout` option. This function is accessed through the `Menu Bar` only. So please check [Menu Bar: View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View)
+> [!WARNING]
+> Resetting the layout will delete all user-created diagrams and perspectives.
 
-### Change Chart Order 
+
+## Change Chart Order 
 
 Changing the order of the charts in the `Charts Bar` is possible. The re-sorting has to take place in the "Tiled" view of the charts. This view can be switched on (as one option) through the [Tool Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Tool%20Bar_Functions)
 
