@@ -1,4 +1,4 @@
-Intensity Adjustments and Workout Control (v3.7)
+Intensity Adjustments and Workout Control (Version 3.7)
 
 ***
 ![Workout_Control](https://github.com/user-attachments/assets/2fe0b812-c926-46d7-b2dc-fc35f735e8ad)
