@@ -30,9 +30,9 @@ The interface for controlling your training device is laid out like many media p
     * **Left thermometers:** reduce the intensity
     * **Right thermometers:** increases the intensity
 
-     :memo: **Note:** \
-     **Manual Mode:** Intensity changes in increments of 0.1% slope or 5 watts. \
-     **Workout Files:** The initial intensity is 100%. Each press changes the intensity by 5% for the entire workout. For example, a 10% slope will become 9.5% after one down arrow press and 9% after two presses (10% x (100 - 5 - 5) / 100).
+      :memo: **Note:** \
+      **Manual Mode:** Intensity changes in increments of 0.1% slope or 5 watts. \
+      **Workout Files:** The initial intensity is 100%. Each press changes the intensity by 5% for the entire workout. For example, a 10% slope will become 9.5% after one down arrow press and 9% after two presses (10% x (100 - 5 - 5) / 100).
 
 ***
 * **Intensity Slider:** Located after the arrow buttons, this provides a direct way to adjust the intensity instead of using the up and down arrows.
