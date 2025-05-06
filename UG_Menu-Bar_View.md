@@ -28,7 +28,10 @@ The View menu provides a menu access to the
 * `Download Chat..` - Charts can be downloaded from CloudDB.
 
 ***
-* `Reset Layout` - will reset the current view layout to the newest application default. To avoid any accidental loss of your settings an additional dialog box asks to confirm this step. _This function resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults._
+* `Reset Layout` - will reset the current view layout to the newest application default. To avoid any accidental loss of your settings an additional dialog box asks to confirm this step.
+> [!WARNING]
+> This function resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults.
+
 * `Tabbed not Tiled` - toggles tabbed or tiled mode for the current view.
 
 
