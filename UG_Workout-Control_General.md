@@ -1,24 +1,51 @@
-Intensity Adjustments and Workout Control (v3.6)
-***
+Intensity Adjustments and Workout Control (v3.7)
 
-![Workout Control](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Workout_Control.png)
+***
+![Workout_Control](https://github.com/user-attachments/assets/2fe0b812-c926-46d7-b2dc-fc35f735e8ad)
 
 The `Intensity Adjustments and Workout Control` pane replaces the `Compare pane` when in the `Train` view.
+The interface for controlling your training device is laid out like many media players, with controls arranged from left to right:
 
 ***
+* **Connect Button:** Choose a device from the sidebar and click the "Connect" button. GoldenCheetah will then establish a connection with the device, and the icon will update to show a connected plug.
 
-The interface is similar to many media players. From left to right we have the power button that connects to the specified training device, the back skip arrow to jump backward by one unit (e.g. km), the stop button to end the training session, the start button to initiate the training session, or the pause button to pause and restart the training session, and the forward skip button to jump forward by one unit (e.g. km). For example, one may want to jump backward to redo a descent, or jump forward to skip a 15% slope section.
+***
+* **Skip Backwards (\<\<):** Jumps backward by one unit (e.g., 1 km). This can be useful to retry a descent.
+* **Stop (⏹️):** Ends your current training session.
+* **Start/Pause (▶️/⏸️):** Starts your training session. Press again to pause, and once more to resume.
+* **Skip Forwards (\>\>):** Jumps forward by one unit (e.g., 1 km). This can be helpful to skip ahead through challenging sections like a steep 15% slope.
 
-Note that when skipping backward or forward in slope mode, except in `Manual Slope Mode`, the altitude is updated to reflect the new location. If you compute your workout elevation gain from the altitude changes, this may insert artificial gains.
+  :memo: **Note:** When skipping in slope mode (except Manual Slope Mode), the displayed altitude will update to reflect your new position. Be aware that this can introduce artificial elevation gains if you calculate your workout elevation gain based on these changes.
 
-Thereafter, the lap controls are found. The time stop watch starts a lap timer when pressed, while the previous and next lap allows to jump to the previous or next lap marker, much like the backward and forward buttons. This functions are available when using workout files, not in manual modes.
+***
+* **Lap Controls:** These controls are available when using workout files (not in manual modes):
+    * **Previous Lap (\<\):** Jumps to the previous lap marker.
+    * **Time Stop Watch (⏱️):** Starts a lap timer when pressed.
+    * **Next Lap (\>\):** Jumps to the next lap marker.
+***
+* **Calibration Button:** Used to calibrate your training device, if this feature is supported by your device.
 
-The following button is used to perform calibration of the training device, if the option is supported on that device.
+***
+* **Intensity Adjustment:** Manually adjust the training intensity.
+    * **Left thermometers:** reduce the intensity
+    * **Right thermometers:** increases the intensity
 
-Finally, the up and down arrow buttons are used to increase or decrease manually the intensity. In manual mode, the intensity is increased or decreased, in 0.1% slope, or 5 watts, increments. When a workout file is used, the intensity adjustment starts at 100% and is increased or decreased by 5% each time, for the whole workout. For example, if the workout file specifies a 10% slope, the slope is decreased to 9.5% if the down arrow is pressed once and to 9% if it is pressed twice (10% x (100 -5 -5)/100). After the down arrow, a slider reflects this intensity adjustment, and may be used directly instead of the up and down arrows. This intensity changes are reflected on the generate activity file: both the TRAIN>LOAD XData field for ERG mode workouts and Altitude/Slope standard fields for SLOPE mode workouts contain the adjusted values, not the original ones, to reflect the workout you effectively executed.
+     :memo: **Note:** \
+     **Manual Mode:** Intensity changes in increments of 0.1% slope or 5 watts. \
+     **Workout Files:** The initial intensity is 100%. Each press changes the intensity by 5% for the entire workout. For example, a 10% slope will become 9.5% after one down arrow press and 9% after two presses (10% x (100 - 5 - 5) / 100).
 
-The last element in the Intensity Adjustments and Workout Control pane is the `Notification` text window. Various messages about connecting to the training device, increasing the intensity or pausing are shown.
+***
+* **Intensity Slider:** Located after the arrow buttons, this provides a direct way to adjust the intensity instead of using the up and down arrows.
 
-___Note___: Beware required adapters and sensors are connected and active before to start a device. While the Power button is on (green) the computer may be prevented from turning the display off or going to sleep when idle to maintain connections to devices alive. Remember to turn the Power button off (red) or exit Golden Cheetah to ensure connections are released and display turn off / sleep when idle are not inhibited.
+    :memo: **Note:** Changes made using the intensity controls are reflected in the generated activity file. For ERG mode workouts, the TRAIN>LOAD XData field is updated. For SLOPE mode workouts, the Altitude/Slope fields are adjusted to show the workout you actually completed, not the original programmed values.
+
+***
+* **Notification Text Window:** Displays various messages, such as connection status, intensity changes, and pause notifications.
+
+***
+**Important Notes Before Starting:**
+* Ensure all necessary adapters and sensors are properly connected and active before connecting to your device using the Power button.
+* While the Power button is green (on), your computer may prevent the display from turning off or going to sleep to maintain a stable connection with your training device.
+* To allow your display to turn off or your computer to sleep when idle, remember to turn the Power button off (red) or exit Golden Cheetah to release the device connection.
 
 BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
