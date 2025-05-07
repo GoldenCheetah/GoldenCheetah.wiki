@@ -25,6 +25,7 @@ Perspectives are created empty and then charts can be added, removed and configu
 ## Add New Perspective on Activities
 
 When creating a new Perspective, or editing an existing one, on Activities view you need to provide a Name and an optional switch filter:
+
 ![ToolBar_PerspectiveAddActivities](https://github.com/user-attachments/assets/17bdf162-8fb6-4f70-a2b0-2e40f4854729)
 
 The switch filter allows the automatic change to that perspective when the newly selected activity fulfills the filter conditions. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` for rides with power data. After an activity is selected you can change the current perspective using the selector. The switch filter function is exactly that, it doesn't exclude activities or data not matching the filter, that can be accomplished at the chart lever if necessary. 
