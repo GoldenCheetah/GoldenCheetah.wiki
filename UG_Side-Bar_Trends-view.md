@@ -1,4 +1,4 @@
-Side Bar: Trends view
+Side Bar: Trends view (Version 3.7)
 ***
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Trends.jpg)
@@ -10,7 +10,7 @@ The `Side Bar` for the `Trends` view offers four different panes - as illustrate
 * [Filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#filters)
 * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
 
-___Note: Summary pane was deprecated in v3.5___
+:memo: **Note:**  Summary pane was deprecated in v3.5
 ***
 
 ## Date Ranges
@@ -33,21 +33,28 @@ You can add you own data ranges - also called `Seasons` in multiple ways.
 
 In all cases, `Add Season` opens a popup to define your new season:
 
-![Add Season - Details](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Date_Range-Add_Season_Details.jpg)
+![Add Season - Details](https://github.com/user-attachments/assets/ee66ca85-5077-4573-99cf-087920fad2c1)
 
 * `Name` - your season name
 * `Type` - currently 3 types are possible (Season, Cycle, Ad-hoc) - as of now they are for information purpose only, there is no functionality associated
-* `From` - the `from date` of the season/date range
-* `To` - the `to date` of the season/date range
+* `Start date` - The date when the season/date range started.
+  * `Absolute Start` - A fixed start date. You can select a specific date directly from the calendar.
+  * `Relative Start` - The start is based on today's date. The start date can be set relative to the current date, such as in `days`, `months`, or `years`.
+  * `Duration before End` - The start date is calculated retrospectively from the defined end date.
+* `End date` - The date when the season/date range ended.
+  * `Absolute End` - A fixed start date. You can select a specific date directly from the calendar.
+  * `Relative End` - The start is based on today's date. The start date can be set relative to the current date, such as in  `days`, `months`, or `years`.
+  * `Duration after Start` - The end date is calculated retrospectively from the defined Start date.
+  * `Year to Date end` - defining the end as the closest day with todays day and month after start.
 * `Starting LTS` - sets both the Long Term Stress (LTS) and Short Term Stress (STS) starting value for the PMC charts (independent of the PMC metrics used). 
 
-_Note: Please observe, that the `Starting LTS` value set in a season, is also considered when selecting a different `Date Range` - so make sure that seasons, which shall not influence the overall PMC calculations, have the `Starting LTS` set to `0` (so they are not considered in PMC calculation)_
+  :memo: **Note:** Please observe, that the `Starting LTS` value set in a season, is also considered when selecting a different `Date Range` - so make sure that seasons, which shall not influence the overall PMC calculations, have the `Starting LTS` set to `0` (so they are not considered in PMC calculation)
 
-_Important Hint: You may need to close / restart Golden Cheetah so that the `Starting LTS` set in a Season is considered in the PMC calculation of your charts._
+  :bulb: **Hint:** You may need to close / restart Golden Cheetah so that the `Starting LTS` set in a Season is considered in the PMC calculation of your charts.
 
 * `Lowest SB` -  currently for information purposes only, no functionality associated 
 
-_Note: Please observe that some charts can have their own date range defined in the chart specific settings. In such cases the `Date Range` in the `Side Bar` does not have any effect on the chart data._
+  :memo: **Note:** Please observe that some charts can have their own date range defined in the chart specific settings. In such cases the `Date Range` in the `Side Bar` does not have any effect on the chart data.
 
 ### Other Functions on `Date Ranges`
 
@@ -86,7 +93,7 @@ Filtering via the `Side Bar` is one of multiple ways, how you can select the act
 
 * Sections `Workout Code`, `Sport`,... are the `Autofilter`s. The values shown for each `Autofilter` is the list of values used in that particular `Autofilter` field of your activities. You can select one or many of these values which then limit the activities to those where one of the selected values is assigned (logical "OR").
 
-_Note: All fields which are of type "ShortText" or "Text" in the `Preferences->Data Fields->Field` list and are assigned to a "Screen Tab", are available as `Autofilters`._
+:memo: **Note:** All fields which are of type "ShortText" or "Text" in the `options->Data Fields->Field` list and are assigned to a "Screen Tab", are available as `Autofilters`.
 
 ### Filters - Menu
 
@@ -94,7 +101,7 @@ _Note: All fields which are of type "ShortText" or "Text" in the `Preferences->D
 
 * `Manage Filters` - open a dialog box which allows to create your own filter queries (the filter queries created here are available for all GoldenCheetah Filter functions)
 
-![Filters - Manage](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Filters_Manage.jpg)
+![Filters - Manage](https://github.com/user-attachments/assets/5eb316c8-8f92-4178-92ea-a2016105029e)
 
 Further information on filtering can be found under: [Filtering/Searching](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter)
 
@@ -109,8 +116,9 @@ The `Side Bar - Charts` functionality needs a special chart (Default - "Library"
 
 Here is the configuration of the `Library` Chart:
 
-![SideBar - Library](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Sidebar-Chart-Library.jpg)
+![Library Chart](https://github.com/user-attachments/assets/f252c996-608f-4294-9319-f4c0225cc5de)
 
-___Note: In v3.5 a hamburger menu was added to the Charts pane to allow in place creation, edition and deletion of Metrics Trends charts, export to and export from xml files, and reset to default charts library from GoldenCheetah web site.___
+
+:memo: **Note:** In v3.5 a hamburger menu was added to the Charts pane to allow in place creation, edition and deletion of Metrics Trends charts, export to and export from xml files, and reset to default charts library from GoldenCheetah web site.
 
 BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
