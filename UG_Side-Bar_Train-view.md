@@ -1,7 +1,9 @@
-Side Bar: Training View
+Side Bar: Training View (Version 3.7)
 ***
+![SideBar Training](https://github.com/user-attachments/assets/71f82898-b8b0-4c3e-819a-ff2e0abb0123)
 
 The `Side Bar` for the `Train` view offers five different panes - as illustrated below.
+Each pane can be shown/hidden independently using the 5 little icons at the bottom.
 
 * [Devices](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#devices)
 * [Workouts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#workouts)
@@ -9,43 +11,11 @@ The `Side Bar` for the `Train` view offers five different panes - as illustrated
 * [Media](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#media)
 * [VideoSync](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#videosync)
 
-![SideBar Training](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Train.png)
-
-![SideBar Training Workout Info](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Train_WorkoutInfo.png)
- 
-
-Each pane can be shown/hidden independently using the 5 little icons at the bottom.
-
 ***
+## Workouts filtering (from v3.7 on)
+![Training Filter](https://github.com/user-attachments/assets/d22f26af-5a9b-489d-88ec-400df46bfe01)
 
-## Devices
-
-In the Devices pane, you can select the device to use, typically a smart trainer, for the training session. The menu, at the right of the `Devices` title, allows to add a device (refer [UG_Preferences_Training](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)), or to remove the currently selected device from the list.
-
-![btDevice1](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/f397a783-e06f-4827-8c8f-d29b680a4d5c)
-
-
-## Workouts
-
-The Workouts pane shows the imported workout files. It allows to select the workout to use for the training session. A workout specifies the intensity (power or gradient) as a function of either time or distance. Time based workouts are often used in training (e.g. 10 minutes at 300W followed by 5 minutes at 200W), while distance based workouts are used to simulate roads (e.g. 10km of flat road, then a 5km climb at 6% gradient, and a 6km descent at -5% gradient).
-
-A special entry, `Manual Erg Mode`, is not linked to a file and simply allows to manually enter the target power from the [Intensity Adjustments and Workout Control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General) pane. The second entry, `Manual Slope Mode`, is similar but allows to manually enter the target intensity as a slope.
-
-In Erg mode GC will control your Smart Trainer if it supports ergometer mode, if you don't like that and prefer to control intensity by yourself you can create a separate ANT+ device with your Smart Trainer paired as a power meter instead of FE-C and set resistance using a phone App or bike computer.
-
-In slope mode, when a workout file is used, the altitude may be provided in the file (e.g. in GPS files, with the .gpx extension). Otherwise, the `relative altitude` is computed from the accumulated elevation due to the slope. The altitude affects the air density, and this may be taken into account for computing the training device resistance. If you skip (forward or backward) a section of the workout, the altitude is updated to reflect the new location. If you subsequently use this activity data to compute the elevation gain, from the altitude changes, this will include the jumps due to the skips, which should not count as elevation gain workout. In `Manual Slope Mode`, skipping does not update the altitude.
-
-The menu, at the right of the `Workouts` title, allows to scan the disk for workout files and add them to the list, add a workout file to the list, create a new workout using a wizard user interface, or obtain a workout from the ErgDB or Today's plan. When a workout file is removed of renamed on the disk, an error will appear when the corresponding entry is selected in the list. The user is then prompted to remove the entry from the workout list, or simply ignore the error.
-
-The supported file types (extensions) for workouts include .erg, .mrc, .crs, .pgmf, .zwo, .gpx, .tts and .json. TTS and JSON are new in v3.6.
-
-___New in v3.6___ When a Workout is selected in Workouts list both Media and VideoSync lists are searched for matching names, and automatically selected for convenience if found. That selections can be changed afterwards as described below.
-
-### Filtering (from v3.7 on)
-
-![SideBar Training Filter](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Train_Workout_Filter.png)
-
-To find workouts matching your current requirements, they can be filtered using the input field on top the Workouts list as you type.
+To find workouts matching your current requirements, they can be filtered using the search field at the top right in GoldenCheetah. The Workouts list as you type.
 The general syntax is: `KEYWORD RANGE, KEYWORD RANGE, ...`, AND linking each entry. All input is case insensitive. The keywords are proposed by the built-in autocompletion.
 
 For range you can give either
@@ -59,7 +29,7 @@ The description, title, type (erg, slp, code) and tags can be searched using the
 Multiple words are linked OR: `less intense` returns all workouts containing the words `less` or `intense` in title, description or tags.
 If you want to AND link the words, separate them with a comma: `less, intense` returns workouts containing both of these words in title, description or tags.
 
-#### Available keywords
+## Available keywords
 
 ERG Mode and Slope Mode keywords can be combined in one query, however as the two types don't have any overlap this will always give zero results.
 The tables below describe the available keywords and their supported value formats.
@@ -117,7 +87,33 @@ The tables below describe the available keywords and their supported value forma
 | `duration 1:15..1:20, tough, intervals` | Workouts between 1:15 and 1:20, having both words in either the title, description or tag (not necessarily both words in the same field) |
 | `duration 1:15..1:20, tough intervals` | Workouts between 1:15 and 1:20, having one of the words in either the title, description or tag (not necessarily both words in the same field) |
 
-### Workout Info
+
+***
+## Devices
+
+In the Devices pane, you can select the device to use, typically a smart trainer, for the training session. The menu, at the right of the `Devices` title, allows to add a device (refer [UG_Preferences_Training](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)), or to remove the currently selected device from the list.
+
+![btDevice1](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/f397a783-e06f-4827-8c8f-d29b680a4d5c)
+
+
+## Workouts
+![SideBar Workouts](https://github.com/user-attachments/assets/cdc04793-0073-4b74-b01a-5a0f548e0892)
+
+The Workouts pane shows the imported workout files. It allows to select the workout to use for the training session. A workout specifies the intensity (power or gradient) as a function of either time or distance. Time based workouts are often used in training (e.g. 10 minutes at 300W followed by 5 minutes at 200W), while distance based workouts are used to simulate roads (e.g. 10km of flat road, then a 5km climb at 6% gradient, and a 6km descent at -5% gradient).
+
+A special entry, `Manual Erg Mode`, is not linked to a file and simply allows to manually enter the target power from the [Intensity Adjustments and Workout Control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General) pane. The second entry, `Manual Slope Mode`, is similar but allows to manually enter the target intensity as a slope.
+
+In Erg mode GC will control your Smart Trainer if it supports ergometer mode, if you don't like that and prefer to control intensity by yourself you can create a separate ANT+ device with your Smart Trainer paired as a power meter instead of FE-C and set resistance using a phone App or bike computer.
+
+In slope mode, when a workout file is used, the altitude may be provided in the file (e.g. in GPS files, with the .gpx extension). Otherwise, the `relative altitude` is computed from the accumulated elevation due to the slope. The altitude affects the air density, and this may be taken into account for computing the training device resistance. If you skip (forward or backward) a section of the workout, the altitude is updated to reflect the new location. If you subsequently use this activity data to compute the elevation gain, from the altitude changes, this will include the jumps due to the skips, which should not count as elevation gain workout. In `Manual Slope Mode`, skipping does not update the altitude.
+
+The menu, at the right of the `Workouts` title, allows to scan the disk for workout files and add them to the list, add a workout file to the list, create a new workout using a wizard user interface, or obtain a workout from the ErgDB or Today's plan. When a workout file is removed of renamed on the disk, an error will appear when the corresponding entry is selected in the list. The user is then prompted to remove the entry from the workout list, or simply ignore the error.
+
+The supported file types (extensions) for workouts include .erg, .mrc, .crs, .pgmf, .zwo, .gpx, .tts and .json. TTS and JSON are new in v3.6.
+
+___New in v3.6___ When a Workout is selected in Workouts list both Media and VideoSync lists are searched for matching names, and automatically selected for convenience if found. That selections can be changed afterwards as described below.
+
+## Workout Info
 
 (from v3.7 on)
 
@@ -126,11 +122,11 @@ To tag a workout, use the `Add Tag...` input field. If the tag does not exist, i
 
 To save space, some of the entries are collapsed by default:
 
-![SideBar Training Workout Info Collapsed](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Train_WorkoutInfo_Collapsed.png)
+![SideBar Training Workout Info Collapsed](https://github.com/user-attachments/assets/3ea6e8d4-d39c-4a8e-95be-cc549e151972)
 
 By single click they can be expanded:
 
-![SideBar Training Workout Info Expanded](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Train_WorkoutInfo_Expanded.png)
+![SideBar Training Workout Info Expanded](https://github.com/user-attachments/assets/17372aa8-f096-45cf-b855-4a9ae66eeaa1)
 
 ## Media
 
