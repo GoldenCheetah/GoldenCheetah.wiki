@@ -121,14 +121,16 @@ In slope mode, when a workout file is used, the altitude may be provided in the 
 The hamburger button located to the right of the `Workouts` title provides several options for managing your workout files:
 * `Import Workout from File`: Manually select and add a specific workout file to the list.
 * `Get Workouts from TrainerDay`: Download workouts from TrainerDay.
-  * `Query workouts`: You can search for workouts according to specific criteria. Available filters are `duration`, `dominantzone` and `title`. The syntax is equal to [workouts-filtering](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#workouts-filtering-from-v37-on). Example: `FTP Builder, dominantzone z2, duration 1:00..2:30`
+  * `Query workouts`: You can search for workouts according to specific criteria. Available filters are `duration`, `dominantzone` and `title`. The syntax is equal to [workouts-filtering](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#workouts-filtering-from-v37-on). \
+  Example 1: `FTP Builder, dominantzone z2, duration 1:00..2:30` \
+  Example 2: `FTP Builder, dominantzone anaerobic, duration 1:00..2:30` 
     * Syntax:
-      * title: string
+      * name: string
       * duration: HH:MM
-      * dominantzone: Z + Zone area e.g. Z4
+      * dominantzone: Z + Zone area e.g. Z4 or `tempo`, `threshold`, `endurance`, `test`, `vo2max`, `anaerobic`, `recovery`.
 
   * `Classic download`: You can browse a list of workouts here. To choose a workout, check the checkbox on the left side. Then, click `Download` to display the selected workout in the Workout pane.
-* `Get Workouts from Strava Routs`: Download routs from Strava
+* `Get Workouts from Strava Routs`: Download workouts from Strava
 * `Create Workout via Wizard`: Open a wizard interface to create a new workout from scratch.
 * `Scan Disk`: Search your computer for workout files and add them to the list.
 * `Delete selected Workout`: This is not shown in the `Manual Slope Mode` and `Manual Erg Mode`.
