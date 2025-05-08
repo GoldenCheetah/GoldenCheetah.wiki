@@ -5,8 +5,8 @@ The vertical `Scope Bar` at the left provides access to the `Main View` variants
 
 ![Athletes_View](https://github.com/user-attachments/assets/6fa63e42-741a-4f53-ab27-ea349dab58bb)
 
-> [!NOTE]
-> The gray icons are disabled because those functions are not available yet.
+
+:memo: **Note**: The gray icons are disabled because those functions are not available yet.
 
 ## Athletes
 
@@ -18,8 +18,7 @@ The vertical `Scope Bar` at the left provides access to the `Main View` variants
 
 In `Trends` it's all about long term analysis of athlete data, showing summaries, history data, for sure the PMC (Performance Manager Chart) and aggregated CP curves. You can either use pre-defined `Date Ranges` for the analysis, or define your own `Data Ranges` (called `Seasons`) to focus on certain training phases / cycles.
 
-> [!NOTE]
-> A very useful new feature in 3.1 in `Trends` is the ability to `Compare` the athlete data of different `Date Ranges` with each other. And here not only data of a single athlete, but also across multiple athletes.
+:memo: **Note**:  A very useful new feature in 3.1 in `Trends` is the ability to `Compare` the athlete data of different `Date Ranges` with each other. And here not only data of a single athlete, but also across multiple athletes.
 
 To get more insight about `Trends` please check:
 
@@ -31,8 +30,7 @@ To get more insight about `Trends` please check:
 
 The `Activities` view, as its name says, deals with a SINGLE activity. The `Side Bar` for the `Activities` view provides necessary navigation functions to select an activity. The analysis of the activity is done in the `Main View`. Here you find also charts like `Maps` showing where you have been riding (if your data contains GPS information) and a number of analysis charts for your activity data. In addition to the analysis of the full activity, many of the functions are prepared to also analyse `Intervals` of your activity. 
 
-> [!NOTE]
-> A very useful new feature in 3.1 in `Activities` is the ability to `Compare` the multiple activities and/or intervals for single or multiple activities.
+:memo: **Note**: A very useful new feature in 3.1 in `Activities` is the ability to `Compare` the multiple activities and/or intervals for single or multiple activities.
 
 To get more insight about `Activities` please check:
 
@@ -61,5 +59,7 @@ If you are new to GoldenCheetah Train view, please see [GoldenCheetah Video Tuto
 **New in v3.6** allows quick access to application level options/preferences for all athletes. See [Options/Preferences Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview) for details.
 
 For Athlete specific options/preferences see [Athletes View](#athletes) above.
+***
 
-BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)
+BACK: [General UI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) \
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
