@@ -36,7 +36,7 @@ The configuration of the available tools is done in [`Menu Bar`](https://github.
 
 
 
-_Note: The fixes/changes are only done to the activity file stored in GoldenCheetah format (.json) - GoldenCheetah does not manipulate any of original data files._
+📝 **Note**: The fixes/changes are only done to the activity file stored in GoldenCheetah format (.json) - GoldenCheetah does not manipulate any of original data files.
 
 ## General: Undo/Redo
 
@@ -94,11 +94,11 @@ Derive estimated power data based on speed/elevation/weight etc
 * `wind speed` shall be indicated in kph
 * `wind direction` (origin) unit is degrees from -179 to +180 (-90=W, 0=N, 90=E, 180=S)
 
-Note: when the ride file already contain wind data it will be overridden if wind is entered manually
+📝 **Note**: when the ride file already contain wind data it will be overridden if wind is entered manually
 
 The activity has to be a Ride with Speed, Altitude and without Power data if running in automatic mode.
 
-___Warning:___ the accuracy of power estimation can be too low to be of practical use for power analysis of general outdoor rides using typical GPS data. A power meter is recommended.
+:warning:___Warning:___ the accuracy of power estimation can be too low to be of practical use for power analysis of general outdoor rides using typical GPS data. A power meter is recommended.
 
 ## Edit tool: Estimate Running Power
 
@@ -133,13 +133,13 @@ Elevation data is obtained from MapQuest OpenElevation API: http://open.mapquest
 
 INTERNET CONNECTION REQUIRED.
 
-In v3.6 it takes 1 parameter:
+**New in v3.6** it takes 1 parameter:
 
 * `MapQuest API Key` is optional, you can set a personal key to have your own transaction limits, you can get a free one from https::/developer/mapquest.com/
 
-__Note 1:__ The Web Site does not provide exact information which elevation source data is used. Some texts refer to SRTM data - so it`s quite probably that this data is used. Accuracy of the service is not documented.
+📝 **Note1**: The Web Site does not provide exact information which elevation source data is used. Some texts refer to SRTM data - so it`s quite probably that this data is used. Accuracy of the service is not documented.
 
-__Note 2:__ The Web Service has limited free calls and this is the cause when you receive the error message `Fix Elevation Data Not Possible - Monthly Free Plan Limit Exceeded`. In v3.6 you can set your personal API Key to get your own quota. The alternative is to upload/download to/from an external website s.t. Strava or https://www.gpsvisualizer.com/elevation to fix altitude.
+📝 **Note2** The Web Service has limited free calls and this is the cause when you receive the error message `Fix Elevation Data Not Possible - Monthly Free Plan Limit Exceeded`. In v3.6 you can set your personal API Key to get your own quota. The alternative is to upload/download to/from an external website s.t. Strava or https://www.gpsvisualizer.com/elevation to fix altitude.
 
 ## Edit tool: Fix Freewheeling Power/Cadence
 
@@ -151,7 +151,7 @@ ANT+ crank based power meters will send  3 duplicate values for power and cadenc
 
 Remove GPS errors and interpolate positional data where the GPS device did not record any data, or the data that was recorded is invalid.
 
-For v3.6 new facilities are being incorporated to smooth altitude and route data, a detailed description can be found at https://github.com/GoldenCheetah/GoldenCheetah/issues/3320
+**New in v3.6**: Facilities are being incorporated to smooth altitude and route data, a detailed description can be found at https://github.com/GoldenCheetah/GoldenCheetah/issues/3320
 
 ## Edit tool: Fix Gaps in Recording
 
