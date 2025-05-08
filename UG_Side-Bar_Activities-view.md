@@ -1,4 +1,4 @@
-Side Bar: Activities view
+Side Bar: Activities view (Version 3.6)
 ***
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities.JPG)
@@ -38,7 +38,7 @@ Activities can be reordered clicking on a column header, a subsequent click in t
 * `Collapse All` - this function hides all activities for the different groups and you will only see the group headers
 * `Reset to default` - this action restores default configuration for the activities pane.
 
-_Note: You can also collapse and expand the activities for a single group, by "mouse double-click" in the group header._
+:memo: **Note**: You can also collapse and expand the activities for a single group, by "mouse double-click" in the group header.
 
 ### Activities - column header
 
@@ -113,7 +113,7 @@ Since this dialog is mostly self-explanatory just a view details here:
 
 And you will have set of new intervals (based on your criteria) available.
 
-_Note: Interval information is stored with your activity data. So you need to save your activity if you want to keep you intervals._
+:memo: **Note**: Interval information is stored with your activity data. So you need to save your activity if you want to keep you intervals.
 
 #### New in v3.5:
 
@@ -143,5 +143,7 @@ If the interval name is not bold, the interval is not yet saved and would be los
 
 To change the performance test, right-click on the interval name and select `Edit interval` from the pop-up menu.
 ![Activities - columns](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Tests_Edit.png)
+***
 
-BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
+BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling) \
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
