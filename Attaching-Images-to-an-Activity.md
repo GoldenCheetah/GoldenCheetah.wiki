@@ -1,13 +1,13 @@
-Attaching Images to an Activity is available from version 3.6.\
-The **Images chart** has been available since version 3.6 and can be found in the default `General` perspective.
+**New in v3.7**\
+The **Images chart** can be found in the default `General` perspective.
 ![Images chart](https://github.com/user-attachments/assets/cd18daac-4c89-4367-9eea-430d73071a55)
 
 
 ## 1. Make sure that the chart is available in the Activities view
 - In version 3.7, the default layout in the General perspective for the `Activities view` now includes the **Images chart**.
 This chart is only available when you start GC for the first time or when you are upgrading from an earlier version to v3.7 and choose `View > Reset Layout` in `Activities View`. 
-> [!WARNING]
-> [`Reset Layout`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View) resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults.
+
+  :warning: __Warning__:[`Reset Layout`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_View) resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults.
 - Use an chart from the CloudDB. To do this, go to `View -> Download Diagram...` and open the dialog. At the top right is the search function with which you can search for the chart `images` and `photo_gallery` and download them.
 
 ## 2. Save image
@@ -38,5 +38,5 @@ The picture shows two saved images in the selected activity.
 ## 3. Delete images from Activity.
 In the `Sidebar`, select the activity in which you want to delete an image.
 Under `Charts Bar -> Details -> Images`, delete the row of the image that is no longer required.
-> [!NOTE]
-> The images are no longer displayed in the GC, but they are still stored in athlete’s `media` folder.
+
+:memo: **Note**: The images are no longer displayed in the GC, but they are still stored in athlete’s `media` folder.
