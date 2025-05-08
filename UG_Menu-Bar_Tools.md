@@ -1,7 +1,7 @@
-Menu Bar: Tools (Version 3.6)
+Menu Bar: Tools (Version 3.7)
 ***
 
-![Tools Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/MenuBar_Tools.jpg)
+![Tools Menu](https://github.com/user-attachments/assets/4b19545b-9bb9-4a86-b225-23fe5520737f)
 
 The tools menu contains functions which either manipulate activities or relate to additional features GoldenCheetah is providing.
 
@@ -24,8 +24,9 @@ The tools menu contains functions which either manipulate activities or relate t
 
 ***
 * `Create a new workout...` - opens a workout wizard to create a new `Train` view workout. 
-* `Download workouts from TrainerDay...` - opens a dialog to select and download `Train` view workouts from the internet [TrainerDay](https://trainerday.com/) web-site, previously known as ErgDB. New in v3.7 is the ability to query workouts using name (string), duration (h:m-h:m), and dominantzone (tempo, threshold, endurance, test, vo2max, anaerobic, recovery).
-* `Download workouts from Today's Plan...` - opens a dialog to select and download `Train` view workouts from the internet Today's Plan web-site. You need a Today's Plan premium account. This option was removed in v3.7 due to Today’s Plan shutdown.
+* `Download workouts from TrainerDay...` - opens a dialog to select and download `Train` view workouts from the internet [TrainerDay](https://trainerday.com/) web-site, previously known as ErgDB. \
+**New in v3.7** is the ability to query workouts using name (string), duration (h:m-h:m), and dominantzone (tempo, threshold, endurance, test, vo2max, anaerobic, recovery).
+* `Download workouts from Strava Routs...` - opens a dialog to select and download `Train` view workouts from the Strava website.
 * `Import Workouts, Videos or VideoSyncs ...` - opens a file dialog to select and import Workouts, Videos or VideoSyncs into your `Train` workout library. Videos are not copied, just referenced.
 * `Scan disk for Workouts, Videos and VideoSyncs...` opens a file dialog to scan directories for Workouts, Videos and VideoSyncs, and reference them into your `Train` workout library.
 * `Create Heat Map` - create a HTML showing a heat map of the selected activities on a map - the HTML is created for use outside GoldenCheetah under the name `HeatMap.htm` - the folder can be chosen in the creation dialog box.
