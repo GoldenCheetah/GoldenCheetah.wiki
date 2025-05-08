@@ -29,13 +29,13 @@ The View menu provides a menu access to the
 
 ***
 * `Reset Layout` - will reset the current view layout to the newest application default. To avoid any accidental loss of your settings an additional dialog box asks to confirm this step.
-> [!WARNING]
-> This function resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults.
+
+  :warning: __Warning__: This function resets the chart layout for the respective view to the application defaults - which means that your changes and charts you have created for that view are overwritten with the defaults.
 
 * `Tabbed not Tiled` - toggles tabbed or tiled mode for the current view.
 
-
+***
 BACK: [Menu Bar: Functions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Functions)
 
-
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
 
