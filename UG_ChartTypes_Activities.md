@@ -1,4 +1,4 @@
-Chart Types: Activities view
+Chart Types: Activities view (Version 3.7)
 ***
 
 The `Activities` view offers `Chart Types` which work on a single activity. The activity in focus can be selected in various ways, e.g. through the `Side Bar -> Activities` pane, but also by selecting a activity on the `Navigator` or `Calendar` on the `Diary` view.
@@ -17,6 +17,7 @@ The `Activities` view offers `Chart Types` which work on a single activity. The 
 * [2d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#2d-plot)
 * [3d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#3d-plot)
 * [Aerolab Chung Analysis](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#aerolab-chung-analysis)
+* [Images](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities/#images)
 
 ## Overview
 
@@ -24,7 +25,7 @@ This is a modern looking dashboard introduced as preview in v3.5, the tiles can 
 
 ![Overview for Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities.png)
 
-In v3.6 it is fully configurable: Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Font sizes are updated automatically when columns are added, removed or resized. Tiles can be removed and configured using the "cog" icon in the upper right:
+**New in v3.6** it is fully configurable: Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Font sizes are updated automatically when columns are added, removed or resized. Tiles can be removed and configured using the "cog" icon in the upper right:
 
 ![Overview for Activities - Tile Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Tile_Settings.png)
 
@@ -296,7 +297,7 @@ The language used for the programs above is documented in [Formula Syntax and Ex
 
 ## Activity Summary
 
-___Note:___ This chart was deprecated for v3.6
+:memo: **Note**: This chart was deprecated for v3.6
 
 A summary chart has a fixed structure, which displays a summary about the current activity you a looking at.
 
@@ -313,11 +314,11 @@ PMC derived metrics are added automatically using a base metric dependent on act
 * Heart Rate Zones - the heart rate zones used are those valid for the date the activity took place - they are configured in `Preferences -> Athlete` for Cycling and Running
 * Pace Zones - the pace zones used are those valid for the date the activity took place - they are configured in `Preferences -> Athlete` for Running and Swimming.
 
-___Note:___ if you don't see time in Power/Heart Rate/Pace Zones check the corresponding sport-specific zone ranges and ensure there is one active for the date of the activity.
+:memo: **Note**: if you don't see time in Power/Heart Rate/Pace Zones check the corresponding sport-specific zone ranges and ensure there is one active for the date of the activity.
 
 ## Details
 
-__Note: in v3.6 Details has been renamed Data and includes Editor as Raw Data tab__
+:memo: **Note**: in v3.6 Details has been renamed Data and includes Editor as Raw Data tab
 
 The activity `Details` allow to view, change and enter activity specific data. Some of the fields are pre-populated based on the activity file data (e.g. `Start Date` and `Start Time`).
 
@@ -329,9 +330,9 @@ Here the `Workout` Tab as an example to show the relationship between configurat
 
 ![Activity Details - Workout Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Workout-Config.jpg)
 
-_Note: The sequence of the `Tab`s on the `Details` screen and the sequence of the fields per `Tab` is exactly the sequence of the field and tabs in the configuration. When adding a field to the configuration, GoldenCheetah needs a few seconds to re-check / adjust it's internal structures and to re-create the screens (by adding the new field)._
+:memo: **Note**: The sequence of the `Tab`s on the `Details` screen and the sequence of the fields per `Tab` is exactly the sequence of the field and tabs in the configuration. When adding a field to the configuration, GoldenCheetah needs a few seconds to re-check / adjust it's internal structures and to re-create the screens (by adding the new field).
 
-_Note: GoldenCheetah comes with a set of field preferences, which already contain a number of additional fields for activity specific data, as well as a proposal on fields for the `Metric` tab. Since for some of these field specific logic is implemented in GoldenCheetah, it is NOT recommended to remove any of the pre-defined fields, as it might cause unexpected behavior._
+:memo: **Note**: GoldenCheetah comes with a set of field preferences, which already contain a number of additional fields for activity specific data, as well as a proposal on fields for the `Metric` tab. Since for some of these field specific logic is implemented in GoldenCheetah, it is NOT recommended to remove any of the pre-defined fields, as it might cause unexpected behavior.
 
 ## `Metric` Tab
 
@@ -368,13 +369,13 @@ Some important fields are:
 
 ## Summary and Details
 
-__Note: this chart was deprecated in v3.6__
+:memo: **Note**: this chart was deprecated in v3.6
 
 Combines [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity-summary) and [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) in one chart.
 
 ## Editor
 
-__Note: in v3.6 Editor has been moved to Raw Data tab in Details__
+:memo: **Note**: in v3.6 Editor has been moved to Raw Data tab in Details
 
 The `Editor` chart provides all the activity file data in a spreadsheet/list format. The default view contains columns for all data series captured from your head-unit, as well as any data series derived.
 
@@ -521,7 +522,7 @@ which will shade points <60 green, <80 will be yellow and then <9999 will be red
 
 You can create a reference line via `Mouse-Click (Hold) and Drag` from the Y-Axis label area. You can also do a `Double-Click` on this area to open a dialog box to `+` (add) and `-` (remove) references lines.
 
-_Note: References Lines are not supported for any non-power related chart like e.g. Heart Rate._
+:memo: **Note**: References Lines are not supported for any non-power related chart like e.g. Heart Rate.
 
 `Mouse-Click (Hold) and Drag`
 
@@ -597,7 +598,7 @@ The picture shows the dialogue box with two exhaustion points set.
 
 * `Bin width `- both input field and slider to set the value - defined the X-Size of data range accumulated into one bar of the diagram (the size defined here has no influence if `Show in zones` is checked)
 
-_Note: `Bin width`, `Shade Zones` and `Show in Zones` are also available in the drop down area on the upper border of the graphics view pane._
+:memo: **Note**: `Bin width`, `Shade Zones` and `Show in Zones` are also available in the drop down area on the upper border of the graphics view pane.
 
 ## Pedal Force vs Velocity
 
@@ -715,5 +716,14 @@ The `Aerolab` chart provides a tool to use the Robert Chung`s Virtual Elevation 
 
 For the theory on this, sample test protocols for the power/activity file you need for an analysis see [Dr Chung's document describing the theory and practice of `Virtual Elevation`](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/doc/contrib/ChungVE.pdf?raw=true).
 
+## Images
+**New in v3.7** \
+You can drag and drop multiple images into the Images diagram for any activity.
+The images will by stored in athlete’s media folder.
 
-BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
+For more details view: [Attaching Images to an Activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Attaching-Images-to-an-Activity)
+
+***
+
+BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details) \
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
