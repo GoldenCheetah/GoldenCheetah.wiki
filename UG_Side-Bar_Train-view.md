@@ -108,7 +108,7 @@ To access the management tools, click the `☰` button located in the `search ba
     * `+` Symbol: Adds a new, empty filter to the list.
     * `-` Symbol: Deletes the currently selected filter.
 
-* `Add Filter..`: This button adds the current content of the search bar as a new filter to the `Manage Filters...` list.
+* `Add Filter...`: This button adds the current content of the search bar as a new filter to the `Manage Filters...` list.
 ***
 
 ## Devices
