@@ -13,6 +13,7 @@ Each pane can be shown/hidden independently using the 5 little icons at the bott
 
 ***
 ## Workouts filtering
+
 **New in v3.7**
 ![Training Filter](https://github.com/user-attachments/assets/d22f26af-5a9b-489d-88ec-400df46bfe01)
 
@@ -89,7 +90,27 @@ The tables below describe the available keywords and their supported value forma
 | `duration 1:15..1:20, tough intervals` | Workouts between 1:15 and 1:20, having one of the words in either the title, description or tag (not necessarily both words in the same field) |
 
 
+### Access to the Management Tools
+
+To access the management tools, click the `☰` button located in the `search bar`. This will open a menu with the following options:
+
+* `Select Tags...`:
+    Tags that have been added via the `Workout Info` pane can be used here to search for workouts.
+    * Selecting `Select Tags...` will open a dialog window.
+    * At the top of the dialog, you can search for specific tags.
+    * Several tags can be selected simultaneously in the list. They are inserted into the search bar as an **OR** query.
+    * `Match all selected tags`: Inserts the selected tags as an **AND** query in the search bar.
+
+* `Manage Filters...`:
+    Here, you can manage your saved search filters:
+    * `Execute`: Runs the currently selected filter.
+    * `Update`: If a filter is entered in the search bar, it can be accepted by clicking on `Update` to override the selected filter.
+    * `+` Symbol: Adds a new, empty filter to the list.
+    * `-` Symbol: Deletes the currently selected filter.
+
+* `Add Filter..`: This button adds the current content of the search bar as a new filter to the `Manage Filters...` list.
 ***
+
 ## Devices
 
 In the Devices pane, you can select the device to use, typically a smart trainer, for the training session. The menu, at the right of the `Devices` title, allows to add a device (refer [UG_Preferences_Training](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)), or to remove the currently selected device from the list.
@@ -118,7 +139,7 @@ In slope mode, when a workout file is used, the altitude may be provided in the 
 
 **Managing Your Workouts:**
 
-The hamburger button located to the right of the `Workouts` title provides several options for managing your workout files:
+The `☰` button located to the right of the `Workouts` pane provides several options for managing your workout files:
 * `Import Workout from File`: Manually select and add a specific workout file to the list.
 * `Get Workouts from TrainerDay`: Download workouts from TrainerDay.
   * `Query workouts`: You can search for workouts according to specific criteria. Available filters are `duration`, `dominantzone` and `title`. The syntax is equal to [workouts-filtering](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#workouts-filtering-from-v37-on). \
@@ -137,7 +158,8 @@ The hamburger button located to the right of the `Workouts` title provides sever
 
 **Handling Missing or Renamed Files:** If a workout file is removed or renamed on your computer, an error message will appear when you select the corresponding entry in the Workouts list. You will then be prompted to either remove the entry from the list or ignore the error.
 
-**Supported Workout File Types:** GoldenCheetah supports the following workout file extensions: `.erg`, `.mrc`, `.crs`, `.pgmf`, `.zwo`, `.gpx`, `.tts`, and `.json`. `TTS` and `JSON` support were introduced in version 3.6.
+**Supported Workout File Types:** GoldenCheetah supports the following workout file extensions: `.erg`, `.mrc`, `.crs`, `.pgmf`, `.zwo`, `.gpx`, and. \
+**New in v3.6**: `.TTS` and `.JSON` support.
 
 **New in v3.6**: Automatic `Media` and `VideoSync`: When you select a workout in the `Workouts` list (as of version 3.6), GoldenCheetah automatically searches your `Media` and `VideoSync` lists for files with matching names. If found, these files are automatically selected for your convenience. You can still change these selections as needed, as described in [Media](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#media) and [VideoSync](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#videosync).
 
@@ -165,7 +187,7 @@ If no video synchronization file is specified in the [VideoSync](https://github.
 
 The menu, at the right of the `Media` title, allows to scan the disk for media files and add them to the list, add a media file to the list, or remove the selected entry from the list.
 
-The supported file types (extensions) include .3GP, .ASF, .AVI, .DIVX, .FLV, .M4V, .MKV, .MOV, .MP4, .MPEG, .MPG, .MXF, .VOB and .WMV.
+The supported file types (extensions) include `.3GP`, `.ASF`, `.AVI`, `.DIVX`, `.FLV`, `.M4V`, `.MKV`, `.MOV`, `.MP4`, `.MPEG`, `.MPG`, `.MXF`, `.VOB` and `.WMV`.
 
 ## VideoSync
 
@@ -173,10 +195,13 @@ The VideoSync pane shows the imported video synchronization files. It allows to 
 
 The menu, at the right of the VideoSync title, allows to scan the disk for VideoSync files and add them to the list, or add a VideoSync file to the list. When a VideoSync file is removed of renamed on the disk, an error will appear when the corresponding entry is selected in the list. The user is then prompted to remove the entry from the list, or simply ignore the error.
 
-The supported file types (extensions) include .rlv, .tts, .gpx and .json. TTS, GPX and JSON are new in v3.6.
+The supported file types (extensions) include `.rlv`, `.tts`, `.gpx` and `.json`. \
+**New in v3.6**: `.TTS`, `.GPX` and `.JSON` support.
 
 ***
 
 Related documents: [Workouts, Media and VideoSync Library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Workouts,-Media-and-VideoSync-Library)
+***
 
-BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
+BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling) \
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
