@@ -7,6 +7,15 @@ The `Trends` view offers `Chart Types` which work on a range of activities. The 
 :memo: **Note2**: The Summary chart was deprecated for v3.6.
 
 * [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#Overview)
+   * [User chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-user-chart)
+   * [Metric](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-metric-tile)
+   * [KPI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-kpi)
+   * [Table](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-table-tile)
+   * [Bests](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-bests-tile)
+   * [Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-zones-tile)
+   * [Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-activities-tile)
+   * [Donut](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-donut-tile)
+
 * [Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#metric-trends)
 * [Tree Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#collection-tree-map)
 * [Power Duration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal)
@@ -27,14 +36,17 @@ Tiles can be **reordered** via drag and drop and **resized** by dragging their r
 Each tile has the option to change the **background color** via the `Color` button. The `Color` button can be found in the settings of the respective tile.
 
 Tiles can be removed and configured using the ⚙️ icon in the upper Right:
+
 ![Overview for Trends - Tile Options](https://github.com/user-attachments/assets/6108dcbb-cc31-4259-a6e4-cbc9fc41c158)
 
 New tiles can be added using the chart menu `Add Tile...`and a dialog window will appear which allows to select the type of tile to add:
+
 ![Overview Chart Menu](https://github.com/user-attachments/assets/c93cf129-81f6-4194-aa55-fa57c4f7b91b)
 
 Dialog window
 
 ![Add Tile Wizard](https://github.com/user-attachments/assets/c100ac3a-2030-4f17-8c84-14b50756f413)
+
 
 ### Overview User Chart
 
@@ -69,7 +81,7 @@ Included `legacy` programs are intended to replace the tables in deprecated Summ
 * Totals, Averages, Maximums and Metrics are simple tables to display a list of metrics
 * Zones and Activities are multi tables to display time in zone distributions and activity metrics
 
-When you select one of these the program text box is filled accordingly so you can customize it to your taste, the initial list of metrics is defined in [Options > Metrics > Favourites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Metrics#favourites), an additional User Defined option shows a template program to get you started with a simple table:
+When you select one of these the program text box is filled accordingly so you can customize it to your taste, the initial list of metrics is defined in [Options -> Metrics -> Favourites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Metrics#favourites), an additional User Defined option shows a template program to get you started with a simple table:
 
 #### User Defined example
 
@@ -418,7 +430,9 @@ The first screen of the dialog box to add a `Trends` chart are the basic setting
 * [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
 * [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings
 * `Group by` - defines the default grouping setting of the metrics - you can interactively change the grouping when displaying the chart
-* `Data Table` - if checked, not curves, but a table with the data / curve values used is shown. **Note:** table rows are truncated to the shortest data series, unlike the curves plot, there is no zero padding.
+* `Data Table` - if checked, not curves, but a table with the data / curve values used is shown.
+   :memo: **Note**: table rows are truncated to the shortest data series, unlike the curves plot, there is no zero padding.
+   
 * `Show Stack` - if checked, the different curves are shown separately one above the other (see also `Stack Zoom`)
 * `Shade Zones` - if checked / and the chart has a power related metrics - shows the power-zones
 * `Show Legend` - if checked, shows the legend of the curves included in the chart
@@ -442,11 +456,15 @@ The `Presets` view of the dialog box is multi-functional, so besides using a `Pr
   * `Move Up` - moves the selected preset `up` in the list
   * `Move Down` - moves the selected preset `down` in the list
 
-___Note: most preset administrative functions, except for `Apply` and `Add Current`, were moved to the hamburger menu in Trends Sidebar Charts pane. See [Side Bar - Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)___
+  :memo: **Note**: most preset administrative functions, except for `Apply` and `Add Current`, were moved to the `☰` hamburger menu in `Trends` `Sidebar` Charts pane. See [Side Bar -> Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
 
 * Get more presets
-  * `Import...` - imports an XML File with presets - the imported presets are ADDED to the current preset - the import does not check of duplicates,... (_Note: since the file format of the XML is specific to GoldenCheetah and also contains "serialized" for certain configuration settings, manual creation of a valid XML file is not recommended (and will most likely not work)_)
-  * `Export...` - exports ALL presets available in the list to an XML File (_Note: Only by using the `Export...` function you get a valid XML file which can be imported to other GoldenCheetah installations. Please observe - since the file format might differ between GoldenCheetah version, you can only expect this to work when using the same GoldenCheetah version.)
+  * `Import...` - imports an XML File with presets - the imported presets are ADDED to the current preset - the import does not check of duplicates,...
+  :memo: **Note**: since the file format of the XML is specific to GoldenCheetah and also contains "serialized" for certain configuration settings, manual creation of a valid XML file is not recommended (and will most likely not work)
+  
+  * `Export...` - exports ALL presets available in the list to an XML File
+  :memo: **Note**: Only by using the `Export...` function you get a valid XML file which can be imported to other GoldenCheetah installations. Please observe - since the file format might differ between GoldenCheetah version, you can only expect this to work when using the same GoldenCheetah version.
+  
   * `Add current` - adds the chart definition (curves, settings,...) you are currently working on, to the `Preset` list as a new preset. (Basically this feature provides a `Create Preset` function using the settings in focus.
 
 ### Curves
@@ -575,9 +593,9 @@ What the graphics does is a 2-dimensional map where you can
 
 What GoldenCheetah does is to summarize the selected metrics for all selected activities (`Date Range` and `Filter` is considered) and shows for each separate value combination of the configured dimensions, a tile which goes in line with the accumulated metric value for the tile.
 
-_Note: Possible dimensions for `First` and `Second` are all text fields from the activities - details (as defined in the preferences). So like for `Search/Filter` only if you maintain data and the values are consistent, you will get useful output here._
+:memo: **Note1**: Possible dimensions for `First` and `Second` are all text fields from the activities - details (as defined in the preferences). So like for `Search/Filter` only if you maintain data and the values are consistent, you will get useful output here.
 
-_Note2: Unlike `Search/Filter` the field content is treated as `Case Sensitive`_
+:memo: **Note2**: Unlike `Search/Filter` the field content is treated as `Case Sensitive`
 
 The example summarizes `TSS` values, first by `Workout Code` and second by `Keywords` (which in the example data was to defined the bicycle used for a workout).
 
@@ -602,7 +620,7 @@ As in most other charts, also here you have several options, and the options par
 
 * [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
 * [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings
-_Note: On the `Activities View` the `Date Range` parameter are a drop-down list, where you can select `Date Range` which are then considered in the `Bests` calculation._
+  :memo: **Note**: On the `Activities View` the `Date Range` parameter are a drop-down list, where you can select `Date Range` which are then considered in the `Bests` calculation.
 * `Data series `- here you have multiple sets of data which can be analyzed in the `MMP` curve style. Important to know is that you also need to check `Show Bests` to show the curve for any of the `Data Series` - otherwise you might see only the `CP Model` curve (for `Data Series` = `Power`, or an empty chart for any other `Data Series`). `Veloclinic Plot` produces the W' plot explained in [Veloclinic Plot (W' plot)](http://veloclinic.com/veloclinic-plot-w-cp-subtraction-plot/).
 * `Zone Shading `- if checked, shows the power zones, along the curve. Only has effect for `Data Series` = `Power`.
 * `Show Power Profile` - show curves representing percentiles from contributing GC users, coloring separates the central (50%), medium (>50% but < 95% or <50% but >5%), and extremes (>=95% or <=5%). Data used is available at [Power Profile Tables](https://github.com/GoldenCheetah/GoldenCheetah/tree/master/src/Resources/data)
@@ -621,7 +639,7 @@ _Note: On the `Activities View` the `Date Range` parameter are a drop-down list,
 ![CP Model](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CriticalMeanMaximal_CP_Model_Extended.jpg)
 
 You can show the theoretical CP curve, based on one of GoldenCheetah's models, by going to the `CP Model` tab in the configuration, selecting one of the available models and either using the default parameters (of the model) or adjusting them to your needs.\
-___Note:___ to use the Extended model you need some activities longer than 1hr to fit the model.
+:memo: **Note**: to use the Extended model you need some activities longer than 1hr to fit the model.
 
 ## Distribution
 
@@ -646,7 +664,7 @@ When choosing `Activity Data Samples` the selected data series applies to the X-
 
 * `Bin width `- both input field and slider to set the value - defines the X-Size of data range accumulated into one bar of the diagram (the size defined here is not used if `Show in zones` is checked)
 
-_Note: `Bin width`, `Shade Zones` and `Show in Zones` are also available in the drop down area on the upper border of the graphics view pane._
+:memo: **Note**: `Bin width`, `Shade Zones` and `Show in Zones` are also available in the drop down area on the upper border of the graphics view pane.
 
 ***
 
@@ -662,14 +680,15 @@ Provides a full page / monthly / calendar view. Each activity you have done is s
 
 You can choose an entry - which is then highlighted -to switch to the `Activities` view for detailed analysis. Then you can use the backward navigation button on the toolbar to switch back to calendar.
 
-Depending on your preferences, certain data field content is populated as calendar text. The data fields shown as calendar text are those where the check-box `Diary` is checked. Configuration is done in `Options`-> `Data Fields`(https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
+Depending on your preferences, certain data field content is populated as calendar text. The data fields shown as calendar text are those where the check-box `Diary` is checked. Configuration is done in [`Options`-> `Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
 
 ## Navigator
 ![Trends Navigator](https://github.com/user-attachments/assets/8f84fa9e-afef-42ca-96c4-bbb13521a8eb)
 
 Provides a full page `Activities` list. You can apply an additional `Search/Filter` query to reduce the list. And you can add, remove, re-order columns.
 
-The way how to add, remove and re-order of columns in the `Navigator` works the same as `Side Bar` -> `Activities View` -> `Column Header`
-(https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side%20Bar_Activities%20view#activities---column-header)
+The way how to add, remove and re-order of columns in the `Navigator` works the same as [`Side Bar` -> `Activities View` -> `Column Header`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side%20Bar_Activities%20view#activities---column-header)
+***
 
-BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
+BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details) \
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
