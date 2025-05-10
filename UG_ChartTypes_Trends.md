@@ -430,7 +430,7 @@ The first screen of the dialog box to add a `Trends` chart are the basic setting
 * [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
 * [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings
 * `Group by` - defines the default grouping setting of the metrics - you can interactively change the grouping when displaying the chart
-* `Data Table` - if checked, not curves, but a table with the data / curve values used is shown.
+* `Data Table` - if checked, not curves, but a table with the data / curve values used is shown. \
    :memo: **Note**: table rows are truncated to the shortest data series, unlike the curves plot, there is no zero padding.
    
 * `Show Stack` - if checked, the different curves are shown separately one above the other (see also `Stack Zoom`)
@@ -619,7 +619,7 @@ This curve, also called `MMP` curve is again one of the central and assumed `Sta
 As in most other charts, also here you have several options, and the options partly relate to each other. Knowing which combinations are supported (and also which not) - is important to maximize the use of the chart.
 
 * [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
-* [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings
+* [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings \
   :memo: **Note**: On the `Activities View` the `Date Range` parameter are a drop-down list, where you can select `Date Range` which are then considered in the `Bests` calculation.
 * `Data series `- here you have multiple sets of data which can be analyzed in the `MMP` curve style. Important to know is that you also need to check `Show Bests` to show the curve for any of the `Data Series` - otherwise you might see only the `CP Model` curve (for `Data Series` = `Power`, or an empty chart for any other `Data Series`). `Veloclinic Plot` produces the W' plot explained in [Veloclinic Plot (W' plot)](http://veloclinic.com/veloclinic-plot-w-cp-subtraction-plot/).
 * `Zone Shading `- if checked, shows the power zones, along the curve. Only has effect for `Data Series` = `Power`.
