@@ -4,6 +4,16 @@ Chart Types: Activities view (Version 3.7)
 The `Activities` view offers `Chart Types` which work on a single activity. The activity in focus can be selected in various ways, e.g. through the `Side Bar -> Activities` pane, but also by selecting a activity on the `Navigator` or `Calendar` on the `Diary` view.
 
 * [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#Overview)
+   * [User chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-user-chart)
+   * [Metric](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-metric-tile)
+   * [KPI](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-kpi-tile)
+   * [Table](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-table)
+   * [Metadata](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-metadata-tile)
+   * [Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-zones-tile)
+   * [RPE](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-rpe-tile)
+   * [Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-intervals-tile)
+   * [PMC](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-pmc-tile)
+   * [Route](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-route-tile)
 * [Activity Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity-summary)
 * [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details)
 * [Summary and Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#summary-and-details)
@@ -25,13 +35,13 @@ This is a modern looking dashboard introduced as preview in v3.5, the tiles can 
 
 ![Overview for Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities.png)
 
-**New in v3.6** it is fully configurable: Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Font sizes are updated automatically when columns are added, removed or resized. Tiles can be removed and configured using the "cog" icon in the upper right:
+**New in v3.6** it is fully configurable: Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Font sizes are updated automatically when columns are added, removed or resized. Tiles can be removed and configured using the :gear: icon in the upper right:
 
 ![Overview for Activities - Tile Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Tile_Settings.png)
 
 New tiles can be added using the chart menu `Add Tile`:
 
-![Overview Chart Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Chart_Menu.png)
+![Overview Chart Menu](https://github.com/user-attachments/assets/c93cf129-81f6-4194-aa55-fa57c4f7b91b)
 
 which allows to select the type of tile to add:
 
@@ -49,24 +59,6 @@ Embedded user defined interactive chart, see [Working with User Charts](https://
 
 The Metric tile allows to display a builtin or user defined metric computed for the current activity, with some context consisting of a sparkline with values from previous 6 weeks activities of the same sport with min/avg/max values and up/down arrows comparing to average, provided the tile is high enough, plus eventually a gold/silver/bronze medal if the current value is one of the 3 best for the last 30/90/etc. days. The metric can be changed in tile configuration with the help of a completer, for the full list and description of available builtin metrics see [Metric Reference](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference). Currently this tile is cannot be used to override the metric value, use [Data Tabs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) for that purpose.
 
-### Overview Metadata Tile
-
-![Overview for Activities - Metadata Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Metadata.png)
-
-Metadata field value and Sparkline when numeric, for text values rendering depends on [field type in Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) with Textbox types, like Notes, using smaller font and wrap around. Some technical fields (s.t. Start_Date and Start_Time) are not supported but there are built in functions to obtain the same data (s.t. Date and Time) which can be used in KPI tiles formulas. Currently this tile is cannot be used to change the metadata field value, use [Data Tabs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) for that purpose.
-
-### Overview RPE Tile
-
-![Overview for Activities - RPE Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_RPE.png)
-
-This is an interactive widget to display and change the RPE data field for the current activity using mouse clicks, if you prefer the keyboard use [Data Tabs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details).
-
-### Overview Route Tile
-
-![Overview for Activities - Route Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Route.png)
-
-This tile shows a route summary, for more details see the [Map chart.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map)
-
 ### Overview KPI Tile
 
 Key Performance Indicator calculation and progress bar:
@@ -74,41 +66,6 @@ Key Performance Indicator calculation and progress bar:
 ![Overview for Activities - KPI Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_KPI.png)
 
 If you don’t want a progress bar set both limits to 0. For details about how to write formulas see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
-
-### Overview Zones Tile
-
-![Overview for Activities - Zones Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Zones.png)
-
-Zone Histogram plotted as a bar chart using default color for the series or a selected one, series can be one of: 
-* POWER
-* HEARTRATE
-* SPEED (Pace)
-* WBAL
-
-Standard Zones for the sport are used, unless the Polarized checkbox is set to use the 3 zones model.
-
-### Overview Intervals Tile
-
-![Overview for Activities - Interval Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Intervals.png)
-
-The Intervals Bubble Chart allows to configure 3 metrics ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)):
-1. for the x-axis value
-1. for the y-axis value
-1. for the bubble size
-
-Each bubble corresponds to one interval and a click selects the interval in the Analysis sidebar to see more details.
-
-### Overview PMC Tile
-
-![Overview for Activities - PMC Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_PMC.png)
-
-A PMC status summary tile which allows to configure the base metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) and displays:
-* Form (TSB/SB)
-* Fitness (CTL/LTS)
-* Fatigue (ATL/STS)
-* Risk (RR)
-
-For the date of the selected activity.
 
 ### Overview Table
 
@@ -293,6 +250,59 @@ heat {
 ```
 
 The language used for the programs above is documented in [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions).
+
+### Overview Metadata Tile
+
+![Overview for Activities - Metadata Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Metadata.png)
+
+Metadata field value and Sparkline when numeric, for text values rendering depends on [field type in Preferences](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) with Textbox types, like Notes, using smaller font and wrap around. Some technical fields (s.t. Start_Date and Start_Time) are not supported but there are built in functions to obtain the same data (s.t. Date and Time) which can be used in KPI tiles formulas. Currently this tile is cannot be used to change the metadata field value, use [Data Tabs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) for that purpose.
+
+### Overview Zones Tile
+
+![Overview for Activities - Zones Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Zones.png)
+
+Zone Histogram plotted as a bar chart using default color for the series or a selected one, series can be one of: 
+* POWER
+* HEARTRATE
+* SPEED (Pace)
+* WBAL
+
+Standard Zones for the sport are used, unless the Polarized checkbox is set to use the 3 zones model.
+
+### Overview RPE Tile
+
+![Overview for Activities - RPE Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_RPE.png)
+
+This is an interactive widget to display and change the RPE data field for the current activity using mouse clicks, if you prefer the keyboard use [Data Tabs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details).
+
+### Overview Intervals Tile
+
+![Overview for Activities - Interval Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Intervals.png)
+
+The Intervals Bubble Chart allows to configure 3 metrics ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)):
+1. for the x-axis value
+1. for the y-axis value
+1. for the bubble size
+
+Each bubble corresponds to one interval and a click selects the interval in the Analysis sidebar to see more details.
+
+### Overview PMC Tile
+
+![Overview for Activities - PMC Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_PMC.png)
+
+A PMC status summary tile which allows to configure the base metric ([User defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) or [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference)) and displays:
+* Form (TSB/SB)
+* Fitness (CTL/LTS)
+* Fatigue (ATL/STS)
+* Risk (RR)
+
+For the date of the selected activity.
+
+### Overview Route Tile
+
+![Overview for Activities - Route Tile](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Route.png)
+
+This tile shows a route summary, for more details see the [Map chart.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map)
 
 
 ## Activity Summary
@@ -642,30 +652,38 @@ The set of colored points / the colored line in the center of the chart shows th
 
 The Power@150 value is estimation of your PWC150 value based on activity data. PWC150 (Physical Work Capacity at HR 150) is a measure in diagnostics - it follows a tiered test protocol but ends with the HR of its name (here 150). For further details, please use the search engine of your choice with the given key words.
 
+
 ## Map
 
-If GPS data is available and there is an Internet connection, the activity is shown on a Google Map or an Open Street Map.
+For activities with GPS data and an internet connection, the route is displayed by default on OpenStreetMap.
+The functionality provided on the maps differs on what Google or OSM is offering (e.g. multiple views, zoom, rotate).
 
-From v3.5 the Map chart defaults to OSM, due to a change in Google Maps licencing you need to register your own API key and configure it in chart options if you want to use them with full resolution.
+![Activities - Map](https://github.com/user-attachments/assets/0f045866-de59-4675-be08-86c06ee5c986)
 
-The functionality provided on the maps differs on what Google or OSM is offering (e.g. multiple views, zoom, rotate). GoldenCheetah itself adds capabilities to:
+* **Create new intervals** - Mouse-Click (Hold) and Drag over the track creates a new interval on release
+* **Line Color** - the color of the track gives an indication about the Power Zone you have been riding a certain track - colors are the same as the color shading of the power curves over a background yellow line.
 
-* Create new intervals: Mouse-Click (Hold) and Drag over the track creates a new interval on release
-* Show Start/End point of the track - special icons for start/end point of track appears
-* Show Intervals - by marking one or more interval in the `Side Bar`- `Intervals` pane, the part of the track belonging to the intervals is `highlighted`. The start points of all intervals are always marked in a track - and you can also `Mouse-Click` on the markers to `highlight` and interval.
-* Color - the color of the track gives an indication about the Power Zone you have been riding a certain track - colors are the same as the color shading of the power curves over a background yellow line.
-* Ignore any Power Shading Zones and always draw the red line (Hide Shaded Zones, new in v3.6)
-* Remove the route background yellow line (Hide Yellow Line, new in v3.6)
+**General settings**
 
-**OSM Tile Servers**
+* `Map` - Selection for different maps.
+  * `Google` - To use Google Maps with full resolution, a personal API key is required and must be configured in the `Google API key`.
+  * `OpenStreetMap` - default 
+* `Show Markes`
+  * **Show Start/End point of the track** - special icons for start/end point of track appears.
+  * **Show Intervals** - by marking one or more interval in the `Side Bar`- `Intervals` pane, the part of the track belonging to the intervals is `highlighted`. The start points of all intervals are always marked in a track - and you can also `Mouse-Click` on the markers to `highlight` and interval.
+* `Show Full Plot` - Shows a plot of the whole ride.
+* `Hide Shaded Zones` - Ignore any Power Shading Zones and always draw the red line. **New in v3.6**
+* `Hide Yellow Line` - Remove the route background yellow line.  **New in v3.6**
+* `Hide out & Back Route Opacity` - Sets the opacity of the route to 100%.
+* `Show Intervals Overlay` - Displays a dialogue window with information about the currently selected interval or intervals.
 
-Tile servers names and usage policies can change over time, and they can offer different functionality for different regions, so you may need to change this configuration if maps are not working as you expect.
+**Open Streed Map - Custom Tile Server settings**
 
-You can select one of the preconfigured OSM Tile Servers of add the ones you prefer, a list can be found in https://wiki.openstreetmap.org/wiki/Tile_servers.
+* `Tile server` - Tile servers names and usage policies can change over time, and they can offer different functionality for different regions, so you may need to change this configuration if maps are not working as you expect. You can select one of the preconfigured OSM Tile Servers of add the ones you prefer, a list can be found in https://wiki.openstreetmap.org/wiki/Tile_servers. \
 
-In v3.5 you can configure the URL prefix only, for example: `https://a.tile.opentopomap.org`
+* `Tile server URL` - you can configure the URL prefix for example: `https://a.tile.opentopomap.org` or enter are full URL, so you can use Tile servers requiring registration embedding your personal apikey there, see the provider documentation for details. For example to use Thunderforest OpenCycleMap the URL looks like: `https://tile.thunderforest.com/cycle/{z}/{x}/{y}.png?apikey=<your-apikey-here>`
+* `Map Grayscale Filter` - Only the map is overlaid with a grey filter.
 
-In v3.6 the full URL is also accepted, so you can use Tile servers requiring registration embedding your personal apikey there, see the provider documentation for details. For example to use Thunderforest OpenCycleMap the URL looks like: `https://tile.thunderforest.com/cycle/{z}/{x}/{y}.png?apikey=<your-apikey-here>`
 
 ## 2d Plot
 
