@@ -1,4 +1,4 @@
-Side Bar: Activities view (Version 3.6)
+Side Bar: Activities view (Version 3.7)
 ***
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities.JPG)
@@ -25,14 +25,15 @@ Activities can be reordered clicking on a column header, a subsequent click in t
 
 ### Activities - main functions
 
-![Activities - menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities-Activities_Menu.jpg)
+![Activities - menu](https://github.com/user-attachments/assets/83cd7ca0-9b2f-470e-bf9e-f4482209f3f6)
 
 * `Delete Activity` - same like `Menu Bar->Activity->Delete Activity...`
 * `Split Activity` -  same like `Menu Bar->Activity->Split Activity...`
 * `Upload Activity to Calendar` - same like `Menu Bar->Tools->Upload Activity to Calendar`
 * `Find Intervals...` - opens a dialog box with criteria to find intervals for a activity (details below [Intervals - find intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#intervals---find-intervals) )
 ***
-* `Show Column Chooser` - opens a screen which contains all available fields for a activity. You can "drag&drop" the fields to the column header of the `Activities` pane to add additional columns here (details see `Activities - column header` section of this Wiki page)
+* `Show Column Chooser` - opens a screen which contains all available fields for a activity. You can "drag&drop" the fields to the column header of the `Activities` pane to add additional columns here (For details see [Activities - column header](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view/#activities---column-header))
+* `Scroll to current Activity`: Jumps to the currently selected activity if not visible in the `Activities` pane.
 * `Group By -> <List of visible column>` - you can group your activities by each of the fields - depending on the field type different grouping logic is implemented to produce useful groupings results (just try it out). Grouping is supported for one field at a time - when you have grouped, you need to "ungroup" first before choosing a different field. The "ungroup" is at the same menu position like grouping.
 * `Expand All` - if you have collapsed the activities within a single group or by using `Collapse All` - this function makes them all visible again
 * `Collapse All` - this function hides all activities for the different groups and you will only see the group headers
@@ -73,11 +74,11 @@ The intervals menu offers the following functions:
 ***
 * `Zoom to interval / Zoom out` - shows the interval in detail and the full activity in the `Main View` - `Activity` chart
 
-![Intervals - Zoom](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities_Intervals_Zoom.gif)
+![SideBar_Activities_Intervals_Zoom](https://github.com/user-attachments/assets/dfb6627d-bbf0-451f-9a34-f1410bcd8787)
 
 * `Edit Interval` - opens a dialog to edit interval details:
 
-![Intervals - Edit](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities-Intervals_Edit_Interval.jpg)
+![Intervals - Edit](https://github.com/user-attachments/assets/3525cee0-25f3-4a22-97fa-0cd4231320b6)
 
 * `Delete Interval` - removes the selected interval from the activity
 
