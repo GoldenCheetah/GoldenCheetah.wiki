@@ -17,7 +17,7 @@ The `Trends` view offers `Chart Types` which work on a range of activities. The 
    * [Donut](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-donut-tile)
 * [Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#metric-trends)
 * [Tree Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#collection-tree-map)
-* [Power Duration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal)
+* [Power Duration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends/#critical-mean-maximal)
 * [Distribution](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#distribution)
 * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#calendar)
 * [Navigator](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#navigator)
@@ -582,7 +582,7 @@ The `Curve` settings configure how a `Metric`, `Best`, `Estimate`, etc. curve is
 
 ***
 
-## Tree Map
+## Collection Tree Map
 
 The `Collection Tree Map` is an very useful tool to analyse how your activities distribute - e.g. regarding your "Workout Codes", or equipment (if you maintain it).
 
@@ -609,7 +609,7 @@ If you do a `Mouse-Click` on one of the tiles, the list of activities which adde
 ![Collection Tree Map - Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CollectionTree_ActivityPopup.jpg)
 
 
-## Power Duration (Critical Mean Maximal)
+## Critical Mean Maximal
 
 This curve, also called `MMP` curve is again one of the central and assumed `Standard` ways for analyzing power. Here only the handling / available option are described.
 
