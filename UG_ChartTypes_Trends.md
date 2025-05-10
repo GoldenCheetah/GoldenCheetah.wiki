@@ -3,15 +3,14 @@ Chart Types: Trends view
 
 The `Trends` view offers `Chart Types` which work on a range of activities. The activities which are considered when opening a chart here selected based on the `Date Range` selected - as well as the actual `Search/Filter` settings. 
 
-:memo: **Note:** : Both selection criteria `Date Range` and `Search/Filter` can also be configured within a concrete chart of the `Chart` bar. This means the more general settings of the `Side Bar` are ignored in such cases.
+:memo: **Note1**:  Both selection criteria `Date Range` and `Search/Filter` can also be configured within a concrete chart of the `Chart` bar. This means the more general settings of the `Side Bar` are ignored in such cases. \
+:memo: **Note2**: The Summary chart was deprecated for v3.6.
 
 * [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#Overview)
-* [User Chart]
 * [Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#metric-trends)
 * [Tree Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#collection-tree-map)
 * [Power Duration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal)
 * [Distribution](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#distribution)
-* [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#summary)
 * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#calendar)
 * [Navigator](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#navigator)
 
@@ -654,41 +653,7 @@ _Note: `Bin width`, `Shade Zones` and `Show in Zones` are also available in the 
 ![Distribution - Activity Metrics](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Distribution%20-%20Activity%20Metrics.jpg)
 
 When choosing `Activity Metrics` you can select both X-Axis and Y-Axis metrics from the provided lists. Besides the metrics the only other parameter is the `Color` for drawing and the `Bin width` (like before).
-
-## Summary
-
-___Note:___ This chart was deprecated for v3.6
-
-A summary chart is chart with fixed structure, which displays a summary about the selected `Date Range`. `Search/Filter` settings are considered when creating the charts.
-
-* Contents Section are:
-  * Totals, Average, Maximums, Metrics, Model information - the `Metrics` shown are configurable through `Preferences -> Metrics -> Summary` and Model estimates computed weekly, based on the last 6 weeks of data using the CP Extended model, which requires activities with power data longer than 1hr in that period. PMC derived metrics are added automatically using a base metric dependent on activity sport:
-    * BikeStress for all Bike
-    * GOVSS for all Run
-    * SwimScore for all Swim
-    * TriScore otherwise
-
-  * Athlete Best - the fields shown are configurable through `Preferences`, results are ordered from best to worst, displayed with the date it happened (today is highlighted) and stress balance (aka TSB) for the day in brackets.
-  * Power Zones - the power zones as configured in `Preferences`, considering the `Date Range` settings (as far as they fit to the date ranges in your power zone settings) for Cycling or Running, displayed only when all the involved activities are Rides or Runs, use a sport filter if you have mixed activities.
-  * Heart Rate Zones - the heart rate zones as configured in `Preferences`, considering the `Date Range` settings (as far as they fit to the date ranges in your heart rate zone settings) for Cycling or Running, displayed only when all the involved activities are Rides or Runs, use a sport filter if you have mixed activities.
-  * Pace Zones - the pace rate zones as configured in `Preferences`, considering the `Date Range` settings (as far as they fit to the date ranges in your pace zone settings) for Running or Swimming, displayed only when all the involved activities are Runs or Swims, use a sport filter if you have mixed activities.
-  * "##" Activities - activity list - the fields shown are configurable through `Preferences -> `Metrics -> Summary`
-
-* Configuration of `Summary` chart itself offers:
-  * [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
-  * [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings
-
-
-### Date Range Selection
-
-![Date Range](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/ChartsGeneral_DateRange.jpg)
-
-* `Current selection` - uses the date range active in the `Date Ranges` pane of the `Side Bar`
-* `Current selection thru today` - uses the date range active, (like the one before), but limits the `to-date` to the current date
-* `From 'date' to today` - starts with the defined `date` and ends today
-* `Between 'from' and 'to' ` - does what is says
-* `Last `x` (days, weeks, months or years)` - goes backward the given time frame
-* `This (week, month, year) prior 'x' ` - subtracts a number of (weeks, months, years) from the actual (week, month, year) to define the new date range (e.g. "This `month` prior `3` " - means the time range 3 month back - so if it is `July` , date range will be `April` ). 
+ 
 
 ## Calendar
 ![Trends Calender](https://github.com/user-attachments/assets/bb20c358-75c8-42a6-b35e-63ad9206ddb5)
