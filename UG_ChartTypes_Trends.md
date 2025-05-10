@@ -15,7 +15,6 @@ The `Trends` view offers `Chart Types` which work on a range of activities. The 
    * [Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-zones-tile)
    * [Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-activities-tile)
    * [Donut](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-donut-tile)
-
 * [Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#metric-trends)
 * [Tree Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#collection-tree-map)
 * [Power Duration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal)
@@ -619,6 +618,7 @@ This curve, also called `MMP` curve is again one of the central and assumed `Sta
 As in most other charts, also here you have several options, and the options partly relate to each other. Knowing which combinations are supported (and also which not) - is important to maximize the use of the chart.
 
 * [Filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) - define chart specific `Search/Filter` criteria 
+
 * [Date Range](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#date-range-selection) - define chart specific `Date Range` settings \
   :memo: **Note**: On the `Activities View` the `Date Range` parameter are a drop-down list, where you can select `Date Range` which are then considered in the `Bests` calculation.
 * `Data series `- here you have multiple sets of data which can be analyzed in the `MMP` curve style. Important to know is that you also need to check `Show Bests` to show the curve for any of the `Data Series` - otherwise you might see only the `CP Model` curve (for `Data Series` = `Power`, or an empty chart for any other `Data Series`). `Veloclinic Plot` produces the W' plot explained in [Veloclinic Plot (W' plot)](http://veloclinic.com/veloclinic-plot-w-cp-subtraction-plot/).
