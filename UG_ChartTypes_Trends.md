@@ -613,6 +613,8 @@ If you do a `Mouse-Click` on one of the tiles, the list of activities which adde
 
 This curve, also called `MMP` curve is again one of the central and assumed `Standard` ways for analyzing power. Here only the handling / available option are described.
 
+
+
 ![CP](https://github.com/user-attachments/assets/39031716-9ea2-4022-b0a0-c9605814ea48)
 
 As in most other charts, also here you have several options, and the options partly relate to each other. Knowing which combinations are supported (and also which not) - is important to maximize the use of the chart.
@@ -629,17 +631,35 @@ As in most other charts, also here you have several options, and the options par
 * `Show Bests `- if checked, shows the `MMP` curve (the best value for point of duration of the X-Axis) for the `Data Series` selected
 * `Filter Unique Bests` - The best value with the highest power output and the longest duration is filtered out of each activity. The option [Sustained efforts and matches using power](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Intervals) must be enabled.
 * `Show Sustained Eofforts` - Displayed only when under `Menu Bar -> Tools -> Options... -> Intervals` the option [Sustained efforts and matches using power](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Intervals) be enabled.
-* Show as Power Index - 
+* Show as Power Index - ?
 * `Show as percentage` - only for single activities on the `Activities` view - if checked, it shows not the absolute values, but the percentage of the actual activity value in relation to `Bests`
 * `Show curve heat` - shows the number of activities, whose maximal power duration is within 10% of the best
-* `Show curve heat by date` - ...
+* `Show curve heat by date` - ?
 * `Shade Intervals` - only for single activities on the `Activities` view - shows separate curves for an interval, if you select it on the `Side Bar` - multiple selection of intervals is possible
-* `Delta compare` and `as percentage` - Only for compare mode - shows differences with respect to the first item as absolute values or percentages. 
+* `Delta compare` and `as percentage` - Only for compare mode - shows differences with respect to the first item as absolute values or percentages.
+
+### Critical Mean Maximal - Model options
 
 ![CP Model](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CriticalMeanMaximal_CP_Model_Extended.jpg)
 
-You can show the theoretical CP curve, based on one of GoldenCheetah's models, by going to the `CP Model` tab in the configuration, selecting one of the available models and either using the default parameters (of the model) or adjusting them to your needs.\
-:memo: **Note**: to use the Extended model you need some activities longer than 1hr to fit the model.
+You can show the theoretical CP curve, based on one of GoldenCheetah's models, by going to the `Model` tab in the configuration, selecting one of the available models and either using the default parameters (of the model) or adjusting them to your needs.\
+
+The following models are available:
+
+* **CP2 (Classic 2 Parameter CP Model):**
+  * Requires: At least four maximal efforts within the range of 2 to 20 minutes.
+* **CP3 (Morton 3 Parameter CP Model):**
+  * Requires: At least four maximal efforts within the range of 2 to 20 minutes.
+  * Additionally: One maximal sprint test (at or near Pmax).
+* **Extended CP Model:**
+  * Requires: One maximal effort near Pmax.
+  * Two efforts within the range of 2 to 20 minutes.
+  * One longer duration effort of 1.5 hours or more.
+
+To learn more about how the models work, watch the tutorial video at [goldencheetah.org -> Modelling](https://www.goldencheetah.org/#section-tutorials).
+
+:memo: **Note**: The accuracy of the values depends heavily on the quality of the performance tests you have conducted.  
+It is advisable to perform new performance tests regularly to ensure the accuracy of the model estimations. Good value is all 4 - 6 weeks.
 
 ## Distribution
 
