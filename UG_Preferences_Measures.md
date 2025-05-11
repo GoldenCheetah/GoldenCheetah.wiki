@@ -9,7 +9,7 @@ This feature is a generalization of GoldenCheetah v3.5 Body/Hrv Measures, so the
 * add, delete and change measures data
 * access measures data from formulas charts and APIs
 
-![Measures Config](https://user-images.githubusercontent.com/142876/103671834-5d4b9580-4f73-11eb-8046-c617ec90b83b.png)
+![Measures Config](https://github.com/user-attachments/assets/6be8215d-99d3-4bc7-a39f-faeb483ca2cd)
 
 ## General
 * `+` Add Measures
