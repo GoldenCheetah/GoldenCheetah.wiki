@@ -11,13 +11,29 @@ Setting up the training zones for `Power`, `Heartrate` and `Pace` is done a a ve
 
 The drop-down list at the center top allows to select the sport to which the zones apply, in v3.6 the sport list for `Power` and `Heart rate zones` is obtained from the values of Sport data field and can be edited in `Preferences >` [`Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields#fields), if you don’t define zones for a sport `Bike` zones are used by default. For `Pace zones` `swim` and `run` are the only options.
 
-![Athlete - Power - Overview](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_Power_Overview.jpg)
+![Athlete - Power - Overview](https://github.com/user-attachments/assets/abe5fa87-e9b3-49bb-8dd5-69678c345377)
 
 ## Power Zones
 
 ### Create New (for Power):
 
-* `From Date` - Each set of training zones is defined with a specific `From Date` - as we assume your zones change over time. 
+GoldenCheetah offers two methods for entering your individual power values: `Manual` and `Semi-Automatic`. These values form the basis for calculating your power zones.
+
+* `Manual`:
+    Here, you enter power values that you have determined based on external tests (e.g., a professional power diagnostics assessment or Lactate-Based Testing or Ramp Test). You can access the dialog window by clicking the `+` button under the `Zones Header`. In the dialog window you can enter your power values.
+
+* `Semi-Automatic` **(Model-Based):**
+    With this method, your power values are estimated based on a selected physiological model. For accurate estimations, each model requires specific maximal efforts from your training data. Using the `Review...` button, you can compare manually entered values with the model's estimations and, if necessary, adopt the model values. Information on the different models can be found here: [Critical Mean Maximal - Model options](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends/#critical-mean-maximal---model-options)
+![Athlete - Semi-Automatic](https://github.com/user-attachments/assets/cfccaf21-3887-42da-ac83-b827b4b6274c)
+
+    * `Model Fit` **(Model Fit Indicator):**
+        This column provides visual feedback on the quality of the value determination:
+        * :black_square_button: symbol: The current values can be compared with the model estimations using the `Review...` button.
+        * :ballot_box_with_check: symbol: The displayed values have been adopted from the selected model.
+        * :black_square_button: :clock130: symbol: The manually entered value lies outside the last model estimation and may be outdated. It is recommended to re-evaluate the model with current performance tests.
+    * :information_source: symbol: shows tool tips. Move the mouse over the symbol to display the tips.
+
+* `Start Date` - Each set of training zones is defined with a specific `Start Date` - as we assume your zones change over time. 
 
 * `Critical Power` - This is your CP - computed using the Scherer/Monod protocol using 3 and 20 minutes. A second threshold which is commonly used in power metrics is FTP (Functional threshold power). In GoldenCheetah all metrics (whether they are in theory defined based on CP, or on FTP) are computed using the value defined in the `Critical Power` field. So depending on which metrics you want to use, you need to set this field accordingly (either CP or FTP). In all UI texts in GoldenCheetah the value is referenced as `CP` or `Critical Power`. You need to consider which concept/value you have used, if you compare metrics computed by GoldenCheetah to metrics calculated by other tools.
 
