@@ -1,13 +1,13 @@
-Preferences: Athlete: Training Zones
+Preferences: Athlete: Training Zones (Version3.7)
 ***
 
 _Select:_ [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) `->Athlete-> Settings...->Zones`. Athletes Settings is taken from the currently selected athlete.
 
 Setting up the training zones for `Power`, `Heartrate` and `Pace` is done a a very similar way. Therefore here only the setup for `Power` is described in details - and for `Heartrate` and `Pace` just the small differences are outlined.
 
-_Note: To make sure that all data is correctly assigned to a specific Zone, start your Zones always with "Zero/0". Otherwise any data record who does not "find" a Zone will be added to the highest available Zone - giving wrong results. The start value is included in each zone, which extends up to, but does not include, the start of the next zone._
+:memo: **Note**: To make sure that all data is correctly assigned to a specific Zone, start your Zones always with "Zero/0". Otherwise any data record who does not "find" a Zone will be added to the highest available Zone - giving wrong results. The start value is included in each zone, which extends up to, but does not include, the start of the next zone.
 
-_Note2: Please make sure that you have valid Zone definition available for any point in time (activity date) for which you have uploaded activities into GoldenCheetah. Recommendation is to start you first Zone definition (Power, Heartrate, Pace) with your oldest training activity - or even go some further date back in case you want to add more activities in the past. Why? The Zone definitions are master data for GoldenCheetah - the definitions are not transferred into the activity files - giving you the freedom to adjust in the past - with direct effect on the respective activities in the affected period._
+:memo: **Note**: Please make sure that you have valid Zone definition available for any point in time (activity date) for which you have uploaded activities into GoldenCheetah. Recommendation is to start you first Zone definition (Power, Heartrate, Pace) with your oldest training activity - or even go some further date back in case you want to add more activities in the past. Why? The Zone definitions are master data for GoldenCheetah - the definitions are not transferred into the activity files - giving you the freedom to adjust in the past - with direct effect on the respective activities in the affected period.
 
 The drop-down list at the center top allows to select the sport to which the zones apply, in v3.6 the sport list for `Power` and `Heart rate zones` is obtained from the values of Sport data field and can be edited in `Preferences >` [`Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields#fields), if you don’t define zones for a sport `Bike` zones are used by default. For `Pace zones` `swim` and `run` are the only options.
 
@@ -30,7 +30,7 @@ AeTs can be used to analyse training using the 3 zone model (Polarized model). T
 
 * `'-' or 'Delete'` button: The `-` or `Delete` button removes the entry marked in the `Zones Header` section from your defined zones. 
 
-_Note: Any changes of the data are only stored if you press `Save`. The system does not check on pending changes if you leave the dialog box with `Close`, but will just discard whatever you have changed._
+:memo: **Note**: Any changes of the data are only stored if you press `Save`. The system does not check on pending changes if you leave the dialog box with `Close`, but will just discard whatever you have changed.
 
 The dialog box itself has two tabs available, named `Critical Power` and `Default`. It's important to understand the concept of `Default` as this can save you a lot of time when maintaining and changing zones.
 
@@ -38,25 +38,24 @@ The dialog box itself has two tabs available, named `Critical Power` and `Defaul
 
 Before proceeding to the `Zones Details` and editing them, it's very valuable and time saving to understand the purpose of the `Default` tab.
 
-![Athlete - Power - Default](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_Power_Default.jpg)
+![Athlete - Power - Default](https://github.com/user-attachments/assets/c4f7126b-2d26-4757-8287-e7ff2362e66e)
 
 For `Power` the `Default` tab lists the common Power Zones Z1 to Z7 with 
 * `Short` - text code
-* `Long` - descriptive text and 
+* `Long` - descriptive text
 * `Percent of CP` - percentage value.
 
 This default is used as basis for any new zones you create on the `Critical Power` tab. That means, if you want to have your zones created differently for all your zone entries in future, the `Default` settings are the place to do these changes first and once.
 
 At the lower/right corner of the screen, you also find the `+/-` or `Add/Delete` buttons. With those you can add new zones to your default, or you can remove zones. (Please observe: Maximum number of zones supported is 10). And you can also change both the `Short` and `Long` texts for a zone. This is done by moving the mouse cursor over the text to be changed and `click` on the text. In case the line of the text you want to change was not active, the first click makes the line active, and a second click opens the text field for input.
 
-_Note: Any changes of the default settings are automatically applied to all actual zones records, which are listed in the `Zones Header` section, as long as you have not done any specific changes to that zone record in the `Zones details` section. Zone records which have individual changes are display in `Bold`._
+:memo: **Note**: Any changes of the default settings are automatically applied to all actual zones records, which are listed in the `Zones Header` section, as long as you have not done any specific changes to that zone record in the `Zones details` section. Zone records which have individual changes are display in `Bold`.
 
 ### Zones Header
 
 The `Zones Header` section shows the zone records you have created sorted by `From Date`. When adding, the detailed zones are created based on the definition configured in the `Default` tab. In case you have changed any of the zone data in the `Zone detail` section, the text for this record will be displayed in `Bold` characters, and when selection such a record in the `Zone Header` section an additional button `Def` appears. By using this button you can reset the settings to `Default`. 
 
-![Athlete - Power - Def.](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_Power_Def.jpg)
-
+![Athlete - Power - Def](https://github.com/user-attachments/assets/169fcd88-f664-4c5c-896e-e3f03b848975)
 
 ### Zones Details
 
@@ -70,7 +69,7 @@ The difference in zone creation for heart rate are quite small since the UI is m
 
 ### Create New (for heartrate):
 
-![Athlete - HR - Overview](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_HR_Overview.jpg)
+![Athlete - HR - Overview](https://github.com/user-attachments/assets/b3fd68b9-ba82-4eb0-9f9d-39273e7500c3)
 
 * `From Date` - each set of training zones is defined with a specific `From Date` - as we assume your zones change over time. 
 
@@ -95,8 +94,8 @@ Input fields are:
 
 * Pace Zones allow the definition of Zones for additional sports like Swim and Run in GoldenCheetah. Zones are calculated based on Critical Velocity in km/h and not Critical Velocity in min/mile or min/km.
 
-![Athlete - Pace Zones - Overview](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAthlete_PaceZones_Overview.jpg)
+![Athlete - Pace Zones - Overview](https://github.com/user-attachments/assets/a4d2cdae-62b4-47bc-b1f0-cb9978588abd)
+***
 
-
-
-Back: [Preferences: Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
+Back: [Preferences: Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)  
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
