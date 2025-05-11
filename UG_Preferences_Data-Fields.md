@@ -8,7 +8,7 @@ The `Data Fields` preferences cover four different areas:
 * [Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) - here you define the list of additional fields available to either store additional activity data and to add/overwrite activity data.
 * [Colour Keywords](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#Colour-keywords) - defines the rules, how your activities are "colored" in the calendar(s) and in the activities section of the `Activities` view.
 * [Defaults](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#defaults) - defines rules, how a field is filled in depending on the content in another field.
-* [Processors & Automation](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#Processors-&-Automation) - allows the configuration of the `Fix/adjust/correct` tools build into GoldenCheetah.
+* [Processors & Automation](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#Processors--Automation) - allows the configuration of the `Fix/adjust/correct` tools build into GoldenCheetah.
 
 ## Fields
 
