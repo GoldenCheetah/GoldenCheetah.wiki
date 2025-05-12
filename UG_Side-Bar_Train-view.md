@@ -142,7 +142,7 @@ In slope mode, when a workout file is used, the altitude may be provided in the 
 The `☰` button located to the right of the `Workouts` pane provides several options for managing your workout files:
 * `Import Workout from File`: Manually select and add a specific workout file to the list.
 * `Get Workouts from TrainerDay`: Download workouts from TrainerDay.
-  * `Query workouts`: You can search for workouts according to specific criteria. Available filters are `duration`, `dominantzone` and `title`. The syntax is equal to [workouts-filtering](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#workouts-filtering-from-v37-on). \
+  * `Query workouts`: You can search for workouts according to specific criteria. Available filters are `duration`, `dominantzone` and `name`. The syntax is equal to [workouts-filtering](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#workouts-filtering-from-v37-on). \
   Example 1: `FTP Builder, dominantzone z2, duration 1:00..2:30` \
   Example 2: `FTP Builder, dominantzone anaerobic, duration 1:00..2:30` 
     * Syntax:
@@ -161,7 +161,7 @@ The `☰` button located to the right of the `Workouts` pane provides several op
 **Supported Workout File Types:** GoldenCheetah supports the following workout file extensions: `.erg`, `.mrc`, `.crs`, `.pgmf`, `.zwo`, `.gpx`, and. \
 **New in v3.6**: `.TTS` and `.JSON` support.
 
-**New in v3.6**: Automatic `Media` and `VideoSync`: When you select a workout in the `Workouts` list (as of version 3.6), GoldenCheetah automatically searches your `Media` and `VideoSync` lists for files with matching names. If found, these files are automatically selected for your convenience. You can still change these selections as needed, as described in [Media](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#media) and [VideoSync](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#videosync).
+**New in v3.6**: Automatic `Media` and `VideoSync`: When you select a workout in the `Workouts` list, GoldenCheetah automatically searches your `Media` and `VideoSync` lists for files with matching names. If found, these files are automatically selected for your convenience. You can still change these selections as needed, as described in [Media](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#media) and [VideoSync](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#videosync).
 
 
 ## Workout Info
