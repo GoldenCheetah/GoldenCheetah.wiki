@@ -43,6 +43,7 @@ If you want to add, delete `Charts` or reset the `Charts Bar` to the GoldenCheet
 ## Cache Refresh Progress Bar
 
 This blue line appears just below the charts bar when a cache refresh is ongoing showing the operation progress and it disappears on completion, see [Cache files and Maintenance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Cache-files-and-maintenance) for details.
+![UILayou Cache Refresh Progress Bar](https://github.com/user-attachments/assets/21175b48-ac38-4f74-865f-a90ce48d7e17)
 
 ## Side Bar 
 The `Side Bar` contains selections and lists that are most appropriate for what a user is currently doing. 
