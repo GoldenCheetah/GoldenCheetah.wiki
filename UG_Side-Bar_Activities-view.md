@@ -19,7 +19,7 @@ The calendar allows to select the activity you want to investigate by "clicking 
 
 The activities pane shows all activities which have been uploaded to GoldenCheetah for the specific athlete. It offers multiple functions to sort, group - and also functions which your can also reach through `Menu Bar` functions.
 
-Each activity is represented by 2 lines: the first one with the columns explained below and the second one formed by the the concatenated contents of all data fields with the `Diary` setting checked in [Data Fields settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields), the second line will not be present if no data field has this property set.
+Each activity is represented by 2 lines: the first one with the columns explained below and the second one formed by the the concatenated contents of all data fields with the `Summary` setting checked in [Data Fields settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields), the second line will not be present if no data field has this property set.
 
 Activities can be reordered clicking on a column header, a subsequent click in the same column header allows to reverse the order.
 
