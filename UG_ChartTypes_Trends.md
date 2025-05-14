@@ -700,7 +700,7 @@ Provides a full page / monthly / calendar view. Each activity you have done is s
 
 You can choose an entry - which is then highlighted -to switch to the `Activities` view for detailed analysis. Then you can use the backward navigation button on the toolbar to switch back to calendar.
 
-Depending on your preferences, certain data field content is populated as calendar text. The data fields shown as calendar text are those where the check-box `Diary` is checked. Configuration is done in [`Options`-> `Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
+Depending on your preferences, certain data field content is populated as calendar text. The data fields shown as calendar text are those where the check-box `Summary` is checked. Configuration is done in [`Options`-> `Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
 
 ## Navigator
 ![Trends Navigator](https://github.com/user-attachments/assets/8f84fa9e-afef-42ca-96c4-bbb13521a8eb)
