@@ -13,7 +13,7 @@ The `Side Bar` for the `Activities` view offers three different panes - as illus
 
 ## Calendar
 
-The calendar allows to select the activity you want to investigate by "clicking on it", as well as monthly "scrolling" through your data. Days for which activities exist, are colored following the preferences `Options->Data Fields->Notes Keywords` color rules. Option for [Notes Keywords here](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#notes-keywords)
+The calendar allows to select the activity you want to investigate by **clicking on it**, as well as monthly **scrolling** through your data. Days for which activities exist, are colored following the preferences `Options->Data Fields->Notes Keywords` color rules. Option for [Notes Keywords here](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#notes-keywords)
 
 ## Activities
 
@@ -34,12 +34,12 @@ Activities can be reordered clicking on a column header, a subsequent click in t
 ***
 * `Show Column Chooser` - opens a screen which contains all available fields for a activity. You can "drag&drop" the fields to the column header of the `Activities` pane to add additional columns here (For details see [Activities - column header](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view/#activities---column-header))
 * `Scroll to current Activity`: Jumps to the currently selected activity if not visible in the `Activities` pane.
-* `Group By -> <List of visible column>` - you can group your activities by each of the fields - depending on the field type different grouping logic is implemented to produce useful groupings results (just try it out). Grouping is supported for one field at a time - when you have grouped, you need to "ungroup" first before choosing a different field. The "ungroup" is at the same menu position like grouping.
+* `Group By -> <List of visible column>` - you can group your activities by each of the fields - depending on the field type different grouping logic is implemented to produce useful groupings results (just try it out). Grouping is supported for one field at a time - when you have grouped, you need to **ungroup** first before choosing a different field. The `Do Not Show In Groups` is at the same menu position like grouping.
 * `Expand All` - if you have collapsed the activities within a single group or by using `Collapse All` - this function makes them all visible again
 * `Collapse All` - this function hides all activities for the different groups and you will only see the group headers
 * `Reset to default` - this action restores default configuration for the activities pane.
 
-:memo: **Note**: You can also collapse and expand the activities for a single group, by "mouse double-click" in the group header.
+:memo: **Note**: You can also collapse and expand the activities for a single group, by **mouse double-click** in the group header.
 
 ### Activities - column header
 
@@ -48,8 +48,8 @@ Activities can be reordered clicking on a column header, a subsequent click in t
 When you open the context menu on the column header of the `Activities` pane, you have three options:
 
 * `Remove Column` - does what it says - removes the selected column from the activities pane
-* `Show in groups` - does the same like "Group By->...." as explained above for selected column 
-* `Column Chooser` - opens a dialog box which contains all available fields for a activity. You can "drag&drop" the fields to the column header of the `Activities` pane to add additional columns here. Any new column added always appears as most left column on the activities pane. You can also re-order and resize the columns.
+* `Show in groups` - does the same like `Group By->....` as explained above for selected column 
+* `Column Chooser` - opens a dialog box which contains all available fields for a activity. You can **drag&drop** the fields to the column header of the `Activities` pane to add additional columns here. Any new column added always appears as most left column on the activities pane. You can also re-order and resize the columns.
 
 ![Activities - add columns](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities_Columns_Add_Column.gif)
 
@@ -82,7 +82,7 @@ The intervals menu offers the following functions:
 
 * `Delete Interval` - removes the selected interval from the activity
 
-_Note: The interval list allows "multi-selection" by using `SHIFT+Mouse-Click` or `CRTL+Mouse-Click`(on Windows 7 - other OS might use different keys for that). If you have selected multiple intervals some functions are applied to all intervals, E.g. `Delete selected intervals` deletes ALL marked intervals, and `Rename selected intervals" opens a dialog box to edit the base name for the interval group._
+:memo: **Note**: The interval list allows **multi-selection** by using `SHIFT+Mouse-Click` or `CRTL+Mouse-Click`(on Windows 7 - other OS might use different keys for that). If you have selected multiple intervals some functions are applied to all intervals, E.g. `Delete selected intervals` deletes ALL marked intervals, and `Rename selected intervals` opens a dialog box to edit the base name for the interval group.
 
 #### New in v3.4:
 
@@ -98,9 +98,9 @@ The Performance Test checkbox can also be activated using the context menu:
 
 ### Intervals - find intervals
 
-There are multiple way to define intervals - one is to just mark the in the `Main View` - `Activity` chart with a "mouse-drag" - which then automatically creates an interval in the list (with a pre-defined name.)
+There are multiple way to define intervals - one is to just mark the in the `Main View` - `Activity` chart with a **mouse-drag** - which then automatically creates an interval in the list (with a pre-defined name.)
 
-The other way is to search for specific data to be analysed as intervals. The rules for finding intervals this way are configured in the `Find Intervals..." dialog:
+The other way is to search for specific data to be analysed as intervals. The rules for finding intervals this way are configured in the `Find Intervals...` dialog:
 
 ![Intervals - Edit](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Activities-Intervals_Find.jpg)
 
