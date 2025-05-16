@@ -1,5 +1,6 @@
 Charts Bar: General handling (Version 3.7)
 ***
+![Charts Bar](https://github.com/user-attachments/assets/4b780011-fd3f-4a5d-80d9-29bf0ea9137c)
 
 The `Charts Bar` is a quick access to the different data charts, metrics charts, CP charts, maps and other charts of GoldenCheetah. With the initial installation of GoldenCheetah the `Charts Bar` is pre-configured with a number of different charts.
 
