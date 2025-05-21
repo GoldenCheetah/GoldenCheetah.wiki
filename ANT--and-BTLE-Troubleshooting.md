@@ -40,7 +40,7 @@ Check for the presence of nearby transmitting electronic devices which can be in
 
 WIFI Routers can also be a source of interference for ANT+ connections, see [Solving WiFi Interference](https://support.trainerroad.com/hc/en-us/articles/201375484-Solving-WiFi-Interference) for details.
 
-BTLE tends to be a more robust protocol than ANT+ interference wise, if available it may be worth to try. When the interference is severe enough for BTLE to disconnect, GoldenCheetah will try to reconnect automatically after clear all data to zero, so if you see data going to zero periodically check goldencheetah.log for connection loss messages. 
+BTLE tends to be a more robust protocol than ANT+ interference wise, if available it may be worth to try. When the interference is severe enough for BTLE to disconnect, GoldenCheetah will try to reconnect automatically after clear all data to zero, so if you see data going to zero periodically check goldencheetah.log for `Lost connection to` messages. 
 
 ### BTLE sensors not working on Linux
 
