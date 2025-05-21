@@ -14,10 +14,7 @@ The `Activities` view offers `Chart Types` which work on a single activity. The 
    * [Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-intervals-tile)
    * [PMC](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-pmc-tile)
    * [Route](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-route-tile)
-* [Activity Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity-summary)
-* [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details)
-* [Summary and Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#summary-and-details)
-* [Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#editor)
+* [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#data)
 * [Performance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#performance)
 * [Critical Mean Maximals - similar to `Trends View` - for a single activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal)
 * [Histogram](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#histogram)
@@ -25,7 +22,6 @@ The `Activities` view offers `Chart Types` which work on a single activity. The 
 * [Heartrate vs Power](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#heartrate-vs-power)
 * [Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map)
 * [2d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#2d-plot)
-* [3d Plot](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#3d-plot)
 * [Aerolab Chung Analysis](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#aerolab-chung-analysis)
 * [Images](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities/#images)
 
@@ -304,41 +300,17 @@ For the date of the selected activity.
 
 This tile shows a route summary, for more details see the [Map chart.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map)
 
+## Data
 
-## Activity Summary
+The activity `Data` allow to view, change and enter activity specific metadata and edit raw data. Some of the fields are pre-populated based on the activity file data (e.g. `Start Date` and `Start Time`).
 
-:memo: **Note**: This chart was deprecated for v3.6
-
-A summary chart has a fixed structure, which displays a summary about the current activity you a looking at.
-
-Contents Section are:
-* Totals, Average, Maximums, Metrics, Model information - the `Metrics` shown are configurable through `Preferences -> Metrics -> Summary` and Model estimates computed weekly, based on the last 6 weeks of data using the CP Extended model, which requires activities with power data longer than 1hr in that period.
-PMC derived metrics are added automatically using a base metric dependent on activity sport:
-  * BikeStress for Bike
-  * GOVSS for Run
-  * SwimScore for Swim
-  * TriScore otherwise
-
-
-* Power Zones - the power zones used are those valid for the date the activity took place - they are configured in `Preferences -> Athlete` for Cycling and Running
-* Heart Rate Zones - the heart rate zones used are those valid for the date the activity took place - they are configured in `Preferences -> Athlete` for Cycling and Running
-* Pace Zones - the pace zones used are those valid for the date the activity took place - they are configured in `Preferences -> Athlete` for Running and Swimming.
-
-:memo: **Note**: if you don't see time in Power/Heart Rate/Pace Zones check the corresponding sport-specific zone ranges and ensure there is one active for the date of the activity.
-
-## Details
-
-:memo: **Note**: in v3.6 Details has been renamed Data and includes Editor as Raw Data tab
-
-The activity `Details` allow to view, change and enter activity specific data. Some of the fields are pre-populated based on the activity file data (e.g. `Start Date` and `Start Time`).
-
-The fields available in `Details` are mainly determined by the configuration done in [Preferences->Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields#fields)
+The metadata fields available in `Data` are mainly determined by the configuration done in [Preferences->Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields#fields)
 
 Here the `Workout` Tab as an example to show the relationship between configuration and input fields:
 
-![Activity Details - Workout Tab](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Workout.jpg)
+![Activity Data - Workout Tab](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Workout.jpg)
 
-![Activity Details - Workout Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Workout-Config.jpg)
+![Activity Data - Workout Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Workout-Config.jpg)
 
 :memo: **Note**: The sequence of the `Tab`s on the `Details` screen and the sequence of the fields per `Tab` is exactly the sequence of the field and tabs in the configuration. When adding a field to the configuration, GoldenCheetah needs a few seconds to re-check / adjust it's internal structures and to re-create the screens (by adding the new field).
 
@@ -356,7 +328,7 @@ To enter or overwrite a `Metric` value, please check the check-box next to the m
 
 The `Extra` Tab is a set of built in `Read Only` fields plus metadata fields present in the selected activity and not defined in Data Fields configuration or defined with an empty Screen Tab, which are not available to be used in filters. You do not find the `Extra` Tab in the list of `Tabs` in `Preferences->Data Fields`, but you find fields like `Calendar Text` or `Data` in the list (without an specific `Tab` assigned).
 
-![Activity Details - Extra](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Extra.jpg)
+![Activity Data - Extra](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Extra.jpg)
  
 Some important fields are:
 * `Calendar Text` - generated text which also appears in the `Diary` view - `Calendar` chart
@@ -377,27 +349,19 @@ Some important fields are:
   * `V` - left/right balance 
 *  ... other fields are self-explanatory
 
-## Summary and Details
+## `Raw Data` tab (Editor chart in previous versions)
 
-:memo: **Note**: this chart was deprecated in v3.6
+The `Raw Data` tab provides all the activity file data in a spreadsheet/list format. The default view contains columns for all data series captured from your head-unit, as well as any data series derived.
 
-Combines [Summary](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity-summary) and [Details](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details) in one chart.
+It does not only display the data, but you can also `Edit` the data here. The multiple options available are described here:
 
-## Editor
-
-:memo: **Note**: in v3.6 Editor has been moved to Raw Data tab in Details
-
-The `Editor` chart provides all the activity file data in a spreadsheet/list format. The default view contains columns for all data series captured from your head-unit, as well as any data series derived.
-
-As the name states, it does not only display the data, but you can also `Edit` the data here. The multiple options available in the `Editor` chart are described here:
-
-![Editor - Complete View](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-View.jpg)
+![Raw Data - Complete View](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-View.jpg)
 
 If you are new to GoldenCheetah, there is a tutorial from version 2.0 which may help: [http://www.youtube.com/watch?v=Jw65ynZZ5YI&feature=player_embedded](http://www.youtube.com/watch?v=Jw65ynZZ5YI&feature=player_embedded)
 
 ### Icon Functions
 
-![Editor - Icons](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Icons.jpg)
+![Raw Data - Icons](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Icons.jpg)
 
 * `Save` - saves the activity data (with all changes/adjustments done)
 * `Undo` - if active, there have been changes done to the activity series data (shown in the editor), those changes are reverted - if there are multiple changes done separately - then can be undone separately by pressing `Undo` multiple times
@@ -439,7 +403,7 @@ Missing samples or gaps in recording will generally lead to metrics that are mis
 
 ## Column Header - Context Menu
 
-![Editor - Column Header Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Context_Header_Row.jpg)
+![Raw Data - Column Header Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Context_Header_Row.jpg)
 
 * `Undo`, `Redo` - see above
 
@@ -455,7 +419,7 @@ Missing samples or gaps in recording will generally lead to metrics that are mis
 
 ## Data area - Context Menu
 
-![Editor - Data area Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Context_Data.jpg)
+![Raw Data - Data area Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Context_Data.jpg)
 
 
 * `Undo`, `Redo` - see above
@@ -696,35 +660,6 @@ The `2d Plot` - also called `Scatter Plot` - displays the activity data as a col
 * `Ignore Zero` - if checked, data points which are `0` are not plotted
 * `Show Grid` - if checked, a grid is displayed in the plot area
 * `Frame Intervals` - if checked, and you select one or more intervals in the `Side Bar`, the data points belonging to the interval are highlighted
-
-
-## 3d Plot
-
-__This chart was deprecated for v3.5__
-
-The `3d Plot` displays the activity data in a 3d graphics - which you can zoom and rotate.
-
-![3d Plot](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/3d_Plot.jpg)
-
-* `Analyse` - offers a number of default-settings for X,Y,and Z-Axis which you can use - the setting `User Defined` is the option to defined the Axis individually (after applying a default setting, you can still change the Axis settings as well)
-* `X-Axis` - drop-down list box with the data series (e.g. Power,...)
-* `Y-Axis` - drop-down list box with the data series (e.g. Power,...)
-* `Z-Axis` - drop-down list box with the data series (e.g. Power,...)
-* `Color` - drop-down list box with the data series (e.g. Power,...) - can be considered as a 4th dimension of the chart
-* `Graphic Type` - drop-down list box to choose the visualization variant (`Bar`, `Grid`, `Surface` or `Dots`)
-* `Bin Width` - both input field and slider to set the value - which is the width of the plotted chart segments
-* `Ignore Zero` - if checked, data points which are `0` are not plotted
-* `Show Grid` - if checked, a grid is displayed in the plot area
-* `Frame Intervals` - if checked, and you select one or more intervals in the `Side Bar`, the data points belonging to the interval are highlighted
-* `Legend` - if checked, the legend for the chart is shown
-
-You can rotate the 3d graphics in all 3 directions with you mouse. As well as adding an `layer` to the `Z-Axis`:
-
-![Rotate](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_3d-rotate.gif)
-
-You can add an analysis layer to the `Z-Axis`:
-
-![Layer](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_3d-analyis-layer.gif)
 
 ## Aerolab Chung Analysis
 
