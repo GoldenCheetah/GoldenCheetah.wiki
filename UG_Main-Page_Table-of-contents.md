@@ -1,7 +1,6 @@
 ![Logo](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) Main Page: Table of contents
 ***
 Here you find all Wiki pages of the `User's Guide` section in a TOC style:  
-For an expanded list see the [Site Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Site-Map)  
 
 ## Introduction
 
