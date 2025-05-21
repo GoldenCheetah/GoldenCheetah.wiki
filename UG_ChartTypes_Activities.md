@@ -359,7 +359,7 @@ It does not only display the data, but you can also `Edit` the data here. The mu
 
 If you are new to GoldenCheetah, there is a tutorial from version 2.0 which may help: [http://www.youtube.com/watch?v=Jw65ynZZ5YI&feature=player_embedded](http://www.youtube.com/watch?v=Jw65ynZZ5YI&feature=player_embedded)
 
-### Icon Functions
+#### Icon Functions
 
 ![Raw Data - Icons](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Icons.jpg)
 
@@ -382,7 +382,7 @@ If you are new to GoldenCheetah, there is a tutorial from version 2.0 which may 
 
 Missing samples or gaps in recording will generally lead to metrics that are misleading. We strongly recommend you do not use Garmin Smart Recording on Garmin devices, but if you do please set the Garmin Smart Recording preference to remove these gaps on import. If they are due to automatic pausing (e.g. at traffic stops) we would suggest you disable this feature or use the tool `Fix Gaps in Recording` to remove them.
 
-## First Column - Context Menu
+#### First Column - Context Menu
 
 ![Editor - First Column Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Context_1st_Column.jpg)
 
@@ -401,7 +401,7 @@ Missing samples or gaps in recording will generally lead to metrics that are mis
 * `Delete Row` - deletes the current or the selected range of rows
 * `Insert Row` - inserts an empty row at the current selection
 
-## Column Header - Context Menu
+#### Column Header - Context Menu
 
 ![Raw Data - Column Header Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Context_Header_Row.jpg)
 
@@ -417,7 +417,7 @@ Missing samples or gaps in recording will generally lead to metrics that are mis
 * `Add Column` - opens a list of the available columns - only columns which are not yet visible on the editor chart can be added
 
 
-## Data area - Context Menu
+#### Data area - Context Menu
 
 ![Raw Data - Data area Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Context_Data.jpg)
 
