@@ -302,7 +302,7 @@ This tile shows a route summary, for more details see the [Map chart.](https://g
 
 ## Data
 
-The activity `Data` allow to view, change and enter activity specific metadata and edit raw data. Some of the fields are pre-populated based on the activity file data (e.g. `Start Date` and `Start Time`).
+The activity `Data` chart allows to view, change and enter activity specific metadata, and view/edit raw data. Some of the fields are pre-populated based on the activity file data (e.g. `Start Date` and `Start Time`).
 
 The metadata fields available in `Data` are mainly determined by the configuration done in [Preferences->Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields#fields)
 
@@ -316,7 +316,7 @@ Here the `Workout` Tab as an example to show the relationship between configurat
 
 :memo: **Note**: GoldenCheetah comes with a set of field preferences, which already contain a number of additional fields for activity specific data, as well as a proposal on fields for the `Metric` tab. Since for some of these field specific logic is implemented in GoldenCheetah, it is NOT recommended to remove any of the pre-defined fields, as it might cause unexpected behavior.
 
-## `Metric` Tab
+### `Metric` Tab
 
 The `Metric` tab is pre-populated with a number of metrics (as defined in the `Preferences->Data Fields`). 
 
@@ -324,7 +324,7 @@ The `Metric` tab is pre-populated with a number of metrics (as defined in the `P
 
 To enter or overwrite a `Metric` value, please check the check-box next to the metric to open the input field for this metric. Only if you then input a value different to `0`, this value will be taken as the metric value for this activity (and overwrite any value coming from your activity data).
 
-## `Extra` Tab
+### `Extra` Tab
 
 The `Extra` Tab is a set of built in `Read Only` fields plus metadata fields present in the selected activity and not defined in Data Fields configuration or defined with an empty Screen Tab, which are not available to be used in filters. You do not find the `Extra` Tab in the list of `Tabs` in `Preferences->Data Fields`, but you find fields like `Calendar Text` or `Data` in the list (without an specific `Tab` assigned).
 
@@ -349,7 +349,7 @@ Some important fields are:
   * `V` - left/right balance 
 *  ... other fields are self-explanatory
 
-## `Raw Data` tab (Editor chart in previous versions)
+### `Raw Data` tab (Editor chart in previous versions)
 
 The `Raw Data` tab provides all the activity file data in a spreadsheet/list format. The default view contains columns for all data series captured from your head-unit, as well as any data series derived.
 
