@@ -15,7 +15,7 @@ The `Activities` view offers `Chart Types` which work on a single activity. The 
    * [PMC](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-pmc-tile)
    * [Route](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-route-tile)
 * [Data](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#data)
-* [Performance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#performance)
+* [Activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#performance)
 * [Critical Mean Maximals - similar to `Trends View` - for a single activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal)
 * [Histogram](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#histogram)
 * [Pedal Force vs Velocity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#pedal-force-vs-velocity)
@@ -433,13 +433,13 @@ Missing samples or gaps in recording will generally lead to metrics that are mis
 * `Smooth Anomaly` - re-calculates the value of the selected cell as the average of the neighbors (previous and next data point in time) 
 
 
-## Performance
+## Activity
 
 This chart type provides all the graphs for your activity data series. In addition to data series which are captured by the head-unit directly, GoldenCheetah also delivers some derived series like `Delta` series and User Data series, defined via formulas, for customization and access to XData.
 
-![Performance](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance-Overview.jpg)
+![Activity](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance-Overview.jpg)
 
-## Performance Basic
+## Activity Basics
 * Basic Settings
   * `Shading` - here you select if, and how your power data curve is shown. Shading is based on power zones for the sport and date of the selected activity.
   * `X-Axis `- choose if your activity X-Axis is plotted `by time` or `by distance`
@@ -456,7 +456,8 @@ This chart type provides all the graphs for your activity data series. In additi
   * `Overlay` - if checked, it adds a small overlay window to the diagram, in which selected interval data is displayed
   * `Grid` - if checked, it adds a grid to the chart
 
-### Performance Curves
+### Activity Curves
+
 * Data series settings
   * `Delta Series `- predefined delta series (calculated as '(Current_data_point_Value - Previous_data_point_Value) / (Time_between_the_data_points)')
   * `Left/Right `- Left leg / Right leg dependent data series (only provided by some power meter / head-unit combinations today)
@@ -467,7 +468,7 @@ This chart type provides all the graphs for your activity data series. In additi
 
 User Data allows to chart custom data series defined by the user:
 
-![User Data in Performance Chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance-UserDataCRUD.png)
+![User Data in Activity Chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance-UserDataCRUD.png)
 
 User Data series are computed sample by sample using a formula which can use standard sample data -s.t. `POWER`-, XData -s.t `XDATA("EXTRA", "RESPIRATIONRATE", sparse)`-, configuration -s.t. `config(cp)`- and builtin or user metrics -s.t. `Average_Power`-. The formula can be any type of expression including a code block, see [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions) for details.
 
@@ -490,7 +491,7 @@ which will shade points <60 green, <80 will be yellow and then <9999 will be red
 
 ![User Data Curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance-UserDataCurve.png)
 
-## Special Features of the `Performance` chart
+## Special Features of the `Activity` chart
 
 * **References line** - for power and power related charts, you can add references lines to your chart
 
@@ -500,31 +501,31 @@ You can create a reference line via `Mouse-Click (Hold) and Drag` from the Y-Axi
 
 `Mouse-Click (Hold) and Drag`
 
-![Performance - Reference Line](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Create_Ref_Line.gif)
+![Activity - Reference Line](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Create_Ref_Line.gif)
 
 
 `Double-Click`
 
-![Performance - Reference Line](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Edit_Ref_Line.gif)
+![Activity - Reference Line](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Edit_Ref_Line.gif)
 
 
 * **Scaling Y-Axis** - by `Single Mouse-Click` into the Y-Axis label area, you get two sliders handles which you can drag (up and down) to change the scale of the Y-Axis of that specific chart (only in `Stacked` mode). This setting is not persistent, if you want to fix the Y-Axis scale you can use the new User Chart.
 
 `Single Mouse-Click`
 
-![Performance - Scaling Y-Axis](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Scale_Y-Axis.gif)
+![Activity - Scaling Y-Axis](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Scale_Y-Axis.gif)
 
 * **Interactive marking of intervals** - can be done be `Mouse-Click (Hold) and Drag` in the charts - the intervals is valid/visible for all curves - the feature works independent of stack-view active or not
 
 `Mouse-Click (Hold) and Drag`
 
-![Performance - Select Interval](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Select_Interval.gif)
+![Activity - Select Interval](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Select_Interval.gif)
 
 * **Show single curves** - (only in non-stacked mode) - by `Mouse-Over` on a Y-Axis label for a curve, only this particular curve is shown on the chart
 
 `Mouse-Over`
 
-![Performance - Show single curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Isolate_Series.gif)
+![Activity - Show single curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_Isolate_Series.gif)
 
 * **Zoom into curves** - (only in non-stacked mode) - allows to select rectangle plot areas to zoom in - zooming can be done multiple times
 
@@ -534,7 +535,7 @@ You can create a reference line via `Mouse-Click (Hold) and Drag` from the Y-Axi
 
 `Crtl + Right Mouse Button` - to zoom out to full view
 
-![Performance - Show single curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_ZoomInOut.gif)
+![Activity - Show single curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Performance_ZoomInOut.gif)
 
 ## Exhaustion points
 * for power and power-related charts, you can add an exhausted point to your chart.
@@ -548,10 +549,10 @@ Activities for which an `exhaustion point` has been set can be found with the fi
 The [filter](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_SearchFilter) `Date contains "P" AND Minimum_W'bal < 1` can be used to find the activities with the highest exhaustion.
 The exhaustion points can be analysed using the [`CP and W' solver`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Tools).
 
-![Performance - Show single curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/To_Exhaustion_set.gif)
+![Activity - Show single curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/To_Exhaustion_set.gif)
 
 The picture shows the dialogue box with two exhaustion points set.
-![Performance - Show single curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/To_Exhaustion_selection.png)
+![Activity - Show single curve](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/To_Exhaustion_selection.png)
 
 
 ## Critical Mean Maximal
