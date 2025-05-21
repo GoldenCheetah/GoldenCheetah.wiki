@@ -20,12 +20,14 @@ Python fixes can be enabled to run automatically on import or save, like built i
 
 ## Managing Python Fixes
 
-A new Python fix is created by clicking the `+` button. \
-The `Edit` button allows for the modification of existing Python fixes. \
-A Python fix is deleted using the `-` button. \
-If the `Hide core Processors` checkbox is selected, only the Python fixes will be shown. \
-The `Automation` setting controls whether the Python fix is executed upon importing an activity (via the `On Import` option), upon saving an activity (via the `On Save` option), or not executed at all (via the `none` option). \
-If the box for `Automated execution only` is checked, the Python fix will not be displayed under `Menu Bar` -> `Tools`.
+* `Automation`
+  * If you set a `Python Fixe` to `None` in the `Automation` drop-down list, you have to run it manually per activity through `Menu Bar` -> `Tools`-> **name of the Python Fixe**.
+  * If you set a `Python Fixe` to `On Import` or `On Save` in the `Automation` drop-down list, the `Python Fixe` is executed automatically for every activity that is imported or saved.
+* `Automated execution only` - If the checkbox is checked, the [tool](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing/) will not be displayed under `Menu Bar` -> `Tools`.
+* `Hide core Processors` - If the checkbox is checked, only the Python fixes will be shown.
+* `Edit` - The `Edit` button allows for the modification of existing Python fixes.
+* `+` - Created a new `Python fix`.
+* `-` - Delete a existing `Python fix`. 
 
 ![Python fix](https://github.com/user-attachments/assets/cd713122-0f84-481a-9b79-91bb4fab07a4)
 
