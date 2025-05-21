@@ -14,19 +14,19 @@ The `Data Fields` preferences cover four different areas:
 
 ![Preferences - Datafields - Fields](https://github.com/user-attachments/assets/92a7d24a-91a2-4c8b-842b-3f8855dece81)
 
-The data fields are structured by `Screen Tab`s which then appear on the `Activities` view in the `Details` and `Summary and Details` charts. Please do also read the description of the [`Details` Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details).
+The data fields are structured by `Screen Tab`s which then appear on the `Activities` view in the `Details` and `Summary and Details` charts. Please do also read the description of the [`Data` Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#data).
 
 * `Screen Tab` - groups the fields on different tabs 
 * `Field` - **name of the field** - there are **2** cases to consider:
   * 1\. **Adding a Completely New Field**: Ensure the field name is unique and not already used elsewhere in GoldenCheetah.  
 :bangbang: :memo: **Note**: For a completely new field, it is recommended to use only `0-9`, `a-z` or `A-Z` and `space` in the field name. Only those characters are recognized as part of a `field name` by the `Filter` tool in GoldenCheetah. If you use any other character e.g. `-` or a language specific character like `ä`, you will not be able to create any `Filter` queries for this new field.
-  *  2\. **Make an Existing Field Editable**: You must use the exact and existing name in the `Screen Tab` (For the tab name, see [`Details` Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#details)) and make sure that you assign the correct `Field` name. Fields such as `Workout Code`, `Route`, `Equipment`, etc. are included in the default configuration for convenience, but they are not interpreted by GoldenCheetah, just stored to be used in filters, user metrics and displayed. 
+  *  2\. **Make an Existing Field Editable**: You must use the exact and existing name in the `Screen Tab` (For the tab name, see [`Data` Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#data)) and make sure that you assign the correct `Field` name. Fields such as `Workout Code`, `Route`, `Equipment`, etc. are included in the default configuration for convenience, but they are not interpreted by GoldenCheetah, just stored to be used in filters, user metrics and displayed. 
 * `Type` - technical type of a field - in case of existing GoldenCheetah fields, please use the correct field type (to understand the field types, please have a look at the standard examples GoldenCheetah is providing).
 * `Values` - is a way to restrict and simplify the input into fields of type `Text` and `Short Text` - by adding a list of values, seperated by `,` for a specific field, only those values can be entered into that particular field. A value of `*` indicates previous values for the same field will be used to autocomplete input.
 * `Summary` - if checked, the concatenated contents of all checked fields is show in the `Trends view` -> `Chart Bar` -> `Calendar` 
 also in the `Activities view` -> `Side Bar` -> `Activities Pane`.
-* `Interval`- ?
-* `Expression`-?
+* `Interval` - ?
+* `Expression` - ?
  
 :memo: **Note**: You can use this to enter data for activities, where certain data was not captured at all, or to overwrite/correct certain values
 
