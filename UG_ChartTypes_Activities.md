@@ -312,7 +312,7 @@ Here the `Workout` Tab as an example to show the relationship between configurat
 
 ![Activity Data - Workout Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Workout-Config.jpg)
 
-:memo: **Note**: The sequence of the `Tab`s on the `Details` screen and the sequence of the fields per `Tab` is exactly the sequence of the field and tabs in the configuration. When adding a field to the configuration, GoldenCheetah needs a few seconds to re-check / adjust it's internal structures and to re-create the screens (by adding the new field).
+:memo: **Note**: The sequence of the `Tab`s on the `Data` screen and the sequence of the fields per `Tab` is exactly the sequence of the field and tabs in the configuration. When adding a field to the configuration, GoldenCheetah needs a few seconds to re-check / adjust it's internal structures and to re-create the screens (by adding the new field).
 
 :memo: **Note**: GoldenCheetah comes with a set of field preferences, which already contain a number of additional fields for activity specific data, as well as a proposal on fields for the `Metric` tab. Since for some of these field specific logic is implemented in GoldenCheetah, it is NOT recommended to remove any of the pre-defined fields, as it might cause unexpected behavior.
 
@@ -320,7 +320,7 @@ Here the `Workout` Tab as an example to show the relationship between configurat
 
 The `Metric` tab is pre-populated with a number of metrics (as defined in the `Preferences->Data Fields`). 
 
-![Activity Details - Metric](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Metric.jpg)
+![Activity Data- Metric](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Metric.jpg)
 
 To enter or overwrite a `Metric` value, please check the check-box next to the metric to open the input field for this metric. Only if you then input a value different to `0`, this value will be taken as the metric value for this activity (and overwrite any value coming from your activity data).
 
