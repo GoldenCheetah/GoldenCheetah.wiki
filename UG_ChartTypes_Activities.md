@@ -15,7 +15,7 @@ The `Activities` view offers `Chart Types` which work on a single activity. The 
    * [PMC](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-pmc-tile)
    * [Route](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-route-tile)
 * [Data](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#data)
-* [Activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#performance)
+* [Activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#activity)
 * [Critical Mean Maximals - similar to `Trends View` - for a single activity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#critical-mean-maximal)
 * [Histogram](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#histogram)
 * [Pedal Force vs Velocity](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#pedal-force-vs-velocity)
