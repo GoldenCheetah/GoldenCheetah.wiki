@@ -31,9 +31,10 @@ This is a modern looking dashboard introduced as preview in v3.5, the tiles can 
 
 ![Overview for Activities](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities.png)
 
-**New in v3.6** it is fully configurable: Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Font sizes are updated automatically when columns are added, removed or resized. Tiles can be removed and configured using the :gear: icon in the upper right:
+**New in v3.6** it is fully configurable: Tiles can be reordered by drag and drop and resized dragging their right/bottom borders. Holding shift key while dragging the right border allows to span several columns. Font sizes are updated automatically when columns are added, removed or resized. Tiles can be removed and configured using the :gear: icon in the upper right.  
+**New in v3.7** is an edit button for some tiles. If the edit button is available, an icon is displayed on the left side of the :gear: icon.
 
-![Overview for Activities - Tile Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Overview_Activities_Tile_Settings.png)
+![Overview for Activities - Tile Settings and edit](https://github.com/user-attachments/assets/be970e34-4e94-4a0b-810d-44a8d29fd921)
 
 New tiles can be added using the chart menu `Add Tile`:
 
