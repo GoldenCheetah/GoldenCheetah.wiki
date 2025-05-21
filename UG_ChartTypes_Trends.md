@@ -3,9 +3,6 @@ Chart Types: Trends view
 
 The `Trends` view offers `Chart Types` which work on a range of activities. The activities which are considered when opening a chart here selected based on the `Date Range` selected - as well as the actual `Search/Filter` settings. 
 
-:memo: **Note1**:  Both selection criteria `Date Range` and `Search/Filter` can also be configured within a concrete chart of the `Chart` bar. This means the more general settings of the `Side Bar` are ignored in such cases. \
-:memo: **Note2**: The Summary chart was deprecated for v3.6.
-
 * [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#Overview)
    * [User chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-user-chart)
    * [Metric](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-metric-tile)
