@@ -28,15 +28,19 @@ GoldenCheetah provides a number of tools (Data Processors) to fix/adjust/correct
 
 The configuration of the available tools is done in [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)` -> Tools -> Options...` -> [`Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#processing) -> `Processors & Automation` 
 
+## Managing tools
+* `Automation`
+  * If you set a tool to `None` in the `Automation` drop-down list, you have to run it manually per activity through `Menu Bar` -> `Tools`-> **name of the tool**. The values set in preferences then are taken as defaults, which you can still override in the tool dialog box, before running the tool.
+  * If you set a tool to `On Import` or `On Save` in the `Automation` drop-down list, the tool is executed automatically for every activity that is imported or saved. You can still run the tool manually with different parameters after the import is done.
+* `Automated execution only` - If the checkbox is checked, the tool will not be displayed under `Menu Bar` -> `Tools`.
+* `Hide core Processors` - If the checkbox is checked, only the [Python fixes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python) will be shown.
+* `Edit` - The `Edit` button allows for the modification of existing Python fixes.
+* `+` - Created a new `Python fix`.
+* `-` - Delete a existing `Python fix`. 
+![Python fix](https://github.com/user-attachments/assets/cd713122-0f84-481a-9b79-91bb4fab07a4)
 
-* If you set a tool to `Manual` in the preferences, you have to run it manually per activity through `Menu Bar` -> `Tools`-> **name of the tool**. The values set in preferences then are taken as defaults, which you can still override in the tool dialog box, before running the tool.
 
-* If you set a tool to `Auto` in the preferences, the tool is executed with the parameter settings from `Preferences` for each activity import you are doing. You can still run the tool manually with different parameters after the import is done.
-![On Import](https://github.com/user-attachments/assets/578e592b-ad3a-4326-8f22-81860bdc29a3)
-
-
-
-📝 **Note**: The fixes/changes are only done to the activity file stored in GoldenCheetah format (.json) - GoldenCheetah does not manipulate any of original data files.
+📝 **Note**: The fixes/changes are only done to the activity file stored in GoldenCheetah format `.json` - GoldenCheetah does not manipulate any of original data files.
 
 ## General: Undo/Redo
 
@@ -139,7 +143,7 @@ INTERNET CONNECTION REQUIRED.
 
 📝 **Note1**: The Web Site does not provide exact information which elevation source data is used. Some texts refer to SRTM data - so it`s quite probably that this data is used. Accuracy of the service is not documented.
 
-📝 **Note2** The Web Service has limited free calls and this is the cause when you receive the error message `Fix Elevation Data Not Possible - Monthly Free Plan Limit Exceeded`. In v3.6 you can set your personal API Key to get your own quota. The alternative is to upload/download to/from an external website s.t. Strava or https://www.gpsvisualizer.com/elevation to fix altitude.
+📝 **Note2**: The Web Service has limited free calls and this is the cause when you receive the error message `Fix Elevation Data Not Possible - Monthly Free Plan Limit Exceeded`. In v3.6 you can set your personal API Key to get your own quota. The alternative is to upload/download to/from an external website s.t. Strava or https://www.gpsvisualizer.com/elevation to fix altitude.
 
 ## Edit tool: Fix Freewheeling Power/Cadence
 
