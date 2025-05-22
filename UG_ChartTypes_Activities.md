@@ -305,13 +305,17 @@ This tile shows a route summary, for more details see the [Map chart.](https://g
 
 The activity `Data` chart allows to view, change and enter activity specific metadata, and view/edit raw data. Some of the fields are pre-populated based on the activity file data (e.g. `Start Date` and `Start Time`).
 
-The metadata fields available in `Data` are mainly determined by the configuration done in [Preferences->Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields#fields)
+The metadata fields available in `Data` are mainly determined by the configuration done in [Preferences -> Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields#fields)
 
-Here the `Workout` Tab as an example to show the relationship between configuration and input fields:
+Here the `Workout` Tab as an example to show the relationship between configuration and input fields.
 
-![Activity Data - Workout Tab](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Workout.jpg)
+The image shows the input fields.
 
-![Activity Data - Workout Settings](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Workout-Config.jpg)
+![Activity Data - Workout Tab](https://github.com/user-attachments/assets/9a0356c6-1755-4bc3-a15d-7d98654e8a43)
+
+The image shows the configuration under `Preferences` -> `Data Fields`
+
+![Activity Data - Workout Settings](https://github.com/user-attachments/assets/9ef2cb77-cb46-4db9-a66f-4af58567b5a4)
 
 :memo: **Note**: The sequence of the `Tab`s on the `Data` screen and the sequence of the fields per `Tab` is exactly the sequence of the field and tabs in the configuration. When adding a field to the configuration, GoldenCheetah needs a few seconds to re-check / adjust it's internal structures and to re-create the screens (by adding the new field).
 
@@ -448,9 +452,9 @@ This chart type provides all the graphs for your activity data series. In additi
 
 * View Settings
   * `Stack`, `By Series`
-      * if `Stack` is NOT checked -  the `By Series` setting is ignored and all curves are plotted in one diagram
+     * if `Stack` is NOT checked -  the `By Series` setting is ignored and all curves are plotted in one diagram
      * if `Stack` is checked and `By Series` is checked - all curves are plotted in separate diagrams one above the other
-      * if `Stack` is checked and `By Series` is NOT checked - all curves are plotted in one diagram, and the X-Axis is stretched over multiple lines
+     * if `Stack` is checked and `By Series` is NOT checked - all curves are plotted in one diagram, and the X-Axis is stretched over multiple lines
  
   * `Stack Zoom `- zooms the Y-Axis sizes for all diagrams (only takes effect if `Show Stack` is checked)
   * `Full Plot` - if checked, in addition to the curves, an additional diagram (containing all the curves of the activity data series) is displayed at the lower border of the `Activities` view - with this you also get the ability to zoom into the X-Axis - the button for zooming are below the `Full Plot` curve
