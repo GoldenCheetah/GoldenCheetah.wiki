@@ -54,7 +54,7 @@ Simpler alternatives are available, s.t. in decreasing order of complexity and f
 
 Python chart is introduced with v3.5 of GoldenCheetah and it can be used in activity view and trend view.
 
-We build binaries using Python v3.x and they are only compatible with this release. __Since Python is embedded the runtime must match the versions supported by each release of GoldenCheetah, at least major and minor Python version (s.t. 3.7) must match the one reported in Help > About > Versions. This is a Python embedding requirement, not a GoldenCheetah one. On macOS you need to install exactly the version reported in Help > About > Versions for the same architecture of GoldenCheeta build: if you are using an x86-64 build you need an x86-64 Python, even if you have Apple silicon hardware since Rosetta doesn't support mixed libraries.__
+We build binaries using Python v3.x and they are only compatible with this release. __Since Python is embedded the runtime must match the versions supported by each release of GoldenCheetah, at least major and minor Python version (s.t. 3.7) must match the one reported in Help > About > Versions. This is a Python embedding requirement, not a GoldenCheetah one. On macOS you need to install exactly the version reported in Help > About > Versions for the same architecture of GoldenCheetah build: if you are using an x86-64 build you need an x86-64 Python, even if you have Apple silicon hardware since Rosetta doesn't support mixed libraries.__
 
 If you want to use a different Python version, you can build GoldenCheetah from source using that Python version for the build and at runtime.
 
