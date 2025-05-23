@@ -325,18 +325,18 @@ The image shows the configuration under `Preferences` -> `Data Fields`
 
 The `Metric` tab is pre-populated with a number of metrics (as defined in the `Preferences->Data Fields`). 
 
-![Activity Data- Metric](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Metric.jpg)
+![Activity Data- Metric](https://github.com/user-attachments/assets/0bdb502d-bbbb-47cc-9cdc-a58e9d7f9cbb)
 
-To enter or overwrite a `Metric` value, please check the check-box next to the metric to open the input field for this metric. Only if you then input a value different to `0`, this value will be taken as the metric value for this activity (and overwrite any value coming from your activity data).
+To enter or overwrite a `Metric` value, please check the **check-box** next to the metric to open the **input field** for this metric. Only if you input a value different from `0`, that value will be taken as the metric value for this activity (and overwrite any value coming from your activity data).
 
 ### `Extra` Tab
 
-The `Extra` Tab is a set of built in `Read Only` fields plus metadata fields present in the selected activity and not defined in Data Fields configuration or defined with an empty Screen Tab, which are not available to be used in filters. You do not find the `Extra` Tab in the list of `Tabs` in `Preferences->Data Fields`, but you find fields like `Calendar Text` or `Data` in the list (without an specific `Tab` assigned).
+The `Extra` Tab is a set of built in `Read Only` fields plus metadata fields present in the selected activity and not defined in Data Fields configuration or defined with an empty Screen Tab, which are not available to be used in filters. You do not find the `Extra` Tab in the list of `Tabs` in `Preferences` -> `Data Fields`, but you find fields like `Calendar Text` or `Data` in the list (without an specific `Tab` assigned).
 
-![Activity Data - Extra](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Details-Extra.jpg)
+![Activity Data - Extra](https://github.com/user-attachments/assets/6f0346cf-e9ee-4444-92ad-a3f62acb9631)
  
 Some important fields are:
-* `Calendar Text` - generated text which also appears in the `Diary` view - `Calendar` chart
+* `Calendar Text` - generated text which also appears in the `Trends` view -> `Calendar` chart
 * `Change History` - log of changes done to the activity file
 * `Data` - info which data series are available for the activity (each character represents a data series)
   * `T` - time
@@ -354,18 +354,19 @@ Some important fields are:
   * `V` - left/right balance 
 *  ... other fields are self-explanatory
 
-### `Raw Data` tab (Editor chart in previous versions)
+### `Raw Data` tab
 
-The `Raw Data` tab provides all the activity file data in a spreadsheet/list format. The default view contains columns for all data series captured from your head-unit, as well as any data series derived.
+The `Raw Data` tab provides all the activity file data in a spreadsheet/list format. The default view contains columns for all data series captured from your head-unit, as well as any data series derived. The tabs below allow you to switch between the different spreadsheets. The number of tabs depends on your device and sensors you used.
+ 
+In the `Raw Data` tab, you can **view** and **edit** the data. The multiple options available are described here:
 
-It does not only display the data, but you can also `Edit` the data here. The multiple options available are described here:
-
-![Raw Data - Complete View](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-View.jpg)
+![Raw Data - Complete View](https://github.com/user-attachments/assets/c9aac20a-3f5d-463f-8689-7112c73903cf)
 
 If you are new to GoldenCheetah, there is a tutorial from version 2.0 which may help: [http://www.youtube.com/watch?v=Jw65ynZZ5YI&feature=player_embedded](http://www.youtube.com/watch?v=Jw65ynZZ5YI&feature=player_embedded)
 
-#### Icon Functions
+:memo: **Note**: Until version 3.5 the chart was called Editor.
 
+#### Icon Functions
 ![Raw Data - Icons](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Activity_Editor-Icons.jpg)
 
 * `Save` - saves the activity data (with all changes/adjustments done)
