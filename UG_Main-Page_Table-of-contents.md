@@ -1,5 +1,7 @@
-![Logo](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) Main Page: Table of contents
+![gc_logo_40x40](https://github.com/user-attachments/assets/cafd98a5-34b7-4ff3-9912-3daaf4e21fe6) Main Page: Table of contents
 ***
+
+
 Here you find all Wiki pages of the `User's Guide` section in a TOC style:  
 
 ## Introduction
