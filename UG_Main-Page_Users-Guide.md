@@ -1,4 +1,4 @@
-# ![Logo](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/GC_logo_small.png) GoldenCheetah: User's Guide 
+# ![gc_logo_40x40](https://github.com/user-attachments/assets/101cfa81-9041-41bc-bff7-3a913cbe2606) GoldenCheetah: User's Guide 
 
 
 The main focus of this new GoldenCheetah User's Guide is to describe the features and functions provided by Golden Cheetah:
