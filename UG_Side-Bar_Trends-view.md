@@ -50,9 +50,9 @@ In all cases, `Add Season` opens a popup to define your new season:
 
   :memo: **Note:** Please observe, that the `Starting LTS` value set in a season, is also considered when selecting a different `Date Range` - so make sure that seasons, which shall not influence the overall PMC calculations, have the `Starting LTS` set to `0` (so they are not considered in PMC calculation)
 
-  :bulb: **Hint:** You may need to close / restart Golden Cheetah so that the `Starting LTS` set in a Season is considered in the PMC calculation of your charts.
+  :bulb: **Hint:** You may need to close/restart Golden Cheetah so that the `Starting LTS` set in a Season is considered in the PMC calculation of your charts.
 
-* `Lowest SB` -  currently for information purposes only, no functionality associated 
+* `Lowest SB` - currently for information purposes only, no functionality associated 
 
   :memo: **Note:** Please observe that some charts can have their own date range defined in the chart specific settings. In such cases the `Date Range` in the `Side Bar` does not have any effect on the chart data.
 
@@ -89,11 +89,11 @@ Filtering via the `Side Bar` is one of multiple ways, how you can select the act
 
 ![Filters - Menu](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Filters_Settings.jpg)
 
-* Section `Filters` - shows the list of your predefined filter queries - you can select one or multiple filters (using Windows, the multi-select is done via "Shift" or "CTRL" and "mouse-click. Other OS might work differently, but offer the same feature). Multiple filters here are applied with an logical "AND", so that only the data of activities which fulfill ALL filter rules is considered in a chart. CTRL+Click on a selected filter allows to deselect it.
+* Section `Filters` - shows the list of your predefined filter queries - you can select one or multiple filters (using Windows, the multi-select is done via `Shift` or `CTRL` and **mouse-click**. Other OS might work differently, but offer the same feature). Multiple filters here are applied with an logical `AND`, so that only the data of activities which fulfill ALL filter rules is considered in a chart. **CTRL+Click** on a selected filter allows to deselect it.
 
-* Sections `Workout Code`, `Sport`,... are the `Autofilter`s. The values shown for each `Autofilter` is the list of values used in that particular `Autofilter` field of your activities. You can select one or many of these values which then limit the activities to those where one of the selected values is assigned (logical "OR").
+* Sections `Workout Code`, `Sport`, ... are the `Autofilter`s. The values shown for each `Autofilter` is the list of values used in that particular `Autofilter` field of your activities. You can select one or many of these values which then limit the activities to those where one of the selected values is assigned (logical `OR`).
 
-:memo: **Note:** All fields which are of type "ShortText" or "Text" in the `options->Data Fields->Field` list and are assigned to a "Screen Tab", are available as `Autofilters`.
+:memo: **Note:** All fields which are of type `ShortText` or `Text` in the `Optionen` -> `Data Fields` -> `Field` list and are assigned to a `Screen Tab`, are available as `Autofilters`.
 
 ### Filters - Menu
 
@@ -108,17 +108,19 @@ Further information on filtering can be found under: [Filtering/Searching](https
 
 ## Charts
 
-The `Charts` section is new with 3.1. It provides a different way to access Metrics Trends charts which are shown in the `Main View` without having the need to add every single chart to the `Charts Bar`.
+The `Charts` section provides a different way to access Metrics Trends charts which are shown in the `Main View` without having the need to add every single chart to the `Charts Bar`.
 
 ![SideBar - Charts](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar-Charts.jpg)
 
-The `Side Bar - Charts` functionality needs a special chart (Default - "Library") on the current perspective. In tabbed mode, if you select any other chart on the `Main View`, selection of a chart in the `Side Bar - Charts` will change to the first "Library" chart provided there is at least one, and will do nothing otherwise. In v3.6 this applies at the perspective level: the current perspective needs to contain a "Library" chart to use the charts on the side bar.
+The `Side Bar - Charts` functionality needs a special chart (Default - `Library`) on the current perspective. In tabbed mode, if you select any other chart on the `Main View`, selection of a chart in the `Side Bar - Charts` will change to the first `Library` chart provided there is at least one, and will do nothing otherwise. In v3.6 this applies at the perspective level: the current perspective needs to contain a `Library` chart to use the charts on the side bar.
 
 Here is the configuration of the `Library` Chart:
 
 ![Library Chart](https://github.com/user-attachments/assets/f252c996-608f-4294-9319-f4c0225cc5de)
 
 
-:memo: **Note:** In v3.5 a hamburger menu was added to the Charts pane to allow in place creation, edition and deletion of Metrics Trends charts, export to and export from xml files, and reset to default charts library from GoldenCheetah web site.
+:memo: **Note:** In v3.5 a ☰ hamburger menu was added to the `Charts` pane to allow in place creation, edition and deletion of Metrics Trends charts, **export to** and **export from xml files**, and reset to default charts library from GoldenCheetah web site.
+***
 
-BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
+BACK: [Side Bar: General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)  
+BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
