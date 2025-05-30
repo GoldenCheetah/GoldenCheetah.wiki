@@ -36,9 +36,9 @@ ___Note for Linux users:___ you may find GoldenCheetah in the application center
 
 We generate binary distributions for Windows, macOS and Linux on x64/amd64 architectures.
 
-* Release v3.6 and latest Windows binaries are targeted for Windows 10 64bit, they also run on Windows 11 64bit.
-* Release v3.6 macOS binaries are generated on macOS 10.14 and intended to be used in that version and newer ones. Latest macOS binaries were switched to macOS 11, since it is currently the oldest still supported version.
-* Release Linux builds are generated on Ubuntu 18.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in most modern Linux distributions, and are currently being used on Ubuntu 18.04 or newer and derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivative, Gentoo, OpenSUSE and Fedora. Latest Linux binaries were switched to Ubuntu 20.04, since it is currently the oldest still supported version.
+* Release v3.7 and latest Windows binaries are targeted for Windows 10 64bit, they also run on Windows 11 64bit.
+* Release v3.7 macOS binaries are generated on macOS 12.7 and intended to be used in that version and newer ones.
+* Release v3.7 Linux builds are generated on Ubuntu 22.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in most modern Linux distributions, and are currently being used on Ubuntu 22.04 or newer and derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivative, Gentoo, OpenSUSE and Fedora.
 
 
 ### How do I install the binary distribution on my system?
@@ -59,7 +59,7 @@ All 3 steps are required.
 1. and run: `$ ./GoldenCheetah_v3.6_x64.AppImage`
 1. Don't use the version from your distro applications store, it is likely outdated or incomplete.
 
-Note: you need libfuse2 in your system for the above method to work, otherwise you can self-extract to the current directory: `$ ./GoldenCheetah_v3.6_x64.AppImage --appimage-extract` and run from there: `$ squashfs-root/AppRun`
+Note: you need libfuse2 or libfuse3 in your system for the above method to work, otherwise you can self-extract to the current directory: `$ ./GoldenCheetah_v3.6_x64.AppImage --appimage-extract` and run from there: `$ squashfs-root/AppRun`
 
 ### Where can I get the source code?
 
