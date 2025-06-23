@@ -13,6 +13,8 @@ Whilst it is possible to configure these values in preferences or within an indi
 
 Details in the fields can be found in [Preferences: Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
 
+`Use athlete's perspectives as template` is intended for users -s.t. coaches- willing to create multiple athletes with the same perspectives and charts selecting the athlete to be used as a model for the one about to be created.
+
 _Note: Since GoldenCheetah 3.1 it is possible to define an explicit "Athlete Directory" in which all the data of the created athletes are stored. When starting GoldenCheetah for the first time, your first athlete is created in the "default directory". If you consider using a different athlete directory than the default one, please follow the guide [Special Topics: Setting the athlete library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library) 
 after you have created and saved your first athlete and before importing any activities and changing any other configuration of GoldenCheetah. (As of today GoldenCheetah does not provide a feature to copy athlete data between different directories - this would be a manual step for which you need to understand the data storage concepts of GoldenCheetah. So, selecting the correct athlete directory before adding any activities is an important step.)_
 
