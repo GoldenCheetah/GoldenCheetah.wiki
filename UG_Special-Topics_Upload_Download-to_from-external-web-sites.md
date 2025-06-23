@@ -23,7 +23,7 @@ Clicking the Authorize button will open a window provided by the service to iden
 
 ![Strava identification ](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/CloudOAuthStrava1.png)
 
-Update: due to Strava changes, a GoldenCheetah v3.7 Qt6 build may be required for this to work.
+Update: Strava has added the ability to log in using email and one time codes (See [One Time Codes on Strava](https://support.strava.com/hc/en-us/articles/32040867673485-One-Time-Codes-on-Strava)), this is handy for coaches to authorize their athletes without passwords.
 
 Once you login to Strava they will present an authorization window informing the permissions solicited by GoldenCheetah and giving you the option to authorize:
 
