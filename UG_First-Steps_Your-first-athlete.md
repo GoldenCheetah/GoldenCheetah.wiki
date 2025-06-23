@@ -4,8 +4,7 @@ When you run GoldenCheetah for the very first time, you need to create your firs
 
 ![Choose an athlete](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/FirstSteps_YourFirstAthlete_ChooseAnAthlete.JPG)
 
-At a later stage (when having multiple athletes created) see [Special Topics: Handling multiple athletes](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Handling-multiple-athletes) 
-you can select one of the existing ones. For now you have to select `New...` which opens another dialog box to create a new athlete. The first page involves entering athlete data, while the second page focuses on performance metrics.
+At a later stage (when having multiple athletes created) you can select one of the existing ones. For now you have to select `New...` which opens another dialog box to create a new athlete. The first page involves entering athlete data, while the second page focuses on performance metrics.
 
 ![FirstSteps_YourFirstAthlete_NewAthlete](https://github.com/user-attachments/assets/08200684-b8bd-49ef-97cc-7289ad3e9d19)
 ![FirstSteps_YourFirstAthlete_NewAthlete_page2](https://github.com/user-attachments/assets/861104bd-8333-4d8d-824e-acf844e5588b)
