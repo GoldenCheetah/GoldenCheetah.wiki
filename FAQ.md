@@ -26,7 +26,6 @@
 * [How can I get help about GoldenCheetah usage?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-can-i-get-help-about-goldencheetah-usage)
 * [How to search the wiki and source code?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-to-search-the-wiki-and-source-code)
 * [Why are my charts blank or data is missing?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Why-are-my-charts-blank-or-data-is-missing)
-* [Google/Bing Maps crash on Mac OSX?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Google-Bing-Maps-crash-on-Mac-OSX)
 * [How do I add or remove a chart?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#How-do-I-add-or-remove-a-chart)
 * [Can I enter my weight and track/plot it?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Can-I-enter-my-weight-and-trackplot-it)
 * [How do I plot x sec power best?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#How-do-I-plot-x-sec-power-best)
@@ -91,7 +90,6 @@
 * [How can I export to a specific file format?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#How-can-I-export-to-a-specific-file-format)
 * [Can I use GC to convert data from one format to another on the command line?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Can-I-use-GC-to-convert-data-from-one-format-to-another-on-the-command-line)
 * [Can I delete an athlete and all his/her data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#Can-I-delete-an-athlete-and-all-hisher-data)
-* [How do I share data using Google Drive?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#How-do-I-share-data-using-Google-Drive)
 * [How external data can be incorporated as XDATA?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-external-data-can-be-incorporated-as-xdata)
 * [What do the letters mean in the data field?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#what-do-the-letters-mean-in-the-data-field)
 * [How can I set Metadata Fields based on conditions?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-DATA#how-can-i-set-metadata-fields-based-on-conditions)
@@ -106,7 +104,6 @@
 * [How to fix "permission denied" when downloading from a device?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#How-to-fix-permission-denied)
 * [Why does upload to TrainingPeaks keep failing?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#Why-does-upload-to-TrainingPeaks-keep-failing)
 * [How to download from Garmin Connect?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#how-to-download-from-garmin-connect)
-* [What settings do I need to get GoldenCheetah to upload to my Google Calendar?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#What-settings-do-I-need-to-get-GoldenCheetah-to-upload-to-my-Google-Calendar)
 * [When setting up my Withings wifi scales where do I get the userid and key ?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#When-setting-up-my-Withings-wifi-scales-where-do-I-get-the-userid-and-key-)
 * [Why can I no longer download directly from an SRM PC V?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-UPLOADING-AND-DOWNLOADING#Why-can-I-no-longer-download-directly-from-an-SRM-PC-V-)
 
