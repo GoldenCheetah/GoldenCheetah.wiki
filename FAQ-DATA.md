@@ -152,30 +152,6 @@ No. It is something we may add in v3.2
 Yes. From the Choose an Athlete dialog at startup you can delete an athlete and all their data. New in v3.6 is `Athlete > Delete` menu to delete a closed athlete. Beware, this cannot be undone. 
 
 
-
-### How do I share data using Google Drive?
-
-___Note:___ Google Drive support was removed from v3.6 due to [restrictions in Google OAuth](https://github.com/GoldenCheetah/GoldenCheetah/issues/4259), the alternative is to use Dropbox.
-
-Assuming the Athlete wants to protect her data and invite the coach to look at it, either side could create the directory.
-
-
-__Athlete Side__
-* Create a directory in Google Drive.
-* Share this with your coach, via Google Drive.
-* Authenticate GC with Google using “Drive” credentials in Preferences
-* Select the folder in Preferences
-* Synchronize the data via the GoldenCheetah share menu item for Google Drive
-
-__Coach Side__
-* Receive the share invite from your athlete
-* In drive.google.com, go to “Shared with me” and right click on the folder, select “Add to my drive”.
-* Authenticate GC with Google using “Drive” credentials in Preferences
-* Select the folder you added to your drive as the Athlete directory
-* Synchronize the data via the GoldenCheetah share menu item for Google Drive
-
-The athlete can now control exactly what data the coach has access to and revoke the access at any point by simply removing access to one or more email address on his end in Google Drive. The athlete can also share the data with more coaches/friends should he want to.
-
 ### How external data can be incorporated as XDATA?
 
 XDATA can be added to an existing activity using the Editor, in v3.5 XDATA can also be imported from a CSV file using a format like:
