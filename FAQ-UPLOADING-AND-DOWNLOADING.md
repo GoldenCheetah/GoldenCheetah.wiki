@@ -31,22 +31,6 @@ You can also setup auto-import from a local or DropBox folder (see [auto-import 
 
 An alternative workflow, useful for day to day interactive download, is explained in: [Web Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
 
-### What settings do I need to get GoldenCheetah to upload to my Google Calendar?
-
-_This feature was deprecated in v3.6 due to Google authorization restrictions._
-
-The upload to Google Calendar uses their CalDAV API, and as such needs to specify a
-collection. This means when entering the details in the passwords pane of preferences
-you should use the following for the caldav url:
-
-<https://apidata.googleusercontent.com/caldav/v2/xxxx@@gmail.com/events/>
-
-
-Where xxxx is your username. The username will need to be repeated in the username
-field and obviously set the password too.
-
-**NOTE**: that the previous address has now been deprecated, those were of the form <https://www.google.com/calendar/dav/xxxx@@gmail.com/events/>
-
 
 ### When setting up my Withings wifi scales where do I get the userid and key ?
 
