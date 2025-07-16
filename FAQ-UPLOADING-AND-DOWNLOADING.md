@@ -27,9 +27,9 @@ You can export history (via the Settings option in TrainingPeaks) as a zip file 
 
 The easiest way is linking Garmin Connect with Strava and downloading from Strava using the cloud sync features available from version 3.5.
 
-You can also setup auto-import from a local or DropBox folder (see [auto-import configuration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#auto-import)) where you download FIT files from Garmin Connect using their Web application, a server based sync service s.t. Tapiriik or some Python script available from GitHub.
+You can also setup auto-import from a local or DropBox folder (see [auto-import configuration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#auto-import)) where you download FIT files from Garmin Connect using their Web application (initial bulk download and then activity export file), a server based sync service s.t. Tapiriik or some Python script available from GitHub.
 
-An alternative workflow, useful for day to day interactive download, is explained in: [Web Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
+An alternative workflow, useful for day to day interactive download, is explained in: [Web Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart). If you have a history of Garmin Connect activities when you start to use GoldenCheetah you can request a bulk export from Garmin Connect, and then do an initial bulk import to GoldenCheetah using drag-n-drop or `Activities > Import from file...`
 
 
 ### When setting up my Withings wifi scales where do I get the userid and key ?
