@@ -48,12 +48,6 @@ Recording in Preferences/Options. This will interpolate to a fixed sample rate.
 
 If, after enabling Garmin Smart Recording and importing the file(s) again, the time-based data series derived by Golden Cheetah (time moving, average speed, time in zone, etc) are still off, it will be necessary to *increase* the Smart Recording Threshold, from the default value, which is 25 seconds.
 
-### Google/Bing Maps Crash on Mac OSX?
-
-The most common cause for this is badly written plugins that are not compatible with QT. Of note are Facebook plugins for photo sharing, but there are others too. We would recommend you avoid installing browser plugins unless they are well written.
-
-Browser Plugins on OSX are typically installed in the directory ~/Library/Internet Plug-Ins/ 
-
 ### How do I add or remove a chart?
 
 To add a new chart to the view you can select from the hamburger menu on the right hand side of
