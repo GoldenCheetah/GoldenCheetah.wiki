@@ -2,11 +2,7 @@ Options:DataFields:Processors & Automation (Version 3.7)
 ***
 # Custom Data Processors in Python
 
-The ability to create custom data processors in Python, called Python fixes, is a new GoldenCheetah v3.5 feature accessible via [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) -> `Tools` -> `Options...` -> `Data Fields` -> `Processors & Automation`
-
-This menu item is automatically available when Python embedding is enabled in GoldenCheetah, see [Working with Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python) for details.
-
-It allows to run existing custom data processors (Fix Missing Initial Temperature and Add Weather Data, in this example). to manage existing custom data processors (edit and delete) and to create new custom data processors in Python.
+The ability to create custom data processors in Python, called Python fixes, is a GoldenCheetah feature automatically available when Python embedding is enabled in GoldenCheetah (see [Working with Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python) for details) accessible via [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology) -> `Tools` -> `Options...` -> `Data Fields` -> `Processors & Automation`. There you can run existing data processors (Fix Missing Initial Temperature and Add Weather Data, in this example), manage existing custom data processors (edit, delete and configure to run automatically), and create new custom data processors in Python.
 
 ## Running Existing Python Fixes
 
