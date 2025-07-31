@@ -471,5 +471,28 @@ The second series is the Morton 3 parameters model using Pmax, CP and W' configu
 }
 ```
 
+### Slope Histogram example chart
+
+This chart plots a Histogram of time at slope %, bin with is configurable and it can be configure as a bar chart:
+
+```
+{
+    relevant {
+        Data contains "L";
+    }
+
+    finalise {
+        # we just fetch samples at end
+        binWidth <- 2;
+        slope <- sort(ascend, binWidth*round(samples(SLOPE)/binWidth));
+        xx <- uniq(slope);
+        yy <- aggregate(slope, slope, count)*RECINTSECS;
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
+
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
