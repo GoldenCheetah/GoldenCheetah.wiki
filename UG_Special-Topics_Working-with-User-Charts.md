@@ -473,7 +473,7 @@ The second series is the Morton 3 parameters model using Pmax, CP and W' configu
 
 ### Slope Histogram example chart
 
-This chart plots a Histogram of time at slope %, bin with is configurable and it can be configure as a bar chart:
+This chart plots a Histogram of time at slope % with configurable bin width, it can be displayed as a bar chart:
 
 ```
 {
