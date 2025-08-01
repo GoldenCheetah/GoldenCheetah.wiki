@@ -40,6 +40,7 @@ We generate binary distributions for Windows, macOS and Linux on x64/amd64 archi
 * Release v3.7 macOS binaries are generated on macOS 12.7 and intended to be used in that version and newer ones.
 * Release v3.7 Linux builds are generated on Ubuntu 22.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in most modern Linux distributions, and are currently being used on Ubuntu 22.04 or newer and derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivative, Gentoo, OpenSUSE and Fedora.
 
+___Note for ARM users:___ if you want a native version for an ARM based computer using any of the above Operating Systems, you can build from source as explained in the INSTALL documents on the GitHub repository, currently we don't have the resources to build and distribute them.
 
 ### How do I install the binary distribution on my system?
 
