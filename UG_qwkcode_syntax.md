@@ -3,7 +3,7 @@ Using the Properties button of [Workout Editor](https://github.com/GoldenCheetah
 ## Key:
 - `N` - repeat N times
 - `ttt` - duration N (tttm for minutes ttts for seconds)
-- `@iii` - intensity as watts
+- `@iii` - intensity as watts for .erg and % for .mrc workouts
 - `@iii-ppp` - from iii to ppp intensity
 - `rttt` - recovery for ttt
 - `@rrr` - recovery intensity
@@ -48,24 +48,4 @@ with automatic lap markers after the warm up and each interval.
 
 ### Notes
 - Minutes is the default if you leave it off.
-- To get %ftp, design the workout around 100 watts, open the text (erg) file that is generated, save it as an mrc file, and switch the header from:
-```
-[COURSE HEADER]
-FTP=###
-VERSION=2.0
-DESCRIPTION=***
-FILE NAME=filename
-MINUTES WATTS
-[END COURSE HEADER]
-```
-
-to:
-```
-[COURSE HEADER]
-VERSION = 2
-UNITS = METRIC
-DESCRIPTION = golden cheetah
-FILE NAME = filename
-MINUTES PERCENT
-[END COURSE HEADER]
-```
+- From v3.7 is possible to create relative workouts in .mrc format.
