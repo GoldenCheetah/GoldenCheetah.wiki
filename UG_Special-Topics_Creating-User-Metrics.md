@@ -137,7 +137,7 @@ From version 3.6 onwards it is possible to work with vectors- in which all the a
 
 ```
 # set initial values
-init { work <- 0; time <- 0 }
+init { work <- 0; time <- 0; }
 
 # accumulate across the activity
 sample { 
