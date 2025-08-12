@@ -494,5 +494,28 @@ This chart plots a Histogram of time at slope % with configurable bin width, it 
 }
 ```
 
+If you want to accumulate distance instead of time, it is slightly more involved but it can be accomplished in a similar way accumulating speed by slope using multisort to keep vectors in sync:
+
+```
+{
+    relevant {
+        Data contains "L" and Data contains "S";
+    }
+
+    finalise {
+        # we just fetch samples at end
+        binWidth <- 2;
+        slope <- binWidth*round(samples(SLOPE)/binWidth);
+        speed <- samples(SPEED)/3600/RECINTSECS;
+        multisort(ascend, slope, speed);
+        xx <- uniq(slope);
+        yy <- aggregate(speed, slope, sum);
+    }
+
+    x { xx; }
+    y { yy; }
+}
+```
+
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
