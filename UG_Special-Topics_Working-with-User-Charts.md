@@ -506,7 +506,7 @@ If you want to accumulate distance instead of time, it is slightly more involved
         # we just fetch samples at end
         binWidth <- 2;
         slope <- binWidth*round(samples(SLOPE)/binWidth);
-        speed <- samples(SPEED)/3600/RECINTSECS;
+        speed <- samples(SPEED)*RECINTSECS/3600;
         multisort(ascend, slope, speed);
         xx <- uniq(slope);
         yy <- aggregate(speed, slope, sum);
