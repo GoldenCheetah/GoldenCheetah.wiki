@@ -6,7 +6,7 @@
 
 `Metadata` : numerical and text fields stored with activities, they can be used for context information s.t. Notes, or to override metrics values, and they can be configured in [Fields Settings ](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields).
 
-`Metrics` : numerical features pre-computed for activities and intervals using activity data and metadata, they can be [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference) or [user defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics).
+`Metrics` : numerical features pre-computed for activities and intervals using activity data and metadata, they can be [built in](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions#metric-reference) or [user defined](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics). Metrics typically -but not always- summarize sample data and they can be manually overridden at the activity, but not the interval, level.
 
 `Measures` : are daily measurements organized in groups, there are 2 builtin groups: [Body](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings) and [Hrv](https://github.com/GoldenCheetah/GoldenCheetah/wiki/HRV) with predefined fields, in v3.6 the user can add fields and define additional measures groups s.t. Nutrition, Sleep, etc.
 
