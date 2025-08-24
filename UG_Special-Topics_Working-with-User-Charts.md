@@ -494,6 +494,26 @@ The second series is the Morton 3 parameters model using Pmax, CP and W' configu
     y { round(model); }
 }
 ```
+### Slope Histogram example chart
+
+This chart plots a Histogram of time at slope % with configurable bin width, it can be displayed as a bar chart:
+
+```
+{
+    relevant {
+        Data contains "L";
+    }
+    finalise {
+        # we just fetch samples at end
+        binWidth <- 2;
+        slope <- sort(ascend, binWidth*round(samples(SLOPE)/binWidth));
+        xx <- uniq(slope);
+        yy <- aggregate(slope, slope, count)*RECINTSECS;
+    }
+    x { xx; }
+    y { yy; }
+}
+```
 
 If you want to accumulate distance instead of time, it is slightly more involved but it can be accomplished in a similar way accumulating speed by slope using multisort to keep vectors in sync:
 
