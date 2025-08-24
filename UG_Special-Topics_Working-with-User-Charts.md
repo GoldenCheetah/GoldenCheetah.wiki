@@ -1,28 +1,24 @@
-__CONTENTS__
+Special Topics: Working with User Charts (Version 3.7)
+***
+__Contents__ 
+* [Introduction](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#introduction)
+* [Chart Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#chart-settings)
+* [Data Series Program](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#the-series-program)
+* [Example Programs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#example-programs)
 
-[Introduction](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#introduction)
-
-[Chart Settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#chart-settings)
-
-[Data Series Program](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#the-series-program)
-
-[Example Programs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#example-programs)
-
-__RELATED TOPICS__
-
-[Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
-
-[Creating User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics)
+__Related Topics__
+* [Formula Syntax and Expressions](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Formula-Syntax-and-Expressions)
+* [Creating User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics)
 
 # Introduction
 
-The user chart was introduced in version 3.6 and can be used on both analysis and trend views. Users can write small, simple formulas and programs to generate data to be plotted.
+The user chart was introduced in version 3.6 and can be used on both `analysis` and `trend views`. Users can write small, simple formulas and programs to generate data to be plotted.
 
-The user chart provides settings to control how data is visualised (bar, pie, scatter, line) and aesthetics such as size, pen styles and colors.
+The user chart provides settings to control how data is visualised (bar, pie, scatter, line) and aesthetics such as `size`, `pen styles` and `colors`.
 
 ![Work/Time User Chart](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/worktime.png)
 
-In the chart above (on trends view) the mean max power data has been used to calculate work aggregated over time. The selection rectangle on a scatter plot has been used which calculates a number of statistics, one of which is a linear regression, yielding an estimate of CP and W'.
+In the chart above (on `trends view`) the mean max power data has been used to calculate work aggregated over time. The selection rectangle on a scatter plot has been used which calculates a number of statistics, one of which is a linear regression, yielding an estimate of `CP` and `W'`.
 
 The chart colors and point size have also been configured, including axis limits and axis type (showing as continuous data, but could have used a time axis instead).
 
@@ -42,58 +38,86 @@ At first glance this probably looks like gibberish ... this page is an attempt t
 
 # Chart Settings
 
-There are three sets of settings, basic _chart_ settings such as type, _series_ settings such as the formula to prepare data and the color of the curves and lastly, _axis_ settings, such as the range or axis style.
+There are three sets of settings, basic `chart` settings such as type, `series` settings such as the formula to prepare data and the color of the curves and lastly, `axis` settings, such as the range or axis style.
+
+![Chart Settings overall](https://github.com/user-attachments/assets/c9d130af-0b62-49db-8626-2c67d21df68b)
+
+**Charts and Plotting Behavior**
+* **Singel Chart**: If different data series share the same `X units` or `Y units` name under `Series Settings` -> `Edit Data Series`, the graphs will be displayed together in a single chart.
+* **Multiple Charts**:
+    * If `X units` or `Y units` name are different there will plot multiple Charts.
+    * If the ‘Single series per plot’ checkbox is checked, all data series will be plotted in a single chart.
+    * Series Grouping : When series are internally separated into groups by the charting engine, typically related to differing X-axes or specific data configurations.
+   Note on Series Grouping (Future Feature): While the charting engine internally manages `groups` for plotting, direct user control over placing individual series into user-defined groups for more detailed control (e.g., flexible faceting) is not yet supported. This functionality is planned for future development.
 
 ## Chart Settings
-![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartsettings.png)
+![Chart Settings](https://github.com/user-attachments/assets/6e5badb6-69e8-406b-8a0a-fbfc266dda33)
 
-The title will be displayed at the top of the chart, whilst the chart type is one of ``bar``, ``pie``, ```line``` and ```scatter```.
 
-The layout direction controls whether separate charts are laid out left to right ```horizontally``` or top to bottom ```vertically```. Multiple charts are created when different x-axes are used or series are put into 'groups'.
+* `Title` - The `title` will be displayed in the chat bar.
+* `Sub-Title` -  The `Sub-Title` will display in the chart him self.
+* `Description` - Add a description of the diagram here.
+* `Type` - Defines how the chart is displayed.
+  * `Line Chart`
+  * `Scatter Chart`
+  * `Bar Chart`
+  * `Stacked Bar Chart`
+  * `Stacked Percent Bar Chart`
+  * `Pie Chart`
+* `Layout` - The layout direction controls whether separate charts are laid out left to right horizontally or top to bottom vertically.
+* `Legend` - Each chart will have a separate legend which can be placed at the top, bottom, left or right of the chart. It can also be set to 'none' which hides the legend from view.
+* `Font scaling` - Adjusts axis labels, annotations, and X/Y axis values.
+* `Background` - the color can be fixed but also can be one of the standard colors defined in preferences for a better match with the color theme, the same applies to series colors.
+* `Animate` - Animates the plot when the chart is opened.
+* `Single series per plot` - You can force each plotted onto its own plot by checking the `single series per plot` checkbox.
+* `Refresh for intervals` - forces the execution of the chart program each time the selected intervals change in Analysis sidebar, it is useful for charts showing data or markers for selected intervals, but otherwise better left disabled for performance reasons.
 
-Each chart will have a separate legend which can be placed at the top, bottom, left or right of the chart. It can also be set to 'none' which hides the legend from view. 
-
-Separate plots are created for each X-axis, so if you use the same x-axis for all data series they will be plotted together. You can force each onto its own plot by checking the 'single series per plot' checkbox.
-
-Refresh for intervals option forces the execution of the chart program each time the selected intervals change in Analysis sidebar, it is useful for charts showing data or markers for selected intervals, but otherwise better left disabled for performance reasons.
-
-Font scaling and Background allows to refine these settings for this particular chart, the color can be fixed but also can be one of the standard colors defined in preferences for a better match with the color theme, the same applies to series colors.
-
-Note that each series can also be placed in a ```group``` to control this in a more detailed way (series being grouped together with a common ```group```, this is not supported yet but will be developed to support more flexible faceting in the future.
-
-___Note:___ animate setting has been reported to provoke crashes is some setups, if you are experiencing them, please disable animation.
+:memo: **Note**: `Animate` setting has been reported to provoke crashes is some setups, if you are experiencing them, please disable `Animate`.
 
 ## Series Settings
-![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartserieslist.png)
-
 The series tab lists all the series available, they can be created, edited and removed. Additionally the sequence they appear can also be controlled by moving them up and down in the list. Series at the top of the list will be painted before series at the bottom.
 
-![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartseriessettings.png)
+![Series Settings](https://github.com/user-attachments/assets/23e7ec8b-9445-4653-b72c-b03614967cba)
+
+To open the `Edit Data Series` editor, use the `Edit` or `+` button or double-click on a series `Name`.
+
+![Edit Data Series](https://github.com/user-attachments/assets/0f949100-1cee-4c06-a1f8-c29986afa8ed)
 
 When editing a series you write a small program that fetches and formats the data to plot. This program is described below.
 
-Additionally need to specify the units for the x and y axes along with the main aesthetic options, most of which should be self explanatory and related to the chart type. The `Show Data Labels` option applies only to Line and Scatter type charts. The `Aggregate` option (Sum, Average, Peak, Low, etc.) works in pair with the Group By setting for Date type x-axes.
+* `Series Name` – Label shown in the chart legend.
+* `Y units` – Measurement units for the Y-axis values.
+* `X units` – Measurement units for the X-axis values.
+* `Aggregate` – works in pair with the `Group By` setting for `Date` type x-axes.
+* `Line Style` – Defines the appearance of the line (solid, dashed, dot, etc.).
+* `Symbol` – Marker shape for data points (circle or rectangle).
+* `Color` – Color used for the series line or symbols.
+* `Fill Curve` – Fills the area under the line with the selected color. **Only** `Line Chart`
+* `Opacity (%)` – Transparency level of linen or symbols.
+* `Size/Width` – Thickness of the line or size of symbols.
+* `Fast Graphics` – Simplified rendering for faster drawing of large datasets.
+* `Show Data Labels` – Displays numeric values next to points. **Only** for `Line` and `Scatter charts`. For `scatter charts`, the `Symbol` must be set.
 
-Note that ```fast graphics``` means opengl will be used for rendering. This is very fast and highly recommended for plotting sample by sample data. One of the drawbacks of this is the opengl functions used tend to ignore most of the aesthetic options like transparency and datalabels. 
+:memo: **Note**: That ```fast graphics``` means opengl will be used for rendering. This is very fast and highly recommended for plotting sample by sample data. One of the drawbacks of this is the opengl functions used tend to ignore most of the aesthetic options like transparency and datalabels. 
 
 ## Axis Settings
-![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxislist.png)
-
 Axes are generated from the series settings; the names you use there will be remembered and listed in the axis list. Each axis will automatically be set to continuous and max/min values will adjust to reflect the data you are plotting. You can override these and maintain them directly.
 
-![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxissettings.png)
+![Axis Settings](https://github.com/user-attachments/assets/9dc294d3-239e-40d8-b4bf-ba0d2367f997)
 
 The axis type can be ```Continuous``` for normal y data such as power, cadence etc. with an option for a ```log scale```.
 
-![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxisdate.png)
+![Continuous](https://github.com/user-attachments/assets/6a37b026-7284-4013-9196-65b63b35e2f9)
 
-The ```Date``` axis will format in dates, and is useful for the trends view, with an option to `Group By` Days, Weeks, Months or Years; which works in pair with the Aggregate option for the corresponding series.
+The ```Date``` axis will format in dates, and is useful for the trends view, with an option to `Group By` `Days`, `Weeks`, `Months` or `Years`; which works in pair with the `Aggregate` option for the corresponding series.
 
-![](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/userchartaxistime.png)
+![Date](https://github.com/user-attachments/assets/ccbfa7a7-1523-4872-a44a-e4f33edd568b)
 
-Lastly, the ```Time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45, with an optional smoothing to reduce the points in the plot.
+Lastly, the ```Time``` view will expect data to be recorded in seconds and will be displayed with a time format eg. 01:23:45, with an optional `Smoothing` to reduce the points in the plot.
 
-__NOTE__:
+![Time](https://github.com/user-attachments/assets/1f65f891-3358-4845-80b0-048ba15d274a)
+
+:memo: **Note**:
 * At this point it is not possible to customize major and minor ticks, but this may be added in the future.
 * Mixing log scale and date/time axes is not possible at present due to a qt bug.
 * A Date and Time axis only works as x-axis in v3.6
@@ -141,7 +165,7 @@ There are four functions that are expected to return data, they are called last:
 * ```z``` returns an optional set of data to augment the points when hovering over a data point.
 * ```f``` returns an optional filename (as returned by the datafilter function ```filename```)
 
-__NOTE__: 
+:memo: **Note**: 
 ```z``` is not currently used, but will be added as an enhancement as development completes.
 
 Typically, when working with activities, ```x``` and ```y``` will be ```SECS``` and a data series like ```POWER```. When working with seasons (on the trends view) ```x``` and ```y``` might be ```DATE``` and a metric like ```BikeStress```.
@@ -318,7 +342,7 @@ Here is an example, a plot of normalised residuals for a model fit against bests
 }
 ```
 
-__NOTE:__ You must make sure the curves data you are retrieving is ordered above this series in the series list to ensure it is computed before this curve.
+:memo: **Note**: You must make sure the curves data you are retrieving is ordered above this series in the series list to ensure it is computed before this curve.
 
 ### Adding annotations to the chart
 
@@ -471,29 +495,6 @@ The second series is the Morton 3 parameters model using Pmax, CP and W' configu
 }
 ```
 
-### Slope Histogram example chart
-
-This chart plots a Histogram of time at slope % with configurable bin width, it can be displayed as a bar chart:
-
-```
-{
-    relevant {
-        Data contains "L";
-    }
-
-    finalise {
-        # we just fetch samples at end
-        binWidth <- 2;
-        slope <- sort(ascend, binWidth*round(samples(SLOPE)/binWidth));
-        xx <- uniq(slope);
-        yy <- aggregate(slope, slope, count)*RECINTSECS;
-    }
-
-    x { xx; }
-    y { yy; }
-}
-```
-
 If you want to accumulate distance instead of time, it is slightly more involved but it can be accomplished in a similar way accumulating speed by slope using multisort to keep vectors in sync:
 
 ```
@@ -516,6 +517,7 @@ If you want to accumulate distance instead of time, it is slightly more involved
     y { yy; }
 }
 ```
+***
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
