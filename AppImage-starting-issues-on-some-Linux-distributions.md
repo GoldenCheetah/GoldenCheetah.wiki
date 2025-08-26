@@ -1,5 +1,7 @@
 AppImage binary format is intended to be distribution neutral and to work on a wide range of versions, for that purpose GoldenCheetah AppImages are generated on the oldest still supported Ubuntu version at the time of development and release (16.04 for v3.5, 18.04 for v3.6 and 20.04 for v3.7).
 
+If you have AppImageLauncher in your system, you may need to uninstall it or upgrade to their latest version to avoid starting errors.
+
 You need libfuse2 in your system to use v3.6 AppImages while libfuse3 can be used by v3.7 AppImages, otherwise you can self-extract to the current directory, and run from there:
 ```
 $ ./GoldenCheetah_v3.6_x64.AppImage --appimage-extract
