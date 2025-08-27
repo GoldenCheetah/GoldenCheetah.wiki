@@ -57,7 +57,7 @@ For OpenStreeMap, Tile Servers frequently change and you may need to check their
 
 ### My map shows `For Development Purpose Only`
 
-Google has changed the licensing of maps. In v3.5 you can change the maps provider to OpenStreetMap (OSM), or add your Google API key if you prefer so, in map chart properties. See [Map Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map) documentation for details.
+Google has changed the licensing of maps. From v3.5 you can change the maps provider to OpenStreetMap (OSM), or add your Google API key if you prefer so, in map chart properties. See [Map Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#map) documentation for details.
 
 ### What is the treemap plot used for?
 
@@ -120,19 +120,6 @@ This is to simplify the UX and reduce the proliferation of charts. As part of th
 ### What happened with Summary Charts in v3.6?
 
 Fixed format Summary charts were deprecated in v3.6 and replaced by fully configurable and modern looking Overview charts, for both Activities and Trends views. Included Overview charts can be customized and View > Download Chart can be used to view and download alternative designs. 
-
-### What happened with Summary Charts in v3.5?
-
-If you are running a recent version of Linux then you may find that even after a reset view the summary chart no longer displays. This
-may also happen with Python plots. It is because the built-in web browser in version 3.5 that is used to render has a problem. It
-can be resolved by setting an environment variable to disable sandboxing.
-
-```
-QTWEBENGINE_DISABLE_SANDBOX=1 ./GoldenCheetah_v3.5_amd64_Linux.AppImage
-```
-
-Obviously in the above you should use a path to the version of GoldenCheetah you are using. Or alternatively you can set the environment
-variable and export for all executables, see the documentation for your shell or desktop environment.
 
 ### How can I set format and limits for y-axis in charts?
 
