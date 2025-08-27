@@ -129,7 +129,6 @@
 * [What happened with the chart options (more...) menu in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-the-chart-options-more-menu-in-v36)
 * [What happened with Details and Editor in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-details-and-editor-in-v36)
 * [What happened with Summary Charts in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-summary-charts-in-v36)
-* [Summary Charts and Python Plots are blank in v3.5?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-summary-charts-in-v35)
 * [How can I set format and limits for y-axis in charts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#how-can-i-set-format-and-limits-for-y-axis-in-charts)
 * [What happened with Reveal Controls in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#what-happened-with-reveal-controls-in-v36)
 * [How can I forecast my training plan load in PMC/Banister Charts?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-CHARTS#how-can-i-forecast-my-training-plan-load-in-pmcbanister-charts)
