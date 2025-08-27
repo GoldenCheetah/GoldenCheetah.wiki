@@ -139,14 +139,6 @@ v3.5 includes instant virtual speed estimated from power, slope and weight court
 
 v3.6 adds fully parameterized, energy based, virtual bicycle simulation in slope and erg mode. This feature is enabled by default for new users and it can be enabled/disabled in `Options > Training > Preferences > Simulate Speed from Power` to have a more realistic speed and distance virtual ride experience. Parameters for the simulation model are found at `Options > Training > Virtual Bicycle specifications`.
 
-### Why .erg2 workouts downloaded from ErgDB terminate immediately in v3.5?
-
-This is a bug present in v3.5, it is fixed in v3.6 builds.
-
-There are a couple of workarounds:
-1) Save As the downloaded workout as .erg format
-2) Download the .erg files from [www.ErgDB.org](www.ErgDB.org) website, there is a Web Chart available on CloudDB which allows to do this from GoldenCheetah and import automatically the downloaded workout.
-
 ### How is real-time W’bal is computed in Train mode?
 
 Real-time W'bal while training is computed using an optimization of the integral method (See [W’bal optimisation by a mathematician](http://markliversedge.blogspot.com/2014/10/wbal-optimisation-by-mathematician.html)) which depends on W'bal Tau in Athlete > Model preferences and it is independent of differential/integral setting used for offline W'bal computation.
