@@ -14,7 +14,7 @@ Allows to go forward to the next view in the navigation stack.
 
 ## Perspective Selector
 
-Allows to select the active perspective for the current view, create new perspectives, and manage existing ones. To change the active perspective for the current View you can select an existing one from the drop down list s.t General, Run, Swim or Map in this example:
+Allows the selection of the active perspective for the current view, create new perspectives, and manage existing ones. To change the active perspective for the current View you can select an existing one from the drop down list s.t General, Run, Swim or Map in this example:
 
 ![ToolBar_PerspectiveSelector](https://github.com/user-attachments/assets/f66e9774-90e1-4900-b8df-281400ab25d2)
 
@@ -28,7 +28,9 @@ When creating a new Perspective, or editing an existing one, on Activities view 
 
 ![ToolBar_PerspectiveAddActivities](https://github.com/user-attachments/assets/17bdf162-8fb6-4f70-a2b0-2e40f4854729)
 
-The switch filter allows the automatic change to that perspective when the newly selected activity fulfills the filter conditions. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` for rides with power data. After an activity is selected you can change the current perspective using the selector. The switch filter function is exactly that, it doesn't exclude activities or data not matching the filter, that can be accomplished at the chart lever if necessary. 
+The switch filter allows the automatic change to a perspective when the newly selected activity fulfills the filter conditions. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` for rides with power data. After an activity is automatically selected you can still change the current perspective using the selector. The switch filter function is exactly that, it doesn't exclude activities or data not matching the filter, that can be accomplished at the chart level if necessary. 
+* The filter switch expressions are evaluated starting from the first entry in the perspective list, therefore when an activity matches more than one perspective, the perspective highest in the list is selected.
+* When a selected activity fails to match any perspective's filter conditions, the first defined perspective is selected (General in example above), therefore it is worth retaining a default "general" perspective at the top of the list. 
 
 ## Add New Perspective on Trends
 
@@ -36,7 +38,7 @@ When creating a new Perspective, or editing an existing one, on Activities view 
 
 ![ToolBar_PerspectiveAddTrends](https://github.com/user-attachments/assets/3afd0095-dc78-4122-9680-1678ecddfd50)
 
-The activities filter allows the automatic filtering of activities in the selected date range when the perspective is active. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` to select only rides with power data.
+The activities filter allows the filtering of activities in the selected date range when the perspective is active. This is useful to have separate perspectives for different sports and/or data availability, for example `isRide && Data contains "P"` to select only rides with power data. Automatic switching is not available in the trends view.
 
 ## Add New Perspective on Train
 
