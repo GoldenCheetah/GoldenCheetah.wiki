@@ -58,8 +58,8 @@ GoldenCheetah supports sensors with Bluetooth Low Energy (BTLE) protocol.
 
 :memo: **Note**:  
 **In v3.5** there is no support to control smart trainers via BTLE.  
-**In v3.6** we currently have full capabilities control for the Wahoo Kickr (Core), load and gradient control using ANT+ over BTLE for TACX trainers including the Flow Smart, and Kurt Kinetic Smart Control.  
-**In v3.7** is are explicit pairing of BTLE sensors.
+**In v3.6** full capabilities control for the Wahoo Kickr (Core), load and gradient control using ANT+ over BTLE for TACX trainers including the Flow Smart, and Kurt Kinetic Smart Control.  
+**In v3.7** explicit pairing of BTLE sensors and FTMS support.
 
 **Supported sensor types:**
 * Power
@@ -71,7 +71,7 @@ GoldenCheetah supports sensors with Bluetooth Low Energy (BTLE) protocol.
 * Tacx Neo
 * Tacx Trainers (using ANT+ over BLE)
 * Kurt Kinetic Inride
-* Smart Trainer
+* Smart Trainer via FTMS
 
 **Connecting Sensors:**  
 Ensure your sensors are active before initiating the connection process. This is typically done by clicking the connect button in the [Train Bottom Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General), unless you have enabled auto-connect in the preferences. Detection status will be displayed in the Train bottom bar notifications panel, and data from connected sensors will begin to appear automatically.
