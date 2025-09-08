@@ -2079,6 +2079,14 @@ Returns the metadata value for the current ride or date range.
 workoutcode <- metadata("Workout Code");
 ```
 
+### completervalues(symbol) - since v3.7
+
+Returns a list of the autocompleter values for a metadata field. For example, in the filter window, the following will display all activities whose Sport field value is not one of the predefined Sport field autocompleter defaults.
+
+```
+!(completervalues("Sport") contains Sport)
+```
+
 ### metrics(symbol|date|time [,start [,stop]]) - since v3.6
 ### metricstrings(symbol|date|time [,start [,stop]]) - since v3.6
 ### aggmetrics(symbol|date|time [,start [,stop]]) - since v3.6
