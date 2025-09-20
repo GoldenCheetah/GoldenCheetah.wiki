@@ -43,7 +43,7 @@ There are three sets of settings, basic `chart` settings such as type, `series` 
 ![Chart Settings overall](https://github.com/user-attachments/assets/c9d130af-0b62-49db-8626-2c67d21df68b)
 
 **Charts and Plotting Behavior**
-* **Singel Chart**: If different data series share the same `X units` or `Y units` name under `Series Settings` -> `Edit Data Series`, the graphs will be displayed together in a single chart.
+* **Single Chart**: If different data series share the same `X units` or `Y units` name under `Series Settings` -> `Edit Data Series`, the graphs will be displayed together in a single chart.
 * **Multiple Charts**:
     * If `X units` or `Y units` name are different there will plot multiple Charts.
     * If the ‘Single series per plot’ checkbox is checked, all data series will be plotted in a single chart.
