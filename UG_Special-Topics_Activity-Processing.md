@@ -133,17 +133,11 @@ For more information see [Heart Rate Variability (HRV)](https://github.com/Golde
 ## Edit tool: Fix Elevation errors
 
 Fix or add elevation data. If elevation data is present it will be removed and overwritten.
-Elevation data is obtained from MapQuest OpenElevation API: http://open.mapquestapi.com/elevation/
+Elevation data is provided by Open-Elevation.com public API, consider a donation if you find it useful.
 
 INTERNET CONNECTION REQUIRED.
 
-**New in v3.6** it takes 1 parameter:
-
-* `MapQuest API Key` is optional, you can set a personal key to have your own transaction limits, you can get a free one from https::/developer/mapquest.com/
-
-📝 **Note1**: The Web Site does not provide exact information which elevation source data is used. Some texts refer to SRTM data - so it`s quite probably that this data is used. Accuracy of the service is not documented.
-
-📝 **Note2**: The Web Service has limited free calls and this is the cause when you receive the error message `Fix Elevation Data Not Possible - Monthly Free Plan Limit Exceeded`. In v3.6 you can set your personal API Key to get your own quota. The alternative is to upload/download to/from an external website s.t. Strava or https://www.gpsvisualizer.com/elevation to fix altitude.
+📝 **Note**: The Web Service may be rate limited or have shortages, it is likely not a good idea to enable this DP to run automatically on import.
 
 ## Edit tool: Fix Freewheeling Power/Cadence
 
