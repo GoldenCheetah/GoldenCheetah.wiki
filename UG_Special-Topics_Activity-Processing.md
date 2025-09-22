@@ -158,7 +158,7 @@ Many devices, especially wireless devices, will drop connections to the bike com
 This function performs this task, taking two parameters:
 
 * `Tolerance` - this defines the minimum size of a recording gap (in seconds) that will be processed. Any gap shorter than this will not be affected.
-* `Stop` - this defines the maximum size of gap (in seconds) that will have a smoothing algorithm applied. Where a gap is shorter than this value it will be filled with values interpolated from the values recorded before and after the gap. If it is longer than this value, it will be filled with zero values.
+* `Stop` - this defines the maximum size of gap (in seconds) that will have a smoothing algorithm applied. Where a gap is shorter than this value it will be filled with values interpolated from the values recorded before and after the gap, provided the position changes when there are GPS data. If it is longer than this value, or the position is stationary, it will be filled with zero values.
 
 ## Edit tool: Fix HR Spikes
 
