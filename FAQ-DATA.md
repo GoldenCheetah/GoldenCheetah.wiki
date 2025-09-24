@@ -143,7 +143,7 @@ Training Peaks PWX or Garmin TCX format.
 
 ### Can I use GC to convert data from one format to another on the command line?
 
-No. It is something we may add in v3.2
+No. It is something we may add in the future.
 
 
 
