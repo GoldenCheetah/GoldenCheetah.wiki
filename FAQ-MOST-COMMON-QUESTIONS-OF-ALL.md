@@ -182,10 +182,8 @@ ___New to v3.6:___ when `Start with last opened Athlete` configuration option is
 
 ### How can I track subjective data even on rest days?
 
-GoldenCheetah has configurable daily measures which can be used for this purpose, for example if you want to track a daily Mood score plus a descriptive text you can add a mesures group s.t.:
-
+From v3.6 GoldenCheetah has configurable daily measures which can be used for this purpose, for example if you want to track a daily Mood score plus a descriptive text you can add a mesures group s.t.:
 <img alt="Image" src="https://github.com/user-attachments/assets/af93d6ac-ae7b-4849-8155-ea5913cc763e" />
 
-Then, after restart, you can track your daily subjective data -even for rest days- in the new Calendar chart:
-
+Then, after restart, you can track your daily subjective data -even for rest days- in the daily view of the new Calendar chart available from v3.7-sp1:
 <img alt="Image" src="https://github.com/user-attachments/assets/187f7b58-912b-46cb-a33b-86d62d67317a" />
