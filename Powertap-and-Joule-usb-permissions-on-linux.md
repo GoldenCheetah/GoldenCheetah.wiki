@@ -15,3 +15,11 @@ If you have a Joule GPS/GPS+ device add the following line:
 `SYSFS{idVendor}=="0403", SYSFS{idProduct}=="6015", MODE="666", GROUP="plugdev"`
 
 (Thanks to Wink Saville for this information)
+
+On a related note, if you're using the USB cradle (as opposed to the older, serial one), the FTDI driver sometimes
+conflicts with the braille terminal in the default Ubuntu installation. Try unplugging the PT cradle
+from the computer and uninstalling brltty: 
+```
+$ sudo apt-get remove brltty
+```
+Then plug the device back in and it should work.
