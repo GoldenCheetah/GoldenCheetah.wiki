@@ -135,7 +135,7 @@ Rotational Inertia Field: Trainer inertia will be modelled if you provide a valu
 
 ### How can I have virtual or simulated speed and distance?
 
-v3.5 includes instant virtual speed estimated from power, slope and weight courtesy of Tom Compton ([analyticcycling.com](analyticcycling.com)), this data field can be used in a similar way to measured speed in real time dials and charts. This value is the speed at which power and resistance are equal, and is the upper bound on speed in current state, without regard to acceleration.
+v3.5 includes instant virtual speed estimated from power, slope and weight courtesy of Tom Compton ([analyticcycling.com](https://analyticcycling.blogspot.com/)), this data field can be used in a similar way to measured speed in real time dials and charts. This value is the speed at which power and resistance are equal, and is the upper bound on speed in current state, without regard to acceleration.
 
 v3.6 adds fully parameterized, energy based, virtual bicycle simulation in slope and erg mode. This feature is enabled by default for new users and it can be enabled/disabled in `Options > Training > Preferences > Simulate Speed from Power` to have a more realistic speed and distance virtual ride experience. Parameters for the simulation model are found at `Options > Training > Virtual Bicycle specifications`.
 
