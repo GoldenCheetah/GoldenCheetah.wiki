@@ -162,16 +162,6 @@ They are processed in the order they are defined with the first match being retu
 care when using values such as `TT` and `race` since these can also be part of an English
 word (e.g. ATTEMPT contains `TT` and graceful contains `race`.
 
-### GoldenCheetah doesn't find my PowerTap/Joule/SRM on Ubuntu Linux.
-
-If you're using the USB cradle (as opposed to the older, serial one), the FTDI driver sometimes
-conflicts with the braille terminal in the default Ubuntu installation. Try unplugging the PT cradle
-from the computer and uninstalling brltty: 
-```
-$ sudo apt-get remove brltty
-```
-Then plug the device back in and it should work.
-
 ### Why the texts are in mixed languages and how it can be fixed?
 
 GoldenCheetah translations are largely contributed by users and some of them can be incomplete, Portuguese and Japanese are the least updated as of this writing, if you want to contribute to update please see the [Guidelines for translators](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Guidelines-for-translators)
@@ -189,3 +179,13 @@ Depending on what level of customization you want to preserve there are several 
 Default GoldenCheetah behavior at startup is to open the last opened athlete, if you have created multiple athletes and want to open a specific one at startup you can use the athlete's name as a command line parameter, if you want the Choose an Athlete dialog to open at startup to select an existing athlete, delete or create a new one, just add -- as a command line parameter. If you don't know what a "command line" parameter is and how to use it, please search the documentation for your operating system.
 
 ___New to v3.6:___ when `Start with last opened Athlete` configuration option is cleared the Choose an Athlete dialog will be prompted at startup.
+
+### How can I track subjective data even on rest days?
+
+GoldenCheetah has configurable daily measures which can be used for this purpose, for example if you want to track a daily Mood score plus a descriptive text you can add a mesures group s.t.:
+
+<img width="2025" height="1471" alt="Image" src="https://github.com/user-attachments/assets/af93d6ac-ae7b-4849-8155-ea5913cc763e" />
+
+Then, after restart, you can track your daily subjective data -even for rest days- in the new Calendar chart:
+
+<img width="1495" height="1761" alt="Image" src="https://github.com/user-attachments/assets/187f7b58-912b-46cb-a33b-86d62d67317a" />
