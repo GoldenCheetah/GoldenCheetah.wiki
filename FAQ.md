@@ -208,7 +208,7 @@ For the most part GoldenCheetah will just work. The majority of users will not e
 ## Networking and Devices
 * [Network connectivity issues on Windows 10 for eg. Strava, Todays Plan](Windows-10-Connectivity-Issues)
 * [ANT and BTLE Troubleshooting](https://github.com/GoldenCheetah/GoldenCheetah/wiki/ANT--and-BTLE-Troubleshooting)
-* [Powertap and Joule usb permissions on linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Powertap-and-Joule-usb-permissions-on-linux)
+* [Powertap and Joule usb issues on Linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Powertap-and-Joule-usb-issues-on-Linux)
 * [[SSL problems in some Linux distributions]]
 
 ## Files
