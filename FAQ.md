@@ -35,9 +35,9 @@
 * [Where is the preferences / options panel?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Where-is-the-preferences--options-panel)
 * [Where are Athlete settings in v3.6?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#where-are-athlete-settings-in-v36)
 * [How do I change the colour of the rides on the calendar/list?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#How-do-I-change-the-colour-of-the-rides-on-the-calendarlist)
-* [GoldenCheetah doesn't find my PowerTap/Joule/SRM on Ubuntu Linux.](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#goldencheetah-doesnt-find-my-powertapjoulesrm-on-ubuntu-linux)
 * [Why the texts are in mixed languages and how it can be fixed?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#why-the-texts-are-in-mixed-languages-and-how-it-can-be-fixed)
 * [How can I open a predefined athlete or be prompted to select one at startup?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-can-i-open-a-predefined-athlete-or-be-prompted-to-select-one-at-startup)
+* [How can I track subjective data even on rest days?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-can-i-track-subjective-data-even-on-rest-days)
 
 ## GENERAL
 
