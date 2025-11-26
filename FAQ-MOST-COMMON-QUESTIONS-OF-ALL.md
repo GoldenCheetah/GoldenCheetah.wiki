@@ -184,8 +184,8 @@ ___New to v3.6:___ when `Start with last opened Athlete` configuration option is
 
 GoldenCheetah has configurable daily measures which can be used for this purpose, for example if you want to track a daily Mood score plus a descriptive text you can add a mesures group s.t.:
 
-<img width="2025" height="1471" alt="Image" src="https://github.com/user-attachments/assets/af93d6ac-ae7b-4849-8155-ea5913cc763e" />
+<img alt="Image" src="https://github.com/user-attachments/assets/af93d6ac-ae7b-4849-8155-ea5913cc763e" />
 
 Then, after restart, you can track your daily subjective data -even for rest days- in the new Calendar chart:
 
-<img width="1495" height="1761" alt="Image" src="https://github.com/user-attachments/assets/187f7b58-912b-46cb-a33b-86d62d67317a" />
+<img alt="Image" src="https://github.com/user-attachments/assets/187f7b58-912b-46cb-a33b-86d62d67317a" />
