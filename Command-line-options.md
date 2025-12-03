@@ -65,3 +65,8 @@ usage: GoldenCheetah [[directory] athlete]
 Specify the folder and/or athlete to open on startup
 If no parameters are passed it will reopen the last athlete.
 ```
+
+### Debug Categories
+
+Currently supported debug categories are: `gc.usb`, `gc.estimator`, `gc.routes` and `gc.sporttracks`, others can be added in the future.
+For example, to debug segment matching, you can use `--debug-rules "gc.routes.debug=true"` as a command line parameter, to interpret the logged messages you need to refer to the corresponding source code file.
