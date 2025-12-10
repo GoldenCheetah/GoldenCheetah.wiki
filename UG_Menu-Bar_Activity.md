@@ -16,7 +16,7 @@ Function related to activities:
 
 ___Export Formats:___
 1. `Export all data (*.csv)` format includes the following columns: `secs,cad,hr,km,kph,nm,watts,alt,lon,lat,headwind,slope,temp,interval,lrbalance,lte,rte,lps,rps,smo2,thb,o2hb,hhb`
-1. `Export W' balance (*.csv)` format includes the following colums: `secs,watts,w'bal`, watts are smoothed using a 25s EWMA filter.
+1. `Export W' balance (*.csv)` format includes the following columns (watts are smoothed using a 25s EWMA filter) : `secs,watts,w'bal`
 1. All other formats correspond to supported import formats and they provide different subsets of available data. Full data, including XData and intervals, are included in `GoldenCheetah JSON (*.json)` format only.
 
 ***
