@@ -8,6 +8,11 @@ $ ./GoldenCheetah_v3.6_x64.AppImage --appimage-extract
 $ squashfs-root/AppRun
 ```
 
+Another way of launching appimages without fuse installed is declaring APPIMAGE_EXTRACT_AND_RUN environment variable. This avoids appimage to be mounted through _fuse_ but extracted to a temporary directory that will be removed afterwards:
+```
+$ APPIMAGE_EXTRACT_AND_RUN=1 ./GoldenCheetah_v3.6_x64.AppImage
+```
+
 Additionally you can experiment library issues on the newest versions, especially in rolling-release distributions like Arch and its derivatives. These are currently known issues and their fixes:
 
 ### Error 1
