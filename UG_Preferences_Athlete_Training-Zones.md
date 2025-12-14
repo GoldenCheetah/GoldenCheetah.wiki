@@ -61,7 +61,7 @@ For `Power` the `Default` tab lists the common Power Zones Z1 to Z7 with
 * `Long` - descriptive text
 * `Percent of CP` - percentage value.
 
-This default is used as basis for any new zones you create on the `Critical Power` tab. That means, if you want to have your zones created differently for all your zone entries in future, the `Default` settings are the place to do these changes first and once.
+This default is used as basis for any new zones you create on the `Critical Power` tab and to configure zones in charts. That means, if you want to have your zones created differently for all your zone entries in future and be reflected on charts, the `Default` settings are the place to do these changes first and once.
 
 At the lower/right corner of the screen, you also find the `+/-` or `Add/Delete` buttons. With those you can add new zones to your default, or you can remove zones. (Please observe: Maximum number of zones supported is 10). And you can also change both the `Short` and `Long` texts for a zone. This is done by moving the mouse cursor over the text to be changed and `click` on the text. In case the line of the text you want to change was not active, the first click makes the line active, and a second click opens the text field for input.
 
