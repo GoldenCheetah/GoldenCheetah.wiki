@@ -14,20 +14,20 @@ Next, you need to create a new application (click the button **Create an applica
 | Field | Value | Comment |
 | ----- | ----- | ----- |
 | Target Environment | Development | |
-| Application Name | GoldenCheetah | Choose anything you think makes sense |
-| Application Description | GoldenCheetah Withings Sync. | Choose anything you think makes sense |
-| Registered URLs | https://www.goldencheetah.org | |
-| Logo |  | Add a logo, if you want to it |
+| Application Name | `GoldenCheetah` | Choose anything you think makes sense |
+| Application Description | `GoldenCheetah Withings Sync.` | Choose anything you think makes sense |
+| Registered URLs | `https://www.goldencheetah.org` | |
+| Logo | ... | Add a logo, if you want to it |
 
 Once you confirm the form, an info block *Your Application Information* appears, from which you have to copy the two secrets to access the Withings API from GoldenCheetah.
 
-Copy the two secrets with the *copy* buttons and insert them into the file gcconfig.pri, which is located in the src directory of the repository. Append following lines to the file:
+Copy the two secrets with the *copy* buttons and insert them into the file `gcconfig.pri`, which is located in the `src` directory of the repository. Append following lines to the file (note that `NOKIA` is *not* a typo):
 
-`DEFINES += GC_NOKIA_CLIENT_ID=\\\"`ClientID`\\\"`
+`DEFINES += GC_NOKIA_CLIENT_ID=\\\"ClientID\\\"`
 
-`DEFINES += GC_NOKIA_CLIENT_SECRET=\\\"`Secret`\\\"`
+`DEFINES += GC_NOKIA_CLIENT_SECRET=\\\"Secret\\\"`
 
-Substitute *ClientID* and *Secret* with values copied. You can copy the *ClientID* later from the Withings Developer Dashboard, but the *Secret* will no longer be available for copying. It needs to be renewed.
+Substitute *ClientID* and *Secret* with the values copied from the info block. Note: You can copy the *ClientID* later from the Withings Developer Dashboard, but the *Secret* will no longer be available for copying. It needs to be renewed.
 
 Rebuild GoldenCheetah and launch *Add Cloud Account* from the *Share* menu. Choose *Measures* as *Service Type* and *Withings* as *Account Type*. Hit the *Authorise* button and log in to your Withings account. You should see success message and the previous dialog (with the authorize button) should show a *Token*. On the next page, you should see a *Token*, a *Refresh Token* and two options for syncing (which are both set to false and cannot be changed). Conclude the process by hitting *Finish*.
 
