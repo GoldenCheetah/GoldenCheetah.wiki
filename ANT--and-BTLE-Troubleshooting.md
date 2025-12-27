@@ -13,16 +13,15 @@ To change the way permissions are granted you need to configure udev with a rule
 
 On UBUNTU and other Debian based distros this is achieved by writing a rules file and placing it in /etc/udev/rules.d.
 
-Create a file containing the text below called 52-garmin-usb.rules and copy it into /etc/udev/rules.d for the
+Create a file containing the text below called [51-garmin-usb.rules](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/src/Resources/linux/51-garmin-usb.rules) and copy it into /etc/udev/rules.d for the
 Garmin stick/Tacx Antenna to be accessable from GoldenCheetah when run as a normal (not root) user.
-
 ```
 # Garmin ANT+ - USB1
-ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1004", MODE="0666"
+ACTION!="remove", SUBSYSTEMS=="usb", ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1004", MODE="0660", TAG+="uaccess"
 # Garmin ANT+ - USB2
-ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1008", MODE="0666"
+ACTION!="remove", SUBSYSTEMS=="usb", ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1008", MODE="0660", TAG+="uaccess"
 # hLine USB2 ANT2
-ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1009", MODE="0666"
+ACTION!="remove", SUBSYSTEMS=="usb", ATTRS{idVendor}=="0fcf", ATTRS{idProduct}=="1009", MODE="0660", TAG+="uaccess"
 ```
 For the Tacx USB Ant+ Antenna the file name and it's content can be as described above, there's no need rename Garmin into Tacx, add anything to the file, or remove the Garmin specific wording for the Tacx Antenna to work.
 
