@@ -211,4 +211,4 @@ Zones configuration is stored as .zones text files under athlete's config folder
 
 ### Where are Measures stored?
 
-Measures configuration is stored in measures.ini file parallel to athletes folders, for each athlete and measures group there is a .json file storing data under athlete's config folder, s.t. bodymeasures.json, hrvmeasures.json [Incompatible changes in Google OAuth](https://github.com/GoldenCheetah/GoldenCheetah/issues/4259)
+Measures configuration is stored in measures.ini file parallel to athletes folders, for each athlete and measures group there is a .json file storing data under athlete's config folder, s.t. bodymeasures.json, hrvmeasures.json
