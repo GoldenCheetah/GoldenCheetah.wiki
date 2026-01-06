@@ -69,6 +69,8 @@ There are a couple of hardware devices in this category s.t. the "O-Synce ANT+ r
 
 There is an Android App useful for phones with ANT+ support: https://github.com/dresco/ANTRemote
 
+There is another github project ([GarminRemote](https://github.com/peret2000/GarminRemote)) for Garmin watches with the ability to send ANT+ data (API level 1.2.0 or later), although the code uses type annotations added in 3.2.0 (but probably will work with slight modifications). This project implements a Connect IQ data field for activities displays that uses the standard remote control, compatible with GoldenCheetah. It has implemented the start/pause/resume actions with the Start/Stop button, and Lap with the Lap button. In the repository you have detailed instructions to build and install that field in the watch.
+
 A more general alternative is to use a remote control application in your phone, a user has reported good results with the free version of [Unified Remote](https://www.unifiedremote.com/), for example.
 
 ### Which workout formats are supported to control smart trainers?
