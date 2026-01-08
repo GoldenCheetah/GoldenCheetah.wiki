@@ -1,7 +1,7 @@
 Chart Types: Activities view (Version 3.7)
 ***
 
-The `Activities` view offers `Chart Types` which work on a single activity. The activity in focus can be selected in various ways, e.g. through the `Side Bar -> Activities` pane, but also by selecting a activity on the `Navigator` or `Calendar` on the `Trends` or `Diary` views.
+The `Activities` view offers `Chart Types` which work on a single activity. The activity in focus can be selected in various ways, e.g. through the `Side Bar -> Activities` pane, but also by selecting a activity on the `Navigator` or `Calendar` chart within the `Trends` and `Plan` views.
 
 * [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#Overview)
    * [User chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#overview-user-chart)
