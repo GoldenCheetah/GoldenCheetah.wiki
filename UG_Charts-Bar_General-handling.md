@@ -4,15 +4,15 @@ Charts Bar: General handling (Version 3.7)
 
 The `Charts Bar` is a quick access to the different data charts, metrics charts, CP charts, maps and other charts of GoldenCheetah. With the initial installation of GoldenCheetah the `Charts Bar` is pre-configured with a number of different charts.
 
-:memo: **Note 1**:For each different view of GoldenCheetah (Trends/Diary/Activities/Train) the `Charts Bar` is different and also any change in configuration of the `Charts Bar` only takes effect for the respective view. 
+:memo: **Note 1**:For each different view of GoldenCheetah (Trends/Plan/Activities/Train) the `Charts Bar` is different and also any change in configuration of the `Charts Bar` only takes effect for the respective view. 
 
-:memo: **Note 2**:GoldenCheetah comes with a set of pre-defined Charts for the different views. At the first time you add/change/delete a chart the default charts are copied and are now your personal/athlete specific set of charts. Any further change is done on your personal version. If you want to go back to the default settings - you can do this via `Reset Layout` for each view (Trends/Diary/Activities/Train) separately.
+:memo: **Note 2**:GoldenCheetah comes with a set of pre-defined Charts for the different views. At the first time you add/change/delete a chart the default charts are copied and are now your personal/athlete specific set of charts. Any further change is done on your personal version. If you want to go back to the default settings - you can do this via `Reset Layout` for each view (Trends/Plan/Activities/Train) separately.
 
 ## Add Chart
 
 Adding a new chart to the `Charts Bar` of a view can be done in 2 ways:
 
-* Mouse-click the `+` icon on the right hand side of each `Charts Bar`. This will open an `New Chart` dialog, which presents the available chart types based on the currently active Scope Bar view (Trends, Diary, Activities, Train). \
+* Mouse-click the `+` icon on the right hand side of each `Charts Bar`. This will open an `New Chart` dialog, which presents the available chart types based on the currently active Scope Bar view (Trends, Plan, Activities, Train). \
  ![Charts_Bar](https://github.com/user-attachments/assets/8023f2cb-f261-44d3-ba4d-288474b9b97d)
 
 * `Menu Bar->View->Add Chart` brings up exactly the same list like the variant before.
