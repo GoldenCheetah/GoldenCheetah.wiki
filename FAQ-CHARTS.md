@@ -1,5 +1,9 @@
 ## CHARTS
 
+### How can I plot XData?
+
+In increasing order of complexity, you can plot XData series as [User Data on Activity Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities#user-data-curves), on [User Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts#example-using-xdata), [R Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-R) and [Python Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python).
+
 ### How can update the charts library on Trends Sidebar?
 
 New GoldenCheetah versions include new and updated charts for the chart library, you can update them using `Reset to Default` in the Charts Library Trends Sidebar hamburger menu. If you have added your own charts to the library you can preserve them using export before reset and import afterwards.
