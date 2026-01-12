@@ -12,6 +12,59 @@ Each pane can be shown/hidden independently using the 5 little icons at the bott
 * [VideoSync](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view#videosync)
 
 ***
+
+## Devices
+
+In the Devices pane, you can select the device to use, typically a smart trainer, for the training session. The menu, at the right of the `Devices` title, allows to add a device (refer [UG_Preferences_Training](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)), or to remove the currently selected device from the list.
+
+![btDevice1](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/f397a783-e06f-4827-8c8f-d29b680a4d5c)
+
+## Workouts
+The Workouts pane displays your imported workout files, allowing you to select the specific workout you want to use for your training session. A workout specifies the intensity (power or gradient) as a function of either time or distance. 
+
+![SideBar Workouts](https://github.com/user-attachments/assets/cdc04793-0073-4b74-b01a-5a0f548e0892)
+
+**Types of Workouts:**
+
+* **Time-Based Workouts:** Commonly used for structured training intervals. For example, a workout might specify "10 minutes at 300W, followed by 5 minutes at 200W."
+* **Distance-Based Workouts:** Often used to simulate outdoor rides. For instance, a workout could include "10km of flat road, then a 5km climb at a 6% gradient, and a 6km descent at a -5% gradient."
+
+**Manual Modes:**
+* `Manual Erg Mode`: This special option isn't linked to a file. Instead, it allows you to manually set your target power in real-time using the [Intensity Adjustments and Workout Control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General) pane.
+* `Manual Slope Mode`: Similar to `Manual Erg Mode`, this option lets you manually set your target intensity as a slope percentage.
+
+**Erg Mode and Smart Trainer Control:**
+When using Erg mode, GoldenCheetah can directly control your smart trainer if it supports the ergometer (FE-C) protocol. If you prefer to control the resistance yourself, you can set up your smart trainer as a regular ANT+ power meter (instead of FE-C) and use a separate app or bike computer to adjust resistance.
+
+**Slope Mode and Altitude:**
+In slope mode, when a workout file is used, the altitude may be provided in the file (e.g. in GPS files, with the .gpx extension). Otherwise, the `relative altitude` is computed from the accumulated elevation due to the slope. The altitude affects the air density, and this may be taken into account for computing the training device resistance. If you skip (forward or backward) a section of the workout, the altitude is updated to reflect the new location. If you subsequently use this activity data to compute the elevation gain, from the altitude changes, this will include the jumps due to the skips, which should not count as elevation gain workout. In `Manual Slope Mode`, skipping does not update the altitude.
+
+**Managing Your Workouts:**
+
+The `☰` button located to the right of the `Workouts` pane provides several options for managing your workout files:
+* `Import Workout from File`: Manually select and add a specific workout file to the list.
+* `Get Workouts from TrainerDay`: Download workouts from TrainerDay.
+  * `Query workouts`: You can search for workouts according to specific criteria. Available filters are `duration`, `dominantzone` and `name`. The syntax is equal to [workouts-filtering](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#workouts-filtering-from-v37-on). \
+  Example 1: `FTP Builder, dominantzone z2, duration 1:00..2:30` \
+  Example 2: `FTP Builder, dominantzone anaerobic, duration 1:00..2:30` 
+    * Syntax:
+      * name: string
+      * duration: HH:MM
+      * dominantzone: Z + Zone area e.g. Z4 or `tempo`, `threshold`, `endurance`, `test`, `vo2max`, `anaerobic`, `recovery`.
+
+  * `Classic download`: You can browse a list of workouts here. To choose a workout, check the checkbox on the left side. Then, click `Download` to display the selected workout in the Workout pane.
+* `Get Workouts from Strava Routs`: Download workouts from Strava
+* `Create Workout via Wizard`: Open a wizard interface to create a new workout from scratch.
+* `Scan Disk`: Search your computer for workout files and add them to the list.
+* `Delete selected Workout`: This is not shown in the `Manual Slope Mode` and `Manual Erg Mode`.
+
+**Handling Missing or Renamed Files:** If a workout file is removed or renamed on your computer, an error message will appear when you select the corresponding entry in the Workouts list. You will then be prompted to either remove the entry from the list or ignore the error.
+
+**Supported Workout File Types:** GoldenCheetah supports the following workout file extensions: `.erg`, `.mrc`, `.crs`, `.pgmf`, `.zwo`, `.gpx`, and. \
+**New in v3.6**: `.TTS` and `.JSON` support.
+
+**New in v3.6**: Automatic `Media` and `VideoSync`: When you select a workout in the `Workouts` list, GoldenCheetah automatically searches your `Media` and `VideoSync` lists for files with matching names. If found, these files are automatically selected for your convenience. You can still change these selections as needed, as described in [Media](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#media) and [VideoSync](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#videosync).
+
 ## Workouts filtering
 
 **New in v3.7**
@@ -110,59 +163,6 @@ To access the management tools, click the `☰` button located in the `search ba
 
 * `Add Filter...`: This button adds the current content of the search bar as a new filter to the `Manage Filters...` list.
 ***
-
-## Devices
-
-In the Devices pane, you can select the device to use, typically a smart trainer, for the training session. The menu, at the right of the `Devices` title, allows to add a device (refer [UG_Preferences_Training](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)), or to remove the currently selected device from the list.
-
-![btDevice1](https://github.com/GoldenCheetah/GoldenCheetah/assets/117334/f397a783-e06f-4827-8c8f-d29b680a4d5c)
-
-## Workouts
-The Workouts pane displays your imported workout files, allowing you to select the specific workout you want to use for your training session. A workout specifies the intensity (power or gradient) as a function of either time or distance. 
-
-![SideBar Workouts](https://github.com/user-attachments/assets/cdc04793-0073-4b74-b01a-5a0f548e0892)
-
-**Types of Workouts:**
-
-* **Time-Based Workouts:** Commonly used for structured training intervals. For example, a workout might specify "10 minutes at 300W, followed by 5 minutes at 200W."
-* **Distance-Based Workouts:** Often used to simulate outdoor rides. For instance, a workout could include "10km of flat road, then a 5km climb at a 6% gradient, and a 6km descent at a -5% gradient."
-
-**Manual Modes:**
-* `Manual Erg Mode`: This special option isn't linked to a file. Instead, it allows you to manually set your target power in real-time using the [Intensity Adjustments and Workout Control](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Workout-Control_General) pane.
-* `Manual Slope Mode`: Similar to `Manual Erg Mode`, this option lets you manually set your target intensity as a slope percentage.
-
-**Erg Mode and Smart Trainer Control:**
-When using Erg mode, GoldenCheetah can directly control your smart trainer if it supports the ergometer (FE-C) protocol. If you prefer to control the resistance yourself, you can set up your smart trainer as a regular ANT+ power meter (instead of FE-C) and use a separate app or bike computer to adjust resistance.
-
-**Slope Mode and Altitude:**
-In slope mode, when a workout file is used, the altitude may be provided in the file (e.g. in GPS files, with the .gpx extension). Otherwise, the `relative altitude` is computed from the accumulated elevation due to the slope. The altitude affects the air density, and this may be taken into account for computing the training device resistance. If you skip (forward or backward) a section of the workout, the altitude is updated to reflect the new location. If you subsequently use this activity data to compute the elevation gain, from the altitude changes, this will include the jumps due to the skips, which should not count as elevation gain workout. In `Manual Slope Mode`, skipping does not update the altitude.
-
-**Managing Your Workouts:**
-
-The `☰` button located to the right of the `Workouts` pane provides several options for managing your workout files:
-* `Import Workout from File`: Manually select and add a specific workout file to the list.
-* `Get Workouts from TrainerDay`: Download workouts from TrainerDay.
-  * `Query workouts`: You can search for workouts according to specific criteria. Available filters are `duration`, `dominantzone` and `name`. The syntax is equal to [workouts-filtering](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#workouts-filtering-from-v37-on). \
-  Example 1: `FTP Builder, dominantzone z2, duration 1:00..2:30` \
-  Example 2: `FTP Builder, dominantzone anaerobic, duration 1:00..2:30` 
-    * Syntax:
-      * name: string
-      * duration: HH:MM
-      * dominantzone: Z + Zone area e.g. Z4 or `tempo`, `threshold`, `endurance`, `test`, `vo2max`, `anaerobic`, `recovery`.
-
-  * `Classic download`: You can browse a list of workouts here. To choose a workout, check the checkbox on the left side. Then, click `Download` to display the selected workout in the Workout pane.
-* `Get Workouts from Strava Routs`: Download workouts from Strava
-* `Create Workout via Wizard`: Open a wizard interface to create a new workout from scratch.
-* `Scan Disk`: Search your computer for workout files and add them to the list.
-* `Delete selected Workout`: This is not shown in the `Manual Slope Mode` and `Manual Erg Mode`.
-
-**Handling Missing or Renamed Files:** If a workout file is removed or renamed on your computer, an error message will appear when you select the corresponding entry in the Workouts list. You will then be prompted to either remove the entry from the list or ignore the error.
-
-**Supported Workout File Types:** GoldenCheetah supports the following workout file extensions: `.erg`, `.mrc`, `.crs`, `.pgmf`, `.zwo`, `.gpx`, and. \
-**New in v3.6**: `.TTS` and `.JSON` support.
-
-**New in v3.6**: Automatic `Media` and `VideoSync`: When you select a workout in the `Workouts` list, GoldenCheetah automatically searches your `Media` and `VideoSync` lists for files with matching names. If found, these files are automatically selected for your convenience. You can still change these selections as needed, as described in [Media](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#media) and [VideoSync](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view/#videosync).
-
 
 ## Workout Info
 
