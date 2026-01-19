@@ -47,24 +47,26 @@ Here you find all Wiki pages of the `User's Guide` section in a TOC style:
 * [User Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 * [Web Chart for Activities and Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
 
-## Preferences
+## Options / Preferences
 
 * [Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview)
 * [General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General)
-* [Athlete: About](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
-  * [Athlete: Accounts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Accounts)
-  * [Athlete: Training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
-  * [Athlete: Measures](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#measures)
-  * [Athlete: Model](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#model)
-  * [Athlete: Auto import](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#auto-import)
-  * [Athlete: Backup](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#backup)
-* [Accounts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Accounts)
 * [Appearance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Appearance)
 * [Data Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields)
 * [Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Metrics)
 * [Intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Intervals)
 * [Measures](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Measures)
 * [Training](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Training)
+
+## Athlete Settings
+
+* [Athlete: About](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
+* [Athlete: Accounts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Accounts)
+* [Athlete: Training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
+* [Athlete: Measures](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#measures)
+* [Athlete: Model](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#model)
+* [Athlete: Auto import](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#auto-import)
+* [Athlete: Backup](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#backup)
 
 ## Analytics and Related Topics
 
