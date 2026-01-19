@@ -22,7 +22,12 @@ Fields which you have to maintain on this view are:
 * `Wheelsize` - is the default value for the wheel size in GoldenCheetah used in the `Train` view (e.g. if not a device specific wheel size is configured) - and the wheel size used in `Train` view in (some) for which no explicite wheel size can be maintained
 
 ## Accounts
-Please follow the link for more information [Preferences Accounts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Accounts)
+
+Here you can see the list of external services to which GoldenCheetah can currently connect, add new services `+`, delete `-` or `edit` existing ones:
+
+![Preferences Accounts](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/PreferencesAccounts.png)
+
+Further details on integration of GoldenCheetah with other websites is provided here: [Upload / Download](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites)
 
 ## Zones
 
