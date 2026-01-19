@@ -61,7 +61,7 @@ Here you find all Wiki pages of the `User's Guide` section in a TOC style:
 ## Athlete Settings
 
 * [About](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
-* [Accounts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Accounts)
+* [Accounts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#accounts)
 * [Training zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
 * [Measures](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#measures)
 * [Model](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#model)
