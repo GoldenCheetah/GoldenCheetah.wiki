@@ -57,7 +57,7 @@ Stryd's auto Critical Power modelling is based on GoldenCheetah's 'Extended' mod
 
 Once imported you need to split multisport activities for analysis, for that purpose you can create intervals for each component and then use the Activity > Split Activity tool selecting the corresponding intervals so new activities are created for each component. The Sport tag will need to be manually set for each activity and, in some cases, the Running Cadence needs to be cut and pasted to Cadence in the editor when converting from Running to Cycling for the activity to be recognized as a ride, non-relevant columns for each activity can be eliminated using remove column at the Editor.
 
-___Update:___ In v3.6 multisport activities are automatically split in its component sports plus transitions on import.
+___Update:___ From v3.6 multisport activities are automatically split in its component sports plus transitions on import.
 
 ### Are GoldenCheetah PMCs multisport?
 
@@ -70,7 +70,7 @@ TriScore also depends on the Power/Speed data channel: too high values are norma
 
 ### How can I choose pace units for running and swimming?
 
-Pace units for Running and Swimming can be defined independently of the metric/imperial setting, there are checkboxes in [Options/Preferences > General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General) to choose min/km or min/mile for running and min/100m or min/100yd for swimming. Beware Pace/Swim Pace are separate metrics from Speed in GoldenCheetah.
+Pace units for Running and Swimming can be defined independently of the metric/imperial setting, there are checkboxes in [Options/Preferences > General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General) to choose min/km or min/mile for running and min/100m or min/100yd for swimming. Beware Pace/Swim Pace are separate metrics from Average Speed in GoldenCheetah.
 
 Currently Metrics Trends, R and Python charts use the general metric/imperial setting instead of sport specific pace units settings and formulas can be used for user defined conversions.
 
