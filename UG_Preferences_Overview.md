@@ -15,24 +15,6 @@ General setting of Golden Cheetah. More details:
 * [General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General)
 * [Athlete Library](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Setting-the-athlete-library)
 
-
-### Athlete
-
-Athlete specific settings - configured for your currently active athlete. More details: 
-
-* [Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
-* [Weight settings](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings) 
-* [Training Zones](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete_Training-Zones)
-
-
-### Passwords
-
-Athlete specific definition of websites and passwords for data upload and download. More details: 
-
-* [Upload and Download from and to external web-sites](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Upload_Download-to_from-external-web-sites)
-
-_Note: Data of this view is stored separate per athlete and it has been moved under Athlete options for newer versions_
-
 ### Appearance
 
 General settings on font, colors and style GoldenCheetah is using for the UI. More details: 
