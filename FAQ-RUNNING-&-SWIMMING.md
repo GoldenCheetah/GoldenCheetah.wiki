@@ -70,7 +70,7 @@ TriScore also depends on the Power/Speed data channel: too high values are norma
 
 ### How can I choose pace units for running and swimming?
 
-Pace units for Running and Swimming can be defined independently of the metric/imperial setting, there is a checkbox in the corresponding Pace Zones tab to choose from min/km or min/mile for running and min/100m or min/100yd for swimming. Beware these settings are global to all your athletes: when you change them for one of your athletes they change for all of them.
+Pace units for Running and Swimming can be defined independently of the metric/imperial setting, there are checkboxes in [Options/Preferences > General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General) to choose min/km or min/mile for running and min/100m or min/100yd for swimming. Beware Pace/Swim Pace are separate metrics from Speed in GoldenCheetah.
 
 Currently Metrics Trends, R and Python charts use the general metric/imperial setting instead of sport specific pace units settings and formulas can be used for user defined conversions.
 
@@ -84,7 +84,7 @@ Hovering the cursor over the speed curve you can see the instantaneous pace in y
 
 ### How can I see pace and distance in CV charts?
 
-Hovering the cursor over the curves you can see the pace and distance in your preferred units.
+Hovering the cursor over the curves you can see the pace and distance in your preferred units, this also works for other charts s.t. Pace histograms.
 
 ### Why are CV/D'/etc. N/A in CV chart model?
 
