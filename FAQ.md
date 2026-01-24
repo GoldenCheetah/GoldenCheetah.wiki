@@ -74,6 +74,7 @@
 * [Can I use hrTSS or a similar HR based stress metric when my rides don't have power data?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#can-i-use-hrtss-or-a-similar-hr-based-stress-metric-when-my-rides-dont-have-power-data)
 * [Why my Stress metrics (TSS/TriScore/TRIMPS/etc.) are zero?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-my-stress-metrics-tsstriscoretrimpsetc-are-zero)
 * [Why Peak Speed/Pace metrics/intervals don’t match Average Speed/Pace?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-peak-speedpace-metricsintervals-dont-match-average-speedpace)
+* [Why W'bal doesn't change during pauses?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#why-wbal-doesnt-change-during-pauses)
 
 ## DATA
 
