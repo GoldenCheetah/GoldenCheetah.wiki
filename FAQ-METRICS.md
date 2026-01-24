@@ -187,3 +187,9 @@ If, after checking the above is correct, your PMC chart are still flatlines, the
 The most common reason are pauses and gaps in recording, which are skipped to compute Average Speed/Pace to match the common practice in devices and user's expectations, but included in Peak Speed/Pace intervals and metrics.
 
 Additionally Peak Speed/Pace metrics/intervals are computed using Speed data series while Average Speed/Pace are computed from Time and Distance data series, so they can be different if the series imported from your device don’t match. This can be fixed using `Fix Speed from Distance` tool to recreate Speed data series from Time and Distance data series, either from Edit menu or automatically on import.
+
+### Why W'bal doesn't change during pauses?
+
+When you pause (or auto-pause) your watch or head unit stop recording data, this provokes a gap in the activity where no data is available so W'bal cannot be computed. If you know your power was zero in that periods you can use `Edit > Fix Gaps...` to fill them with zeros, but the recommended action is not to use pauses to get the real data, even when you have rest intervals during your workout.
+
+Some people don't like the above because this give them their real Average Power according to physics: Energy (kg) divided by elapsed time (s), which is lower than the "Average power while moving" they prefer. If you like to fool yourself (Spanish has a great phrase for this: "hacerse trampa al solitario"), you can inflate the real Average Power to get Average Power while moving using a simple formula (`Average_Power * Time_Recording / Time_Moving`) or use the builtin `Nonzero Average Power`.
