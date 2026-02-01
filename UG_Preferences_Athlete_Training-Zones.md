@@ -112,9 +112,10 @@ Input fields are:
 * Pace Zones allow the definition of Zones for Swim and Run in GoldenCheetah. Zones are calculated based on percentages of Critical Velocity and displayed in min/mile or min/km according to preferences.
 
 ![Athlete - Pace Zones - Overview](https://github.com/user-attachments/assets/a4d2cdae-62b4-47bc-b1f0-cb9978588abd)
-***
 
 * `Aerobic Threshold` - the Aerobic Threshold Velocity, also know as velocity at `LT1` or `VT1` in the literature. It is used to delimitate Polarized Zones I and II on histogram charts, on [Overview Zones Tile](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-zones-tile) and Time in Polarized Zones metrics  with sample charts using them in: `Scope bar -> trend view -> `[`Library chart`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts).<br> The user can set it to an estimate from lab or field test, or left them unset (value 0) so they default to 90% of CV. It can be used in formulas via: `config(aetv)`.
+
+***
 
 Back: [Preferences: Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
