@@ -37,9 +37,7 @@ GoldenCheetah offers two methods for entering your individual power values: `Man
 
 * `Critical Power` - This is your CP - computed using the Scherer/Monod protocol using 3 and 20 minutes. A second threshold which is commonly used in power metrics is FTP (Functional threshold power). In GoldenCheetah all metrics (whether they are in theory defined based on CP, or on FTP) are computed using the value defined in the `Critical Power` field. So depending on which metrics you want to use, you need to set this field accordingly (either CP or FTP). In all UI texts in GoldenCheetah the value is referenced as `CP` or `Critical Power`. You need to consider which concept/value you have used, if you compare metrics computed by GoldenCheetah to metrics calculated by other tools.
 
-* `AeT` - the Aerobic Threshold (AeT) can set for `Power`, `HR` and `Pace` in `Power`, `HR` and `Pace` zone tabs, `AeT` is also know as `LT1` or `VT1` in the literature. <br>
-AeTs can be used to analyze training using the 3 zones model (Polarized model). They are used to delimitate Polarized Zones I and II on histogram charts, on [Overview Zones Tile](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-zones-tile) and Time in Polarized Zones metrics  with sample charts using them in: `Scope bar -> trend view -> `[`Library chart`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts).<br> The user can set them to estimates from lab or field test, or left them unset (value 0) so they default to 85% of CP for `Power`, 90% of LTHR for `Heartrate` and for `Speed` it depends on sport: Run 90% of CV and Swim 97.5% of CV.
-. They can be used in formulas via: `config(aethr)`, `config(aetp)` and `config(aetv)`.
+* `AeTP` - the Aerobic Threshold Power, also know as power at `LT1` or `VT1` in the literature. It is used to delimitate Polarized Zones I and II on histogram charts, on [Overview Zones Tile](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-zones-tile) and Time in Polarized Zones metrics  with sample charts using them in: `Scope bar -> trend view -> `[`Library chart`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts).<br> The user can set it to an estimate from lab or field test, or left them unset (value 0) so they default to 85% of CP. It can be used in formulas via: `config(aetp)`.
 
 * `W'`: (spoken W Prime) is (very simplified) the work you can deliver above CP (in Joules/kJ). It's important to be set and is also part of the CP and W' Estimator. [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)` -> tools -> `[`CP and W' Estimator...`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Tools). There are some more metrics related to it e.g. `Minimum W'bal` and `Maximum W` match.
 
@@ -90,7 +88,9 @@ The difference in zone creation for heart rate are quite small since the UI is m
 
 * `From Date` - each set of training zones is defined with a specific `From Date` - as we assume your zones change over time. 
 
-* `Lactate Threshold` - the lactate threshold heart rate (LTHR) (or anaerobic threshold (AT)) is the exercise intensity at which lactate (more specifically, lactic acid) starts to accumulate in the blood stream. The value entered here is (similar to CP for power) important for GoldenCheetah's metrics calculations. (As it e.g. sets the border between aerobic and anaerobic exercises.)
+* `Lactate Threshold` - the lactate threshold heart rate (LTHR), anaerobic threshold (AT), LT2 or VT2 is the exercise intensity at which lactate (more specifically, lactic acid) starts to accumulate in the blood stream. The value entered here is (similar to CP for power) important for GoldenCheetah's metrics calculations. (As it e.g. sets the border between aerobic and anaerobic exercises.)
+
+* `Aerobic Threshold` - the Aerobic Threshold Heart Rate, also know as heart rate at `LT1` or `VT1` in the literature. It is used to delimitate Polarized Zones I and II on histogram charts, on [Overview Zones Tile](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-zones-tile) and Time in Polarized Zones metrics  with sample charts using them in: `Scope bar -> trend view -> `[`Library chart`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts).<br> The user can set it to an estimate from lab or field test, or left them unset (value 0) so they default to 90% of LTHR. It can be used in formulas via: `config(aethr)`.
 
 * `Rest HR` - heart rate when resting
 
@@ -113,6 +113,8 @@ Input fields are:
 
 ![Athlete - Pace Zones - Overview](https://github.com/user-attachments/assets/a4d2cdae-62b4-47bc-b1f0-cb9978588abd)
 ***
+
+* `Aerobic Threshold` - the Aerobic Threshold Velocity, also know as velocity at `LT1` or `VT1` in the literature. It is used to delimitate Polarized Zones I and II on histogram charts, on [Overview Zones Tile](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#overview-zones-tile) and Time in Polarized Zones metrics  with sample charts using them in: `Scope bar -> trend view -> `[`Library chart`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts).<br> The user can set it to an estimate from lab or field test, or left them unset (value 0) so they default to 90% of CV. It can be used in formulas via: `config(aetv)`.
 
 Back: [Preferences: Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)  
 BACK: [Table of contents](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents)
