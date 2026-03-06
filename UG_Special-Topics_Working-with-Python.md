@@ -42,7 +42,7 @@ __[Charts](#charts)__
 
 # Working with Python
 
-___New in v3.6:___ GoldenCheetah v3.6 builds include Python 3.7, with required and recommended modules pre-installed, to allow easier access to curated Python charts on CloudDB for non-technical users. To use it check `Enable Python`, leave `Python Home` empty in options and restart GC, save and restart GC. For advanced users, willing to install additional packages, a separate Python installation is recommended, as documented below.
+___Update:___ From v3.6 GoldenCheetah builds include Python 3.7, with required and recommended modules pre-installed, to allow easier access to curated Python charts on CloudDB for non-technical users, latest builds were upgraded to Python 3.11. To use it check `Enable Python`, leave `Python Home` empty in options and restart GC, save and restart GC. For advanced users, willing to install additional packages, a separate Python installation is recommended, as documented below.
 
 Python embedding is the most powerful and flexible way to extend GoldenCheetah, but that flexibility comes with a price; to use it you need to know or be willing to learn about Python. Even to use Python charts developed by others, the minimum is to be able to install Python, configure for embedding in GoldenCheetah and manage Python packages using the standard Python package manager (PIP) at the command line in your OS, some script debugging abilities may be necessary. There are lots of freely available resources to educate yourself on these topics, please use them.
 
@@ -74,7 +74,7 @@ ___Note for v3.6 on Windows:___ to use your own Python installation with GoldenC
 
 We recommend using `pip' to install and manage python modules and expect the pip module to have been installed. We highly recommend installing this following modules since they are assumed to be available when developing charts:
 
-GoldenCheetah Integration (required)
+GoldenCheetah Integration (required for Python 3.7 only)
 * sip (__must be version 4.19.x__, e.g. `pip install sip==4.19.8`)
 
 Data processing
