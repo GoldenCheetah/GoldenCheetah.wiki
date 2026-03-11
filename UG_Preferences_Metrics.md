@@ -11,7 +11,7 @@ Here you define which metrics are shown in `Summary` and `Interval` metric panes
 
 ## Custom
 
-Allows to create, edit and delete Custom Metrics, see [Creating User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) for details.
+Allows to create, edit and delete Custom/User Metrics, see [Creating User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) for details.
 ***
 
 BACK: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview) \
