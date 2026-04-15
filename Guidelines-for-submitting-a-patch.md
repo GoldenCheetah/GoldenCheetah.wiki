@@ -10,7 +10,7 @@ Just submit the changes that fix the bug or tweak the code with a clear and conc
 
 This is so those who review the code can see what is being done easily, and it allows each change to be reverted if it needs to.
 
-If you like to do refactoring or formatting changes for code readability, please put them in a separate commit or submit a second patch with these changes.
+If you like to do refactoring or formatting changes for code readability, please put them in a separate commit or submit a second patch with these changes and keep them specific, extensive refactoring PRs are very unlikely to be considered.
 
 Check for and remove compiler warnings. Even when they are harmless, compiler warnings may hide real issues, so remove them.
 
