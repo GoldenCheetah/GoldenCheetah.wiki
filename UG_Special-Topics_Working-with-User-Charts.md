@@ -440,7 +440,7 @@ The following code plots HR as a percentage of Heart Rate Reserve for the first 
 
 ### Example using Intervals in Trends View
 
-Suppose you have test intervals named "My Test Segment" for this example, they may be maximal efforts over the same route or submaximal efforts at a constant heart rate or whatever you want to track, and you want to plot average power (or speed) over time in a Scatter chart for Trends view, the following code filters intervals in the selected date range and plots the data, with the ability to drill-down to the corresponding activity clicking a data point:
+Suppose you have test intervals named "My Test Segment" for this example, they may be maximal efforts over the same route or submaximal efforts at a constant heart rate or whatever you want to track, and you want to plot the average power (or speed) over time for them in a Scatter chart in Trends view, the following code filters intervals in the selected date range and plots the data, with the ability to drill-down to the corresponding activity clicking a data point:
 
 ```
 {
