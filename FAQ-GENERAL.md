@@ -34,10 +34,10 @@ ___Note for Linux users:___ you may find GoldenCheetah in the application center
 
 ### For which operating systems are binary distributions available?
 
-We generate binary distributions for Windows, macOS and Linux on x64/amd64 architectures.
+We generate binary distributions for Windows, macOS and Linux on x64/amd64 architectures and macOS binaries on Apple Silicon (ARM64).
 
 * Release v3.7.1 and latest Windows binaries are targeted for Windows 10 64bit, they also run on Windows 11 64bit.
-* Release v3.7.1 macOS binaries are generated on macOS 12.7 and intended to be used in that version and newer ones. Release 3.8 macOS binaries are generated on macOS 14.7 and intended to be used in that version and newer ones.
+* Release v3.7.1 and latest x64 macOS binaries are generated on macOS 12.7 and intended to be used in that version and newer ones. From release 3.8 macOS arm64 binaries are available for Apple Silicon Macs.
 * Release v3.7.1 and latest Linux builds are generated on Ubuntu 22.04 in a distribution neutral binary format (see [https://appimage.org/](https://appimage.org/)) which works in most modern Linux distributions, and it is currently being used on Ubuntu 22.04 or newer and derivatives s.t. pOP!_os and Mint, Debian Buster and Sid, Arch Linux and Manjaro derivatives, Gentoo, OpenSUSE and Fedora.
 
 ___Note for ARM users:___ if you want a native version for an ARM based computer using any of the above Operating Systems, you can build from source as explained in the INSTALL documents on the GitHub repository, currently we don't have the resources to build and distribute them.
