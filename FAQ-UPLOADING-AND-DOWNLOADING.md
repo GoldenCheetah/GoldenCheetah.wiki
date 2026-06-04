@@ -25,7 +25,7 @@ You can export history (via the Settings option in TrainingPeaks) as a zip file 
 
 ### How to download from Garmin Connect?
 
-The easiest way is linking Garmin Connect with Strava and downloading from Strava using the cloud sync features available from version 3.5.
+The easiest way is linking Garmin Connect with Strava and downloading from Strava using the cloud sync features available from version 3.5, from version 3.8 you can do the same using Tredict to get the original FIT files.
 
 You can also setup auto-import from a local or DropBox folder (see [auto-import configuration](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete#auto-import)) where you download FIT files from Garmin Connect using their Web application (initial bulk download and then activity export file), a server based sync service s.t. Tapiriik or some Python script available from GitHub.
 
