@@ -13,7 +13,7 @@ Here you can define UI appearance of GoldenCheetah.
 * `Mac styled Forms` - if checked, Labels are right-aligned, the fields don't grow beyound their size hint, and the form is horizontally centered.
 * `Activity Scrollbar` - check to show the scrollbar in the `Activities` pane of `Activities View` -> `Side Bar`
 * `Theme` - themes are predefined sets of color settings for GoldenCheetah - you can't add/remove any of themes. To use them, select a theme by marking the row with a "mouse-click" and press `Apply Theme`. After that, don't forget to press `Save` to make the change work. \
-  :memo: **Note**: applying a theme does only change the main colors in GoldenCheetah, not the whole list. You can still define each color separately and overwrite any theme based settings.
+  :memo: **Note**: applying a theme does only change the main colors in GoldenCheetah, not the whole list. You can still define each color separately and overwrite any theme based settings. Light/Dark themes apply to the base UX and they are intended to match light/dark mode systemwide used in all dialogs.
 * `Reset Appearance to Defaults` button intended to fix display issues going back to default appearance settings. **New in v3.6**
 
 ***
