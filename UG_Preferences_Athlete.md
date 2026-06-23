@@ -48,7 +48,7 @@ The next three tabs `Power Zones`, `Heartrate Zones`, and `Pace Zones` allow you
 ## Model
 ![Preferences Athlete - Model](https://github.com/user-attachments/assets/f9acf97d-06c6-4212-8bcd-cff43b6afee2)
 
-* `W'bal tau (s)` - Parameter tau in the W'bal calculation
+* `W'bal tau (s)` - Parameter tau in the W'bal calculation when the integral (Skiba) method is selected in [Preferences > General](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_General)
 * `STS average (days) / LTS average (days)` - STS (Short Term Stress) and LTS (Long Term Stress) days are the time constants used in the calculation of STS and LTS in the PMC charts 
 * `PMC Stress Balance Today` - if checked, the training of a certain day is considered in the SB value of this day already. If not checked, the SB change will take effect on the next day. So if checked the calculation is : `TSB of today = CTL of today - ATL of today`; if NOT checked the calculation is : `TSB of today = CTL of yesterday - ATL of yesterday`
 
