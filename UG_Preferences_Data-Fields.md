@@ -54,7 +54,7 @@ The processing logic is: if `Field` is filled with `Value` (exact match), then `
 
 GoldenCheetah provides a number of fix/adjust/correct tools which are configured here. For further details, please read [Special Topics: Activity processing](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Activity-Processing)
 
-Here you can also create and manage the `Python Fix`. For further details, please read  [Custom Data Processors in Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python)
+Here you can also create and manage  `Python Fixes`, provided you have enabled Python in config, off course. For further details, please read  [Custom Data Processors in Python](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Custom-Data-Processors-in-Python)
 ***
 
 BACK: [Preferences: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Overview) \
