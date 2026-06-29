@@ -121,4 +121,6 @@ The HTML Chart provides a split-pane interface allowing you to write, configure,
 <img width="640" height="349" alt="HTMLChart" src="https://github.com/user-attachments/assets/437d89ed-e21e-4dfe-a156-7c7cbcc4cb37" />
 <img width="640" height="349" alt="HTMLChart" src="https://github.com/user-attachments/assets/68b54ecd-2bc8-4894-a27f-70500d80b7f9" />
 
+Details about how can HTML charts can be implemented, with some examples, in [Special topics: HTML Chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_HTML-Chart)
+
 BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
