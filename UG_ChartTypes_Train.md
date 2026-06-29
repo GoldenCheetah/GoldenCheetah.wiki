@@ -91,7 +91,7 @@ It is also possible to use Tile servers requiring registration embedding your pe
 
 ## Elevation Chart
 
-New in 3.7, if selected workout has GPS data, this chart show a short term view of the slope, and the variation of the slope (delta slope) for the next few seconds.
+New in 3.7, if selected workout has GPS data, this chart shows a short term view of the slope, and the variation of the slope (delta slope) for the next few seconds.
 
 It shows:
 * Graphical view of the altitude profile for the next meters
@@ -105,5 +105,20 @@ Configuration data:
  * **Elevation window size (%) relative to current altitude**: Vertical heigh of the chart is that percentage of horizontal distance shown; with this parameter, the graph can be adapted to the slope profile. A 5% may not be anough for a workout with big slopes, but can show small differences in slope. From 5% to 20%
 
 ![Chart_Elevation](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Chart_Elevation.gif)
+
+## HTML Chart
+
+Since v3.8-DEV2605, HTML charts can be created. They introduce the ability to add custom charts based on HTML, JavaScript, and CSS source code. Linked in real-time with the training telemetry, it ensures that athletes are no longer limited to predefined charts. You can now design highly dynamic charts that react to live data, such as custom histograms, maps, and dials.
+
+Even without extensive knowledge of HTML or JavaScript, you can achieve great results by leveraging AI-based code generators or generic web design tools. 
+
+The HTML Chart provides a split-pane interface allowing you to write, configure, and preview your charts instantly:
+
+* **Viewer:** A live web engine view that renders the chart and connects seamlessly to the telemetry bridge.
+* **Source Editor:** A built-in code editor for writing your HTML/JS/CSS directly within GoldenCheetah. The chart will automatically re-render when you make changes to the source code.
+* **Configuration Editor:** A dedicated UI to define configuration data as simple key-value pairs. These pairs are stored along with the chart and can be dynamically accessed by the JavaScript code. This allows you to easily tweak the HTML view (e.g., changing colors or limits) without needing to hardcode values or modify the script itself. The chart also re-renders automatically when these configuration values change.
+
+<img width="640" height="349" alt="HTMLChart" src="https://github.com/user-attachments/assets/437d89ed-e21e-4dfe-a156-7c7cbcc4cb37" />
+<img width="640" height="349" alt="HTMLChart" src="https://github.com/user-attachments/assets/68b54ecd-2bc8-4894-a27f-70500d80b7f9" />
 
 BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details)
