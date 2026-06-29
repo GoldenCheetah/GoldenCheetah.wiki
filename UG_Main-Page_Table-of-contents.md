@@ -46,6 +46,7 @@ Here you find all Wiki pages of the `User's Guide` section in a TOC style:
 * [Python Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-Python)
 * [User Chart for Trends and Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Working-with-User-Charts)
 * [Web Chart for Activities and Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Web-Chart)
+* [HTML Chart for Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_HTML-Chart)
 
 ## Options / Preferences
 
