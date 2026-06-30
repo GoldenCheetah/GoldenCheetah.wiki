@@ -10,12 +10,14 @@ The `Side Bar` for the `Trends` view offers four different panes - as illustrate
 * [Filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#filters)
 * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
 
+The elements inside the panes can be reordered by drag and drop.
+
 :memo: **Note:**  Summary pane was deprecated in v3.5
 ***
 
 ## Date Ranges
 
-Date ranges define for which period in time data is shown/accumulated in the main view of `Trends`. GoldenCheetah comes with a number of pre-defined `Date Ranges` - which start with `All Dates` and end with `Last 12 months`. The predefined date ranges cannot be deleted or changed.
+Date ranges define for which period in time data is shown/accumulated in the main view of `Trends`. GoldenCheetah comes with a number of pre-defined `Date Ranges` - which start with `All Dates` and end with `Last 12 months`. The predefined date ranges cannot be deleted, changed or reordered.
 
 You can add you own data ranges - also called `Seasons` in multiple ways.
 
