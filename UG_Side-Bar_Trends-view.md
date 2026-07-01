@@ -10,7 +10,7 @@ The `Side Bar` for the `Trends` view offers four different panes - as illustrate
 * [Filters](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#filters)
 * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
 
-The elements inside the panes can be reordered by drag and drop.
+The top elements inside the panes can be reordered by drag and drop.
 
 :memo: **Note:**  Summary pane was deprecated in v3.5
 ***
