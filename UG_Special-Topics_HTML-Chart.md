@@ -72,7 +72,7 @@ Every widget needs the same connection scaffolding. Notice how both `getPlannedR
       if (window.gc.telemetry){
         window.gc.telemetry.connect(function(payload){
           var d = typeof payload === "string" ? JSON.parse(payload) : payload;
-          // ... render standard telemetry (d.power_w, d.cadence_rpm, d.hr_bpm)
+          // ... render standard telemetry (d["Power"], d["Cadence"], d["Heart Rate"])
           // ... render ERG telemetry (d.target_power_w, d.sec_msecs_remaining)
         });
       }
@@ -99,21 +99,21 @@ Every widget needs the same connection scaffolding. Notice how both `getPlannedR
 - The payload may arrive as a parsed object or as a JSON string. Widgets should handle both dynamically (`typeof payload === "string" ? JSON.parse(payload) : payload`).
 - `getConfig()` and `getPlannedRoute()` resolve asynchronously, and the first browser paint happens before they resolve. A robust widget should:
 
-	1. Render the UI immediately with sane built-in defaults (e.g. placeholder `"0"` values, a plausible 7-zone power model) before the WebChannel even connects.
-	2. Re-render once real config arrives.
-	3. Wrap the promise calls in `.catch()` so a failure doesn't leave the UI in a broken or stuck-loading state.
+    1. Render the UI immediately with sane built-in defaults (e.g. placeholder `"0"` values, a plausible 7-zone power model) before the WebChannel even connects.
+    2. Re-render once real config arrives.
+    3. Wrap the promise calls in `.catch()` so a failure doesn't leave the UI in a broken or stuck-loading state.
 
 ```js
-		updateUI(0); // Set defaults and display UI immediately
-		if (typeof QWebChannel !== "undefined"){
-		  new QWebChannel(qt.webChannelTransport, function(channel){
-		    window.gc = channel.objects.gc;
+        updateUI(0); // Set defaults and display UI immediately
+        if (typeof QWebChannel !== "undefined"){
+          new QWebChannel(qt.webChannelTransport, function(channel){
+            window.gc = channel.objects.gc;
    
-		    if (window.gc.getConfig){
-				window.gc.getConfig().then(applyRealConfig).catch(function(){ /* keep defaults */ });
-		    }
-		  });
-		}
+            if (window.gc.getConfig){
+                window.gc.getConfig().then(applyRealConfig).catch(function(){ /* keep defaults */ });
+            }
+          });
+        }
 ```
 ---
 
@@ -202,48 +202,16 @@ Obtained when the `getConfig()` promise resolves. It provides the static setup.
 
 Fired at approximately **1 Hz** representing the instantaneous state of the workout.
 
+_Keys_ are those exposed by telemetry, in its english naming.
+
+There are also two extra fields, specific for HTML charts:
+
 | Field | Type | Description |
 |---|---|---|
-| `timestamp` | string | ISO 8601 timestamp (UTC) of the sample. |
-| `msecs` | number | Unix timestamp in milliseconds. |
-| `lat`, `lon`, `alt`, `slope` | number | Geographic and route data (elevation is meters, slope is %). |
-| `power_w`, `hr_bpm`, `cadence_rpm`, `speed_kmh` | number | Real-time workout metrics. |
-| `distance_km` | number | Cumulative distance ridden, in km. |
-| `wbal` | number | W' balance remaining in joules. |
+| `Current Position` | number | Seconds in ERG workout, or Distance in Slope workout |
 | `notification_text` | string | Alerts/Information string to display to the user. |
 
-**ERG/Workout Specific Fields:**
-
-| Field | Type | Description |
-|---|---|---|
-| `target_power_w` | number | Target power load (watts) dictated by the current ERG profile point. |
-| `erg_time_msecs` | number | The current elapsed time progress within the planned ERG workout. |
-| `sec_msecs_remaining` | number | Time remaining in the current workout segment/interval. |
-| `erg_msecs_remaining` | number | Time remaining until the next lap marker or the end of the entire workout. |
-
-**Example JSON Payload (`telemetry`):**
-
-```json
-{
-  "timestamp": "2026-06-22T18:23:40Z",
-  "msecs": 59824,
-  "lat": 40.4168,
-  "lon": -3.7038,
-  "alt": 650.0,
-  "slope": 2.5,
-  "speed_kmh": 32.5,
-  "hr_bpm": 150,
-  "power_w": 250,
-  "wbal": 15000,
-  "cadence_rpm": 90,
-  "distance_km": 15.2,
-  "target_power_w": 260,
-  "erg_time_msecs": 58521,
-  "sec_msecs_remaining": 361179,
-  "erg_msecs_remaining": 3541125,
-  "notification_text": "Next interval in 2 minutes"
-}
-```
+[This example chart](https://github.com/GoldenCheetah/GoldenCheetah/blob/master/test/charts/Train%20HTMLTestTelemetry.gchartset) can be used to see all the _keys_ that are exposed.
 
 ### _stateChanged_ payload
 
@@ -453,14 +421,17 @@ Each entry is a 5-element array (not an object!):
             100% { opacity: 1; }
         }
 
-        /* Gauges Container */
         .gauges-container {
             display: flex;
             justify-content: center;
             align-items: center;
             flex-grow: 1;
-            gap: 2rem;
+            gap: 2vw;
             margin-bottom: 1.5rem;
+            min-height: 0;
+            width: 100%;
+            position: relative;
+            z-index: 20;
         }
 
         .gauge-wrapper {
@@ -471,21 +442,34 @@ Each entry is a 5-element array (not an object!):
             justify-content: center;
             background: radial-gradient(circle at center, rgba(0,0,0,0.4) 0%, rgba(255,255,255,0.02) 65%, transparent 70%);
             border-radius: 50%;
+            aspect-ratio: 1 / 1;
+            flex: 1 1 0;
+            max-width: 300px;
+            max-height: 300px;
+            container-type: inline-size;
         }
 
         .gauge-canvas {
-            width: 300px;
-            height: 300px;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
         }
 
-        .gauge-wrapper.center .gauge-canvas {
-            width: 440px;
-            height: 440px;
+        .gauge-wrapper.center {
+            max-width: 440px;
+            max-height: 440px;
+            flex: 1.47 1 0;
+        }
+
+        #speed-wrapper {
+            display: none;
         }
 
         .gauge-data {
             position: absolute;
-            top: 55%;
+            top: 60%;
             transform: translateY(-50%);
             display: flex;
             flex-direction: column;
@@ -494,7 +478,7 @@ Each entry is a 5-element array (not an object!):
         }
 
         .gauge-value {
-            font-size: 3.5rem;
+            font-size: 18cqw;
             font-weight: 800;
             font-variant-numeric: tabular-nums;
             line-height: 1;
@@ -502,32 +486,34 @@ Each entry is a 5-element array (not an object!):
         }
 
         .gauge-wrapper.center .gauge-value {
-            font-size: 5.5rem;
+            font-size: 19cqw;
             color: #fff;
             text-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
         }
 
         .gauge-label {
-            font-size: 1rem;
+            font-size: 5cqw;
             font-weight: 600;
             color: var(--text-muted);
             text-transform: uppercase;
             letter-spacing: 2px;
             margin-bottom: 0.5rem;
             text-align: center;
+            line-height: 1.2;
         }
 
         .gauge-wrapper.center .gauge-label {
-            font-size: 1.25rem;
+            font-size: 4.5cqw;
         }
 
         .targets-container {
             position: absolute;
-            bottom: 12%;
+            bottom: 6%;
+            z-index: 10;
             display: none;
             flex-direction: column;
             align-items: center;
-            gap: 6px;
+            gap: 1cqw;
         }
 
         .gauge-wrapper.center .targets-container {
@@ -537,8 +523,8 @@ Each entry is a 5-element array (not an object!):
         .target-box {
             background: rgba(56, 189, 248, 0.15);
             border: 1px solid rgba(56, 189, 248, 0.3);
-            padding: 0.3rem 1.2rem;
-            border-radius: 20px;
+            padding: 1cqw 3cqw;
+            border-radius: 5cqw;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -546,21 +532,23 @@ Each entry is a 5-element array (not an object!):
         }
 
         .target-box.next-target {
-            padding: 0.2rem 0.8rem;
-            opacity: 0.8;
-            box-shadow: none;
+            padding: 0.5cqw 2cqw;
+            opacity: 1;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(56, 189, 248, 0.5);
         }
         
         .target-box.next-target .target-label {
-            font-size: 0.65rem;
+            font-size: 2.5cqw;
         }
         
         .target-box.next-target .target-value {
-            font-size: 1.2rem;
+            font-size: 5cqw;
         }
 
         .target-label {
-            font-size: 0.75rem;
+            font-size: 3cqw;
             color: var(--accent);
             text-transform: uppercase;
             font-weight: 700;
@@ -568,8 +556,35 @@ Each entry is a 5-element array (not an object!):
         }
 
         .target-value {
-            font-size: 1.6rem;
+            font-size: 6.5cqw;
             font-weight: 800;
+            color: #fff;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .avg-container {
+            position: absolute;
+            top: 18%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 2cqw 5cqw;
+            border-radius: 4cqw;
+            pointer-events: none;
+            z-index: 2;
+        }
+        .avg-label {
+            font-size: 5cqw;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 0.5cqw;
+        }
+        .avg-value {
+            font-size: 9cqw;
+            font-weight: 700;
             color: #fff;
             font-variant-numeric: tabular-nums;
         }
@@ -654,15 +669,36 @@ Each entry is a 5-element array (not an object!):
         <!-- Cadence -->
         <div class="gauge-wrapper">
             <canvas id="gauge-cadence" class="gauge-canvas"></canvas>
+            <div class="avg-container">
+                <div class="avg-label">Avg</div>
+                <div class="avg-value" id="avg-cadence">0</div>
+            </div>
             <div class="gauge-data">
                 <div class="gauge-label">Cadence<br>RPM</div>
                 <div class="gauge-value" id="val-cadence">0</div>
             </div>
         </div>
 
+        <!-- Speed (SLP mode only) -->
+        <div class="gauge-wrapper center" id="speed-wrapper">
+            <canvas id="gauge-speed" class="gauge-canvas"></canvas>
+            <div class="avg-container">
+                <div class="avg-label">Avg</div>
+                <div class="avg-value" id="avg-speed">0.0</div>
+            </div>
+            <div class="gauge-data">
+                <div class="gauge-label">Speed<br>km/h</div>
+                <div class="gauge-value" id="val-speed">0.0</div>
+            </div>
+        </div>
+
         <!-- Power -->
         <div class="gauge-wrapper center">
             <canvas id="gauge-power" class="gauge-canvas"></canvas>
+            <div class="avg-container">
+                <div class="avg-label">Avg</div>
+                <div class="avg-value" id="avg-power">0</div>
+            </div>
             <div class="gauge-data">
                 <div class="gauge-label">Power<br>Watts</div>
                 <div class="gauge-value" id="val-power">0</div>
@@ -682,6 +718,10 @@ Each entry is a 5-element array (not an object!):
         <!-- Heart Rate -->
         <div class="gauge-wrapper">
             <canvas id="gauge-hr" class="gauge-canvas"></canvas>
+            <div class="avg-container">
+                <div class="avg-label">Avg</div>
+                <div class="avg-value" id="avg-hr">0</div>
+            </div>
             <div class="gauge-data">
                 <div class="gauge-label">Heart Rate<br>BPM</div>
                 <div class="gauge-value" id="val-hr">0</div>
@@ -1135,8 +1175,15 @@ Each entry is a 5-element array (not an object!):
         }
 
         // Initialization
-        let cadenceGauge, powerGauge, hrGauge;
+        let cadenceGauge, powerGauge, hrGauge, speedGauge;
         let cadenceChart, powerChart, hrChart;
+
+        let metricsAvg = {
+            power: { sum: 0, count: 0 },
+            cadence: { sum: 0, count: 0 },
+            hr: { sum: 0, count: 0 },
+            speed: { sum: 0, count: 0 }
+        };
 
         function init() {
             initProfileCanvas();
@@ -1167,6 +1214,8 @@ Each entry is a 5-element array (not an object!):
             
             hrGauge = new AnalogGauge('gauge-hr', { min: 40, max: 220, needleColor: '#ef4444' });
 
+            speedGauge = new AnalogGauge('gauge-speed', { min: 0, max: 60, needleColor: '#22c55e' });
+
             cadenceChart = new SparklineChart('chart-cadence', { color: '#38bdf8', fillColor: 'rgba(56, 189, 248, 0.1)', minY: 30, maxY: 120 });
             powerChart = new SparklineChart('chart-power', { color: '#fbbf24', fillColor: 'rgba(251, 191, 36, 0.1)', maxY: 400 });
             hrChart = new SparklineChart('chart-hr', { color: '#ef4444', fillColor: 'rgba(239, 68, 68, 0.1)', minY: 40, maxY: 200 });
@@ -1175,6 +1224,7 @@ Each entry is a 5-element array (not an object!):
                 cadenceGauge.render();
                 powerGauge.render();
                 hrGauge.render();
+                speedGauge.render();
                 cadenceChart.render();
                 powerChart.render();
                 hrChart.render();
@@ -1254,6 +1304,7 @@ Each entry is a 5-element array (not an object!):
                     document.getElementById('remaining-label').innerText = "REMAINING (KM)";
                     const tgtContainer = document.getElementById('power-targets-container');
                     if (tgtContainer) tgtContainer.style.display = 'none';
+                    document.getElementById('speed-wrapper').style.display = 'flex';
                     drawProfileBackground(0);
                 } else if (route && route.workout && route.workout.profile && route.workout.profile.length > 0) {
                     workoutMode = "TIME";
@@ -1263,6 +1314,7 @@ Each entry is a 5-element array (not an object!):
                     document.getElementById('remaining-label').innerText = "REMAINING";
                     const tgtContainer = document.getElementById('power-targets-container');
                     if (tgtContainer) tgtContainer.style.display = 'flex';
+                    document.getElementById('speed-wrapper').style.display = 'none';
                     drawProfileBackground(0);
                 }
             } catch(e) { console.error("Route parse error", e); }
@@ -1293,14 +1345,15 @@ Each entry is a 5-element array (not an object!):
                         window.gc.telemetry.connect(function(payload) {
                             const d = typeof payload === 'string' ? JSON.parse(payload) : payload;
                             
-                            const pwr = Math.round(d.power_w || 0);
-                            const cad = Math.round(d.cadence_rpm || 0);
-                            const hr = Math.round(d.hr_bpm || 0);
-                            const target = Math.round(d.target_power_w || 0);
+                            const pwr = Math.round(d["Power"] || 0);
+                            const cad = Math.round(d["Cadence"] || 0);
+                            const hr = Math.round(d["Heart Rate"] || 0);
+                            const spd = d["Speed"] || 0;
+                            const target = Math.round(d["Target Power"] || 0);
                             
                             let nextPower = null;
                             if (workoutMode === "TIME" && workoutProfile && workoutProfile.length > 0) {
-                                const currentProgress = d.erg_time_msecs !== undefined ? d.erg_time_msecs : d.msecs;
+                                const currentProgress = d["Current Position"] !== undefined ? d["Current Position"] : d["Time"];
                                 for (let i = 0; i < workoutProfile.length; i++) {
                                     if (workoutProfile[i][0] > currentProgress) {
                                         if (i === workoutProfile.length - 1) {
@@ -1323,37 +1376,55 @@ Each entry is a 5-element array (not an object!):
                                 if (nextBox) nextBox.style.display = 'none';
                             }
                             
+                            if (pwr > 0 || cad > 0 || spd > 0) {
+                                metricsAvg.power.sum += pwr; metricsAvg.power.count++;
+                                metricsAvg.cadence.sum += cad; metricsAvg.cadence.count++;
+                                metricsAvg.hr.sum += hr; metricsAvg.hr.count++;
+                                metricsAvg.speed.sum += spd; metricsAvg.speed.count++;
+                            }
+                            
+                            const avgPwr = d["Average Power"] !== undefined ? d["Average Power"] : (metricsAvg.power.count ? (metricsAvg.power.sum / metricsAvg.power.count) : 0);
+                            const avgCad = d.average_cadence_rpm !== undefined ? d.average_cadence_rpm : (metricsAvg.cadence.count ? (metricsAvg.cadence.sum / metricsAvg.cadence.count) : 0);
+                            const avgHr = d.average_hr_bpm !== undefined ? d.average_hr_bpm : (metricsAvg.hr.count ? (metricsAvg.hr.sum / metricsAvg.hr.count) : 0);
+                            const avgSpd = d["Average Speed"] !== undefined ? d["Average Speed"] : (metricsAvg.speed.count ? (metricsAvg.speed.sum / metricsAvg.speed.count) : 0);
+
                             // Update values
                             document.getElementById('val-power').innerText = Math.round(pwr);
                             document.getElementById('val-target').innerText = target;
                             document.getElementById('val-cadence').innerText = cad;
                             document.getElementById('val-hr').innerText = hr;
+                            document.getElementById('val-speed').innerText = spd.toFixed(1);
+
+                            document.getElementById('avg-power').innerText = Math.round(avgPwr);
+                            document.getElementById('avg-cadence').innerText = Math.round(avgCad);
+                            document.getElementById('avg-hr').innerText = Math.round(avgHr);
+                            document.getElementById('avg-speed').innerText = avgSpd.toFixed(1);
                             
-                            if (d.msecs !== undefined) {
-                                document.getElementById('total-time').innerText = formatTime(d.msecs);
+                            if (d["Time"] !== undefined) {
+                                document.getElementById('total-time').innerText = formatTime(d["Time"]);
                             }
                             
                             if (workoutMode === "DISTANCE") {
-                                const physicalDist = d.distance_km || 0;
-                                const logicalDistKm = d.erg_time_msecs !== undefined ? (d.erg_time_msecs / 1000) : physicalDist;
-                                
+                                const physicalDist = d["Distance"] || 0;
+                                const logicalDistKm = d["Route Distance"] !== undefined ? d["Route Distance"] : (d["Current Position"] !== undefined ? (d["Current Position"] / 1000) : physicalDist);
+
                                 document.getElementById('interval-time').innerText = physicalDist.toFixed(2) + " km";
                                 
-                                const rem = Math.max(0, totalDistanceKm - logicalDistKm);
+                                const rem = d["Distance Remaining"] !== undefined ? d["Distance Remaining"] : Math.max(0, totalDistanceKm - logicalDistKm);
                                 document.getElementById('workout-remaining').innerText = rem.toFixed(2) + " km";
                                 drawProfileBackground(logicalDistKm);
                             } else {
-                                const profileCurrentTime = d.erg_time_msecs !== undefined ? d.erg_time_msecs : d.msecs;
+                                const profileCurrentTime = d["Current Position"] !== undefined ? d["Current Position"] : d["Time"];
                                 if (profileCurrentTime !== undefined && workoutProfile && workoutProfile.length > 0) {
                                     drawProfileBackground(profileCurrentTime);
                                 }
                                 
-                                if (d.sec_msecs_remaining !== undefined) {
-                                    document.getElementById('interval-time').innerText = formatTime(d.sec_msecs_remaining);
+                                if (d["Section Time Remaining"] !== undefined) {
+                                    document.getElementById('interval-time').innerText = formatTime(d["Section Time Remaining"]);
                                 }
                                 
-                                if (d.erg_msecs_remaining !== undefined) {
-                                    document.getElementById('workout-remaining').innerText = formatTime(d.erg_msecs_remaining);
+                                if (d["Lap Time Remaining"] !== undefined) {
+                                    document.getElementById('workout-remaining').innerText = formatTime(d["Lap Time Remaining"]);
                                 }
                             }
 
@@ -1370,11 +1441,12 @@ Each entry is a 5-element array (not an object!):
                             }
 
                             cadenceGauge.update(cad);
-                            powerGauge.update(pwr, target);
+                            powerGauge.update(pwr, workoutMode === "DISTANCE" ? 0 : target);
                             hrGauge.update(hr);
+                            speedGauge.update(spd);
 
                             cadenceChart.addPoint(cad);
-                            powerChart.addPoint(pwr, target);
+                            powerChart.addPoint(pwr, workoutMode === "DISTANCE" ? 0 : target);
                             hrChart.addPoint(hr);
                         });
                     }
@@ -1415,12 +1487,26 @@ Each entry is a 5-element array (not an object!):
                     const pwr = target + Math.sin(Date.now()/2000) * 30; 
                     const cad = 90 + (Math.random() * 5 - 2.5);
                     const hr = 150 + Math.sin(Date.now()/20000) * 15;
+                    const spd = 30 + Math.sin(Date.now()/5000) * 5;
                     const elapsed = Date.now() % 3600000;
+
+                    if (pwr > 0 || cad > 0 || spd > 0) {
+                        metricsAvg.power.sum += pwr; metricsAvg.power.count++;
+                        metricsAvg.cadence.sum += cad; metricsAvg.cadence.count++;
+                        metricsAvg.hr.sum += hr; metricsAvg.hr.count++;
+                        metricsAvg.speed.sum += spd; metricsAvg.speed.count++;
+                    }
                     
                     document.getElementById('val-power').innerText = Math.round(pwr);
                     document.getElementById('val-target').innerText = Math.round(target);
                     document.getElementById('val-cadence').innerText = Math.round(cad);
                     document.getElementById('val-hr').innerText = Math.round(hr);
+                    document.getElementById('val-speed').innerText = spd.toFixed(1);
+                    
+                    document.getElementById('avg-power').innerText = Math.round(metricsAvg.power.sum / metricsAvg.power.count);
+                    document.getElementById('avg-cadence').innerText = Math.round(metricsAvg.cadence.sum / metricsAvg.cadence.count);
+                    document.getElementById('avg-hr').innerText = Math.round(metricsAvg.hr.sum / metricsAvg.hr.count);
+                    document.getElementById('avg-speed').innerText = (metricsAvg.speed.sum / metricsAvg.speed.count).toFixed(1);
                     
                     document.getElementById('total-time').innerText = formatTime(elapsed);
                     document.getElementById('interval-time').innerText = formatTime(180000 - (Date.now() % 180000));
@@ -1429,11 +1515,12 @@ Each entry is a 5-element array (not an object!):
                     drawProfileBackground(elapsed);
 
                     cadenceGauge.update(cad);
-                    powerGauge.update(pwr, target);
+                    powerGauge.update(pwr, workoutMode === "DISTANCE" ? 0 : target);
                     hrGauge.update(hr);
+                    speedGauge.update(spd);
 
                     cadenceChart.addPoint(cad);
-                    powerChart.addPoint(pwr, target);
+                    powerChart.addPoint(pwr, workoutMode === "DISTANCE" ? 0 : target);
                     hrChart.addPoint(hr);
                 }, 1000);
             }
@@ -1441,6 +1528,7 @@ Each entry is a 5-element array (not an object!):
     </script>
 </body>
 </html>
+
 ```
 <img width="640" height="349" alt="HTMLChart" src="https://github.com/user-attachments/assets/68b54ecd-2bc8-4894-a27f-70500d80b7f9" />
 
