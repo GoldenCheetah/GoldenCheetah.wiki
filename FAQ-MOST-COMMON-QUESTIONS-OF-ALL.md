@@ -1,25 +1,8 @@
 ## MOST COMMON QUESTIONS OF ALL
 
-### How can I get help about GoldenCheetah usage?
+### How can I fix unreadable fields due to lack of contrast?
 
-Available Help resources are explained in [Help Menu](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Help)
-
-### How to search the wiki and source code?
-
-Simple search on the GoldenCheetah GitHub repository is as easy as: write the search terms in search box at the top, hit Enter and select the section you are interested in:
-
-![GitHub Repository Search](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/300960f2349cb321ad27746a56c5acf8d9f3331c/doc/wiki/GitHubRepositorySearch.png)
-
-* Wikis (selected above) is useful when you are looking for documentation and FAQs
-* Issues is useful when you think you found an unreported issue or you want to check a new feature or pending issue status
-* Code is useful if you like to search the source code to see how some feature was implemented, etc.
-* Commits is more technical and refers to changes in code
-* Discussions are threads like Users forum, but in GitHub
-* Packages are not being used in GC.
-
-If you want to use advanced search facilities you can check the GitHub documentation ([https://docs.github.com/en/search-github](https://docs.github.com/en/search-github)).
-
-Last but not least: please do a little search before asking in the forums, discussions, issues, etc.
+GoldenCheetah allows to configure colors at the applications level but some dialogs and elements inherit colors from Operating System settings and this may provoke issues when systemwide dark/light settings don't match GoldenCheetah dark/light theme selected in [Config/Preferences > Appearance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Appearance), changing one of them to match usually fixes this issue, light mode with a light theme is expected to work across all OS distributions, other combinations may give mixed results.
 
 ### Why are my charts blank or data is missing?
 
