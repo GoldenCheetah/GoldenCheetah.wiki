@@ -1,8 +1,19 @@
 ## GENERAL
 
+### What is GoldenCheetah?
+
+GoldenCheetah is primarily a program for cyclists that own a power meter. It allows them to
+record, track and review their performance against recorded data. It also allows you to ride
+your turbo and collect data as you ride.
+
+If you do not have a power meter then some of the functionality will not be of use to you
+as a cyclist. But you can still record and track progress. We support HR based TRIMP metrics
+for a HR based PMC for example.
+
 ### How can I get help about GoldenCheetah usage?
 
 Available Help resources are explained in [Help Menu](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Help)
+
 
 ### How to search the wiki and source code?
 
@@ -21,17 +32,6 @@ If you want to use advanced search facilities you can check the GitHub documenta
 
 Last but not least: please do a little search before asking in the forums, discussions, issues, etc.
 
-### What is GoldenCheetah?
-
-GoldenCheetah is primarily a program for cyclists that own a power meter. It allows them to
-record, track and review their performance against recorded data. It also allows you to ride
-your turbo and collect data as you ride.
-
-If you do not have a power meter then some of the functionality will not be of use to you
-as a cyclist. But you can still record and track progress. We support HR based TRIMP metrics
-for a HR based PMC for example.
-
-
 
 ### What is a good book or resource on training with power?
 
@@ -39,7 +39,6 @@ Unquestionably the bible for working with a power meter is Training and Racing w
 Meter by Hunter Allan and Andy Coggan. Make sure you look at the 2nd edition since it is
 revised quite dramatically. Whilst it is heavily  biased towards WKO+ as a software package
 most of the functions of note are also available in GoldenCheetah.
-
 
 
 ### Where can I download the installer for GoldenCheetah ?
