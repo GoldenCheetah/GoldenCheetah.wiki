@@ -1,6 +1,6 @@
 ## MOST COMMON QUESTIONS OF ALL
 
-### How can I fix unreadable fields due to lack of contrast?
+### How can I fix unreadable elements due to lack of contrast?
 
 GoldenCheetah allows to configure colors at the applications level but some dialogs and elements inherit colors from Operating System settings and this may provoke issues when systemwide dark/light settings don't match GoldenCheetah dark/light theme selected in [Config/Preferences > Appearance](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Appearance), changing one of them to match usually fixes this issue, light mode with a light theme is expected to work across all OS distributions, other combinations may give mixed results.
 
