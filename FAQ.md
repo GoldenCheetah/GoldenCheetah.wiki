@@ -23,8 +23,6 @@
 
 ## MOST COMMON QUESTIONS OF ALL
 
-* [How can I get help about GoldenCheetah usage?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-can-i-get-help-about-goldencheetah-usage)
-* [How to search the wiki and source code?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#how-to-search-the-wiki-and-source-code)
 * [Why are my charts blank or data is missing?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Why-are-my-charts-blank-or-data-is-missing)
 * [How do I add or remove a chart?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#How-do-I-add-or-remove-a-chart)
 * [Can I enter my weight and track/plot it?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-MOST-COMMON-QUESTIONS-OF-ALL#Can-I-enter-my-weight-and-trackplot-it)
@@ -42,6 +40,8 @@
 ## GENERAL
 
 * [What is GoldenCheetah?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#What-is-GoldenCheetah)
+* [How can I get help about GoldenCheetah usage?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#how-can-i-get-help-about-goldencheetah-usage)
+* [How to search the wiki and source code?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#how-to-search-the-wiki-and-source-code)
 * [What is a good book or resource on training with power?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#What-is-a-good-book-or-resource-on-training-with-power)
 * [Where can I download the installer for GoldenCheetah ?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#Where-can-I-download-the-installer-for-GoldenCheetah-)
 * [For which operating systems are binary distributions available?](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-GENERAL#for-which-operating-systems-are-binary-distributions-available)
