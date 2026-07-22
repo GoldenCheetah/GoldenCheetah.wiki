@@ -25,7 +25,7 @@ The data fields are structured by `Screen Tab`s which then appear on the `Activi
 * `Values` - is a way to restrict and simplify the input into fields of type `Text` and `Short Text` - by adding a list of values, separated by `,` for a specific field, only those values can be entered into that particular field. A value of `*` indicates previous values for the same field will be used to autocomplete input.
 * `Summary` - if checked, the concatenated contents of all checked fields is show in the `Trends view` -> `Chart Bar` -> `Calendar` 
 also in the `Activities view` -> `Side Bar` -> `Activities Pane`.
-* `Interval` - if checked, Metadata items can be defined for each interval rather the overall activity, this Checkbox has no effect on Metric or Special fields. This is an experimental feature, no API is available to exploit interval metadata yet. Interval metadata fields are displayed on an `Interval` tab with a lap selector for user defined intervals in the `Data` chart.
+* `Interval` - if checked, Metadata items can be defined for each interval rather the overall activity, this Checkbox has no effect on Metric or Special fields. Interval metadata fields are displayed on an `Interval` tab with a lap selector for user defined intervals in the `Data` chart. This is an experimental feature, no API (Filters/R/Python/REST) is available to exploit interval metadata yet.
 * `Expression` - Not currently implemented - see [Interval Metadata](https://github.com/GoldenCheetah/GoldenCheetah/commit/1dd7faa2762ca7edfc702f4f6c2491b00cd95ffa)
  
 :memo: **Note**: You can use this to enter data for activities, where certain data was not captured at all, or to overwrite/correct certain values
