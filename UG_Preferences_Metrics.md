@@ -13,7 +13,7 @@ Here you define which metrics are shown in `Summary` and `Interval` metric panes
 
 Allows to create, edit and delete Custom/User Metrics, see [Creating User Metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics) for details.
 
-<img width="2044" height="1486" alt="image" src="https://github.com/user-attachments/assets/6ecc5ac8-379e-47e4-bc14-33f227e75dbd" />
+<img alt="image" src="https://github.com/user-attachments/assets/6ecc5ac8-379e-47e4-bc14-33f227e75dbd" />
 
 ***
 
