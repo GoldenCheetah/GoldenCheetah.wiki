@@ -11,6 +11,7 @@ The `Train` view offers `Chart Types` that relate to the current training sessio
 * [Workout Editor](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#workout-editor)
 * [Live Map](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#live-map)
 * [Elevation chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#elevation-chart)
+* [HTML chart](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train#html-chart)
 
 ## Telemetry
 
