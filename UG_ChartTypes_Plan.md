@@ -1,4 +1,4 @@
-Chart Types: Plan view
+Chart Types: Plan view **_This page is WIP not updated for v3.8 yet_**
 ***
 
 The `Plan` view offers `Chart Types` which work on a range of actual and/or planned activities. The activities which are considered when opening a chart here selected based on the `Date Range` selected - as well as the actual `Search/Filter` settings. 
