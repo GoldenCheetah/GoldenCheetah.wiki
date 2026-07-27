@@ -681,8 +681,6 @@ When choosing `Activity Data Samples` the selected data series applies to the X-
 
 :memo: **Note**: `Bin width`, `Shade Zones` and `Show in Zones` are also available in the drop down area on the upper border of the graphics view pane.
 
-***
-
 ![Distribution - Activity Metrics](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/Distribution%20-%20Activity%20Metrics.jpg)
 
 When choosing `Activity Metrics` you can select both X-Axis and Y-Axis metrics from the provided lists. Besides the metrics the only other parameter is the `Color` for drawing and the `Bin width` (like before).
