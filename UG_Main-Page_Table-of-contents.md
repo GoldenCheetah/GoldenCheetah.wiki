@@ -39,6 +39,7 @@ Here you find all Wiki pages of the `User's Guide` section in a TOC style:
 
 ## Chart types and details
 
+* [Chart Types for Plan](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan)
 * [Chart Types for Trends](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends)
 * [Chart Types for Activities](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Activities)
 * [Chart Types for Train](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Train)
