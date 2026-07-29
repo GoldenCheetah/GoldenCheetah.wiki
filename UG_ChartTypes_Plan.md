@@ -1,4 +1,4 @@
-Chart Types: Plan view **_This page is WIP not updated for v3.8 yet_**
+Chart Types: Plan view **_This page is WIP and it will be updated for v3.8 release_**
 ***
 
 **_TODO:_** Add description and impact of planned activities including Expected PMCs besides the new charts: Agenda and Plan Adherence
@@ -21,6 +21,9 @@ You can choose an entry - which is then highlighted -to switch to the `Activitie
 Depending on your preferences, certain data field content is populated as calendar text. The data fields shown as calendar text are those where the check-box `Summary` is checked. Configuration is done in [`Options`-> `Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
 
 ## Navigator
+
+**_TODO:_** Update screen capture to the new styling
+
 ![Trends Navigator](https://github.com/user-attachments/assets/8f84fa9e-afef-42ca-96c4-bbb13521a8eb)
 
 Provides a full page `Activities` list. You can apply an additional `Search/Filter` query to reduce the list. And you can add, remove, re-order columns.
