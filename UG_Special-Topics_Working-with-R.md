@@ -1488,11 +1488,11 @@ text(-30,1.09, "Overload", col="darkgray", cex=1)
 text(30,0.6, "Junk", col="darkgray", cex=1)
 ```
 
-### GC.season.intervals(type="", compare=FALSE)
+### GC.season.intervals(all=FALSE, type="", compare=FALSE)
 
 __Note: this call was introduced in v3.5 of GoldenCheetah__
 
-To fetch details of all intervals across all activities for a season. The response is pretty much the same as you would see for ```GC.season.metrics()``` with the exception that each row represents an interval and not an activity.
+To fetch details of all intervals across all activities for a season or all dates if all=TRUE. The response is pretty much the same as you would see for ```GC.season.metrics()``` with the exception that each row represents an interval and not an activity.
 
 In addition to the metrics each row also contains the interval type and the interval name. The interval type will be one of:
 * ALL - an interval that represents an entire activity
@@ -1505,6 +1505,7 @@ In addition to the metrics each row also contains the interval type and the inte
 * EFFORTS - an automatically detected maximal effort
 
 ___New in v3.6___ GC.intervalType(type=1) return the localized interval type description to allow language independent filtering of intervals.
+___New in v3.8___ GC.intervalType(all=TRUE) return data for all dates
 
 ### GC.season.measures(all=FALSE, group="Body")
 
