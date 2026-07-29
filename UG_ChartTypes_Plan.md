@@ -1,12 +1,17 @@
 Chart Types: Plan view **_This page is WIP not updated for v3.8 yet_**
 ***
 
+**_TODO:_** Add description and impact of planned activities including Expected PMCs besides the new charts: Agenda and Plan Adherence
+
 The `Plan` view offers `Chart Types` which work on a range of actual and/or planned activities. The activities which are considered when opening a chart here selected based on the `Date Range` selected - as well as the actual `Search/Filter` settings. 
 
 * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#calendar)
 * [Navigator](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#navigator)
 
 ## Calendar
+
+**_TODO:_** Update to the new calendar
+
 ![Trends Calender](https://github.com/user-attachments/assets/bb20c358-75c8-42a6-b35e-63ad9206ddb5)
 
 Provides a full page / monthly / calendar view. Each activity you have done is shown using the same color code like the `Side Bar` -> `Calendar` pane and the `Side Bar` -> `Activities` pane as well as the `Navigator` chart type.
