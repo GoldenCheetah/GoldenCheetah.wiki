@@ -1,4 +1,4 @@
-Special Topics: Upload/Download to/from external web sites (Version 3.7)
+Special Topics: Upload/Download to/from external web sites (Version 3.8)
 ****
 
 ## Configuration
@@ -47,29 +47,13 @@ The last step allows to configure the service, in this case it allows to select 
 
 It is possible to change this options following the same steps, but without the need to redo the authorization part since the token is preserved.
 
-This options are not currently available for Measures (always manual) or Calendar (always automatic) services.
-
-### Special considerations for some services
-
-#### CALDAV Calendar
-
-For a generic CALDAV Calendar you need to enter the URL (please check with your CALDAV provider) and Username/Password for the authorization. If you CALDAV Calendar has a different authorization approach than Username/Password -s.t. Google Calendar- it can't be accessed by GoldenCheetah.
-
-#### Google Calendar (deprecated in v3.6)
-
-The Google Calendar (CALDAV access) requires the Google Calendar ID - which you find in your Google Calendar settings - the 'default' CalID is your Google e-mail address.
-
-After entering a proper CalID you need to authorize GoldenCheetah to access this Calendar - by pressing `Authorize`, login on to Google with your User/PW and granting GoldenCheetah the right to access your calendar.
-
-_This feature was deprecated in v3.6 due to Google authorization restrictions._
-
 ## Execution - Upload, Download and Sync
 
 Most of the execution (Upload or Download) functions are self-explanatory.
 
 **Note** Both upload and download are not implemented for all account types, e.g. RidewithGPS is upload only.
 Placing the mouse over `Share->Upload—>` will list configured accounts with upload capability.
-Placing the mouse over `Share->Synchronise->` will list configured accounts with additional options. 
+Placing the mouse over `Share->Synchronize->` will list configured accounts with additional options. 
 
 ### Activities 
 
@@ -89,11 +73,34 @@ Download can be performed manually via the menu option `'Share->Get Measures...'
 
 where you can select the data source and the date range and if you wish to merge with existing data or to discard them. The imported data is used to update the local measures database.
 
-### Calendar 
+### Tredict - An example of a cloud service with Activities sync and Measures/Workouts Download
 
-Calendar sync is automatic when a calendar service is configured:
-* At startup calendar entries are looked for and displayed in the mini calendar of Activity View and, with more detail, in the full calendar of Trends & Plan Views.
-* Each time an event is created in Trends sidebar, it will be uploaded to the configured calendar service.
+**Treadict Authentication and Authorization:**
+
+<img width="599" height="683" alt="tredict-cloud_wizard" src="https://github.com/user-attachments/assets/c4d30425-9781-4a72-8847-1f80ba949291" />
+
+<img width="645" height="673" alt="gc-tredict-oauth_dialog" src="https://github.com/user-attachments/assets/51541ce2-651c-4b81-939c-cb00bd11b16e" />
+
+<img width="648" height="672" alt="g-tredict-auth_success" src="https://github.com/user-attachments/assets/29d752a1-35a5-43af-b319-85748afd637b" />
+
+**Activities sync:**
+
+<img width="853" height="485" alt="gc-tredict-synclist" src="https://github.com/user-attachments/assets/9ec739d8-c8f5-429d-8326-eff321102ac5" />
+
+**Measures download:**
+
+<img width="443" height="471" alt="gc-tredict-measures" src="https://github.com/user-attachments/assets/7c279d60-bf49-41f8-95f8-d18d91d9edd6" />
+
+<img width="799" height="683" alt="gc-tredict-measures_list" src="https://github.com/user-attachments/assets/e337e4bd-8b81-4d26-be2a-f08c81e85f80" />
+
+**Workouts download:**
+
+<img width="409" height="503" alt="gc-tredict-download_workouts" src="https://github.com/user-attachments/assets/78949dec-a5ad-457d-b29c-5403e322d873" />
+
+<img width="974" height="501" alt="tredict-workout" src="https://github.com/user-attachments/assets/aa774a12-0a66-4373-924f-a354be5b15be" />
+
+<img width="1203" height="539" alt="gc-workout" src="https://github.com/user-attachments/assets/16229f79-032f-4ebb-9f1a-cf9c838902fe" />
+
 
 
 BACK: [Special Topics: Overview](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Overview)  
