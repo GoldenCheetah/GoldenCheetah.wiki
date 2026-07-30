@@ -28,7 +28,7 @@ Read-only chart to show
   * todays planned activities, phases and events
   * upcoming planned activities, phases and events (configurable number of days to look ahead)
 Color of planned activities is user configurable in `Config > Appearance > Colors`
-<img width="1230" height="726" alt="image" src="https://github.com/user-attachments/assets/1a4ebefb-e776-4e6b-a961-4a1e69686d95" />
+<img width="1025" height="605" alt="image" src="https://github.com/user-attachments/assets/1a4ebefb-e776-4e6b-a961-4a1e69686d95" />
 
 ## Navigator
 
