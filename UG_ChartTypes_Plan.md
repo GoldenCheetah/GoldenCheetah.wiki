@@ -6,6 +6,7 @@ Chart Types: Plan view **_This page is WIP and it will be updated for v3.8 relea
 The `Plan` view offers `Chart Types` which work on a range of actual and/or planned activities. The activities which are considered when opening a chart here selected based on the `Date Range` selected - as well as the actual `Search/Filter` settings. 
 
 * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#calendar)
+* [Agenda](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#agenda)
 * [Navigator](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Trends#navigator)
 
 ## Calendar
@@ -19,6 +20,15 @@ Provides a full page / monthly / calendar view. Each activity you have done is s
 You can choose an entry - which is then highlighted -to switch to the `Activities` view for detailed analysis. Then you can use the backward navigation button on the toolbar to switch back to calendar.
 
 Depending on your preferences, certain data field content is populated as calendar text. The data fields shown as calendar text are those where the check-box `Summary` is checked. Configuration is done in [`Options`-> `Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
+
+## Agenda
+
+Read-only chart to show
+  * missed planned activities (configurable number of days to look back)
+  * todays planned activities, phases and events
+  * upcoming planned activities, phases and events (configurable number of days to look ahead)
+Color of planned activities is user configurable in `Config > Appearance > Colors`
+<img width="1230" height="726" alt="image" src="https://github.com/user-attachments/assets/1a4ebefb-e776-4e6b-a961-4a1e69686d95" />
 
 ## Navigator
 
