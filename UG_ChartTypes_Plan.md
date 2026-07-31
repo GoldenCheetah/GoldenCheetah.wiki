@@ -25,6 +25,8 @@ Context menus depend on the item selected as shown below for past day background
 
 <img width="1148" height="312" alt="Context Menus" src="https://github.com/user-attachments/assets/2d53fd3d-016b-46be-a98f-723e6c0aa241" />
 
+Log Activity is the same as `Activity > Manual Entry` with the date preselected in Manual Activity Wizard, in the same way Plan Activity is the same as `Activity > Plan Activity` with the date preselected in Plan Activity Wizard, see [Activity Menu](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Menu-Bar_Activity) for further details.
+
 Linking between Planned and Actual activities happens automatically when an Actual activity is created by download, import or manual entry provided there is a Planned activity for the same day an Sport, otherwise it can be realized manually using the context menus shown above. Once Planned/Actual activity are linked additional context menu options appear to show Planned/Actual or Unlink.
 
 Three configuration panes are available form Chart Settings, monthly view and 1st configuration pane:
