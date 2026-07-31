@@ -7,6 +7,7 @@ The `Plan` view offers `Chart Types` which work on a range of actual and/or plan
 
 * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#calendar)
 * [Agenda](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#agenda)
+* [Plan Adherence](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#plan-adherence)
 * [Navigator](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#navigator)
 
 ## Calendar
@@ -29,6 +30,12 @@ Read-only chart to show
   * upcoming planned activities, phases and events (configurable number of days to look ahead)
 Color of planned activities is user configurable in `Config > Appearance > Colors`
 <img width="1025" height="605" alt="image" src="https://github.com/user-attachments/assets/1a4ebefb-e776-4e6b-a961-4a1e69686d95" />
+
+## Plan Adherence
+
+* New chart to visualize the adherence to the current plan
+* Allowing retrospective analysis of behavior: Shifted, missed, completed, unplanned activities
+* Grouping is always on a monthly basis
 
 ## Navigator
 
