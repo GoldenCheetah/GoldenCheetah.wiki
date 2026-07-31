@@ -39,13 +39,13 @@ Color of planned activities is user configurable in `Config > Appearance > Color
 
 ## Navigator
 
-**_TODO:_** Update screen capture to the new styling
+Provides a full page `Activities` list, the number of rows for each activity and the summary text configuration is shared with Activities list.
 
-![Trends Navigator](https://github.com/user-attachments/assets/8f84fa9e-afef-42ca-96c4-bbb13521a8eb)
+<img width="1033" height="641" alt="Plan Navigator" src="https://github.com/user-attachments/assets/306514d2-cde1-4785-894c-034616cd9da1" />
 
-Provides a full page `Activities` list. You can apply an additional `Search/Filter` query to reduce the list. And you can add, remove, re-order columns.
+You can apply an additional `Search/Filter` query to reduce the list, and you can add, remove, re-order columns.
 
-The way how to add, remove and re-order of columns in the `Navigator` works the same as [`Side Bar` -> `Activities View` -> `Column Header`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side%20Bar_Activities%20view#activities---column-header)
+The way how to add, remove and re-order of columns in the `Navigator` works the same as [`Side Bar` -> `Activities View` -> `Column Header`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side%20Bar_Activities%20view#activities---column-header) but it is independent, so you can have a grater number here without overpopulating the Activities list.
 ***
 
 BACK: [Chart Types](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Main-Page_Table-of-contents#chart-types-and-details) \
