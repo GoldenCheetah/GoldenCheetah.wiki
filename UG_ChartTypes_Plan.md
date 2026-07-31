@@ -1,7 +1,9 @@
 Chart Types: Plan view (v3.8)
 ***
 
-The `Plan` view offers `Chart Types` which work on a range of actual and/or planned activities. The activities which are considered when opening a chart here selected based on the `Date Range` selected - as well as the actual `Search/Filter` settings. 
+The `Plan` view offers `Chart Types` which work on a range of actual and/or planned activities. The activities which are considered when opening a chart here selected based on the `Date Range` selected - as well as the actual `Search/Filter` settings.
+
+Planned activities can be filtered using `isPlanned`, for example if you want you exclude Planned activities from all Trends charts in a Perspective you can add `!isPlanned` as perspective filters. For the Activities list there is a new setting for this purpose.
 
 * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#calendar)
 * [Agenda](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#agenda)
