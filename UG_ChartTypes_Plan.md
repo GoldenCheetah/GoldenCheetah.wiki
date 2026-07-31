@@ -19,6 +19,8 @@ Provides a full page / monthly/weekly/daily / calendar view. Each activity you h
 
 You can choose an entry - which is then highlighted and switch to the `Activities` view for detailed analysis using double-click, then you can use the backward navigation button on the toolbar to switch back to calendar.
 
+Planned activities can be moved by drag-n-drop and copy pasted.
+
 Context menus depend on the item selected as shown below for past day background, future day background, actual activity and planned activity:
 
 <img width="1148" height="312" alt="Context Menus" src="https://github.com/user-attachments/assets/2d53fd3d-016b-46be-a98f-723e6c0aa241" />
