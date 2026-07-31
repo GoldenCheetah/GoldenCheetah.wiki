@@ -1,7 +1,5 @@
-Chart Types: Plan view **_This page is WIP and it will be updated for v3.8 release_**
+Chart Types: Plan view (v3.8)
 ***
-
-**_TODO:_** Add description and impact of planned activities including Expected PMCs besides the new charts: Agenda and Plan Adherence
 
 The `Plan` view offers `Chart Types` which work on a range of actual and/or planned activities. The activities which are considered when opening a chart here selected based on the `Date Range` selected - as well as the actual `Search/Filter` settings. 
 
@@ -13,15 +11,26 @@ The `Plan` view offers `Chart Types` which work on a range of actual and/or plan
 
 ## Calendar
 
-**_TODO:_** Update to the new calendar
+Provides a full page / monthly/weekly/daily / calendar view. Each activity you have done is shown using the same icon and color code like the `Side Bar` -> `Calendar` pane and the `Side Bar` -> `Activities` pane as well as the `Navigator` chart type. 
 
-![Trends Calender](https://github.com/user-attachments/assets/bb20c358-75c8-42a6-b35e-63ad9206ddb5)
+You can choose an entry - which is then highlighted and switch to the `Activities` view for detailed analysis using double-click, then you can use the backward navigation button on the toolbar to switch back to calendar.
 
-Provides a full page / monthly / calendar view. Each activity you have done is shown using the same color code like the `Side Bar` -> `Calendar` pane and the `Side Bar` -> `Activities` pane as well as the `Navigator` chart type.
+Context menus depend on the item selected as shown below for past day background, future day background, actual activity and planned activity:
 
-You can choose an entry - which is then highlighted -to switch to the `Activities` view for detailed analysis. Then you can use the backward navigation button on the toolbar to switch back to calendar.
+<img width="1148" height="312" alt="Context Menus" src="https://github.com/user-attachments/assets/2d53fd3d-016b-46be-a98f-723e6c0aa241" />
 
-Depending on your preferences, certain data field content is populated as calendar text. The data fields shown as calendar text are those where the check-box `Summary` is checked. Configuration is done in [`Options`-> `Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
+Three configuration panes are available form Chart Settings, monthly view and 1st configuration pane:
+
+<img width="1033" height="577" alt="Plan Calendar - Monthly" src="https://github.com/user-attachments/assets/83764730-ad34-48cf-b2ef-dda39d9d140e" />
+
+weekly view and 2nd configuration pane:
+
+<img width="1033" height="634" alt="Plan Calendar - Weekly" src="https://github.com/user-attachments/assets/72a80595-988d-41ff-878c-fec49591688e" />
+
+daily view and 3rd configuration pane:
+
+<img width="3075" height="634" alt="Plan Calendar - Daily" src="https://github.com/user-attachments/assets/4d9ccc0c-91b6-4ea5-9587-1aee31c3e02f" />
+
 
 ## Agenda
 
@@ -49,7 +58,7 @@ and this a BikeStress based Metrics Trends chart:
 
 ## Navigator
 
-Provides a full page `Activities` list, the number of rows for each activity and the summary text configuration is shared with Activities list.
+Provides a full page `Activities` list, the number of rows for each activity and the summary text configuration is shared with Activities list, in particular the data fields shown there are those where the check-box `Summary` is checked in [`Options`-> `Data Fields`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data%20Fields)  
 
 <img width="1033" height="641" alt="Plan Navigator" src="https://github.com/user-attachments/assets/306514d2-cde1-4785-894c-034616cd9da1" />
 
