@@ -5,6 +5,8 @@ The `Plan` view offers `Chart Types` which work on a range of actual and/or plan
 
 Planned activities can be filtered using `isPlanned`, for example if you want you exclude Planned activities from all Trends charts in a Perspective you can add `!isPlanned` as perspective filters. For the Activities list there is a new setting for this purpose.
 
+Plan perspectives can include some charts also available for Trends view and new charts specific for this view as shown below.
+
 * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#calendar)
 * [Agenda](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#agenda)
 * [Plan Adherence](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#plan-adherence)
