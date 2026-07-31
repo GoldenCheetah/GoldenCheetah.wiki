@@ -31,7 +31,7 @@ Here you find all Wiki pages of the `User's Guide` section in a TOC style:
 * [Scope Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ScopeBar_Views)
 * [Charts Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Charts-Bar_General-handling)
 * [Side Bar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_General-handling)
-  * [Side Bar: Trends View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view)
+  * [Side Bar: Plan and Trends Views](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view)
   * [Side Bar: Activities View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view)
   * [Side Bar: Train View](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Train-view)
 * [Compare Pane](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Compare-Pane_General)
