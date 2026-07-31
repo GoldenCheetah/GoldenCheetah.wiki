@@ -8,6 +8,7 @@ The `Plan` view offers `Chart Types` which work on a range of actual and/or plan
 * [Calendar](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#calendar)
 * [Agenda](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#agenda)
 * [Plan Adherence](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#plan-adherence)
+* [Expected PMCs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#expected-pmcs)
 * [Navigator](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#navigator)
 
 ## Calendar
@@ -36,6 +37,15 @@ Color of planned activities is user configurable in `Config > Appearance > Color
 * New chart to visualize the adherence to the current plan
 * Allowing retrospective analysis of behavior: Shifted, missed, completed, unplanned activities
 * Grouping is always on a monthly basis
+
+## Expected PMCs
+
+Expected PMCs are just User or Metrics Trends charts using Expected PMC curves which are built using Actual activities until Today and Planned activities after that allowing to forecast the expected time course of the training load metrics, for example this is a TriScore based User Chart:
+<img width="1030" height="660" alt="image" src="https://github.com/user-attachments/assets/bc433f74-a1d3-4d31-8dd6-67fd39b4a67b" />
+
+and this a BikeStress based Metrics Trends chart:
+<img width="1030" height="660" alt="image" src="https://github.com/user-attachments/assets/c710f30a-1983-48b5-abb6-507f8a52b1ca" />
+
 
 ## Navigator
 
