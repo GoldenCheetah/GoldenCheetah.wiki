@@ -42,7 +42,25 @@ __[Charts](#charts)__
 
 # Working with Python
 
-___Update:___ From v3.6 GoldenCheetah builds include Python 3.7, with required and recommended modules pre-installed, to allow easier access to curated Python charts on CloudDB for non-technical users, latest builds were upgraded to Python 3.11. To use it check `Enable Python`, leave `Python Home` empty in options and restart GC, save and restart GC. For advanced users, willing to install additional packages, a separate Python installation is recommended, as documented below.
+___Update:___ From v3.6 GoldenCheetah builds include Python 3.7, with required and recommended modules pre-installed, to allow easier access to curated Python charts on CloudDB for non-technical users. To use it check `Enable Python`, leave `Python Home` empty in options and restart GC, save and restart GC. From v3.8 Python was upgraded to v3.11 and the ability to install additional modules as shown below:
+
+On Windows it is possible to run `python -m pip install <module-name>` on GoldenCheetah folder to install additional modules as an alternative to have a separate Python install. You need an administrator command prompt if you installed GoldenCheetah in Program Files.
+
+Example listing installed modules and installing the requests module:
+<img width="800" height="756" alt="Screenshot 2026-02-05 131325" src="https://github.com/user-attachments/assets/0e72364c-7076-4fdb-ad87-5e7d0e12d9d4" />
+
+On Linux it is possible too, but you need to extract the AppImage to the local filesystem, this may take a while but it is a one time job and then you can run GoldenCheetah from that folder as shown in the last line:
+```
+$ ./GoldenCheetah_v3.8_x64.AppImage --appimage-extract
+$ squashfs-root/opt/python3.11/bin/python3.11 -m pip list
+$ squashfs-root/opt/python3.11/bin/python3.11 -m pip install requests
+$ squashfs-root/GoldenCheetah --debug
+```
+If you get SSL errors you may need to run `$ export SSL_CERT_DIR=/etc/ssl/certs`
+
+On macOS `python3.11` binary and `pip3` script are available under GoldenCheetah.app/Contents/Frameworks/Python.framework/Version/Current/bin, the base directory and package name depend on your installation choices.
+
+For advanced users, a separate Python installation is recommended, as documented below.
 
 Python embedding is the most powerful and flexible way to extend GoldenCheetah, but that flexibility comes with a price; to use it you need to know or be willing to learn about Python. Even to use Python charts developed by others, the minimum is to be able to install Python, configure for embedding in GoldenCheetah and manage Python packages using the standard Python package manager (PIP) at the command line in your OS, some script debugging abilities may be necessary. There are lots of freely available resources to educate yourself on these topics, please use them.
 
