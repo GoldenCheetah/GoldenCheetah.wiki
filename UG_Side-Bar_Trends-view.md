@@ -1,4 +1,4 @@
-Side Bar: Trends view (Version 3.7)
+Side Bar: Plan and Trends views (Version 3.8)
 ***
 
 ![SideBar General](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar_Trends.jpg)
@@ -11,6 +11,8 @@ The `Side Bar` for the `Trends` view offers four different panes - as illustrate
 * [Charts](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Trends-view#charts)
 
 The top elements inside the panes can be reordered by drag and drop.
+
+The `Side Bar` for the `Plan` is similar but it doesn't include the `Charts` pane.
 
 :memo: **Note:**  Summary pane was deprecated in v3.5
 ***
@@ -110,7 +112,7 @@ Further information on filtering can be found under: [Filtering/Searching](https
 
 ## Charts
 
-The `Charts` section provides a different way to access Metrics Trends charts which are shown in the `Main View` without having the need to add every single chart to the `Charts Bar`.
+The `Charts` section, available on Trends but not Plan view, provides a different way to access Metrics Trends charts which are shown in the `Main View` without having the need to add every single chart to the `Charts Bar`.
 
 ![SideBar - Charts](https://raw.githubusercontent.com/GoldenCheetah/GoldenCheetah/master/doc/wiki/SideBar-Charts.jpg)
 
