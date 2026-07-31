@@ -7,7 +7,8 @@ Function related to activities:
 
 * `Download from device...` [explained here](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import)
 * `Import from file...` [explained here](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_First-Steps_Download-or-import#importing-from-a-file)
-* `Manual activity entry...` - Opens a dialog box to manually create a activity in Golden Cheetah. You can set a number of metrics and metadata. The stress figures can either be estimated or manually entered.
+* `Manual activity entry...` - Opens a wizard to manually create an actual activity in Golden Cheetah. You can set a number of metrics and metadata. The stress figures can either be estimated or manually entered.
+* `Plan activity...` - Opens a wizard to manually create a Planed activity in Golden Cheetah. You can select date and time set a number of target metrics and metadata, for Bike activities you can select a workout file from the Workout Library to be executed in Train view. Plan View has charts s.t. Calendar and Agenda to work with Planned Activities and you can use !isPlanned to filter out Planned Activities from any chart or perspective where you are interested only in Actual Activities. ___New in v3.8___
 
 ***
 
