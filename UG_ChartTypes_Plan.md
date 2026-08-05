@@ -41,6 +41,7 @@ Linking between Planned and Actual activities happens automatically when an Actu
 When activities from different days need to be linked, the Manual Link dialog searches for the best matching planned or actual activity of the same sport within the selected time range and allows the two activities to be linked. The match score is calculated from the proximity of the activity dates and the secondary metric shown in the calendar (bottom row). The best matching activity is preselected.
 <img width="850" height="716" alt="manualLink" src="https://github.com/user-attachments/assets/033fbf8f-41f2-4c19-b468-f375b89ab4ca" />
 
+Show in Train Mode is available for planned activities, switches to the Train view and selects the workout associated with the planned activity. If no workout is directly assigned, a workout filter is automatically generated from the planned activity metrics to display the best matching workouts.
 
 Three configuration panes are available form Chart Settings, monthly view and 1st configuration pane:
 
@@ -60,6 +61,7 @@ daily view and 3rd configuration pane:
 Read-only chart to show
   * missed planned activities (configurable number of days to look back)
   * todays planned activities, phases and events
+  * provides the same "Show in train mode..." functionality like the calendar
   * upcoming planned activities, phases and events (configurable number of days to look ahead)
 Color of planned activities is user configurable in `Config > Appearance > Colors`
 <img width="1025" height="605" alt="image" src="https://github.com/user-attachments/assets/1a4ebefb-e776-4e6b-a961-4a1e69686d95" />
