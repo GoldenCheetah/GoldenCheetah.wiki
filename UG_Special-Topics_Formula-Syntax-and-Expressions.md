@@ -802,6 +802,7 @@ __General Data Series__
 * ```HEADWIND``` - in meters per second
 * ```SLOPE``` - in degrees
 * ```TEMPERATURE``` - in centigrade
+* ```TCORE``` - in centigrade
 * ```BALANCE``` - as a percentage
 * ```WBAL``` - in Joules __only supported in samples()__
 * ```WBALSECS``` - seconds, __only supported in samples()__
