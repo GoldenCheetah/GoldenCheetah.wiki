@@ -68,9 +68,12 @@ Color of planned activities is user configurable in `Config > Appearance > Color
 
 ## Plan Adherence
 
-* New chart to visualize the adherence to the current plan
-* Allowing retrospective analysis of behavior: Shifted, missed, completed, unplanned activities
-* Grouping is always on a monthly basis
+Plan Adherence shows how closely the completed training followed the current plan over time. It allows retrospective analysis of training behavior, including completed, shifted, missed, and unplanned activities. For physiological adherence and training load development, use the Performance Management Chart (PMC).
+
+Each row represents an activity. The orange dot shows the original planned date. If a planned activity was moved to another day, the light orange dot shows the new planned date, with a grey bar connecting both dates to visualize the shift. The green dot shows the actual completion date. Grey dots represent unplanned activities. The summary values at the top provide monthly statistics for planned, unplanned, on-time, shifted, and missed activities, as well as average and total shift days.
+
+<img width="1534" height="556" alt="planadherence" src="https://github.com/user-attachments/assets/5c9d8048-c009-4514-a112-64dfccf447be" />
+
 
 ## Expected PMCs
 
