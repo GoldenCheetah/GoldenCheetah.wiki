@@ -28,7 +28,7 @@ You can choose an entry - which is then highlighted and switch to the `Activitie
 
 Planned activities can be moved by drag-n-drop and copy pasted. The new date must be today or after.
 
-Clicking on a linked activity, actual or planned, highlights counterpart if visible in the same view.
+Clicking on a linked activity - actual or planned - highlights its counterpart if visible in the same view.
 
 Context menus depend on the item selected as shown below for past day background, future day background, actual activity and planned activity:
 
