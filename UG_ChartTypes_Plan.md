@@ -19,7 +19,16 @@ Provides a full page / monthly/weekly/daily / calendar view. Each activity you h
 
 You can choose an entry - which is then highlighted and switch to the `Activities` view for detailed analysis using double-click, then you can use the backward navigation button on the toolbar to switch back to calendar.
 
-Planned activities can be moved by drag-n-drop and copy pasted.
+| Activity type                                            | Visualization |
+| -------------------------------------------------------- |:-------------:|
+| Planned, unlinked activity (→ planned but not completed) | <img width="186" height="60" alt="planned-unlinked" src="https://github.com/user-attachments/assets/35e727f4-75fe-4084-9902-c9d2e207bd03" /> |
+| Planned, linked activity (→ planned and completed)       | <img width="186" height="60" alt="planned-linked" src="https://github.com/user-attachments/assets/32ca801b-eee8-4d8a-a078-2c5d8b8c9b11" /> |
+| Actual, unlinked activity (→ completed but unplanned)    | <img width="186" height="60" alt="actual-unlinked" src="https://github.com/user-attachments/assets/62af4b51-4a08-4969-b351-3aceb15b787d" /> |
+| Actual, linked activity (→ completed based on a plan)    | <img width="186" height="60" alt="actual-linked" src="https://github.com/user-attachments/assets/df1d60b5-2a74-491b-9e05-11759dd21d9a" /> |
+
+Planned activities can be moved by drag-n-drop and copy pasted. The new date must be today or after.
+
+Clicking on a linked activity, actual or planned, highlights counterpart if visible in the same view.
 
 Context menus depend on the item selected as shown below for past day background, future day background, actual activity and planned activity:
 
