@@ -38,6 +38,10 @@ Log Activity is the same as `Activity > Manual Entry` with the date preselected 
 
 Linking between Planned and Actual activities happens automatically when an Actual activity is created by download, import or manual entry provided there is a Planned activity for the same day an Sport, otherwise it can be realized manually using the context menus shown above. Once Planned/Actual activity are linked additional context menu options appear to show Planned/Actual or Unlink.
 
+When activities from different days need to be linked, the Manual Link dialog searches for the best matching planned or actual activity of the same sport within the selected time range and allows the two activities to be linked. The match score is calculated from the proximity of the activity dates and the secondary metric shown in the calendar (bottom row). The best matching activity is preselected.
+<img width="850" height="716" alt="manualLink" src="https://github.com/user-attachments/assets/033fbf8f-41f2-4c19-b468-f375b89ab4ca" />
+
+
 Three configuration panes are available form Chart Settings, monthly view and 1st configuration pane:
 
 <img width="1033" height="577" alt="Plan Calendar - Monthly" src="https://github.com/user-attachments/assets/83764730-ad34-48cf-b2ef-dda39d9d140e" />
