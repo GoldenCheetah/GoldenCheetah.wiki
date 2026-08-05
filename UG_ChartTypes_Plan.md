@@ -41,7 +41,13 @@ Linking between Planned and Actual activities happens automatically when an Actu
 When activities from different days need to be linked, the Manual Link dialog searches for the best matching planned or actual activity of the same sport within the selected time range and allows the two activities to be linked. The match score is calculated from the proximity of the activity dates and the secondary metric shown in the calendar (bottom row). The best matching activity is preselected.
 <img width="850" height="716" alt="manualLink" src="https://github.com/user-attachments/assets/033fbf8f-41f2-4c19-b468-f375b89ab4ca" />
 
-Show in Train Mode is available for planned activities, switches to the Train view and selects the workout associated with the planned activity. If no workout is directly assigned, a workout filter is automatically generated from the planned activity metrics to display the best matching workouts.
+**Show in train mode** is available for planned activities, switches to the Train view and selects the workout associated with the planned activity. If no workout is directly assigned, a workout filter is automatically generated from the planned activity metrics to display the best matching workouts.
+
+**Insert rest day** inserts a rest day into the training plan on the selected day. It is available only for today and future dates that contain at least one planned activity. All planned activities on the selected day and on subsequent days are shifted one day later.
+
+**Delete rest day** removes a rest day. It is available only for today and future dates that contain no planned activities. All planned activities after the selected day are shifted one day earlier, closing the gap in the plan.
+
+When a planned activity is moved, its date is updated, but its original date is retained for tracking purposes. This applies to drag and drop as well as inserting or deleting rest days. Copying and pasting creates a new planned activity with its own original date.
 
 Three configuration panes are available form Chart Settings, monthly view and 1st configuration pane:
 
