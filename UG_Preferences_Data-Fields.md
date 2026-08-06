@@ -45,6 +45,8 @@ The section `Colour Keywords` defines which field / field content is used to det
 
 ## Icons
 
+(since Version 3.8)
+
 <img width="1285" height="886" alt="DataFields-Icons" src="https://github.com/user-attachments/assets/7c3330a6-c0e0-459f-9590-606d2fe4c8d6" />
 
 The left pane lists all configured sports and subsports along with their currently assigned icon, and the right pane shows all icons available to choose from.
