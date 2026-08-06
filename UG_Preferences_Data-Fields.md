@@ -3,10 +3,11 @@ Preferences: Data Fields (Version 3.7)
 
 _Select:_ [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)` -> Tools -> Options...` to get to the `Options` Popup.
 
-The `Data Fields` preferences cover four different areas:
+The `Data Fields` preferences cover five different areas:
 
 * [Fields](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#fields) - here you define the list of additional fields available to either store additional activity data and to add/overwrite activity data.
 * [Colour Keywords](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#Colour-keywords) - defines the rules, how your activities are **colored** in the `calendar`(s) and in the activities section of the `Activities` view.
+* [Icons](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#icons) - manage icons and assign them to sports or subsports.
 * [Defaults](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#defaults) - defines rules, how a field is filled in depending on the content in another field.
 * [Processors & Automation](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#Processors--Automation) - allows the configuration of the `Fix/adjust/correct` tools build into GoldenCheetah and `Python Fix`.
 
@@ -41,6 +42,16 @@ The section `Colour Keywords` defines which field / field content is used to det
 * `Keyword` - this is the main keyword to determine the color - (which is set in field `Color`) - when comparing the keywords with your texts, Upper/Lower case writing is ignored (so `FTP` is treated equally to `ftp` or `fTp`).
 * `Color` - is set using a `Color Chooser` dialog box which is opened by "mouse-click" on the color box.
 * `Related Notes Words` - is useful, if you want more than one keyword to have the same color, instead of adding them one-by-one to the keyword list, you can just create one entry to define the color and enter all other keywords, separated by `,` into this field.
+
+## Icons
+
+<img width="1285" height="886" alt="DataFields-Icons" src="https://github.com/user-attachments/assets/7c3330a6-c0e0-459f-9590-606d2fe4c8d6" />
+
+The left pane lists all configured sports and subsports along with their currently assigned icon, and the right pane shows all icons available to choose from.
+ 
+To assign an icon, drag it from the right pane onto the sport or subsport it belongs to in the left pane. Dragging an icon from the left pane onto the trash unassigns it from that sport or subsport without deleting it, so it remains available in the right pane for reuse elsewhere. Dragging an icon from the right pane onto the trash removes it entirely. You can also add your own icons by dragging SVG files from another application straight onto the right pane.
+ 
+Import and Export let you load and save whole icon packs as files, including the sport and subsport assignments. Download Default fetches a default set of icons, based on the Google Material Symbols, that isn't bundled with GoldenCheetah directly.
 
 ## Defaults
 
