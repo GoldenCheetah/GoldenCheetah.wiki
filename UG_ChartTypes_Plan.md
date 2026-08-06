@@ -13,6 +13,8 @@ Plan perspectives can include some charts also available for Trends view and new
 * [Expected PMCs](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#expected-pmcs)
 * [Navigator](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_ChartTypes_Plan#navigator)
 
+Many of these charts make use of icons that can be managed in the [DataFields - Icons](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#icons) section of the Preferences.
+
 ## Calendar
 
 Provides a full page / monthly/weekly/daily / calendar view. Each activity you have done is shown using the same icon and color code like the `Side Bar` -> `Calendar` pane and the `Side Bar` -> `Activities` pane as well as the `Navigator` chart type. 
