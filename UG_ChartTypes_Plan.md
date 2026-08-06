@@ -17,14 +17,29 @@ Plan perspectives can include some charts also available for Trends view and new
 
 Provides a full page / monthly/weekly/daily / calendar view. Each activity you have done is shown using the same icon and color code like the `Side Bar` -> `Calendar` pane and the `Side Bar` -> `Activities` pane as well as the `Navigator` chart type. 
 
-You can choose an entry - which is then highlighted and switch to the `Activities` view for detailed analysis using double-click, then you can use the backward navigation button on the toolbar to switch back to calendar.
+### Visualizations
 
-| Activity type                                            | Visualization |
+| Activity                                                 | Visualization |
 | -------------------------------------------------------- |:-------------:|
 | Planned, unlinked activity (→ planned but not completed) | <img width="186" height="60" alt="planned-unlinked" src="https://github.com/user-attachments/assets/35e727f4-75fe-4084-9902-c9d2e207bd03" /> |
 | Planned, linked activity (→ planned and completed)       | <img width="186" height="60" alt="planned-linked" src="https://github.com/user-attachments/assets/32ca801b-eee8-4d8a-a078-2c5d8b8c9b11" /> |
 | Actual, unlinked activity (→ completed but unplanned)    | <img width="186" height="60" alt="actual-unlinked" src="https://github.com/user-attachments/assets/62af4b51-4a08-4969-b351-3aceb15b787d" /> |
 | Actual, linked activity (→ completed based on a plan)    | <img width="186" height="60" alt="actual-linked" src="https://github.com/user-attachments/assets/df1d60b5-2a74-491b-9e05-11759dd21d9a" /> |
+
+| Phases and Events          | Visualization |
+| -------------------------- |:-------------:|
+| Phase                      | <img width="23" height="22" alt="phase" src="https://github.com/user-attachments/assets/43cfb0ff-1a4d-42da-a41d-b3953b8da3f3" /> |
+| Event Cat A (or undefined) | <img width="23" height="22" alt="event-a-undef" src="https://github.com/user-attachments/assets/a503b4d3-131b-4b88-a451-8a6f231a8200" /> |
+| Event Cat B                | <img width="23" height="22" alt="event-b" src="https://github.com/user-attachments/assets/1f148b5f-72f2-43b6-9350-00a57b294904" /> |
+| Event Cat C                | <img width="23" height="22" alt="event-c" src="https://github.com/user-attachments/assets/5baeef08-a4ba-4dd8-ad7e-9d45bd967195" /> |
+| Event Cat D                | <img width="23" height="22" alt="event-d" src="https://github.com/user-attachments/assets/41254343-347f-428e-8034-4c56d24b3097" /> |
+| Event Cat E                | <img width="23" height="22" alt="event-e" src="https://github.com/user-attachments/assets/fa4fe428-e318-4dab-969e-09e9e433d674" /> |
+
+Colors of planned activities, phases and events are user configurable in `Config > Appearance > Colors`. Actual activities follow their assigned color in `Options > Data Fields > Colour Keywords`.
+
+### Interactions
+
+You can choose an entry - which is then highlighted and switch to the `Activities` view for detailed analysis using double-click, then you can use the backward navigation button on the toolbar to switch back to calendar.
 
 Planned activities can be moved by drag-n-drop and copy pasted. The new date must be today or after.
 
@@ -49,6 +64,8 @@ When activities from different days need to be linked, the Manual Link dialog se
 
 When a planned activity is moved, its date is updated, but its original date is retained for tracking purposes. This applies to drag and drop as well as inserting or deleting rest days. Copying and pasting creates a new planned activity with its own original date.
 
+### Configuration
+
 Three configuration panes are available form Chart Settings, monthly view and 1st configuration pane:
 
 <img width="1033" height="577" alt="Plan Calendar - Monthly" src="https://github.com/user-attachments/assets/83764730-ad34-48cf-b2ef-dda39d9d140e" />
@@ -69,14 +86,14 @@ Read-only chart to show
   * todays planned activities, phases and events
   * provides the same "Show in train mode..." functionality like the calendar
   * upcoming planned activities, phases and events (configurable number of days to look ahead)
-Color of planned activities is user configurable in `Config > Appearance > Colors`
+
 <img width="1025" height="605" alt="image" src="https://github.com/user-attachments/assets/1a4ebefb-e776-4e6b-a961-4a1e69686d95" />
 
 ## Plan Adherence
 
 Plan Adherence shows how closely the completed training followed the current plan over time. It allows retrospective analysis of training behavior, including completed, shifted, missed, and unplanned activities. For physiological adherence and training load development, use the Performance Management Chart (PMC).
 
-Each row represents an activity. The orange dot shows the original planned date. If a planned activity was moved to another day, the light orange dot shows the new planned date, with a grey bar connecting both dates to visualize the shift. The green dot shows the actual completion date. Grey dots represent unplanned activities. The summary values at the top provide monthly statistics for planned, unplanned, on-time, shifted, and missed activities, as well as average and total shift days.
+Each row represents an activity. The dot in the planned activity color (orange by default) marks the original planned date. If the activity was moved to another day, a lighter version of the planned activity color (light orange in the screenshot) marks the new planned date, with a grey bar connecting the two dates to visualize the shift. The green dot marks the actual completion date. Grey dots represent unplanned activities. The summary values at the top provide monthly statistics for planned, unplanned, on-time, shifted, and missed activities, as well as the average and total number of shift days.
 
 <img width="1534" height="556" alt="planadherence" src="https://github.com/user-attachments/assets/5c9d8048-c009-4514-a112-64dfccf447be" />
 
