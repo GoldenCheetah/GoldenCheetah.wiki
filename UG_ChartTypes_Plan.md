@@ -81,11 +81,7 @@ daily view and 3rd configuration pane:
 
 ## Agenda
 
-Read-only chart to show
-  * missed planned activities (configurable number of days to look back)
-  * todays planned activities, phases and events
-  * provides the same "Show in train mode..." functionality like the calendar
-  * upcoming planned activities, phases and events (configurable number of days to look ahead)
+Agenda provides a read-only overview of past, current, and upcoming training items. It displays recently missed planned activities, today's planned activities, ongoing and upcoming phases, upcoming events, and upcoming planned activities. The number of past and future days shown can be configured. Like the Calendar, the Agenda also provides `Show in train mode` for planned activities.
 
 <img width="1025" height="605" alt="image" src="https://github.com/user-attachments/assets/1a4ebefb-e776-4e6b-a961-4a1e69686d95" />
 
