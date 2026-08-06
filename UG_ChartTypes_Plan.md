@@ -64,6 +64,31 @@ When activities from different days need to be linked, the Manual Link dialog se
 
 When a planned activity is moved, its date is updated, but its original date is retained for tracking purposes. This applies to drag and drop as well as inserting or deleting rest days. Copying and pasting creates a new planned activity with its own original date.
 
+
+### Export, Import and Repeat Training Plans
+ 
+A `.gcplan` file packages planned activities so they can be shared or reused. Export creates a `.gcplan` file from planned activities, while Import places the activities into your calendar on a new set of dates. Import and Repeat Plan are available from a day's context menu for today and future dates only, since planned activities cannot be placed in the past.
+ 
+#### Export a Plan
+
+<img width="930" height="916" alt="Bildschirmfoto_20260806_215306" src="https://github.com/user-attachments/assets/618f6f73-2f26-4535-bc22-74f31eb153c2" />
+
+Select the source period to export, either from one of the predefined ranges (seasons or phases) or by specifying a custom date range. The repetition strategy determines whether activities are exported using their original planned dates or their current dates. If the original dates are used, multiple activities may resolve to the same date and time; in that case, you are prompted to choose which activity to export.
+ 
+Review the selected activities and deselect any that should not be included. The description template supports placeholders such as `$NAME`, `$AUTHOR`, `$SPORT`, and `$COPYRIGHT`, which are replaced automatically during export. Workouts linked for Train Mode are included in the `.gcplan` file. Before the export is written, a summary shows the activities that will be included and lets you choose the destination file.
+ 
+#### Import a Plan
+
+<img width="930" height="916" alt="import-page1" src="https://github.com/user-attachments/assets/4b8af97b-bf71-4a8c-ad7a-7fdefac0ab9a" />
+
+Select the `.gcplan` file to import, then choose the target date range. Existing unlinked planned activities within that range are removed before the new activities are inserted. Activities already present in the library are not imported again, so importing the same plan multiple times does not create duplicates.
+ 
+Before applying the import, you can review the activities and deselect any that should not be added. A final summary lists the activities to be imported and those that will be removed. No changes are made until you confirm.
+ 
+#### Repeat a Plan
+ 
+Repeat Plan copies planned activities from one date range to another without creating an intermediate `.gcplan` file. It uses the same activity selection and scheduling options as Export and Import.
+
 ### Configuration
 
 Three configuration panes are available form Chart Settings, monthly view and 1st configuration pane:
