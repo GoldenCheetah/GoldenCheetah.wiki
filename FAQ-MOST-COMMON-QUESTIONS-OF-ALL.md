@@ -149,7 +149,7 @@ word (e.g. ATTEMPT contains `TT` and graceful contains `race`.
 
 ### How do I change the icons of the activities on the calendar/list?
 
-See [Config/Preferences > Icons](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#icons)
+See [Config/Preferences > Data Fields > Icons](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#icons)
 
 ### Why the texts are in mixed languages and how it can be fixed?
 
