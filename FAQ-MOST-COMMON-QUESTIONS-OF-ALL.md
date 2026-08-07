@@ -135,6 +135,8 @@ General options can be accessed as usual, or using the options icon in the views
 
 ### How do I change the colour of the rides on the calendar/list?
 
+
+
 Activities are coloured according to keywords embedded in their details (metadata) you can
 configure the field that is used and the values that are matched and the colours they are
 shown in from the preferences pane via the `Data Fields` toolbar option then select Notes
@@ -144,6 +146,10 @@ colour should be used for this ride.
 They are processed in the order they are defined with the first match being returned. Take
 care when using values such as `TT` and `race` since these can also be part of an English
 word (e.g. ATTEMPT contains `TT` and graceful contains `race`.
+
+### How do I change the icons of the activities on the calendar/list?
+
+See [Config/Preferences > Icons](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields#icons)
 
 ### Why the texts are in mixed languages and how it can be fixed?
 
