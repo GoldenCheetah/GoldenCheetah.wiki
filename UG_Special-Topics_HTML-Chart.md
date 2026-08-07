@@ -293,6 +293,10 @@ Each entry is a 5-element array (not an object!):
 
 ## Example of working Chart
 
+<details>
+<summary>chart.html (click to expand)</summary>
+
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -1530,10 +1534,14 @@ Each entry is a 5-element array (not an object!):
 </html>
 
 ```
+</details>
 <img width="640" height="349" alt="HTMLChart" src="https://github.com/user-attachments/assets/68b54ecd-2bc8-4894-a27f-70500d80b7f9" />
 
 ## SKill for AI's
 Proposed by Joachim Kohlhammer:
+
+<details>
+<summary>SKILL.md (click to expand)</summary>
 
 ````md
 ---
@@ -1982,6 +1990,7 @@ sandboxed environments to truly render-test against, validate what you can:
 node --check extracted-script.js
 ```
 ````
+</details>
 
 
 ## 
