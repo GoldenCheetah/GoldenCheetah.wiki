@@ -29,7 +29,6 @@ Activities can be reordered clicking on a column header, a subsequent click in t
 
 * `Delete Activity` - same like `Menu Bar->Activity->Delete Activity...`
 * `Split Activity` -  same like `Menu Bar->Activity->Split Activity...`
-* `Upload Activity to Calendar` - same like `Menu Bar->Tools->Upload Activity to Calendar`
 * `Find Intervals...` - opens a dialog box with criteria to find intervals for a activity (details below [Intervals - find intervals](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view#intervals---find-intervals) )
 ***
 * `Show Column Chooser` - opens a screen which contains all available fields for a activity. You can "drag&drop" the fields to the column header of the `Activities` pane to add additional columns here (For details see [Activities - column header](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Side-Bar_Activities-view/#activities---column-header))
