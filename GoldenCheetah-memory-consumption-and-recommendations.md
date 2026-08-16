@@ -24,3 +24,5 @@ We would heartily recommend getting a SSD and replacing any old HD, and 8GB ram 
 Whilst we have seen GoldenCheetah running with some success on dual core i5 processors we would not recommend it. A dual core i7 CPU or equivalent is the minimum we would generally recommend.
 
 We also strongly recommend a dedicated GPU such as NVidia or AMD to improve overall graphics rendering and performance, on board or software graphics are generally underpowered for the more complex charts in GoldenCheetah.
+
+Full HD (1920x1080) is the minimum recommended display resolution, it is possible to use lower resolution displays but it may require to adapt chart layouts and some dialogs may be too big requiring some window manager help to work with.
