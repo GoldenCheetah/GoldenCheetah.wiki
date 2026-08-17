@@ -2,12 +2,11 @@ Special Topics: Weight settings (Version 3.6)
 ***
 
 Weight can be maintained in 3 ways:
-* Every athlete is setup with a weight value - this is the fallback value should no other weight measure be available. It can be found under [Preferences: Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
+* Every athlete is setup with a weight value - this is the fallback value used when no other weight measure be available. It can be found under [Preferences: Athlete](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Athlete)
 
-* The `Weight` field can be maintained for every activity. This is found under [`Scope Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`->activities->Details chart->Workout` tab - by default. Any entry here will be used for this activity ONLY.
-If `Weight` is not listed then you will need to add this to the `Workout` tab - [How to add a Metric to the Details screen](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#how-do-i-add-a-metric-to-the-details-screen-so-i-can-override-it-). NB Ensure weight is defined as "Double".  
+* The `Weight` field can be maintained for every activity. This is found under [`Scope Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`->Activities->Data chart->Workout` tab - by default. If `Weight` is not listed then you will need to add this to the `Workout` tab - [How to add a Metric to the Details screen](https://github.com/GoldenCheetah/GoldenCheetah/wiki/FAQ-METRICS#how-do-i-add-a-metric-to-the-details-screen-so-i-can-override-it-). NB Ensure weight is defined as "Double". This is the old way maintained for backward compatibility.
 
-* You can Manage Weight and other Body Measures in a time dependent way manually, download them from online services s.t. Withings web site and import from CSV files.
+* You can Manage Weight and other Body Measures in a time dependent way manually, download them from online services s.t. Withings web site and import from CSV files. This is the newest and recommended way.
 
 To download Body Measurements from online sites the first step is to authorize via [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`->Share->Add Account...->Measures->Service type`, then download can be performed manually via the menu option [`Menu Bar`](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology)`->Share->Get Measures...->Body`:
 
