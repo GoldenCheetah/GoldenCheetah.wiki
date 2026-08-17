@@ -46,7 +46,7 @@ you will see a `Close` option. This is the option to remove (close) the chart.
 
 ### Can I enter my weight and track/plot it?
 
-See [Weight Settings ](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings)
+From version 3.8 you can enter way in the Daiy view of the new Calendar chart, for more alternatives and details see [Weight Settings ](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Weight-settings)
 
 ### How do I fix tiny text on high-DPI displays?
 
