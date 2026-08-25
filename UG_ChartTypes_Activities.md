@@ -651,7 +651,7 @@ The functionality provided on the maps differs on what Google or OSM is offering
 
 * `Tile server` - Tile servers names and usage policies can change over time, and they can offer different functionality for different regions, so you may need to change this configuration if maps are not working as you expect. You can select one of the preconfigured OSM Tile Servers of add the ones you prefer, a list can be found in https://wiki.openstreetmap.org/wiki/Tile_servers. \
 
-* `Tile server URL` - you can configure the URL prefix for example: `https://a.tile.opentopomap.org` or enter are full URL, so you can use Tile servers requiring registration embedding your personal apikey there, see the provider documentation for details. For example to use Thunderforest OpenCycleMap the URL looks like: `https://tile.thunderforest.com/cycle/{z}/{x}/{y}.png?apikey=<your-apikey-here>`
+* `Tile server URL` - you can configure the URL prefix for example: `https://a.tile.opentopomap.org, and the required suffix `/{z}/{x}/{y}.png` will be automatically added, or enter the full URL so you can use Tile servers requiring registration embedding your personal apikey there, see the provider documentation for details. For example to use Thunderforest OpenCycleMap the URL looks like: `https://tile.thunderforest.com/cycle/{z}/{x}/{y}.png?apikey=<your-apikey-here>`
 * `Map Grayscale Filter` - Only the map is overlaid with a grey filter.
 
 
