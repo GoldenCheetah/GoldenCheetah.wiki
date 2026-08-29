@@ -21,6 +21,8 @@ Each telemetry chart is configurable to present one of several (more than 50) av
 
 Available realtime data series in v3.6 are: `Time, Lap, Lap Time, Lap Time Remaining, Section Time Remaining, BikeStress, BikeScore (TM), kJoules, W' bal, XPower, Iso Power, Intensity Factor, Relative Intensity, Skiba Variability Index, Variability Index, Distance, Route Distance, Distance Remaining, Alternate Power, Power, Speed, Virtual Speed, Cadence, Heart Rate, Target Power, Average Power, Average Speed, Average Heartrate, Average Cadence, Lap Power, Lap Speed, Lap Heartrate, Lap Cadence, Left/Right Balance, Total Hb Mass, Hb O2 Saturation, Deoxy Hb, Oxy Hb, Left Torque Effectiveness, Right Torque Effectiveness, Left Pedal Smoothness, Right Pedal Smoothness, Slope, Lap Distance, Lap Distance Remaining, Latitude, Longitude, Altitude, Respiratory Frequency, Ventilation, VO2, VCO2, Respiratory Exchange Ratio, Tidal Volume, Fraction O2 Expire`
 
+__New in v3.8:__ VAM was added and all of them can be used as source on Video overlay meters and the new HTML Chart.
+
 ## Workout
 
 The `Workout` chart displays the content of the currently selected workout. For a simulated course, this will correspond to the ride profile (altitude versus distance). For a power based workout, it will display the target power as a function of time.
