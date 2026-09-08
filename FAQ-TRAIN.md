@@ -10,7 +10,7 @@ Most are self-explicative but there are a couple with more options:
 
 * ANT+ and FE-C includes support for a large number of ANT+ sensors (Power, Heart Rate, Speed, Cadence, SmO2 and Running Footpods) and generic support for FE-C enabled smart trainers plus specific support for Tacx Vortex Smart trainers. Both Garmin and Suunto ANT+ USB sticks are known to work with GoldenCheetah and USB extender cables are recommended to minimize interferences.
 * Bluetooth 4.0 includes support for BTLE enabled sensors (Power, Heart Rate and Speed/Cadence) and it is available on macOS and Linux in v3.5, and Windows in v3.6. There is no support to control smart trainers via BTLE in v3.5, for v3.6 we currently have full capabilities control for the Wahoo Kickr (Core), load and gradient control using ANT+ over BTLE for TACX trainers including the Flow Smart, and Kurt Kinetic Smart Control.
-* All Computrainer models are supported but Velotron are not since they use an incompatible serial protocol.
+* All Computrainer models are supported but Velotron models are not since they use an incompatible serial protocol.
 * Robot may not be included in release builds.
 
 ### How to "pair" BTLE sensors?
