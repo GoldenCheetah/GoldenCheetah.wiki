@@ -69,7 +69,7 @@ When a planned activity is moved, its date is updated, but its original date is 
 
 ### Export, Import and Repeat Training Plans
  
-A `.gcplan` file packages planned activities so they can be shared or reused. Export creates a `.gcplan` file from planned activities, while Import places the activities into your calendar on a new set of dates. Import and Repeat Plan are available from a day's context menu for today and future dates only, since planned activities cannot be placed in the past.
+A `.gcplan` file packages planned activities so they can be shared or reused. The format of `.gcplan` files is described [here](https://github.com/GoldenCheetah/GoldenCheetah/issues/4816#issuecomment-4149770366) in case you want to change, exploit or generate them using external tools. Export creates a `.gcplan` file from planned activities, while Import places the activities into your calendar on a new set of dates. Import and Repeat Plan are available from a day's context menu for today and future dates only, since planned activities cannot be placed in the past.
  
 #### Export a Plan
 
