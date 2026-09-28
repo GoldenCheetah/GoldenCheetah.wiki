@@ -206,7 +206,7 @@ For the most part GoldenCheetah will just work. The majority of users will not e
 * [GoldenCheetah memory consumption and recommendations](https://github.com/GoldenCheetah/GoldenCheetah/wiki/GoldenCheetah-memory-consumption-and-recommendations)
 * [Poor performance after adding custom metrics](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Special-Topics_Creating-User-Metrics#poor-performance-using-the-sample-function)
 * [Poor performance autoprocessing](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Poor-performance-autoprocessing)
-* [Very high CPU and RAM usage on cache refresh](https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_General_UI-Layout-and-terminology#cache-refresh-progress-bar)
+* [Very high CPU and RAM usage on cache refresh](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Cache-files-and-maintenance)
 * [Periodic force quit or wait notice on Linux](https://github.com/GoldenCheetah/GoldenCheetah/wiki/Periodic--force-quit-or-wait-notice-on-Linux)
 
 ## Networking and Devices
