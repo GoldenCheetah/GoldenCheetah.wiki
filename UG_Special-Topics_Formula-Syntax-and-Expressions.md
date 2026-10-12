@@ -2908,7 +2908,7 @@ The following metrics are available, computed for intervals and entire activitie
 * __Swim Stroke__ - Swim Stroke: 0 - rest, 1 - free, 2 - back, 3 - breast, 4 - fly, 5 - drill, 6 - mixed
 * __SwimScore__ - SwimScore swimming stress metric as defined by Dr. Skiba
 * __TISS Aerobicity__ - TISS Aerobicity is a percentage of Aerobic TISS of the total TISS
-* __TPace__ - Daniels' TPace, computed as 90%vVDOT from VDOT metric, in min/km or min/mile
+* __TPace__ - Daniels' TPace, computed as 90%vVDOT from VDOT metric, in min/km or min/mile for complete running activities.
 * __TRIMP Points__ - Training Impulse according to Morton/Banister with Green et al coefficient.
 * __TRIMP Zonal Points__ - Training Impulse with time in zones weighted according to coefficients defined in Heart Rate Zones.
 * __TRIMP(100) Points__ - TRIMP Points normalized to assign 100 points to 1 hour at threshold heart rate.
@@ -2918,7 +2918,7 @@ The following metrics are available, computed for intervals and entire activitie
 * __To Exhaustion__ - Count of exhaustion points marked by the user in an activity
 * __TriScore__ - TriScore combined stress metric based on Dr. Skiba stress metrics, defined as BikeScore for cycling, GOVSS for running and SwimScore for swimming. On zero fallback to TRIMP Zonal Points for HR based score.
 * __VAM__ - Velocita Ascensionale Media, average ascent speed in vertical meters per hour
-* __VDOT__ - Daniels' VDOT computed from best average pace for durations from 4 min 4 hr. for complete activities.
+* __VDOT__ - Daniels' VDOT computed from best average pace for durations from 4 min 4 hr. for complete running activities.
 * __VI__ - Variability Index is the ratio between IsoPower and Average Power.
 * __W' Power__ - W' Power is the average power produce while power is above CP.
 * __W' Work__ - W' Work is the amount of kJ produced while power is above CP.
