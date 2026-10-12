@@ -2918,7 +2918,7 @@ The following metrics are available, computed for intervals and entire activitie
 * __To Exhaustion__ - Count of exhaustion points marked by the user in an activity
 * __TriScore__ - TriScore combined stress metric based on Dr. Skiba stress metrics, defined as BikeScore for cycling, GOVSS for running and SwimScore for swimming. On zero fallback to TRIMP Zonal Points for HR based score.
 * __VAM__ - Velocita Ascensionale Media, average ascent speed in vertical meters per hour
-* __VDOT__ - Daniels' VDOT computed from best average pace for durations from 4 min 4 hr
+* __VDOT__ - Daniels' VDOT computed from best average pace for durations from 4 min 4 hr. for complete activities.
 * __VI__ - Variability Index is the ratio between IsoPower and Average Power.
 * __W' Power__ - W' Power is the average power produce while power is above CP.
 * __W' Work__ - W' Work is the amount of kJ produced while power is above CP.
