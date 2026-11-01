@@ -1,6 +1,6 @@
-### Troubleshooting Device FE-C connection
+### Troubleshooting Device FE-C/FTMS connection
 
-If you trainer FE-C is not working as expected trying turning off bluetooth on your phone/ipad/other controller device. i.e. your phone connected to the trainer via bluetooth will stop the trainer from connecting via ANT+ to GC.  
+If you trainer FE-C/FTMS is not working as expected trying turning off bluetooth on your phone/ipad/other controller device. i.e. your phone connected to the trainer via bluetooth will block the trainer from GoldenCheetah control.  
 
 NOTE: The trainer may not appear under the list of connected Bluetooth devices on your phone or tablet, but the connection may still be interfering. To ensure there is no conflict, turn bluetooth on your device off entirely when training.
 
