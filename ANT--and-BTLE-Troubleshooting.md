@@ -97,14 +97,6 @@ hci0:   Type: Primary  Bus: USB
 Sometimes BT sensors will fail to reconnect when starting a Train session when previously configured with Explicit Pairing in v3.7 DEV builds, possibly triggered by running an updated DEV release or OS USB subsystem (i.e. blueZ) update.
 After simply re-adding the device temporarily and checking it connects it should be possible to use the previously connected device again and delete the temporary device just created.
 
-### BTLE on Windows
-
-GoldenCheetah v3.5 was built using Qt5.9 which doesn't support Bluetooth On Windows, but includes a dummy backend to allow the application to run anyway and BTLE functions are disabled.
-
-For v3.6 we are building with Qt5.15.2, which supports BTLE on Windows 10, and including that backend in the distribution, so Windows 10 users should have the same BTLE support previously available on Linux and macOS.
-
-V3.6-DEV Users on Windows 7 and 8 reported failures indicating that Qt5Bluetooth.dll version only works with win10, likely because it depends on features not present in these unsupported OS versions. A workaround is to copy Qt5Bluetooth.dll from version 3.5, that would allow GC to run without BTLE support.
-
 ### Cycplus/Anself ANT+ Stick
 
 According to several users reports Cycplus/Anself ANT+ Sticks don’t work with GC Train mode and confirmation from the manufacturer has been relayed to users forum, usually they are detected but no sensors are found or the trainer cannot be controlled or speed and cadence sensors drop data, even when it can work with other applications. There is no workaround for this, other than to use another ANT+ Stick (Garmin, Suunto and Elite ANT+ sticks are known to work, for example), or to switch to BTLE for supported sensors.
@@ -114,10 +106,6 @@ __New in v3.6__ is a contributed patch allowing control of TACX trainers using t
 ### Intel Dual Band Wireless AC8260 (Bluetooth)
 
 Users have reported Bluetooth connection issues using this adapter with GoldenCheetah v3.6 on Windows 10, there is not known solution for this problem, except for switching to alternative adapters.
- 
-### macOS Catalina and USB issues in modern macs
-
-There is an alternative v3.5 build intended to solve USB issues in newer macs and with macOS Catalina using libusb1.0.23 (see [https://github.com/GoldenCheetah/GoldenCheetah/releases/tag/V3.5](https://tracker.iplocation.net/hqbe/)), all v3.6 builds (Dev and Snapshots) include that fix.
 
 ### BTLE sensors not detected on macOS Monterrey and newer versions
 
