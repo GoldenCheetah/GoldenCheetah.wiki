@@ -17,6 +17,8 @@ Here you configure central parameters which are used by GoldenCheetah in differe
 
 :memo: **Note**: A recommendation is NOT too use any of such smart-recording features. Constant recording is the best way to obtain proper analysis results - not only on GoldenCheetah, but also in other analysis tools
 
+:memo: **Note**: This applies to any device which uses down sampling, if your device generate less than a sample per second you may need to enable this option, the Garmin reference is for historic reasons.
+
 * `Elevation hysteresis (meters)` - this value is used to smooth the small changes in altitude. The default value is 3m and the minimum 0.1m. Since different programs use different hysteresis values, the elevation calculated by GoldenCheetah and other programs most likely deviate. If such differences are important for you, you can adjust the hysteresis and try to reach the value of the other program. \
 :memo: **Note**: Since other programs might also deviate in the algorithm used, there is no guarantee to find a value which delivers the same result for all activities.
 
