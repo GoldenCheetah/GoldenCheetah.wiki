@@ -109,7 +109,7 @@ Users have reported Bluetooth connection issues using this adapter with GoldenCh
 
 ### BTLE sensors not detected on macOS Monterrey and newer versions
 
-This is affects v3.6 and older versions, it is fixed in v3.7 builds.
+This is historically affected v3.6 and older versions, it is fixed in v3.7 builds but may still require you to authorise Golden Cheetah to use Bluetooth on your device which can be done in Security and Privacy settings on your Mac.
 
 ### GoldenCheetah crashes if you start an ANT+ device without ANT+ adapter on macOS
 
