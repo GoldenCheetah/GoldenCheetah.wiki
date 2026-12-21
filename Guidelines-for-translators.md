@@ -46,21 +46,22 @@ and review each string in the context in which it is used.
 ### How to Create a Translation
 
 1. Open **Qt Linguist**.
-2. Open the translation file (`.ts`) for your preferred language
+2. Open the translation file `File > Open...`(`.ts`) for your preferred language
    from the list above.
-    1. `File > Open...`
 
     > Example: gc_de.ts
 
 3. Translate the strings, taking into account the context in which
    they are used.
-4. Save your changes via **File → Save**.
+4. Save your changes via `File > Save`.
 5. Select `File > Release` or `File > Release As` to generate
    the compiled translation file (`.qm`).
 
 > [!IMPORTANT]
 > The compiled translation file (`.qm`) must have the same base name
 > as the source translation file (`.ts`).
+>
+> Example: `gc_de.ts`, `gc_de.qm`
 
 ### Additional Resources
 
