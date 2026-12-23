@@ -499,6 +499,70 @@ e <- sapply(a, { x<3 ? i : -1; });
 # e contains [ 0, 1, -1, -1, -1 ]
 ```
 
+### Comparing vectors using relational operators
+
+The relational operators `=`, `<>`, `<`, `<=`, `>` and `>=` can
+be applied directly to vectors. Each element is compared
+individually, returning a vector containing 1 if the comparison
+is true and 0 if false.
+
+For example, the following expressions produce identical results:
+
+```
+a <- c(1,2,3,4,5);
+
+b <- sapply(a, x >= 3);
+# b contains [0,0,1,1,1]
+
+d <- a >= 3;
+# d contains [0,0,1,1,1]
+```
+
+Here are some examples using all six relational operators:
+
+```
+a <- c(1,2,3,4,5);
+
+b <- a = 3;
+# b contains [0,0,1,0,0]
+
+b <- a <> 3;
+# b contains [1,1,0,1,1]
+
+b <- a < 3;
+# b contains [1,1,0,0,0]
+
+b <- a <= 3;
+# b contains [1,1,1,0,0]
+
+b <- a > 3;
+# b contains [0,0,0,1,1]
+
+b <- a >= 3;
+# b contains [0,0,1,1,1]
+```
+
+As with vector arithmetic, if one vector is shorter than the
+other, its elements are repeated to match the length of the
+longer vector.
+
+```
+a <- c(2,4);
+b <- c(1,2,3,4,5);
+
+d <- a >= b;
+# equivalent to c(2,4,2,4,2) >= c(1,2,3,4,5)
+# d contains [1,1,0,1,0]
+```
+
+This is particularly useful when working with large vectors,
+such as activity samples. For example, to count the number of
+power samples at or above 200 watts:
+
+```
+d <- sum(samples(POWER) >= 200);
+```
+
 ### Sorting using multisort and argsort
 
 You can sort a vector using the ```multisort()``` function, it will be sorted in __situ__. ```multisort``` does NOT return a vector of sorted values, it sorts the items in the vector supplied, returning a count of items sorted (to just get a sorted vector use plain ```sort```).
