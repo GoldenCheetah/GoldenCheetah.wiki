@@ -555,12 +555,17 @@ d <- a >= b;
 # d contains [1,1,0,1,0]
 ```
 
-This is particularly useful when working with large vectors,
-such as activity samples. For example, to count the number of
-power samples at or above 200 watts:
+The resulting vector can also be used as a mask for further
+calculations. For example, to set all power values below
+200 watts to zero:
 
 ```
-d <- sum(samples(POWER) >= 200);
+a <- c(100,199,200,201,300);
+mask <- a >= 200;
+b <- a * mask;
+
+# mask contains [0,0,1,1,1]
+# b contains [0,0,200,201,300]
 ```
 
 ### Sorting using multisort and argsort
