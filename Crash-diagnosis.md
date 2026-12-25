@@ -74,7 +74,7 @@ On Linux you can use the debugger **gdb** to catch the crash and get a backtrace
      ```
      gdb GoldenCheetah
      ```
-   * If you use the **official AppImage**: first go to the folder containing your AppImage (for example `cd ~/Downloads`), then extract it once and start gdb on it:
+   * If you use the **official AppImage**
      ```
      gdb /Path to the AppImage/GoldenCheetah*.AppImage
      ```
